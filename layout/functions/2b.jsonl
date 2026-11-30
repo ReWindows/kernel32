@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":68988,"/size":116,"@id":"BasepFindActCtxSection_FillOutReturnData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345768,"/size":56,"@id":"BasepJobObjectHeapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129152,"/size":112,"@id":"GetDllDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108560,"/size":16,"@id":"GetEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":80,"@id":"GetNumaNodeNumberFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397152,"/size":80,"@id":"OpenConsoleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371073,"/size":33,"@id":"OpenFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":384,"@id":"QueryActCtxSettingsWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224384,"/size":16,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224448,"/size":16,"@id":"VirtualProtectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244648,"/size":64,"@id":"_TlgCreateWsz"}

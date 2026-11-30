@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":348552,"/size":140,"@id":"AllocContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345724,"/size":44,"@id":"BasepJobObjectHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138192,"/size":16,"@id":"CreateEventA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136096,"/size":16,"@id":"DelayLoadFailureHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220064,"/size":16,"@id":"EnumDateFormatsExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66304,"/size":48,"@id":"GetAtomNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339280,"/size":48,"@id":"GlobalGetAtomNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122716,"/size":196,"@id":"QueryRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":16,"@id":"ReadConsoleOutputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398768,"/size":96,"@id":"RegisterConsoleOS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129728,"/size":64,"@id":"SetProcessDEPPolicy"}

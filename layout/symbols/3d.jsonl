@@ -1,0 +1,14 @@
+{"/rva":532816,"/size":0,"/vaddr":6442983760,"@id":"??_C@_0CH@KAIEIAOO@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":124544,"/size":0,"/vaddr":6442575488,"@id":"CreateNamedPipeW"}
+{"/procedure_size":66,"/rva":146691,"/size":66,"/vaddr":6442597635,"@id":"CreateThreadpoolIo$fin$0"}
+{"/rva":126528,"/size":16,"/vaddr":6442577472,"@id":"CreateTimerQueueStub"}
+{"/rva":90320,"/size":0,"/vaddr":6442541264,"@id":"DeviceIoControl"}
+{"/rva":221776,"/size":0,"/vaddr":6442672720,"@id":"K32GetPerformanceInfo"}
+{"/rva":105328,"/size":0,"/vaddr":6442556272,"@id":"PostQueuedCompletionStatus"}
+{"/rva":92112,"/size":16,"/vaddr":6442543056,"@id":"SetLastErrorStub"}
+{"/rva":125520,"/size":16,"/vaddr":6442576464,"@id":"WerRegisterRuntimeExceptionModuleStub"}
+{"/rva":642552,"/size":0,"/vaddr":6443093496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":494520,"/size":0,"/vaddr":6442945464,"@id":"__imp_CreateSemaphoreW"}
+{"/rva":494944,"/size":0,"/vaddr":6442945888,"@id":"__imp_GetDynamicTimeZoneInformation"}
+{"/rva":490544,"/size":0,"/vaddr":6442941488,"@id":"__imp_GetTempPathA"}
+{"/rva":557424,"/size":0,"/vaddr":6443008368,"@id":"__xmm@bf060a1c525fe3033f911c104e4e3915"}
