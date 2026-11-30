@@ -1,6 +1,6 @@
 {"/rva":284992,"/size":7020,"/vaddr":6442735936,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS@@@Z"}
 {"/rva":580128,"/size":0,"/vaddr":6443031072,"@id":"??_C@_09IIHHHAKJ@GetMemory@"}
-{"/rva":570208,"/size":0,"/vaddr":6443021152,"@id":"??_C@_1CI@DPNOOGKB@?$AAA?$AAu?$AAt?$AAh?$AAe?$AAn?$AAt?$AAi?$AAc?$AAo?$AAd?$AAe?$AAE?$AAn?$AAa@"}
+{"/rva":570224,"/size":0,"/vaddr":6443021168,"@id":"??_C@_1CI@DPNOOGKB@?$AAA?$AAu?$AAt?$AAh?$AAe?$AAn?$AAt?$AAi?$AAc?$AAo?$AAd?$AAe?$AAE?$AAn?$AAa@"}
 {"/rva":335712,"/size":68,"/vaddr":6442786656,"@id":"?IsValidYear@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHH@Z"}
 {"/rva":324888,"/size":168,"/vaddr":6442775832,"@id":"AdjustGregorianDays"}
 {"/rva":140880,"/size":104,"/vaddr":6442591824,"@id":"Feature_Servicing_QuirksTelemetry__private_IsEnabled"}
@@ -11,7 +11,7 @@
 {"/rva":246448,"/size":32,"/vaddr":6442697392,"@id":"RegUnLoadKeyWStub"}
 {"/rva":246800,"/size":32,"/vaddr":6442697744,"@id":"SearchPathAStub"}
 {"/procedure_size":45,"/rva":458624,"/size":45,"/vaddr":6442909568,"@id":"WerpRegisterFile$fin$0"}
-{"/rva":710016,"/size":0,"/vaddr":6443160960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
+{"/rva":710032,"/size":0,"/vaddr":6443160976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
 {"/rva":546280,"/size":0,"/vaddr":6442997224,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":548776,"/size":0,"/vaddr":6442999720,"@id":"__imp_NtDeleteAtom"}
 {"/rva":545288,"/size":0,"/vaddr":6442996232,"@id":"__imp_RegQueryInfoKeyW"}

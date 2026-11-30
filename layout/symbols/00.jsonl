@@ -1,11 +1,11 @@
 {"/rva":590792,"/size":0,"/vaddr":6443041736,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
 {"/rva":606808,"/size":0,"/vaddr":6443057752,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
-{"/rva":618464,"/size":0,"/vaddr":6443069408,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
+{"/rva":618376,"/size":0,"/vaddr":6443069320,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
 {"/rva":607640,"/size":0,"/vaddr":6443058584,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
-{"/rva":571152,"/size":0,"/vaddr":6443022096,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
+{"/rva":571168,"/size":0,"/vaddr":6443022112,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":344460,"/size":240,"/vaddr":6442795404,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":121968,"/size":16,"/vaddr":6442572912,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":666310,"/size":0,"/vaddr":6443117254,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":666326,"/size":0,"/vaddr":6443117270,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":88,"/rva":273588,"/size":88,"/vaddr":6442724532,"@id":"ConvertParity"}
 {"/rva":134800,"/size":16,"/vaddr":6442585744,"@id":"DeleteFiber"}
 {"/rva":440576,"/size":176,"/vaddr":6442891520,"@id":"GetConsoleFontInfo"}
@@ -14,7 +14,7 @@
 {"/rva":246512,"/size":0,"/vaddr":6442697456,"@id":"RtlAddFunctionTable"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"SbSupportedOsList"}
 {"/rva":518296,"/size":812,"/vaddr":6442969240,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":709616,"/size":0,"/vaddr":6443160560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":709632,"/size":0,"/vaddr":6443160576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":543496,"/size":0,"/vaddr":6442994440,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":544112,"/size":0,"/vaddr":6442995056,"@id":"__imp_IsNormalizedString"}

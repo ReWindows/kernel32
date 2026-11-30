@@ -2,8 +2,8 @@
 {"/rva":610952,"/size":0,"/vaddr":6443061896,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
 {"/rva":600720,"/size":0,"/vaddr":6443051664,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
 {"/rva":561872,"/size":0,"/vaddr":6443012816,"@id":"??_C@_1BM@MKPHKNOG@?$AAP?$AAE?$AAB?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
-{"/rva":568160,"/size":0,"/vaddr":6443019104,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
-{"/rva":615096,"/size":0,"/vaddr":6443066040,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
+{"/rva":568176,"/size":0,"/vaddr":6443019120,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
+{"/rva":615136,"/size":0,"/vaddr":6443066080,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
 {"/rva":579088,"/size":0,"/vaddr":6443030032,"@id":"??_C@_1FC@GAGNECEB@?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?5?$AAc?$AAo?$AAu?$AAl?$AAd?$AAn?$AA?8?$AAt?$AA?5@"}
 {"/rva":263136,"/size":68,"/vaddr":6442714080,"@id":"BaseDestroyVDMEnvironment"}
 {"/procedure_size":32,"/rva":150205,"/size":32,"/vaddr":6442601149,"@id":"BaseDllMapResourceIdA$filt$1"}
@@ -19,10 +19,10 @@
 {"/rva":81584,"/size":80,"/vaddr":6442532528,"@id":"RtlVirtualUnwindStub"}
 {"/rva":134592,"/size":16,"/vaddr":6442585536,"@id":"SetCommTimeouts"}
 {"/rva":427936,"/size":32,"/vaddr":6442878880,"@id":"SetFirmwareEnvironmentVariableW"}
-{"/rva":709676,"/size":0,"/vaddr":6443160620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
+{"/rva":709692,"/size":0,"/vaddr":6443160636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
 {"/rva":542608,"/size":0,"/vaddr":6442993552,"@id":"__imp_DeviceIoControl"}
 {"/rva":541088,"/size":0,"/vaddr":6442992032,"@id":"__imp_GetTimeFormatA"}
 {"/rva":544344,"/size":0,"/vaddr":6442995288,"@id":"__imp_PssWalkMarkerSetPosition"}
 {"/rva":548056,"/size":0,"/vaddr":6442999000,"@id":"__imp_RtlFreeAnsiString"}
 {"/rva":550216,"/size":0,"/vaddr":6443001160,"@id":"__imp_memcpy"}
-{"/rva":620848,"/size":0,"/vaddr":6443071792,"@id":"__real@406e01a9fbe76c8b"}
+{"/rva":620864,"/size":0,"/vaddr":6443071808,"@id":"__real@406e01a9fbe76c8b"}

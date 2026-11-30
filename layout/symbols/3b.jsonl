@@ -1,4 +1,4 @@
-{"/rva":567264,"/size":0,"/vaddr":6443018208,"@id":"??_C@_0DD@LMANNPAC@Failed?5to?5get?5pointer?5to?5the?5in@"}
+{"/rva":567232,"/size":0,"/vaddr":6443018176,"@id":"??_C@_0DD@LMANNPAC@Failed?5to?5get?5pointer?5to?5the?5in@"}
 {"/rva":564328,"/size":0,"/vaddr":6443015272,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
 {"/rva":601152,"/size":0,"/vaddr":6443052096,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":334416,"/size":80,"/vaddr":6442785360,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
@@ -11,13 +11,13 @@
 {"/rva":133504,"/size":16,"/vaddr":6442584448,"@id":"GetFileInformationByHandle"}
 {"/rva":106352,"/size":32,"/vaddr":6442557296,"@id":"GlobalReAllocStub"}
 {"/rva":4528,"/size":0,"/vaddr":6442455472,"@id":"HeapValidate"}
-{"/rva":689271,"/size":0,"/vaddr":6443140215,"@id":"InterlockedPushEntrySList"}
+{"/rva":689287,"/size":0,"/vaddr":6443140231,"@id":"InterlockedPushEntrySList"}
 {"/rva":161152,"/size":144,"/vaddr":6442612096,"@id":"IsBadWritePtr"}
-{"/rva":693371,"/size":0,"/vaddr":6443144315,"@id":"PackageFamilyNameFromId"}
+{"/rva":693387,"/size":0,"/vaddr":6443144331,"@id":"PackageFamilyNameFromId"}
 {"/rva":244784,"/size":32,"/vaddr":6442695728,"@id":"PssWalkSnapshotStub"}
 {"/rva":142180,"/size":636,"/vaddr":6442593124,"@id":"SdbpGetFileTimestamp"}
 {"/rva":235840,"/size":32,"/vaddr":6442686784,"@id":"SetMessageWaitingIndicator"}
-{"/rva":702516,"/size":0,"/vaddr":6443153460,"@id":"SetThreadSelectedCpuSets"}
+{"/rva":702532,"/size":0,"/vaddr":6443153476,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":433360,"/size":44,"/vaddr":6442884304,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"__imp_CopyContext"}
 {"/rva":541816,"/size":0,"/vaddr":6442992760,"@id":"__imp_GetVolumeInformationW"}

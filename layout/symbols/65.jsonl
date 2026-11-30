@@ -1,5 +1,5 @@
 {"/rva":609376,"/size":0,"/vaddr":6443060320,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
-{"/rva":617144,"/size":0,"/vaddr":6443068088,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
+{"/rva":617072,"/size":0,"/vaddr":6443068016,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
 {"/rva":596488,"/size":0,"/vaddr":6443047432,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":225728,"/size":0,"/vaddr":6442676672,"@id":"BaseDumpAppcompatCacheWorker"}
 {"/rva":134928,"/size":16,"/vaddr":6442585872,"@id":"ClosePseudoConsole"}
@@ -11,7 +11,7 @@
 {"/rva":435268,"/size":1260,"/vaddr":6442886212,"@id":"TermsrvPutSyncTime"}
 {"/rva":436576,"/size":48,"/vaddr":6442887520,"@id":"TermsrvSyncUserIniFileExt"}
 {"/rva":134112,"/size":16,"/vaddr":6442585056,"@id":"UnlockFile"}
-{"/rva":710036,"/size":0,"/vaddr":6443160980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
+{"/rva":710052,"/size":0,"/vaddr":6443160996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
 {"/rva":545936,"/size":0,"/vaddr":6442996880,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":547784,"/size":0,"/vaddr":6442998728,"@id":"__imp_RtlQueryPackageClaims"}
 {"/rva":541960,"/size":0,"/vaddr":6442992904,"@id":"__imp_SetFileTime"}
@@ -19,6 +19,6 @@
 {"/rva":544424,"/size":0,"/vaddr":6442995368,"@id":"__imp_SetThreadPriority"}
 {"/rva":543240,"/size":0,"/vaddr":6442994184,"@id":"__imp_SetThreadUILanguage"}
 {"/rva":547416,"/size":0,"/vaddr":6442998360,"@id":"__imp_wcsncmp"}
-{"/rva":620640,"/size":0,"/vaddr":6443071584,"@id":"__real@405b800000000000"}
+{"/rva":620656,"/size":0,"/vaddr":6443071600,"@id":"__real@405b800000000000"}
 {"/rva":131912,"/size":12,"/vaddr":6442582856,"@id":"strncmp"}
 {"/rva":542296,"/size":0,"/vaddr":6442993240,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

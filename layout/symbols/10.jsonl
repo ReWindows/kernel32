@@ -7,7 +7,7 @@
 {"/rva":81584,"/size":0,"/vaddr":6442532528,"@id":"RtlVirtualUnwind#1"}
 {"/rva":158672,"/size":32,"/vaddr":6442609616,"@id":"SetThreadGroupAffinityStub"}
 {"/rva":234400,"/size":16,"/vaddr":6442685344,"@id":"UTUnRegister"}
-{"/rva":756288,"/size":0,"/vaddr":6443207232,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkkxlnkzgUdrmDCUoryUlyquivUznwGEUkivxlnkOlyq@Win32AppCompat"}
+{"/rva":756280,"/size":0,"/vaddr":6443207224,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkkxlnkzgUdrmDCUoryUlyquivUznwGEUkivxlnkOlyq@Win32AppCompat"}
 {"/rva":547864,"/size":0,"/vaddr":6442998808,"@id":"__imp_DbgPrintEx"}
 {"/rva":540528,"/size":0,"/vaddr":6442991472,"@id":"__imp_FlushConsoleInputBuffer"}
 {"/rva":543728,"/size":0,"/vaddr":6442994672,"@id":"__imp_GetWriteWatch"}
@@ -16,5 +16,5 @@
 {"/rva":549184,"/size":0,"/vaddr":6443000128,"@id":"__imp_RtlIsTextUnicode"}
 {"/rva":546768,"/size":0,"/vaddr":6442997712,"@id":"__imp_WerUnregisterMemoryBlock"}
 {"/rva":547912,"/size":0,"/vaddr":6442998856,"@id":"__imp_isdigit"}
-{"/rva":619352,"/size":0,"/vaddr":6443070296,"@id":"__pfnDliFailureHook2"}
+{"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"__pfnDliFailureHook2"}
 {"/rva":541200,"/size":0,"/vaddr":6442992144,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
