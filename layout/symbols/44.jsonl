@@ -13,7 +13,7 @@
 {"/rva":341472,"/size":116,"/vaddr":6442792416,"@id":"GetHijriDayOfYear"}
 {"/rva":104160,"/size":0,"/vaddr":6442555104,"@id":"GetSystemDefaultUILanguage"}
 {"/rva":14128,"/size":472,"/vaddr":6442465072,"@id":"GetTimeFormatWWorker"}
-{"/rva":12336,"/size":96,"/vaddr":6442463280,"@id":"IsValidCalDateTime"}
+{"/rva":13152,"/size":96,"/vaddr":6442464096,"@id":"IsValidCalDateTime"}
 {"/rva":244912,"/size":0,"/vaddr":6442695856,"@id":"K32GetMappedFileNameA"}
 {"/rva":101376,"/size":0,"/vaddr":6442552320,"@id":"K32GetProcessImageFileNameW"}
 {"/rva":133792,"/size":16,"/vaddr":6442584736,"@id":"SetCommState"}

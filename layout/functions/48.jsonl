@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428336,"/size":32,"@id":"GetFirmwareEnvironmentVariableA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528252,"/size":304,"@id":"IsDiskOnCluster"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104112,"/size":48,"@id":"MoveFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13048,"/size":84,"@id":"NlsStrLenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12952,"/size":84,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87360,"/size":32,"@id":"RtlLookupFunctionEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525400,"/size":256,"@id":"RtlpQueryContainersCompatMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247808,"/size":32,"@id":"SetCalendarInfoW"}

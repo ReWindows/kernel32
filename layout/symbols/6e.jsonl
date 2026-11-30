@@ -4,7 +4,7 @@
 {"/rva":579792,"/size":0,"/vaddr":6443030736,"@id":"??_C@_1FE@IAGJDCIE@?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?5?$AAc?$AAa?$AAn?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAt@"}
 {"/rva":466360,"/size":840,"/vaddr":6442917304,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2@Z"}
 {"/rva":501080,"/size":448,"/vaddr":6442952024,"@id":"AslpFileQueryExportName"}
-{"/procedure_size":105,"/rva":91184,"/size":105,"/vaddr":6442542128,"@id":"CheckWnfStateName"}
+{"/procedure_size":105,"/rva":91080,"/size":105,"/vaddr":6442542024,"@id":"CheckWnfStateName"}
 {"/rva":157824,"/size":0,"/vaddr":6442608768,"@id":"CreateHardLinkW"}
 {"/procedure_size":29,"/rva":412527,"/size":29,"/vaddr":6442863471,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
 {"/rva":100912,"/size":0,"/vaddr":6442551856,"@id":"DisableThreadLibraryCalls"}
