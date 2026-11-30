@@ -9,10 +9,10 @@
 {"/rva":34388,"/size":424,"/vaddr":6442485332,"@id":"BaseDllReadWriteIniFileOnDisk"}
 {"/rva":223664,"/size":128,"/vaddr":6442674608,"@id":"CreateProcessInternalWStub"}
 {"/rva":120464,"/size":0,"/vaddr":6442571408,"@id":"CreateTimerQueueTimer"}
-{"/rva":620679,"/size":0,"/vaddr":6443071623,"@id":"GetCurrentProcessorNumberEx"}
+{"/rva":620699,"/size":0,"/vaddr":6443071643,"@id":"GetCurrentProcessorNumberEx"}
 {"/rva":4416,"/size":224,"/vaddr":6442455360,"@id":"GetGeoInfoWorker"}
 {"/rva":145476,"/size":80,"/vaddr":6442596420,"@id":"GetJapaneseEraItems"}
-{"/rva":624853,"/size":0,"/vaddr":6443075797,"@id":"GetProcessMitigationPolicy"}
+{"/rva":624873,"/size":0,"/vaddr":6443075817,"@id":"GetProcessMitigationPolicy"}
 {"/rva":407284,"/size":120,"/vaddr":6442858228,"@id":"LZIsCharUpperA"}
 {"/rva":383248,"/size":480,"/vaddr":6442834192,"@id":"QueryDosDeviceA"}
 {"/rva":296236,"/size":940,"/vaddr":6442747180,"@id":"ValidateFileSignature"}

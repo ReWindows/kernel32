@@ -8,7 +8,7 @@
 {"/rva":225184,"/size":16,"/vaddr":6442676128,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":66612,"/size":332,"/vaddr":6442517556,"@id":"InternalFindAtom"}
 {"/procedure_size":32,"/rva":394855,"/size":32,"/vaddr":6442845799,"@id":"LocalFlags$filt$0"}
-{"/rva":632972,"/size":0,"/vaddr":6443083916,"@id":"OpenState"}
+{"/rva":633070,"/size":0,"/vaddr":6443084014,"@id":"OpenState"}
 {"/rva":695396,"/size":0,"/vaddr":6443146340,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":481628,"/size":64,"/vaddr":6442932572,"@id":"SdbpCheckUptoVersion"}
 {"/rva":131168,"/size":16,"/vaddr":6442582112,"@id":"SetThreadPriorityBoostStub"}

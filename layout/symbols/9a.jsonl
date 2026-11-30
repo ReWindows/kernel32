@@ -9,9 +9,9 @@
 {"/rva":130192,"/size":16,"/vaddr":6442581136,"@id":"GetDynamicTimeZoneInformationStub"}
 {"/rva":387632,"/size":389,"/vaddr":6442838576,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/rva":138544,"/size":0,"/vaddr":6442589488,"@id":"K32GetModuleFileNameExW"}
-{"/rva":632509,"/size":0,"/vaddr":6443083453,"@id":"OfferVirtualMemory"}
+{"/rva":632607,"/size":0,"/vaddr":6443083551,"@id":"OfferVirtualMemory"}
 {"/rva":227296,"/size":0,"/vaddr":6442678240,"@id":"RegQueryValueExW"}
-{"/rva":637408,"/size":0,"/vaddr":6443088352,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":637506,"/size":0,"/vaddr":6443088450,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":143280,"/size":16,"/vaddr":6442594224,"@id":"ScrollConsoleScreenBufferW"}
 {"/rva":478980,"/size":132,"/vaddr":6442929924,"@id":"ShimExceptionHandler"}
 {"/rva":493728,"/size":0,"/vaddr":6442944672,"@id":"__imp_ContinueDebugEvent"}

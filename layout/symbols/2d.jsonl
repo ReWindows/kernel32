@@ -13,7 +13,7 @@
 {"/rva":117488,"/size":16,"/vaddr":6442568432,"@id":"GetThreadPreferredUILanguagesStub"}
 {"/rva":23264,"/size":140,"/vaddr":6442474208,"@id":"QuirkIsEnabledForPackage4Worker"}
 {"/rva":226544,"/size":80,"/vaddr":6442677488,"@id":"RegEnumKeyExAStub"}
-{"/rva":637152,"/size":0,"/vaddr":6443088096,"@id":"RemoveDllDirectory"}
+{"/rva":637250,"/size":0,"/vaddr":6443088194,"@id":"RemoveDllDirectory"}
 {"/rva":227648,"/size":16,"/vaddr":6442678592,"@id":"RtlUnwindStub"}
 {"/rva":474748,"/size":244,"/vaddr":6442925692,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":493352,"/size":0,"/vaddr":6442944296,"@id":"__imp_AddConsoleAliasW"}

@@ -4,7 +4,7 @@
 {"/rva":362096,"/size":192,"/vaddr":6442813040,"@id":"BaseDllCheckKeyNotEmpty"}
 {"/rva":427408,"/size":144,"/vaddr":6442878352,"@id":"BasepInitAppCompatData"}
 {"/rva":130304,"/size":16,"/vaddr":6442581248,"@id":"BasepReleaseAppXContext"}
-{"/rva":611080,"/size":0,"/vaddr":6443062024,"@id":"CloseState"}
+{"/rva":611100,"/size":0,"/vaddr":6443062044,"@id":"CloseState"}
 {"/rva":372736,"/size":321,"/vaddr":6442823680,"@id":"CreateFileTransactedW"}
 {"/rva":118144,"/size":144,"/vaddr":6442569088,"@id":"CreateJobObjectW"}
 {"/rva":349632,"/size":48,"/vaddr":6442800576,"@id":"CreateJobSet"}

@@ -13,7 +13,7 @@
 {"/rva":128176,"/size":0,"/vaddr":6442579120,"@id":"GetEnabledXStateFeatures"}
 {"/rva":224944,"/size":16,"/vaddr":6442675888,"@id":"GetProcessWorkingSetSizeExStub"}
 {"/rva":226016,"/size":0,"/vaddr":6442676960,"@id":"NotifyMountMgr"}
-{"/rva":633067,"/size":0,"/vaddr":6443084011,"@id":"OpenThreadToken"}
+{"/rva":633165,"/size":0,"/vaddr":6443084109,"@id":"OpenThreadToken"}
 {"/rva":253600,"/size":64,"/vaddr":6442704544,"@id":"PrepareTape"}
 {"/rva":130592,"/size":16,"/vaddr":6442581536,"@id":"QueueUserWorkItemStub"}
 {"/rva":226432,"/size":0,"/vaddr":6442677376,"@id":"RegDeleteKeyExA"}

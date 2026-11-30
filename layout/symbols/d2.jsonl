@@ -6,7 +6,7 @@
 {"/rva":542608,"/size":0,"/vaddr":6442993552,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?$AA@"}
 {"/rva":561344,"/size":0,"/vaddr":6443012288,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB?$AA?$AC?$AA?$AD?$AA?$AE?$AA?$AF?$AA?$AG?$AA?$AH?$AA?$AI?$AA?7?$AA?6?$AA?$AL?$AA?$AM?$AA?$AN?$AA?$AO?$AA?$AP?$AA?$BA?$AA?$BB?$AA?$BC@"}
 {"/rva":315420,"/size":56,"/vaddr":6442766364,"@id":"?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z"}
-{"/rva":607588,"/size":0,"/vaddr":6443058532,"@id":"AddVectoredExceptionHandler"}
+{"/rva":607608,"/size":0,"/vaddr":6443058552,"@id":"AddVectoredExceptionHandler"}
 {"/rva":447944,"/size":208,"/vaddr":6442898888,"@id":"AslFileMappingEnsure"}
 {"/rva":440172,"/size":148,"/vaddr":6442891116,"@id":"AslpAllocMatchNode"}
 {"/rva":460060,"/size":524,"/vaddr":6442911004,"@id":"AslpFileVerQueryBlock"}
@@ -17,7 +17,7 @@
 {"/rva":312600,"/size":52,"/vaddr":6442763544,"@id":"IsValidHijriYear"}
 {"/rva":300432,"/size":160,"/vaddr":6442751376,"@id":"IsValidJapanDate"}
 {"/rva":510224,"/size":0,"/vaddr":6442961168,"@id":"MS_Windows_Kernel_AppCompat_Provider"}
-{"/rva":638708,"/size":0,"/vaddr":6443089652,"@id":"SetConsoleInputExeNameA"}
+{"/rva":638806,"/size":0,"/vaddr":6443089750,"@id":"SetConsoleInputExeNameA"}
 {"/rva":392896,"/size":839,"/vaddr":6442843840,"@id":"SetVolumeLabelW"}
 {"/procedure_size":128,"/rva":426968,"/size":128,"/vaddr":6442877912,"@id":"WerpReportFaultInternal$fin$0"}
 {"/rva":496368,"/size":0,"/vaddr":6442947312,"@id":"__imp_CreateNamedPipeW"}

@@ -12,12 +12,12 @@
 {"/rva":127280,"/size":16,"/vaddr":6442578224,"@id":"GetCurrentDirectoryWStub"}
 {"/rva":141328,"/size":16,"/vaddr":6442592272,"@id":"GetFileInformationByHandle"}
 {"/rva":116064,"/size":0,"/vaddr":6442567008,"@id":"HeapValidate"}
-{"/rva":629317,"/size":0,"/vaddr":6443080261,"@id":"InterlockedPushEntrySList"}
+{"/rva":629415,"/size":0,"/vaddr":6443080359,"@id":"InterlockedPushEntrySList"}
 {"/rva":389808,"/size":144,"/vaddr":6442840752,"@id":"IsBadWritePtr"}
-{"/rva":633292,"/size":0,"/vaddr":6443084236,"@id":"PackageFamilyNameFromId"}
+{"/rva":633390,"/size":0,"/vaddr":6443084334,"@id":"PackageFamilyNameFromId"}
 {"/rva":226208,"/size":16,"/vaddr":6442677152,"@id":"PssWalkSnapshotStub"}
 {"/rva":218944,"/size":32,"/vaddr":6442669888,"@id":"SetMessageWaitingIndicator"}
-{"/rva":641592,"/size":0,"/vaddr":6443092536,"@id":"SetThreadSelectedCpuSets"}
+{"/rva":641690,"/size":0,"/vaddr":6443092634,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":397312,"/size":32,"/vaddr":6442848256,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":499344,"/size":0,"/vaddr":6442950288,"@id":"__imp_CopyContext"}
 {"/rva":494392,"/size":0,"/vaddr":6442945336,"@id":"__imp_GetVolumeInformationW"}

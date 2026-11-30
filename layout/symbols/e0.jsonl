@@ -7,9 +7,9 @@
 {"/rva":231088,"/size":624,"/vaddr":6442682032,"@id":"LZRead"}
 {"/rva":226112,"/size":16,"/vaddr":6442677056,"@id":"PssQuerySnapshotStub"}
 {"/rva":227360,"/size":16,"/vaddr":6442678304,"@id":"RegSaveKeyExWStub"}
-{"/rva":642662,"/size":0,"/vaddr":6443093606,"@id":"StartThreadpoolIo"}
+{"/rva":642760,"/size":0,"/vaddr":6443093704,"@id":"StartThreadpoolIo"}
 {"/rva":228224,"/size":16,"/vaddr":6442679168,"@id":"VerifyScriptsStub"}
-{"/rva":648936,"/size":0,"/vaddr":6443099880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-1-0"}
+{"/rva":649032,"/size":0,"/vaddr":6443099976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-1-0"}
 {"/rva":495720,"/size":0,"/vaddr":6442946664,"@id":"__imp_EnumSystemLocalesW"}
 {"/rva":493104,"/size":0,"/vaddr":6442944048,"@id":"__imp_GetLargestConsoleWindowSize"}
 {"/rva":497712,"/size":0,"/vaddr":6442948656,"@id":"__imp_RegOpenUserClassesRoot"}

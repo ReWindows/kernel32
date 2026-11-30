@@ -19,7 +19,7 @@
 {"/rva":405704,"/size":340,"/vaddr":6442856648,"@id":"MakeExpandedName"}
 {"/procedure_size":29,"/rva":127536,"/size":29,"/vaddr":6442578480,"@id":"OOBECompleteWnfQueryCallback"}
 {"/rva":140464,"/size":16,"/vaddr":6442591408,"@id":"OpenEventW"}
-{"/rva":632854,"/size":0,"/vaddr":6443083798,"@id":"OpenProcessToken"}
+{"/rva":632952,"/size":0,"/vaddr":6443083896,"@id":"OpenProcessToken"}
 {"/rva":93472,"/size":112,"/vaddr":6442544416,"@id":"QuirkIsEnabled3Worker"}
 {"/rva":226400,"/size":16,"/vaddr":6442677344,"@id":"RegCreateKeyExAStub"}
 {"/rva":139856,"/size":12,"/vaddr":6442590800,"@id":"RtlCreateEnvironmentEx"}

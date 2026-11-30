@@ -6,8 +6,9 @@
 {"/rva":91872,"/size":288,"/vaddr":6442542816,"@id":"BasepProbeForDllManifest"}
 {"/rva":37056,"/size":748,"/vaddr":6442488000,"@id":"BasepQueryAppCompat"}
 {"/rva":224128,"/size":0,"/vaddr":6442675072,"@id":"EnumResourceNamesExA"}
-{"/rva":617608,"/size":0,"/vaddr":6443068552,"@id":"FlushProcessWriteBuffers"}
+{"/rva":617628,"/size":0,"/vaddr":6443068572,"@id":"FlushProcessWriteBuffers"}
 {"/rva":341684,"/size":148,"/vaddr":6442792628,"@id":"GetSystemWindowsDirectoryA"}
+{"/rva":626425,"/size":0,"/vaddr":6443077369,"@id":"GetTempPath2W"}
 {"/rva":227408,"/size":16,"/vaddr":6442678352,"@id":"RegSetValueExWStub"}
 {"/rva":140576,"/size":16,"/vaddr":6442591520,"@id":"SetEvent"}
 {"/rva":131072,"/size":0,"/vaddr":6442582016,"@id":"VerLanguageNameA"}

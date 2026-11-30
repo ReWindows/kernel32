@@ -5,8 +5,8 @@
 {"/rva":131120,"/size":16,"/vaddr":6442582064,"@id":"CancelIoStub"}
 {"/rva":120496,"/size":0,"/vaddr":6442571440,"@id":"GetUserDefaultLocaleName"}
 {"/rva":115824,"/size":240,"/vaddr":6442566768,"@id":"GlobalMemoryStatus"}
-{"/rva":628028,"/size":0,"/vaddr":6443078972,"@id":"HeapAlloc"}
-{"/rva":628470,"/size":0,"/vaddr":6443079414,"@id":"InitOnceExecuteOnce"}
+{"/rva":628126,"/size":0,"/vaddr":6443079070,"@id":"HeapAlloc"}
+{"/rva":628568,"/size":0,"/vaddr":6443079512,"@id":"InitOnceExecuteOnce"}
 {"/rva":225792,"/size":0,"/vaddr":6442676736,"@id":"K32InitializeProcessForWsWatch"}
 {"/rva":128576,"/size":16,"/vaddr":6442579520,"@id":"SuspendThreadStub"}
 {"/rva":113008,"/size":16,"/vaddr":6442563952,"@id":"VirtualQueryExStub"}

@@ -14,9 +14,9 @@
 {"/rva":347344,"/size":776,"/vaddr":6442798288,"@id":"SetLocalPrimaryComputerNameW"}
 {"/rva":140592,"/size":16,"/vaddr":6442591536,"@id":"SetWaitableTimer"}
 {"/rva":329644,"/size":76,"/vaddr":6442780588,"@id":"SurrogateCaseMapping"}
-{"/rva":647336,"/size":0,"/vaddr":6443098280,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
-{"/rva":647656,"/size":0,"/vaddr":6443098600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
-{"/rva":648096,"/size":0,"/vaddr":6443099040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-3"}
+{"/rva":647432,"/size":0,"/vaddr":6443098376,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":647752,"/size":0,"/vaddr":6443098696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":648192,"/size":0,"/vaddr":6443099136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-3"}
 {"/rva":496520,"/size":0,"/vaddr":6442947464,"@id":"__imp_GetEnvironmentStringsW"}
 {"/rva":492520,"/size":0,"/vaddr":6442943464,"@id":"__imp_GlobalAlloc"}
 {"/rva":495456,"/size":0,"/vaddr":6442946400,"@id":"__imp_IdnToUnicode"}

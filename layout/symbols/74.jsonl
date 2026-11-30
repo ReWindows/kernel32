@@ -13,7 +13,7 @@
 {"/rva":224496,"/size":16,"/vaddr":6442675440,"@id":"GetAppContainerNamedObjectPathStub"}
 {"/rva":303928,"/size":128,"/vaddr":6442754872,"@id":"GetHebrewDayOfYear"}
 {"/rva":141520,"/size":16,"/vaddr":6442592464,"@id":"GetTempPathA"}
-{"/rva":626416,"/size":0,"/vaddr":6443077360,"@id":"GetThreadDescription"}
+{"/rva":626514,"/size":0,"/vaddr":6443077458,"@id":"GetThreadDescription"}
 {"/rva":404956,"/size":84,"/vaddr":6442855900,"@id":"IsCompressed"}
 {"/rva":139820,"/size":12,"/vaddr":6442590764,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":401472,"/size":96,"/vaddr":6442852416,"@id":"SetConsoleHardwareState"}

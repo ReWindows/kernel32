@@ -7,7 +7,7 @@
 {"/rva":469048,"/size":168,"/vaddr":6442919992,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":391152,"/size":64,"/vaddr":6442842096,"@id":"SetProcessAffinityMask"}
 {"/rva":227920,"/size":16,"/vaddr":6442678864,"@id":"SetProcessPreferredUILanguagesStub"}
-{"/rva":647896,"/size":0,"/vaddr":6443098840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":647992,"/size":0,"/vaddr":6443098936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":494208,"/size":0,"/vaddr":6442945152,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":501648,"/size":0,"/vaddr":6442952592,"@id":"__imp_NtReadFile"}
 {"/rva":501416,"/size":0,"/vaddr":6442952360,"@id":"__imp_NtTerminateJobObject"}

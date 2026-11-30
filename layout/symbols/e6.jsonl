@@ -10,7 +10,7 @@
 {"/rva":113040,"/size":16,"/vaddr":6442563984,"@id":"FlsSetValueStub"}
 {"/rva":143888,"/size":16,"/vaddr":6442594832,"@id":"GetConsoleFontSize"}
 {"/rva":127160,"/size":88,"/vaddr":6442578104,"@id":"GetConsoleHost"}
-{"/rva":620411,"/size":0,"/vaddr":6443071355,"@id":"GetCurrentPackageId"}
+{"/rva":620431,"/size":0,"/vaddr":6443071375,"@id":"GetCurrentPackageId"}
 {"/rva":391648,"/size":80,"/vaddr":6442842592,"@id":"GetDevicePowerState"}
 {"/rva":230256,"/size":416,"/vaddr":6442681200,"@id":"LZInit"}
 {"/rva":113072,"/size":16,"/vaddr":6442564016,"@id":"PulseEventStub"}

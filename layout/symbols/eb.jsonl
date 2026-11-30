@@ -11,7 +11,7 @@
 {"/rva":109732,"/size":164,"/vaddr":6442560676,"@id":"ConvertSystemTimeToGregorianDateTime"}
 {"/rva":136872,"/size":264,"/vaddr":6442587816,"@id":"FindLastIndexOfString"}
 {"/rva":128288,"/size":0,"/vaddr":6442579232,"@id":"LoadLibraryA"}
-{"/rva":636798,"/size":0,"/vaddr":6443087742,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":636896,"/size":0,"/vaddr":6443087840,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/rva":497968,"/size":0,"/vaddr":6442948912,"@id":"__imp_RegEnumValueA"}
 {"/rva":498120,"/size":0,"/vaddr":6442949064,"@id":"__imp_RtlCaptureContext"}
 {"/rva":502016,"/size":0,"/vaddr":6442952960,"@id":"__imp_RtlFreeSid"}

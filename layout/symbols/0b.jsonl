@@ -11,7 +11,7 @@
 {"/rva":227024,"/size":128,"/vaddr":6442677968,"@id":"RegQueryInfoKeyAStub"}
 {"/rva":442236,"/size":148,"/vaddr":6442893180,"@id":"RtlStringCbCopyNW"}
 {"/procedure_size":32,"/rva":150686,"/size":32,"/vaddr":6442601630,"@id":"ThpCreateRawSnap$filt$0"}
-{"/rva":648356,"/size":0,"/vaddr":6443099300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":648452,"/size":0,"/vaddr":6443099396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":492864,"/size":0,"/vaddr":6442943808,"@id":"__imp_GetNumberOfConsoleInputEvents"}
 {"/rva":500888,"/size":0,"/vaddr":6442951832,"@id":"__imp_LdrAddRefDll"}
 {"/rva":499048,"/size":0,"/vaddr":6442949992,"@id":"__imp_SetDynamicTimeZoneInformation"}

@@ -5,7 +5,7 @@
 {"/procedure_size":40,"/rva":458328,"/size":40,"/vaddr":6442909272,"@id":"AslpFileQuery16BitDescription$filt$0"}
 {"/procedure_size":322,"/rva":240445,"/size":322,"/vaddr":6442691389,"@id":"BaseCheckVDMp$fin$0"}
 {"/rva":285696,"/size":560,"/vaddr":6442736640,"@id":"GetCalendarInfoA"}
-{"/rva":622553,"/size":0,"/vaddr":6443073497,"@id":"GetLogicalProcessorInformationEx"}
+{"/rva":622573,"/size":0,"/vaddr":6443073517,"@id":"GetLogicalProcessorInformationEx"}
 {"/rva":5024,"/size":0,"/vaddr":6442455968,"@id":"GetSystemFirmwareTable"}
 {"/rva":225312,"/size":0,"/vaddr":6442676256,"@id":"IdnToNameprepUnicode"}
 {"/rva":283584,"/size":224,"/vaddr":6442734528,"@id":"IsCalendarLeapDay"}

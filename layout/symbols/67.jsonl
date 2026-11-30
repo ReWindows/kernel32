@@ -14,11 +14,11 @@
 {"/rva":115632,"/size":0,"/vaddr":6442566576,"@id":"OpenThread"}
 {"/rva":106576,"/size":16,"/vaddr":6442557520,"@id":"OutputDebugStringWStub"}
 {"/rva":226384,"/size":16,"/vaddr":6442677328,"@id":"RegCopyTreeWStub"}
-{"/rva":637742,"/size":0,"/vaddr":6443088686,"@id":"RestoreLastError"}
+{"/rva":637840,"/size":0,"/vaddr":6443088784,"@id":"RestoreLastError"}
 {"/rva":227648,"/size":0,"/vaddr":6442678592,"@id":"RtlUnwind"}
 {"/rva":474992,"/size":80,"/vaddr":6442925936,"@id":"SdbpCheckOSKind"}
 {"/rva":142304,"/size":16,"/vaddr":6442593248,"@id":"SetCommConfig"}
-{"/rva":643570,"/size":0,"/vaddr":6443094514,"@id":"TryEnterCriticalSection"}
+{"/rva":643668,"/size":0,"/vaddr":6443094612,"@id":"TryEnterCriticalSection"}
 {"/rva":255760,"/size":16,"/vaddr":6442706704,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/rva":496192,"/size":0,"/vaddr":6442947136,"@id":"__imp_GetLargePageMinimum"}
 {"/rva":498792,"/size":0,"/vaddr":6442949736,"@id":"__imp_GetSystemFirmwareTable"}

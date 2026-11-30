@@ -11,7 +11,7 @@
 {"/rva":33648,"/size":140,"/vaddr":6442484592,"@id":"BaseDllIniFileNameLength"}
 {"/rva":223328,"/size":0,"/vaddr":6442674272,"@id":"ConvertDefaultLocale"}
 {"/rva":224656,"/size":0,"/vaddr":6442675600,"@id":"GetDateFormatEx"}
-{"/rva":621197,"/size":0,"/vaddr":6443072141,"@id":"GetDiskSpaceInformationW"}
+{"/rva":621217,"/size":0,"/vaddr":6443072161,"@id":"GetDiskSpaceInformationW"}
 {"/rva":224672,"/size":16,"/vaddr":6442675616,"@id":"GetDurationFormatExStub"}
 {"/rva":299260,"/size":92,"/vaddr":6442750204,"@id":"GetGregBasedDifferenceInDays"}
 {"/rva":304200,"/size":152,"/vaddr":6442755144,"@id":"GetLunarMonthDay"}

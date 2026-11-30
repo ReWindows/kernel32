@@ -10,8 +10,8 @@
 {"/rva":45592,"/size":364,"/vaddr":6442496536,"@id":"GetNameFromValue"}
 {"/rva":224768,"/size":0,"/vaddr":6442675712,"@id":"GetNamedPipeAttribute"}
 {"/procedure_size":32,"/rva":246277,"/size":32,"/vaddr":6442697221,"@id":"GetNextVDMCommand$filt$0"}
-{"/rva":625116,"/size":0,"/vaddr":6443076060,"@id":"GetProcessorSystemCycleTime"}
-{"/rva":637338,"/size":0,"/vaddr":6443088282,"@id":"RemoveVectoredContinueHandler"}
+{"/rva":625136,"/size":0,"/vaddr":6443076080,"@id":"GetProcessorSystemCycleTime"}
+{"/rva":637436,"/size":0,"/vaddr":6443088380,"@id":"RemoveVectoredContinueHandler"}
 {"/rva":495904,"/size":0,"/vaddr":6442946848,"@id":"__imp_EnumDateFormatsW"}
 {"/rva":494232,"/size":0,"/vaddr":6442945176,"@id":"__imp_GetDiskFreeSpaceExA"}
 {"/rva":497168,"/size":0,"/vaddr":6442948112,"@id":"__imp_GetProcessMitigationPolicy"}

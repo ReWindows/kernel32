@@ -14,7 +14,7 @@
 {"/rva":134064,"/size":288,"/vaddr":6442585008,"@id":"Process32FirstW"}
 {"/rva":228112,"/size":0,"/vaddr":6442679056,"@id":"SetXStateFeaturesMask"}
 {"/rva":228160,"/size":16,"/vaddr":6442679104,"@id":"TransactNamedPipeStub"}
-{"/rva":646767,"/size":0,"/vaddr":6443097711,"@id":"__C_specific_handler#1"}
+{"/rva":646865,"/size":0,"/vaddr":6443097809,"@id":"__C_specific_handler#1"}
 {"/rva":499472,"/size":0,"/vaddr":6442950416,"@id":"__imp_AccessCheck"}
 {"/rva":495624,"/size":0,"/vaddr":6442946568,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":496456,"/size":0,"/vaddr":6442947400,"@id":"__imp_DeleteBoundaryDescriptor"}

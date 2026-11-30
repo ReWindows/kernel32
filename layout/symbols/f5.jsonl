@@ -8,7 +8,7 @@
 {"/rva":224160,"/size":0,"/vaddr":6442675104,"@id":"EnumResourceNamesExW"}
 {"/rva":113040,"/size":0,"/vaddr":6442563984,"@id":"FlsSetValue"}
 {"/rva":133200,"/size":16,"/vaddr":6442584144,"@id":"GetErrorModeStub"}
-{"/rva":641971,"/size":0,"/vaddr":6443092915,"@id":"SetThreadpoolWait"}
+{"/rva":642069,"/size":0,"/vaddr":6443093013,"@id":"SetThreadpoolWait"}
 {"/rva":126864,"/size":0,"/vaddr":6442577808,"@id":"UnregisterWaitEx"}
 {"/rva":255696,"/size":16,"/vaddr":6442706640,"@id":"WerRegisterFileWorker"}
 {"/rva":492816,"/size":0,"/vaddr":6442943760,"@id":"__imp_ClearCommBreak"}

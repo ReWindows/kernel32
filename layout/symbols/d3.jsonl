@@ -7,7 +7,7 @@
 {"/rva":361332,"/size":84,"/vaddr":6442812276,"@id":"ComputeRemainingSize"}
 {"/rva":224096,"/size":32,"/vaddr":6442675040,"@id":"EnumResourceLanguagesExWStub"}
 {"/rva":141664,"/size":16,"/vaddr":6442592608,"@id":"LockFileEx"}
-{"/rva":642307,"/size":0,"/vaddr":6443093251,"@id":"SetWaitableTimerEx"}
+{"/rva":642405,"/size":0,"/vaddr":6443093349,"@id":"SetWaitableTimerEx"}
 {"/rva":113008,"/size":0,"/vaddr":6442563952,"@id":"VirtualQueryEx"}
 {"/rva":146988,"/size":100,"/vaddr":6442597932,"@id":"__GSHandlerCheckCommon"}
 {"/rva":495872,"/size":0,"/vaddr":6442946816,"@id":"__imp_EnumTimeFormatsEx"}

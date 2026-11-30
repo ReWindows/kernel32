@@ -13,7 +13,7 @@
 {"/rva":142016,"/size":16,"/vaddr":6442592960,"@id":"LoadPackagedLibrary"}
 {"/rva":116096,"/size":0,"/vaddr":6442567040,"@id":"MapViewOfFileEx"}
 {"/rva":131136,"/size":0,"/vaddr":6442582080,"@id":"OpenProfileUserMapping"}
-{"/rva":636917,"/size":0,"/vaddr":6443087861,"@id":"ReleaseSRWLockShared"}
+{"/rva":637015,"/size":0,"/vaddr":6443087959,"@id":"ReleaseSRWLockShared"}
 {"/rva":86944,"/size":16,"/vaddr":6442537888,"@id":"TlsGetValueStub"}
 {"/rva":498280,"/size":0,"/vaddr":6442949224,"@id":"__imp_CompareStringW"}
 {"/rva":493368,"/size":0,"/vaddr":6442944312,"@id":"__imp_GetConsoleAliasExesA"}

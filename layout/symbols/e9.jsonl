@@ -6,7 +6,7 @@
 {"/rva":130320,"/size":16,"/vaddr":6442581264,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":140256,"/size":16,"/vaddr":6442591200,"@id":"CreateEventExA"}
 {"/rva":140928,"/size":16,"/vaddr":6442591872,"@id":"FindFirstChangeNotificationA"}
-{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"GetCurrentPackageInfo"}
+{"/rva":620484,"/size":0,"/vaddr":6443071428,"@id":"GetCurrentPackageInfo"}
 {"/rva":93408,"/size":0,"/vaddr":6442544352,"@id":"GetQueuedCompletionStatus"}
 {"/rva":100352,"/size":0,"/vaddr":6442551296,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":141584,"/size":16,"/vaddr":6442592528,"@id":"GetVolumeInformationW"}

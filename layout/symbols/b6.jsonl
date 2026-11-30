@@ -9,12 +9,12 @@
 {"/rva":130960,"/size":0,"/vaddr":6442581904,"@id":"ChangeTimerQueueTimer"}
 {"/rva":223968,"/size":0,"/vaddr":6442674912,"@id":"EnumCalendarInfoExW"}
 {"/procedure_size":24,"/rva":369199,"/size":24,"/vaddr":6442820143,"@id":"GetLongPathNameTransactedW$fin$0"}
-{"/rva":625644,"/size":0,"/vaddr":6443076588,"@id":"GetSystemAppDataKey"}
+{"/rva":625664,"/size":0,"/vaddr":6443076608,"@id":"GetSystemAppDataKey"}
 {"/procedure_size":60,"/rva":151184,"/size":60,"/vaddr":6442602128,"@id":"GetVolumeNameForVolumeMountPointA$fin$0"}
 {"/rva":128128,"/size":16,"/vaddr":6442579072,"@id":"LCIDToLocaleNameStub"}
 {"/rva":226528,"/size":0,"/vaddr":6442677472,"@id":"RegDisablePredefinedCacheEx"}
 {"/rva":227872,"/size":16,"/vaddr":6442678816,"@id":"SetFileIoOverlappedRangeStub"}
-{"/rva":647636,"/size":0,"/vaddr":6443098580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":647732,"/size":0,"/vaddr":6443098676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":494264,"/size":0,"/vaddr":6442945208,"@id":"__imp_GetFileSize"}
 {"/rva":494848,"/size":0,"/vaddr":6442945792,"@id":"__imp_GetHandleInformation"}
 {"/rva":492304,"/size":0,"/vaddr":6442943248,"@id":"__imp_GetLocaleInfoHelper"}

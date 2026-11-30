@@ -12,7 +12,7 @@
 {"/rva":18644,"/size":128,"/vaddr":6442469588,"@id":"SdbFindNextTag"}
 {"/rva":228256,"/size":0,"/vaddr":6442679200,"@id":"VirtualFreeEx"}
 {"/rva":425300,"/size":1668,"/vaddr":6442876244,"@id":"WerpReportFaultInternal"}
-{"/rva":649076,"/size":0,"/vaddr":6443100020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-ansi-l1-1-0"}
+{"/rva":649172,"/size":0,"/vaddr":6443100116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-ansi-l1-1-0"}
 {"/rva":494040,"/size":0,"/vaddr":6442944984,"@id":"__imp_FindClose"}
 {"/rva":495592,"/size":0,"/vaddr":6442946536,"@id":"__imp_IsDBCSLeadByteEx"}
 {"/rva":494696,"/size":0,"/vaddr":6442945640,"@id":"__imp_ReOpenFile"}

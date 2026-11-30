@@ -12,7 +12,7 @@
 {"/rva":227440,"/size":16,"/vaddr":6442678384,"@id":"RegUnLoadKeyWStub"}
 {"/rva":227664,"/size":16,"/vaddr":6442678608,"@id":"SearchPathAStub"}
 {"/procedure_size":45,"/rva":419408,"/size":45,"/vaddr":6442870352,"@id":"WerpRegisterFile$fin$0"}
-{"/rva":648876,"/size":0,"/vaddr":6443099820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
+{"/rva":648972,"/size":0,"/vaddr":6443099916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
 {"/rva":498744,"/size":0,"/vaddr":6442949688,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":501248,"/size":0,"/vaddr":6442952192,"@id":"__imp_NtDeleteAtom"}
 {"/rva":497936,"/size":0,"/vaddr":6442948880,"@id":"__imp_RegQueryInfoKeyW"}

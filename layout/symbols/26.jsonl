@@ -19,7 +19,7 @@
 {"/rva":478096,"/size":28,"/vaddr":6442929040,"@id":"SdbpMatchOne"}
 {"/rva":141824,"/size":16,"/vaddr":6442592768,"@id":"SetFileInformationByHandle"}
 {"/rva":141888,"/size":16,"/vaddr":6442592832,"@id":"SetFileValidData"}
-{"/rva":644358,"/size":0,"/vaddr":6443095302,"@id":"VerSetConditionMask"}
+{"/rva":644456,"/size":0,"/vaddr":6443095400,"@id":"VerSetConditionMask"}
 {"/rva":502664,"/size":0,"/vaddr":6442953608,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":494632,"/size":0,"/vaddr":6442945576,"@id":"__imp_GetVolumeInformationA"}
 {"/rva":502024,"/size":0,"/vaddr":6442952968,"@id":"__imp_NtQueryFullAttributesFile"}

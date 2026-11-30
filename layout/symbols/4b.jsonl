@@ -7,14 +7,14 @@
 {"/rva":46324,"/size":248,"/vaddr":6442497268,"@id":"BaseDllFindKeyword"}
 {"/rva":301316,"/size":92,"/vaddr":6442752260,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
 {"/rva":52960,"/size":1596,"/vaddr":6442503904,"@id":"CreateActCtxWWorker"}
-{"/rva":613951,"/size":0,"/vaddr":6443064895,"@id":"DecodeSystemPointer"}
+{"/rva":613971,"/size":0,"/vaddr":6443064915,"@id":"DecodeSystemPointer"}
 {"/rva":224000,"/size":16,"/vaddr":6442674944,"@id":"EnumDateFormatsExExStub"}
 {"/rva":224304,"/size":16,"/vaddr":6442675248,"@id":"EnumSystemLocalesExStub"}
 {"/rva":36064,"/size":992,"/vaddr":6442487008,"@id":"GetComputerNameW"}
 {"/rva":143104,"/size":16,"/vaddr":6442594048,"@id":"GetConsoleScreenBufferInfo"}
 {"/rva":130576,"/size":0,"/vaddr":6442581520,"@id":"GetVersion"}
 {"/rva":133184,"/size":0,"/vaddr":6442584128,"@id":"GetWindowsDirectoryA"}
-{"/rva":631173,"/size":0,"/vaddr":6443082117,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":631271,"/size":0,"/vaddr":6443082215,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/rva":377952,"/size":48,"/vaddr":6442828896,"@id":"MoveFileExA"}
 {"/rva":107896,"/size":284,"/vaddr":6442558840,"@id":"NlsAnsiToUnicode"}
 {"/rva":227008,"/size":16,"/vaddr":6442677952,"@id":"RegOpenKeyExAStub"}

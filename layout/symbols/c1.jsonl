@@ -13,7 +13,7 @@
 {"/rva":226192,"/size":0,"/vaddr":6442677136,"@id":"PssWalkMarkerSetPosition"}
 {"/rva":121856,"/size":0,"/vaddr":6442572800,"@id":"SetEnvironmentVariableW"}
 {"/rva":227856,"/size":0,"/vaddr":6442678800,"@id":"SetFileApisToOEM"}
-{"/rva":648596,"/size":0,"/vaddr":6443099540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
+{"/rva":648692,"/size":0,"/vaddr":6443099636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
 {"/rva":493904,"/size":0,"/vaddr":6442944848,"@id":"__imp_FlsFree"}
 {"/rva":499736,"/size":0,"/vaddr":6442950680,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":501216,"/size":0,"/vaddr":6442952160,"@id":"__imp_NtAddAtomEx"}

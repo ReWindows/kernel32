@@ -8,7 +8,7 @@
 {"/rva":117072,"/size":0,"/vaddr":6442568016,"@id":"FindActCtxSectionGuid"}
 {"/rva":285504,"/size":192,"/vaddr":6442736448,"@id":"GetCPInfoExA"}
 {"/rva":142224,"/size":16,"/vaddr":6442593168,"@id":"GetCommProperties"}
-{"/rva":620616,"/size":0,"/vaddr":6443071560,"@id":"GetCurrentProcessorNumber"}
+{"/rva":620636,"/size":0,"/vaddr":6443071580,"@id":"GetCurrentProcessorNumber"}
 {"/rva":130512,"/size":16,"/vaddr":6442581456,"@id":"GetLogicalProcessorInformationStub"}
 {"/procedure_size":82,"/rva":150149,"/size":82,"/vaddr":6442601093,"@id":"GetLongPathNameW$fin$0"}
 {"/rva":221680,"/size":16,"/vaddr":6442672624,"@id":"IsBadHugeWritePtr"}

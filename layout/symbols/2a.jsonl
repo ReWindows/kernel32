@@ -3,11 +3,11 @@
 {"/rva":514232,"/size":0,"/vaddr":6442965176,"@id":"??_C@_1BC@OLEKLNFL@?$AAH?$AAe?$AAa?$AAd?$AAl?$AAe?$AAs?$AAs?$AA?$AA@"}
 {"/rva":125792,"/size":0,"/vaddr":6442576736,"@id":"ActivateActCtx"}
 {"/rva":308536,"/size":300,"/vaddr":6442759480,"@id":"ConvertSystemTimeToPersianDateTime"}
-{"/rva":623760,"/size":0,"/vaddr":6443074704,"@id":"GetOverlappedResultEx"}
+{"/rva":623780,"/size":0,"/vaddr":6443074724,"@id":"GetOverlappedResultEx"}
 {"/rva":309236,"/size":128,"/vaddr":6442760180,"@id":"GetPersianDifferenceInDays"}
 {"/rva":225008,"/size":0,"/vaddr":6442675952,"@id":"GetSystemFileCacheSize"}
 {"/rva":11936,"/size":80,"/vaddr":6442462880,"@id":"LUAIsUIAToken"}
-{"/rva":640649,"/size":0,"/vaddr":6443091593,"@id":"SetProcessDefaultCpuSets"}
+{"/rva":640747,"/size":0,"/vaddr":6443091691,"@id":"SetProcessDefaultCpuSets"}
 {"/rva":227936,"/size":0,"/vaddr":6442678880,"@id":"SetProcessWorkingSetSizeEx"}
 {"/rva":86944,"/size":0,"/vaddr":6442537888,"@id":"TlsGetValue#1"}
 {"/rva":498664,"/size":0,"/vaddr":6442949608,"@id":"__imp_GetVersionExA"}

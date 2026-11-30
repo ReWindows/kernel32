@@ -19,7 +19,7 @@
 {"/rva":476092,"/size":584,"/vaddr":6442927036,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":214864,"/size":288,"/vaddr":6442665808,"@id":"SetFileShortNameW"}
 {"/rva":130432,"/size":0,"/vaddr":6442581376,"@id":"SetThreadIdealProcessor"}
-{"/rva":645029,"/size":0,"/vaddr":6443095973,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":645127,"/size":0,"/vaddr":6443096071,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"__imp_BaseUpdateAppcompatCache"}
 {"/rva":500584,"/size":0,"/vaddr":6442951528,"@id":"__imp_LdrUnloadDll"}
 {"/rva":500728,"/size":0,"/vaddr":6442951672,"@id":"__imp_RtlAnsiStringToUnicodeString"}

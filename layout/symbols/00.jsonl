@@ -4,7 +4,7 @@
 {"/rva":515768,"/size":0,"/vaddr":6442966712,"@id":"??_C@_1DC@HCLBMGIA@?$AA?2?$AAV?$AAa?$AAr?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":315644,"/size":240,"/vaddr":6442766588,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":131136,"/size":0,"/vaddr":6442582080,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":607869,"/size":0,"/vaddr":6443058813,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":607889,"/size":0,"/vaddr":6443058833,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":81,"/rva":252312,"/size":81,"/vaddr":6442703256,"@id":"ConvertParity"}
 {"/rva":142544,"/size":16,"/vaddr":6442593488,"@id":"DeleteFiber"}
 {"/rva":403120,"/size":160,"/vaddr":6442854064,"@id":"GetConsoleFontInfo"}
@@ -15,7 +15,7 @@
 {"/rva":488720,"/size":0,"/vaddr":6442939664,"@id":"SbSupportedOsList"}
 {"/rva":476676,"/size":800,"/vaddr":6442927620,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/rva":212192,"/size":128,"/vaddr":6442663136,"@id":"_TlgEnableCallback"}
-{"/rva":648556,"/size":0,"/vaddr":6443099500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":648652,"/size":0,"/vaddr":6443099596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":495920,"/size":0,"/vaddr":6442946864,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":496152,"/size":0,"/vaddr":6442947096,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":496504,"/size":0,"/vaddr":6442947448,"@id":"__imp_IsNormalizedString"}

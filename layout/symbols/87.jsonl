@@ -22,9 +22,9 @@
 {"/rva":481944,"/size":308,"/vaddr":6442932888,"@id":"SbpMergeApphackContexts"}
 {"/procedure_size":22,"/rva":149467,"/size":22,"/vaddr":6442600411,"@id":"SdbGetItemFromItemRef$filt$0"}
 {"/rva":96912,"/size":0,"/vaddr":6442547856,"@id":"SwitchToThread"}
-{"/rva":644866,"/size":0,"/vaddr":6443095810,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":644964,"/size":0,"/vaddr":6443095908,"@id":"WaitForThreadpoolIoCallbacks"}
 {"/rva":143488,"/size":16,"/vaddr":6442594432,"@id":"WriteConsoleInputW"}
-{"/rva":648776,"/size":0,"/vaddr":6443099720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-0"}
+{"/rva":648872,"/size":0,"/vaddr":6443099816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-0"}
 {"/rva":495464,"/size":0,"/vaddr":6442946408,"@id":"__imp_IsValidLocaleName"}
 {"/rva":497384,"/size":0,"/vaddr":6442948328,"@id":"__imp_K32GetModuleFileNameExA"}
 {"/rva":494752,"/size":0,"/vaddr":6442945696,"@id":"__imp_ReplaceFileW"}

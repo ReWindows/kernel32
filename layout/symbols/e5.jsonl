@@ -8,11 +8,11 @@
 {"/rva":141440,"/size":16,"/vaddr":6442592384,"@id":"GetFullPathNameA"}
 {"/rva":63792,"/size":224,"/vaddr":6442514736,"@id":"GetPrivateProfileIntW"}
 {"/rva":111096,"/size":96,"/vaddr":6442562040,"@id":"IsGregorianLeapYear"}
-{"/rva":631254,"/size":0,"/vaddr":6443082198,"@id":"LoadEnclaveData"}
+{"/rva":631352,"/size":0,"/vaddr":6443082296,"@id":"LoadEnclaveData"}
 {"/rva":523440,"/size":0,"/vaddr":6442974384,"@id":"MUI_ETW_PROVIDER"}
 {"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"MoveFileWithProgressWStub"}
 {"/rva":695392,"/size":0,"/vaddr":6443146336,"@id":"QuirksDebugMode"}
-{"/rva":635389,"/size":0,"/vaddr":6443086333,"@id":"ReadConsoleInputExW"}
+{"/rva":635487,"/size":0,"/vaddr":6443086431,"@id":"ReadConsoleInputExW"}
 {"/rva":16304,"/size":400,"/vaddr":6442467248,"@id":"SdbInitDatabaseEx"}
 {"/rva":468272,"/size":240,"/vaddr":6442919216,"@id":"SdbpGetPathCustomSdb"}
 {"/rva":88560,"/size":0,"/vaddr":6442539504,"@id":"SetLastError"}

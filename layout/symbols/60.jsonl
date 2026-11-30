@@ -9,7 +9,7 @@
 {"/rva":224288,"/size":16,"/vaddr":6442675232,"@id":"EnumSystemLocalesAStub"}
 {"/rva":64352,"/size":32,"/vaddr":6442515296,"@id":"GlobalAddAtomExW"}
 {"/rva":126880,"/size":160,"/vaddr":6442577824,"@id":"GlobalHandle"}
-{"/rva":630018,"/size":0,"/vaddr":6443080962,"@id":"IsThreadpoolTimerSet"}
+{"/rva":630116,"/size":0,"/vaddr":6443081060,"@id":"IsThreadpoolTimerSet"}
 {"/rva":120592,"/size":0,"/vaddr":6442571536,"@id":"K32GetModuleInformation"}
 {"/rva":20528,"/size":76,"/vaddr":6442471472,"@id":"SdbpReadMappedData"}
 {"/rva":131168,"/size":0,"/vaddr":6442582112,"@id":"SetThreadPriorityBoost"}

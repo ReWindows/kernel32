@@ -23,8 +23,8 @@
 {"/rva":255728,"/size":16,"/vaddr":6442706672,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/procedure_size":24,"/rva":425039,"/size":24,"/vaddr":6442875983,"@id":"WerpReportExceptionInProcessContext$filt$0"}
 {"/rva":138804,"/size":32,"/vaddr":6442589748,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":647316,"/size":0,"/vaddr":6443098260,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":649136,"/size":0,"/vaddr":6443100080,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":647412,"/size":0,"/vaddr":6443098356,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":649232,"/size":0,"/vaddr":6443100176,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":494304,"/size":0,"/vaddr":6442945248,"@id":"__imp_GetFinalPathNameByHandleA"}
 {"/rva":495296,"/size":0,"/vaddr":6442946240,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":498784,"/size":0,"/vaddr":6442949728,"@id":"__imp_GetNativeSystemInfo"}

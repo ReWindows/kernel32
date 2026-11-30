@@ -16,7 +16,7 @@
 {"/rva":227440,"/size":0,"/vaddr":6442678384,"@id":"RegUnLoadKeyW"}
 {"/rva":143376,"/size":16,"/vaddr":6442594320,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/rva":382608,"/size":256,"/vaddr":6442833552,"@id":"Thread32First"}
-{"/rva":647376,"/size":0,"/vaddr":6443098320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-3"}
+{"/rva":647472,"/size":0,"/vaddr":6443098416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-3"}
 {"/rva":499432,"/size":0,"/vaddr":6442950376,"@id":"__imp_EventSetInformation"}
 {"/rva":499368,"/size":0,"/vaddr":6442950312,"@id":"__imp_GetXStateFeaturesMask"}
 {"/rva":499752,"/size":0,"/vaddr":6442950696,"@id":"__imp_RtlQueryThreadProfiling"}

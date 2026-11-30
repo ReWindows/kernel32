@@ -11,7 +11,7 @@
 {"/rva":111552,"/size":28,"/vaddr":6442562496,"@id":"IsValidCalId"}
 {"/rva":139796,"/size":12,"/vaddr":6442590740,"@id":"NtQueryValueKey"}
 {"/rva":15864,"/size":132,"/vaddr":6442466808,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":647796,"/size":0,"/vaddr":6443098740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":647892,"/size":0,"/vaddr":6443098836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":496936,"/size":0,"/vaddr":6442947880,"@id":"__imp_OpenProcessToken"}
 {"/rva":562088,"/size":0,"/vaddr":6443013032,"@id":"__real@4062f9999999999a"}
 {"/rva":228528,"/size":0,"/vaddr":6442679472,"@id":"lstrcpyn"}

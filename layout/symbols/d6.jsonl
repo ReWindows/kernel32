@@ -11,6 +11,7 @@
 {"/rva":224624,"/size":16,"/vaddr":6442675568,"@id":"GetCurrencyFormatWStub"}
 {"/rva":131152,"/size":16,"/vaddr":6442582096,"@id":"GetOEMCPStub"}
 {"/rva":224960,"/size":0,"/vaddr":6442675904,"@id":"GetQueuedCompletionStatusEx"}
+{"/rva":626386,"/size":0,"/vaddr":6443077330,"@id":"GetTempPath2A"}
 {"/rva":138576,"/size":16,"/vaddr":6442589520,"@id":"GetThreadUILanguageStub"}
 {"/rva":312284,"/size":148,"/vaddr":6442763228,"@id":"IsValidHijriDateTime"}
 {"/rva":142880,"/size":16,"/vaddr":6442593824,"@id":"ResizePseudoConsole"}

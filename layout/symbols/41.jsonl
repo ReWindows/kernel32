@@ -14,7 +14,7 @@
 {"/rva":131136,"/size":16,"/vaddr":6442582080,"@id":"SetConsoleMaximumWindowSize"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"SetProcessPriorityBoost"}
 {"/rva":76160,"/size":2512,"/vaddr":6442527104,"@id":"SortCompareString"}
-{"/rva":648456,"/size":0,"/vaddr":6443099400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
+{"/rva":648552,"/size":0,"/vaddr":6443099496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
 {"/rva":491912,"/size":0,"/vaddr":6442942856,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":494280,"/size":0,"/vaddr":6442945224,"@id":"__imp_GetFileSizeEx"}
 {"/rva":501432,"/size":0,"/vaddr":6442952376,"@id":"__imp_NtSetInformationJobObject"}

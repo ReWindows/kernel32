@@ -2126,6 +2126,8 @@ extern "C" {
 // Export: GetStateFolder (ABI unverified)
 // Export: GetSystemAppDataKey (ABI unverified)
 // Export: GetSystemCpuSetInformation (ABI unverified)
+// Export: GetTempPath2A (ABI unverified)
+// Export: GetTempPath2W (ABI unverified)
 // Export: GetThreadDescription (ABI unverified)
 // Export: GetThreadSelectedCpuSets (ABI unverified)
 // Export: HeapAlloc (ABI unverified)

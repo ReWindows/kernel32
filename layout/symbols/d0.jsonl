@@ -9,7 +9,7 @@
 {"/rva":249120,"/size":48,"/vaddr":6442700064,"@id":"ExecuteUmsThread"}
 {"/rva":144976,"/size":140,"/vaddr":6442595920,"@id":"IsSystemDrivePath"}
 {"/rva":140496,"/size":16,"/vaddr":6442591440,"@id":"OpenSemaphoreW"}
-{"/rva":633011,"/size":0,"/vaddr":6443083955,"@id":"OpenStateExplicit"}
+{"/rva":633109,"/size":0,"/vaddr":6443084053,"@id":"OpenStateExplicit"}
 {"/procedure_size":82,"/rva":379460,"/size":82,"/vaddr":6442830404,"@id":"PrivMoveFileIdentityW$fin$0"}
 {"/rva":117632,"/size":0,"/vaddr":6442568576,"@id":"QueryUnbiasedInterruptTime"}
 {"/rva":496160,"/size":0,"/vaddr":6442947104,"@id":"__imp_CreateFileMappingNumaW"}

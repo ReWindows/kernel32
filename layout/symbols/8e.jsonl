@@ -19,7 +19,7 @@
 {"/rva":227488,"/size":16,"/vaddr":6442678432,"@id":"RtlCompareMemoryStub"}
 {"/procedure_size":110,"/rva":350664,"/size":110,"/vaddr":6442801608,"@id":"RtlStringCopyWideCharArrayWorker"}
 {"/rva":425072,"/size":228,"/vaddr":6442876016,"@id":"WerpReportFault"}
-{"/rva":647356,"/size":0,"/vaddr":6443098300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":647452,"/size":0,"/vaddr":6443098396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":492120,"/size":0,"/vaddr":6442943064,"@id":"__imp_AppContainerLookupMoniker"}
 {"/rva":496976,"/size":0,"/vaddr":6442947920,"@id":"__imp_CreateRemoteThreadEx"}
 {"/rva":492840,"/size":0,"/vaddr":6442943784,"@id":"__imp_GetConsoleCP"}

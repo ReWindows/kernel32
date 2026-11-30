@@ -13,10 +13,10 @@
 {"/rva":121120,"/size":0,"/vaddr":6442572064,"@id":"ExitProcess"}
 {"/rva":224464,"/size":16,"/vaddr":6442675408,"@id":"FreeUserPhysicalPagesStub"}
 {"/rva":124704,"/size":16,"/vaddr":6442575648,"@id":"GetCommandLineWStub"}
-{"/rva":629377,"/size":0,"/vaddr":6443080321,"@id":"InterlockedPushListSList"}
+{"/rva":629475,"/size":0,"/vaddr":6443080419,"@id":"InterlockedPushListSList"}
 {"/rva":131136,"/size":0,"/vaddr":6442582080,"@id":"LZStart"}
 {"/rva":107328,"/size":0,"/vaddr":6442558272,"@id":"OpenProcess"}
-{"/rva":634699,"/size":0,"/vaddr":6443085643,"@id":"QueryProtectedPolicy"}
+{"/rva":634797,"/size":0,"/vaddr":6443085741,"@id":"QueryProtectedPolicy"}
 {"/rva":138432,"/size":16,"/vaddr":6442589376,"@id":"RegCloseKeyStub"}
 {"/rva":226880,"/size":0,"/vaddr":6442677824,"@id":"RegGetKeySecurity"}
 {"/rva":140544,"/size":16,"/vaddr":6442591488,"@id":"ReleaseSemaphore"}

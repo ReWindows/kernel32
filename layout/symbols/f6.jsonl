@@ -21,7 +21,7 @@
 {"/rva":392080,"/size":240,"/vaddr":6442843024,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":108768,"/size":0,"/vaddr":6442559712,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":228496,"/size":16,"/vaddr":6442679440,"@id":"WriteProcessMemoryStub"}
-{"/rva":647476,"/size":0,"/vaddr":6443098420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":647572,"/size":0,"/vaddr":6443098516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":493568,"/size":0,"/vaddr":6442944512,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":496704,"/size":0,"/vaddr":6442947648,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":501816,"/size":0,"/vaddr":6442952760,"@id":"__imp_RtlFindActivationContextSectionString"}

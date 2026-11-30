@@ -1,14 +1,14 @@
 {"/rva":514584,"/size":0,"/vaddr":6442965528,"@id":"??_C@_0BA@IHMEBOFB@ClientSessionId?$AA@"}
 {"/rva":526600,"/size":0,"/vaddr":6442977544,"@id":"??_C@_0BD@BJACPLLC@OnUILanguageRemove?$AA@"}
 {"/rva":108656,"/size":64,"/vaddr":6442559600,"@id":"ActivateActCtxWorker"}
-{"/rva":607524,"/size":0,"/vaddr":6443058468,"@id":"AddVectoredContinueHandler"}
+{"/rva":607544,"/size":0,"/vaddr":6443058488,"@id":"AddVectoredContinueHandler"}
 {"/rva":462472,"/size":536,"/vaddr":6442913416,"@id":"AslpFileLargeMapCreate"}
 {"/procedure_size":40,"/rva":459112,"/size":40,"/vaddr":6442910056,"@id":"AslpFileQueryExportName$filt$0"}
 {"/procedure_size":214,"/rva":251856,"/size":214,"/vaddr":6442702800,"@id":"ConvertBaudRate"}
 {"/rva":224688,"/size":0,"/vaddr":6442675632,"@id":"GetEraNameCountedString"}
 {"/rva":224816,"/size":16,"/vaddr":6442675760,"@id":"GetNumaNodeProcessorMaskExStub"}
 {"/rva":463364,"/size":144,"/vaddr":6442914308,"@id":"SdbpCloseLocalDatabaseEx"}
-{"/rva":641934,"/size":0,"/vaddr":6443092878,"@id":"SetThreadpoolTimerEx"}
+{"/rva":642032,"/size":0,"/vaddr":6443092976,"@id":"SetThreadpoolTimerEx"}
 {"/rva":106392,"/size":56,"/vaddr":6442557336,"@id":"ThpCopyAnsiToUnicode"}
 {"/rva":495816,"/size":0,"/vaddr":6442946760,"@id":"__imp_GetLocaleInfoW"}
 {"/rva":494384,"/size":0,"/vaddr":6442945328,"@id":"__imp_GetVolumeInformationByHandleW"}

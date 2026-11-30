@@ -4,7 +4,7 @@
 {"/rva":115240,"/size":92,"/vaddr":6442566184,"@id":"?WerpAcquirePebLock@@YAJXZ"}
 {"/rva":543296,"/size":0,"/vaddr":6442994240,"@id":"AslpCrc32Table"}
 {"/rva":21900,"/size":192,"/vaddr":6442472844,"@id":"BasepUnicodeToAnsi"}
-{"/rva":610509,"/size":0,"/vaddr":6443061453,"@id":"CancelThreadpoolIo"}
+{"/rva":610529,"/size":0,"/vaddr":6443061473,"@id":"CancelThreadpoolIo"}
 {"/rva":108576,"/size":0,"/vaddr":6442559520,"@id":"CompareStringW"}
 {"/rva":108576,"/size":16,"/vaddr":6442559520,"@id":"CompareStringWStub"}
 {"/rva":143920,"/size":16,"/vaddr":6442594864,"@id":"GetConsoleProcessList"}
@@ -22,7 +22,7 @@
 {"/rva":15560,"/size":44,"/vaddr":6442466504,"@id":"SdbGetPathSystemSdb"}
 {"/rva":391216,"/size":432,"/vaddr":6442842160,"@id":"WinExec"}
 {"/rva":99904,"/size":80,"/vaddr":6442550848,"@id":"WritePrivateProfileStringW"}
-{"/rva":646803,"/size":0,"/vaddr":6443097747,"@id":"__chkstk"}
+{"/rva":646901,"/size":0,"/vaddr":6443097845,"@id":"__chkstk"}
 {"/rva":496912,"/size":0,"/vaddr":6442947856,"@id":"__imp_GetProcessTimes"}
 {"/rva":493864,"/size":0,"/vaddr":6442944808,"@id":"__imp_GetThreadErrorMode"}
 {"/rva":497520,"/size":0,"/vaddr":6442948464,"@id":"__imp_K32GetProcessMemoryInfo"}

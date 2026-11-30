@@ -21,7 +21,7 @@
 {"/rva":227696,"/size":16,"/vaddr":6442678640,"@id":"SetCalendarInfoWStub"}
 {"/rva":141792,"/size":16,"/vaddr":6442592736,"@id":"SetFileAttributesA"}
 {"/rva":227968,"/size":16,"/vaddr":6442678912,"@id":"SetSystemFileCacheSizeStub"}
-{"/rva":645160,"/size":0,"/vaddr":6443096104,"@id":"WakeConditionVariable"}
+{"/rva":645258,"/size":0,"/vaddr":6443096202,"@id":"WakeConditionVariable"}
 {"/rva":492576,"/size":0,"/vaddr":6442943520,"@id":"__imp_AppXPostSuccessExtension"}
 {"/rva":491888,"/size":0,"/vaddr":6442942832,"@id":"__imp_AreFileApisANSI"}
 {"/rva":493344,"/size":0,"/vaddr":6442944288,"@id":"__imp_ExpungeConsoleCommandHistoryA"}

@@ -17,7 +17,7 @@
 {"/rva":19004,"/size":120,"/vaddr":6442469948,"@id":"SdbReadWORDTag"}
 {"/rva":115536,"/size":32,"/vaddr":6442566480,"@id":"TermsrvGetWindowsDirectoryW"}
 {"/rva":114268,"/size":276,"/vaddr":6442565212,"@id":"WerpRegisterRestart"}
-{"/rva":647616,"/size":0,"/vaddr":6443098560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":647712,"/size":0,"/vaddr":6443098656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":497560,"/size":0,"/vaddr":6442948504,"@id":"__imp_K32EmptyWorkingSet"}
 {"/rva":495560,"/size":0,"/vaddr":6442946504,"@id":"__imp_LCMapStringW"}
 {"/rva":500840,"/size":0,"/vaddr":6442951784,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}

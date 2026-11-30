@@ -10,7 +10,7 @@
 {"/rva":88528,"/size":16,"/vaddr":6442539472,"@id":"GetProcessHeapStub"}
 {"/rva":113712,"/size":0,"/vaddr":6442564656,"@id":"GetSystemInfo"}
 {"/rva":31104,"/size":120,"/vaddr":6442482048,"@id":"GetSystemWindowsDirectoryW"}
-{"/rva":628538,"/size":0,"/vaddr":6443079482,"@id":"InitOnceInitialize"}
+{"/rva":628636,"/size":0,"/vaddr":6443079580,"@id":"InitOnceInitialize"}
 {"/rva":408448,"/size":32,"/vaddr":6442859392,"@id":"Initialize16BitCriticalSection"}
 {"/rva":124832,"/size":0,"/vaddr":6442575776,"@id":"IsWow64Process"}
 {"/rva":226624,"/size":80,"/vaddr":6442677568,"@id":"RegEnumKeyExWStub"}

@@ -3,12 +3,12 @@
 {"/rva":411376,"/size":202,"/vaddr":6442862320,"@id":"?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ"}
 {"/rva":131120,"/size":0,"/vaddr":6442582064,"@id":"CancelIo"}
 {"/procedure_size":24,"/rva":372500,"/size":24,"/vaddr":6442823444,"@id":"CopyFileTransactedW$fin$0"}
-{"/rva":614667,"/size":0,"/vaddr":6443065611,"@id":"DiscardVirtualMemory"}
+{"/rva":614687,"/size":0,"/vaddr":6443065631,"@id":"DiscardVirtualMemory"}
 {"/rva":128672,"/size":0,"/vaddr":6442579616,"@id":"GetNumaHighestNodeNumber"}
 {"/rva":115424,"/size":16,"/vaddr":6442566368,"@id":"K32GetProcessImageFileNameWStub"}
 {"/rva":120416,"/size":16,"/vaddr":6442571360,"@id":"ResumeThreadStub"}
 {"/rva":139808,"/size":12,"/vaddr":6442590752,"@id":"RtlAppendUnicodeToString"}
-{"/rva":640761,"/size":0,"/vaddr":6443091705,"@id":"SetProcessMitigationPolicy"}
+{"/rva":640859,"/size":0,"/vaddr":6443091803,"@id":"SetProcessMitigationPolicy"}
 {"/rva":338024,"/size":92,"/vaddr":6442788968,"@id":"SetRegValue"}
 {"/rva":494224,"/size":0,"/vaddr":6442945168,"@id":"__imp_GetFileAttributesW"}
 {"/rva":495664,"/size":0,"/vaddr":6442946608,"@id":"__imp_GetThreadLocale"}

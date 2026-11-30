@@ -14,7 +14,7 @@
 {"/rva":464628,"/size":160,"/vaddr":6442915572,"@id":"SdbReadQWORDTag"}
 {"/rva":465024,"/size":368,"/vaddr":6442915968,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/rva":126736,"/size":0,"/vaddr":6442577680,"@id":"SetUnhandledExceptionFilter"}
-{"/rva":644698,"/size":0,"/vaddr":6443095642,"@id":"WaitForDebugEventEx"}
+{"/rva":644796,"/size":0,"/vaddr":6443095740,"@id":"WaitForDebugEventEx"}
 {"/rva":228432,"/size":16,"/vaddr":6442679376,"@id":"WerUnregisterExcludedMemoryBlockStub"}
 {"/rva":129968,"/size":16,"/vaddr":6442580912,"@id":"WerUnregisterMemoryBlockStub"}
 {"/rva":416272,"/size":2120,"/vaddr":6442867216,"@id":"WerpLaunchAeDebug"}

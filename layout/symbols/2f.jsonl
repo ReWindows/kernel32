@@ -9,9 +9,9 @@
 {"/rva":224592,"/size":0,"/vaddr":6442675536,"@id":"GetCompressedFileSizeW"}
 {"/rva":115568,"/size":64,"/vaddr":6442566512,"@id":"GetCurrentActCtxWorker"}
 {"/rva":217696,"/size":64,"/vaddr":6442668640,"@id":"GetNamedPipeServerSessionId"}
-{"/rva":623984,"/size":0,"/vaddr":6443074928,"@id":"GetPackageId"}
+{"/rva":624004,"/size":0,"/vaddr":6443074948,"@id":"GetPackageId"}
 {"/rva":86992,"/size":0,"/vaddr":6442537936,"@id":"HeapFree"}
-{"/rva":628693,"/size":0,"/vaddr":6443079637,"@id":"InitializeCriticalSection"}
+{"/rva":628791,"/size":0,"/vaddr":6443079735,"@id":"InitializeCriticalSection"}
 {"/rva":225520,"/size":16,"/vaddr":6442676464,"@id":"K32EnumPageFilesAStub"}
 {"/rva":502176,"/size":0,"/vaddr":6442953120,"@id":"NlsMbCodePageTag"}
 {"/rva":214800,"/size":64,"/vaddr":6442665744,"@id":"SetFileShortNameA"}

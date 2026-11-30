@@ -13,7 +13,7 @@
 {"/rva":128592,"/size":16,"/vaddr":6442579536,"@id":"GetTimeZoneInformationStub"}
 {"/procedure_size":29,"/rva":149936,"/size":29,"/vaddr":6442600880,"@id":"GlobalUnlock$fin$1"}
 {"/rva":130688,"/size":0,"/vaddr":6442581632,"@id":"HeapDestroy"}
-{"/rva":629034,"/size":0,"/vaddr":6443079978,"@id":"InitializeSRWLock"}
+{"/rva":629132,"/size":0,"/vaddr":6443080076,"@id":"InitializeSRWLock"}
 {"/rva":225952,"/size":0,"/vaddr":6442676896,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/rva":131072,"/size":16,"/vaddr":6442582016,"@id":"VerLanguageNameAStub"}
 {"/rva":139676,"/size":12,"/vaddr":6442590620,"@id":"__C_specific_handler"}

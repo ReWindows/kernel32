@@ -10,7 +10,7 @@
 {"/rva":127264,"/size":16,"/vaddr":6442578208,"@id":"FreeEnvironmentStringsAStub"}
 {"/rva":106784,"/size":0,"/vaddr":6442557728,"@id":"GetThreadLocale"}
 {"/rva":225536,"/size":16,"/vaddr":6442676480,"@id":"K32EnumPageFilesWStub"}
-{"/rva":631951,"/size":0,"/vaddr":6443082895,"@id":"MapViewOfFileFromApp"}
+{"/rva":632049,"/size":0,"/vaddr":6443082993,"@id":"MapViewOfFileFromApp"}
 {"/rva":373120,"/size":1235,"/vaddr":6442824064,"@id":"OpenFile"}
 {"/rva":226112,"/size":0,"/vaddr":6442677056,"@id":"PssQuerySnapshot"}
 {"/rva":95668,"/size":140,"/vaddr":6442546612,"@id":"SbGetContextDetailsByVersion"}

@@ -11,7 +11,7 @@
 {"/rva":143040,"/size":16,"/vaddr":6442593984,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":142416,"/size":16,"/vaddr":6442593360,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":249312,"/size":112,"/vaddr":6442700256,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":628136,"/size":0,"/vaddr":6443079080,"@id":"HeapReAlloc"}
+{"/rva":628234,"/size":0,"/vaddr":6443079178,"@id":"HeapReAlloc"}
 {"/rva":225424,"/size":0,"/vaddr":6442676368,"@id":"IsNormalizedString"}
 {"/rva":100000,"/size":16,"/vaddr":6442550944,"@id":"LCMapStringWStub"}
 {"/rva":230672,"/size":240,"/vaddr":6442681616,"@id":"LZOpenFileA"}
@@ -20,7 +20,7 @@
 {"/rva":226160,"/size":16,"/vaddr":6442677104,"@id":"PssWalkMarkerTell"}
 {"/rva":143232,"/size":16,"/vaddr":6442594176,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":140560,"/size":16,"/vaddr":6442591504,"@id":"ResetEvent"}
-{"/rva":637617,"/size":0,"/vaddr":6443088561,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":637715,"/size":0,"/vaddr":6443088659,"@id":"ResolveDelayLoadedAPI"}
 {"/rva":62960,"/size":64,"/vaddr":6442513904,"@id":"UnregisterWait"}
 {"/rva":228256,"/size":16,"/vaddr":6442679200,"@id":"VirtualFreeExStub"}
 {"/rva":228432,"/size":0,"/vaddr":6442679376,"@id":"WerUnregisterExcludedMemoryBlock"}

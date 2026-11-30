@@ -11,7 +11,7 @@
 {"/rva":223152,"/size":16,"/vaddr":6442674096,"@id":"BaseGetNamedObjectDirectoryStub"}
 {"/rva":140160,"/size":16,"/vaddr":6442591104,"@id":"CloseHandle"}
 {"/rva":224000,"/size":0,"/vaddr":6442674944,"@id":"EnumDateFormatsExEx"}
-{"/rva":631514,"/size":0,"/vaddr":6443082458,"@id":"LocalFileTimeToLocalSystemTime"}
+{"/rva":631612,"/size":0,"/vaddr":6443082556,"@id":"LocalFileTimeToLocalSystemTime"}
 {"/rva":122304,"/size":176,"/vaddr":6442573248,"@id":"RegisterWaitUntilOOBECompleted"}
 {"/rva":216544,"/size":16,"/vaddr":6442667488,"@id":"RegisterWowBaseHandlers"}
 {"/rva":18936,"/size":68,"/vaddr":6442469880,"@id":"SdbReadWORDTagRef"}

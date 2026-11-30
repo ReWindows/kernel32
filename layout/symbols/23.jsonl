@@ -11,7 +11,7 @@
 {"/rva":402656,"/size":96,"/vaddr":6442853600,"@id":"SetConsoleCursorMode"}
 {"/rva":143504,"/size":16,"/vaddr":6442594448,"@id":"WriteConsoleOutputA"}
 {"/rva":255200,"/size":48,"/vaddr":6442706144,"@id":"ZombifyActCtxWorker"}
-{"/rva":648916,"/size":0,"/vaddr":6443099860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-2"}
+{"/rva":649012,"/size":0,"/vaddr":6443099956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-2"}
 {"/rva":497024,"/size":0,"/vaddr":6442947968,"@id":"__imp_GetExitCodeThread"}
 {"/rva":495528,"/size":0,"/vaddr":6442946472,"@id":"__imp_GetNLSVersionEx"}
 {"/rva":497472,"/size":0,"/vaddr":6442948416,"@id":"__imp_K32QueryWorkingSetEx"}

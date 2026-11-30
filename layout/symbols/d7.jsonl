@@ -11,7 +11,7 @@
 {"/rva":140416,"/size":16,"/vaddr":6442591360,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/rva":133280,"/size":304,"/vaddr":6442584224,"@id":"Process32NextW"}
 {"/rva":226176,"/size":16,"/vaddr":6442677120,"@id":"PssWalkMarkerSeekToBeginningStub"}
-{"/rva":647516,"/size":0,"/vaddr":6443098460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":647612,"/size":0,"/vaddr":6443098556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":496960,"/size":0,"/vaddr":6442947904,"@id":"__imp_CreateProcessA"}
 {"/rva":493696,"/size":0,"/vaddr":6442944640,"@id":"__imp_DebugBreak"}
 {"/rva":496328,"/size":0,"/vaddr":6442947272,"@id":"__imp_GetNamedPipeClientComputerNameW"}

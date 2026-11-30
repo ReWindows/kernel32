@@ -6,14 +6,14 @@
 {"/rva":400752,"/size":16,"/vaddr":6442851696,"@id":"CloseConsoleHandle"}
 {"/rva":372544,"/size":192,"/vaddr":6442823488,"@id":"CreateFileTransactedA"}
 {"/rva":248800,"/size":48,"/vaddr":6442699744,"@id":"CreateUmsCompletionList"}
-{"/rva":615124,"/size":0,"/vaddr":6443066068,"@id":"EnterCriticalSection#1"}
+{"/rva":615144,"/size":0,"/vaddr":6443066088,"@id":"EnterCriticalSection#1"}
 {"/rva":224224,"/size":32,"/vaddr":6442675168,"@id":"EnumResourceTypesExWStub"}
 {"/rva":342016,"/size":32,"/vaddr":6442792960,"@id":"GlobalAddAtomExA"}
 {"/rva":221872,"/size":496,"/vaddr":6442672816,"@id":"NtVdm64CreateProcessInternalW"}
 {"/rva":131040,"/size":0,"/vaddr":6442581984,"@id":"SetCurrentDirectoryW"}
 {"/rva":519328,"/size":0,"/vaddr":6442970272,"@id":"WNF_DEP_OOBE_COMPLETE"}
 {"/procedure_size":22,"/rva":150441,"/size":22,"/vaddr":6442601385,"@id":"WerpRegisterRestart$fin$0"}
-{"/rva":648676,"/size":0,"/vaddr":6443099620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
+{"/rva":648772,"/size":0,"/vaddr":6443099716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
 {"/rva":497216,"/size":0,"/vaddr":6442948160,"@id":"__imp_GetThreadIdealProcessorEx"}
 {"/rva":500216,"/size":0,"/vaddr":6442951160,"@id":"__imp_NtQueryInformationThread"}
 {"/rva":496832,"/size":0,"/vaddr":6442947776,"@id":"__imp_SetPriorityClass"}
