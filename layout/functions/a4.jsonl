@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101204,"/size":124,"@id":"BasepSxsGetLanguageFallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422268,"/size":256,"@id":"ExpandOrCopyFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186640,"/size":16,"@id":"FindCloseChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186816,"/size":16,"@id":"FindNextFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300862,"/size":27,"@id":"GetDefaultCommConfigA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147056,"/size":16,"@id":"GetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167216,"/size":16,"@id":"RegSetValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186384,"/size":16,"@id":"SleepEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47828,"/size":116,"@id":"BasepSxsGetLanguageFallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410876,"/size":256,"@id":"ExpandOrCopyFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148544,"/size":16,"@id":"FindCloseChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148736,"/size":16,"@id":"FindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244046,"/size":27,"@id":"GetDefaultCommConfigA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115376,"/size":16,"@id":"GetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138448,"/size":16,"@id":"RegSetValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148272,"/size":16,"@id":"SleepEx"}

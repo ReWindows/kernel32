@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":425364,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257120,"/size":160,"@id":"CreateDirectoryTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175760,"/size":192,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286800,"/size":16,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175952,"/size":16,"@id":"QueryIdleProcessorCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185984,"/size":16,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413972,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226784,"/size":160,"@id":"CreateDirectoryTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143888,"/size":192,"@id":"GetFirmwareEnvironmentVariableExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120944,"/size":16,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138768,"/size":16,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147872,"/size":16,"@id":"SetHandleInformation"}

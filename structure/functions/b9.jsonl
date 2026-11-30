@@ -8,4 +8,5 @@
 {"@id":"GetMaximumProcessorGroupCount","symbol_ids":["GetMaximumProcessorGroupCount"]}
 {"@id":"NtOpenFile","symbol_ids":["NtOpenFile"]}
 {"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC","QueueUserAPCStub"]}
+{"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
 {"@id":"SdbpCheckMatchingRegistry","symbol_ids":["SdbpCheckMatchingRegistry"]}

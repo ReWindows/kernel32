@@ -5,4 +5,5 @@
 {"@id":"GetNamedPipeServerSessionId","symbol_ids":["GetNamedPipeServerSessionId"]}
 {"@id":"HeapFree","symbol_ids":["HeapFree","HeapFreeStub"]}
 {"@id":"SetFileShortNameA","symbol_ids":["SetFileShortNameA"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"WerRegisterFile","symbol_ids":["WerRegisterFile","WerRegisterFileStub"]}

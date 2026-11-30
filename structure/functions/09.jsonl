@@ -1,8 +1,10 @@
+{"@id":"AslpFileStringTokenize","symbol_ids":["AslpFileStringTokenize"]}
 {"@id":"BasepGetNameNonVolatileFromReg","symbol_ids":["BasepGetNameNonVolatileFromReg"]}
 {"@id":"GetCurrentDirectoryA","symbol_ids":["GetCurrentDirectoryA","GetCurrentDirectoryAStub"]}
 {"@id":"GetProcessWorkingSetSizeEx","symbol_ids":["GetProcessWorkingSetSizeEx","GetProcessWorkingSetSizeExStub"]}
 {"@id":"LocaleNameToLCID","symbol_ids":["LocaleNameToLCID","LocaleNameToLCIDStub"]}
 {"@id":"OpenJobObjectW","symbol_ids":["OpenJobObjectW"]}
+{"@id":"SdbFindNextTagRef","symbol_ids":["SdbFindNextTagRef"]}
 {"@id":"SdbInitDatabaseEx$filt$0","symbol_ids":["SdbInitDatabaseEx$filt$0"]}
 {"@id":"SdbpCheckPackageAttributes","symbol_ids":["SdbpCheckPackageAttributes"]}
 {"@id":"SdbpGetMappedStringFromTable","symbol_ids":["SdbpGetMappedStringFromTable"]}

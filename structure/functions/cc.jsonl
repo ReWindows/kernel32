@@ -1,7 +1,6 @@
 {"@id":"BackupSeek","symbol_ids":["BackupSeek"]}
 {"@id":"BaseDllAdvanceTextPointer","symbol_ids":["BaseDllAdvanceTextPointer"]}
 {"@id":"Basep8BitStringToDynamicUnicodeString","symbol_ids":["Basep8BitStringToDynamicUnicodeString"]}
-{"@id":"BasepGetVolumeNameFromReparsePoint","symbol_ids":["BasepGetVolumeNameFromReparsePoint"]}
 {"@id":"ConvertRtsControl","symbol_ids":["ConvertRtsControl"]}
 {"@id":"CreateEventExW","symbol_ids":["CreateEventExW"]}
 {"@id":"GetLocaleInfoW","symbol_ids":["GetLocaleInfoW","GetLocaleInfoWStub"]}

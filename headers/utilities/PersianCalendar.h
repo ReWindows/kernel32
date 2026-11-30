@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from kernel32.dll by Windissect. 25 member(s).
+// Reconstructed from kernel32.dll by Windissect. 24 member(s).
 namespace Windows::Globalization::Calendars {
 class PersianCalendar {
 public:
@@ -17,9 +17,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCalDateTime@PersianCalendar@Calendars@Globalization@Windows@@QEAA_NPEAUCALDATETIME@@@Z
     bool GetCalDateTime(CALDATETIME *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@QEBA_NXZ
-    bool IsLeapYear() const;
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsValidDay@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHHH@Z
     virtual bool IsValidDay(int, int, int, int) const;

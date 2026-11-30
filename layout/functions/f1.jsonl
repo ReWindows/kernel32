@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":438144,"/size":172,"@id":"?IsSetupInProgress@CConfig@FSPErrorMessages@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365604,"/size":69,"@id":"CopyLangDataFromReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195369,"/size":24,"@id":"DeleteFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173152,"/size":16,"@id":"GetDateFormatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172544,"/size":16,"@id":"LocateXStateFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173072,"/size":80,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103436,"/size":132,"@id":"StringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300084,"/size":69,"@id":"CopyLangDataFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157288,"/size":24,"@id":"DeleteFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236576,"/size":16,"@id":"GetDateFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135280,"/size":16,"@id":"LocateXStateFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135776,"/size":80,"@id":"RtlVirtualUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112564,"/size":140,"@id":"StringCbCopyW"}

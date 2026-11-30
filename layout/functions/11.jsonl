@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":378092,"/size":308,"@id":"?PersianNewYearOnOrBefore@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@U5234@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297408,"/size":272,"@id":"GetExpandedNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260944,"/size":384,"@id":"GetPrivateProfileStructA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122048,"/size":64,"@id":"GlobalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287088,"/size":16,"@id":"K32GetDeviceDriverBaseNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187648,"/size":16,"@id":"LoadPackagedLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139056,"/size":16,"@id":"MapViewOfFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318140,"/size":308,"@id":"?PersianNewYearOnOrBefore@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@U5234@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470172,"/size":40,"@id":"AslpFileLargeGetCrcChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240688,"/size":272,"@id":"GetExpandedNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371840,"/size":384,"@id":"GetPrivateProfileStructA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94288,"/size":48,"@id":"GlobalFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237472,"/size":16,"@id":"K32GetDeviceDriverBaseNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149632,"/size":16,"@id":"LoadPackagedLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114352,"/size":16,"@id":"MapViewOfFileEx"}
