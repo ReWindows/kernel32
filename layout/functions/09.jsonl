@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13536,"/size":304,"@id":"AppPolicyGetClrCompat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489808,"/size":232,"@id":"AslpFileStringTokenize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514564,"/size":312,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135152,"/size":32,"@id":"GetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238480,"/size":32,"@id":"GetProcessWorkingSetSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122912,"/size":32,"@id":"LocaleNameToLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373776,"/size":208,"@id":"OpenJobObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68788,"/size":168,"@id":"SdbFindNextTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159006,"/size":22,"@id":"SdbInitDatabaseEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505328,"/size":608,"@id":"SdbpCheckPackageAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494900,"/size":104,"@id":"SdbpGetMappedStringFromTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67436,"/size":84,"@id":"SdbpValidateAndApplyCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136576,"/size":48,"@id":"Wow64EnableWow64FsRedirection"}

@@ -1,1 +1,12 @@
-{"@id":"CopyLZFile","symbol_ids":["CopyLZFile","CreateTapePartition","EraseTape","GetExpandedNameA","GetExpandedNameW","GetTapePosition","GetTapeStatus","LZCopy","LZCreateFileW","LZInit","LZOpenFileA","LZOpenFileW","LZRead","LZSeek","LZStart","PrepareTape","SetTapeParameters","SetTapePosition","WriteTapemark"]}
+{"@id":"AslpFileLargeGetCrcChecksum","symbol_ids":["AslpFileLargeGetCrcChecksum"]}
+{"@id":"BasepProcessInvalidImage","symbol_ids":["BasepProcessInvalidImage"]}
+{"@id":"ByteMatchGetSection","symbol_ids":["ByteMatchGetSection"]}
+{"@id":"CopyLZFile","symbol_ids":["CopyLZFile"]}
+{"@id":"CptpQuirkInitDebugMode","symbol_ids":["CptpQuirkInitDebugMode"]}
+{"@id":"CreateWaitableTimerExA","symbol_ids":["CreateWaitableTimerExA"]}
+{"@id":"EnumUILanguagesA","symbol_ids":["EnumUILanguagesA"]}
+{"@id":"FindResourceExW","symbol_ids":["FindResourceExW","FindResourceExWStub"]}
+{"@id":"GetNamedPipeClientProcessId","symbol_ids":["GetNamedPipeClientProcessId"]}
+{"@id":"HeapCompact","symbol_ids":["HeapCompact","HeapCompactStub"]}
+{"@id":"RegisterBadMemoryNotification","symbol_ids":["RegisterBadMemoryNotification","RegisterBadMemoryNotificationStub"]}
+{"@id":"SdbpCheckAttribute","symbol_ids":["SdbpCheckAttribute"]}

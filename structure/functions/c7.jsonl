@@ -1,0 +1,11 @@
+{"@id":"AslEnvGetProcessWowInfo","symbol_ids":["AslEnvGetProcessWowInfo"]}
+{"@id":"BaseDllGetApplicationName","symbol_ids":["BaseDllGetApplicationName"]}
+{"@id":"CloseHandle","symbol_ids":["CloseHandle"]}
+{"@id":"EnumDateFormatsExEx","symbol_ids":["EnumDateFormatsExEx","EnumDateFormatsExExStub"]}
+{"@id":"RegisterWaitUntilOOBECompleted","symbol_ids":["RegisterWaitUntilOOBECompleted"]}
+{"@id":"RegisterWowBaseHandlers","symbol_ids":["RegisterWowBaseHandlers"]}
+{"@id":"SdbReadWORDTagRef","symbol_ids":["SdbReadWORDTagRef"]}
+{"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}
+{"@id":"WerRegisterAdditionalProcess","symbol_ids":["WerRegisterAdditionalProcess","WerRegisterAdditionalProcessStub"]}
+{"@id":"WerpRegisterRecovery","symbol_ids":["WerpRegisterRecovery"]}
+{"@id":"`WerpValidateHeapSignature'::`1'::filt$0","symbol_ids":["`WerpValidateHeapSignature'::`1'::filt$0"]}
