@@ -1,5 +1,12 @@
-{"/rva":29024,"/size":400,"/vaddr":6442479968,"@id":"GetUmsSystemThreadInformation_Forwarder"}
-{"/rva":126344,"/size":0,"/vaddr":6442577288,"@id":"LoadLibraryA"}
-{"/rva":137212,"/size":0,"/vaddr":6442588156,"@id":"ReleaseMutexWhenCallbackReturns"}
-{"/rva":37640,"/size":0,"/vaddr":6442488584,"@id":"__imp_RtlCaptureContext"}
-{"/rva":6888,"/size":18,"/vaddr":6442457832,"@id":"__imp_load_AppPolicyGetCreateFileAccess"}
+{"/rva":621768,"/size":0,"/vaddr":6443072712,"@id":"??_C@_0BH@EEDNJH@AslStringAnsiToUnicode@"}
+{"/rva":419904,"/size":96,"/vaddr":6442870848,"@id":"?IsValidMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHH@Z"}
+{"/rva":159736,"/size":464,"/vaddr":6442610680,"@id":"BasepSxsGetCreateProcessLanguageFallbacksCached"}
+{"/rva":83736,"/size":280,"/vaddr":6442534680,"@id":"ConvertSystemTimeToGregorianDateTime"}
+{"/rva":8852,"/size":476,"/vaddr":6442459796,"@id":"FindLastIndexOfString"}
+{"/rva":273792,"/size":0,"/vaddr":6442724736,"@id":"LoadLibraryA"}
+{"/rva":716782,"/size":0,"/vaddr":6443167726,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":562696,"/size":0,"/vaddr":6443013640,"@id":"__imp_RegEnumValueA"}
+{"/rva":562912,"/size":0,"/vaddr":6443013856,"@id":"__imp_RtlCaptureContext"}
+{"/rva":566768,"/size":0,"/vaddr":6443017712,"@id":"__imp_RtlFreeSid"}
+{"/rva":566024,"/size":0,"/vaddr":6443016968,"@id":"__imp_RtlPrefixString"}
+{"/rva":639808,"/size":0,"/vaddr":6443090752,"@id":"_fltused"}
