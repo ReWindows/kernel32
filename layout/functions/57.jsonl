@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332052,"/size":88,"@id":"AdjustHebrewDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226848,"/size":128,"@id":"DebugSetProcessKillOnExit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332260,"/size":88,"@id":"AdjustHebrewDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227056,"/size":128,"@id":"DebugSetProcessKillOnExit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":16,"@id":"GetProfileIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275552,"/size":144,"@id":"GetTapePosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334172,"/size":152,"@id":"IsHebrewLeapDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76800,"/size":432,"@id":"IsRegTSAppCompatEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128500,"/size":188,"@id":"MapCase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":16,"@id":"RemoveDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429616,"/size":176,"@id":"SetVolumeLabelA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275760,"/size":144,"@id":"GetTapePosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334380,"/size":152,"@id":"IsHebrewLeapDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76768,"/size":432,"@id":"IsRegTSAppCompatEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128084,"/size":188,"@id":"MapCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":16,"@id":"RemoveDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429824,"/size":176,"@id":"SetVolumeLabelA"}

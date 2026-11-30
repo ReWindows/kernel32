@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":16,"@id":"DuplicateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":784,"@id":"SdbpCheckMatchingWildcardFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131568,"/size":16,"@id":"DuplicateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":784,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9264,"/size":32,"@id":"SystemTimeToTzSpecificLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439296,"/size":16,"@id":"VerifyConsoleIoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450400,"/size":227,"@id":"WerpGetHeapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131004,"/size":140,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439504,"/size":16,"@id":"VerifyConsoleIoHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450608,"/size":227,"@id":"WerpGetHeapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130588,"/size":140,"@id":"__report_securityfailure"}
