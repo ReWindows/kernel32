@@ -1,6 +1,6 @@
-{"/rva":87315,"/size":0,"/vaddr":6442538259,"@id":"GetFullPathNameTransactedW"}
-{"/rva":97472,"/size":0,"/vaddr":6442548416,"@id":"GetTempFileNameW"}
+{"/rva":87325,"/size":0,"/vaddr":6442538269,"@id":"GetFullPathNameTransactedW"}
+{"/rva":97482,"/size":0,"/vaddr":6442548426,"@id":"GetTempFileNameW"}
 {"/rva":27324,"/size":0,"/vaddr":6442478268,"@id":"IsWerUnregisterRuntimeExceptionModuleWorkerPresent"}
-{"/rva":119694,"/size":0,"/vaddr":6442570638,"@id":"RegisterWaitForInputIdle"}
-{"/rva":128346,"/size":0,"/vaddr":6442579290,"@id":"SetLocalPrimaryComputerNameW"}
-{"/rva":133144,"/size":0,"/vaddr":6442584088,"@id":"SetWaitableTimer"}
+{"/rva":119770,"/size":0,"/vaddr":6442570714,"@id":"RegisterWaitForInputIdle"}
+{"/rva":128422,"/size":0,"/vaddr":6442579366,"@id":"SetLocalPrimaryComputerNameW"}
+{"/rva":133220,"/size":0,"/vaddr":6442584164,"@id":"SetWaitableTimer"}

@@ -1,9 +1,9 @@
 {"/rva":30560,"/size":0,"/vaddr":6442481504,"@id":"??_C@_1GC@DJIPDGCM@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":80268,"/size":0,"/vaddr":6442531212,"@id":"GetConsoleAliasExesA"}
+{"/rva":80278,"/size":0,"/vaddr":6442531222,"@id":"GetConsoleAliasExesA"}
 {"/rva":7088,"/size":304,"/vaddr":6442458032,"@id":"GetPackagePathByFullName_Forwarder"}
-{"/rva":100932,"/size":0,"/vaddr":6442551876,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":105436,"/size":0,"/vaddr":6442556380,"@id":"IsEnclaveTypeSupported"}
-{"/rva":114729,"/size":0,"/vaddr":6442565673,"@id":"ProcessIdToSessionId"}
+{"/rva":100942,"/size":0,"/vaddr":6442551886,"@id":"GetVolumePathNamesForVolumeNameW"}
+{"/rva":105446,"/size":0,"/vaddr":6442556390,"@id":"IsEnclaveTypeSupported"}
+{"/rva":114739,"/size":0,"/vaddr":6442565683,"@id":"ProcessIdToSessionId"}
 {"/rva":23248,"/size":400,"/vaddr":6442474192,"@id":"QueryUmsThreadInformation_Forwarder"}
-{"/rva":141656,"/size":0,"/vaddr":6442592600,"@id":"WriteConsoleOutputCharacterW"}
+{"/rva":141732,"/size":0,"/vaddr":6442592676,"@id":"WriteConsoleOutputCharacterW"}
 {"/rva":26810,"/size":18,"/vaddr":6442477754,"@id":"__imp_load_PackageFullNameFromId"}

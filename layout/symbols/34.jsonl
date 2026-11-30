@@ -1,7 +1,7 @@
 {"/rva":18640,"/size":0,"/vaddr":6442469584,"@id":"BuildCommDCBW"}
-{"/rva":70554,"/size":0,"/vaddr":6442521498,"@id":"EnumResourceNamesW"}
-{"/rva":103231,"/size":0,"/vaddr":6442554175,"@id":"HeapUnlock"}
+{"/rva":70564,"/size":0,"/vaddr":6442521508,"@id":"EnumResourceNamesW"}
+{"/rva":103241,"/size":0,"/vaddr":6442554185,"@id":"HeapUnlock"}
 {"/rva":149408,"/size":0,"/vaddr":6442600352,"@id":"HotPatchSpareGlobal10"}
-{"/rva":119240,"/size":0,"/vaddr":6442570184,"@id":"RegOpenKeyExW"}
-{"/rva":128956,"/size":0,"/vaddr":6442579900,"@id":"SetProcessAffinityUpdateMode"}
-{"/rva":143014,"/size":0,"/vaddr":6442593958,"@id":"lstrcatA"}
+{"/rva":119316,"/size":0,"/vaddr":6442570260,"@id":"RegOpenKeyExW"}
+{"/rva":129032,"/size":0,"/vaddr":6442579976,"@id":"SetProcessAffinityUpdateMode"}
+{"/rva":143090,"/size":0,"/vaddr":6442594034,"@id":"lstrcatA"}

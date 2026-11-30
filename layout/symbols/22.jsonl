@@ -1,7 +1,7 @@
-{"/rva":64056,"/size":0,"/vaddr":6442515000,"@id":"CreateNamedPipeA"}
-{"/rva":75842,"/size":0,"/vaddr":6442526786,"@id":"FindVolumeClose"}
+{"/rva":64066,"/size":0,"/vaddr":6442515010,"@id":"CreateNamedPipeA"}
+{"/rva":75852,"/size":0,"/vaddr":6442526796,"@id":"FindVolumeClose"}
 {"/rva":5568,"/size":304,"/vaddr":6442456512,"@id":"GetCurrentPackagePath_Forwarder"}
-{"/rva":121254,"/size":0,"/vaddr":6442572198,"@id":"ReplaceFileW"}
-{"/rva":122134,"/size":0,"/vaddr":6442573078,"@id":"RtlCaptureContext2"}
-{"/rva":126149,"/size":0,"/vaddr":6442577093,"@id":"SetEnvironmentStringsA"}
+{"/rva":121330,"/size":0,"/vaddr":6442572274,"@id":"ReplaceFileW"}
+{"/rva":122210,"/size":0,"/vaddr":6442573154,"@id":"RtlCaptureContext2"}
+{"/rva":126225,"/size":0,"/vaddr":6442577169,"@id":"SetEnvironmentStringsA"}
 {"/rva":38806,"/size":0,"/vaddr":6442489750,"@id":"_TraceLoggingMetadataEnd"}

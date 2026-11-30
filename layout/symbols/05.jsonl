@@ -1,10 +1,10 @@
 {"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"??_C@_0P@ILGNBNP@UmsThreadYield@"}
-{"/rva":66428,"/size":0,"/vaddr":6442517372,"@id":"DeactivateActCtx"}
+{"/rva":66438,"/size":0,"/vaddr":6442517382,"@id":"DeactivateActCtx"}
 {"/rva":18336,"/size":304,"/vaddr":6442469280,"@id":"DllMain"}
-{"/rva":76275,"/size":0,"/vaddr":6442527219,"@id":"FlushFileBuffers"}
-{"/rva":91945,"/size":0,"/vaddr":6442542889,"@id":"GetPrivateProfileIntA"}
+{"/rva":76285,"/size":0,"/vaddr":6442527229,"@id":"FlushFileBuffers"}
+{"/rva":91955,"/size":0,"/vaddr":6442542899,"@id":"GetPrivateProfileIntA"}
 {"/rva":18640,"/size":0,"/vaddr":6442469584,"@id":"IsBadStringPtrW"}
-{"/rva":109478,"/size":0,"/vaddr":6442560422,"@id":"LoadLibraryExA"}
-{"/rva":120516,"/size":0,"/vaddr":6442571460,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
+{"/rva":109488,"/size":0,"/vaddr":6442560432,"@id":"LoadLibraryExA"}
+{"/rva":120592,"/size":0,"/vaddr":6442571536,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
 {"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"WerUnregisterFileWorker"}
 {"/rva":42720,"/size":0,"/vaddr":6442493664,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1011,6 +1011,7 @@ extern "C" {
 // Export: QueryThreadpoolStackInformation (ABI unverified)
 // Export: QueryUnbiasedInterruptTime (ABI unverified)
 // Export: QueueUserAPC (ABI unverified)
+// Export: QueueUserAPC2 (ABI unverified)
 // Export: QueueUserWorkItem (ABI unverified)
 // Export: RaiseException (ABI unverified)
 // Export: RaiseFailFastException (ABI unverified)

@@ -1,8 +1,8 @@
-{"/rva":60758,"/size":0,"/vaddr":6442511702,"@id":"ConvertThreadToFiber"}
-{"/rva":66712,"/size":0,"/vaddr":6442517656,"@id":"DecodePointer"}
-{"/rva":90145,"/size":0,"/vaddr":6442541089,"@id":"GetNamedPipeHandleStateW"}
-{"/rva":94977,"/size":0,"/vaddr":6442545921,"@id":"GetStartupInfoW"}
-{"/rva":102345,"/size":0,"/vaddr":6442553289,"@id":"GlobalSize"}
-{"/rva":111717,"/size":0,"/vaddr":6442562661,"@id":"MulDiv"}
-{"/rva":144364,"/size":0,"/vaddr":6442595308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":60768,"/size":0,"/vaddr":6442511712,"@id":"ConvertThreadToFiber"}
+{"/rva":66722,"/size":0,"/vaddr":6442517666,"@id":"DecodePointer"}
+{"/rva":90155,"/size":0,"/vaddr":6442541099,"@id":"GetNamedPipeHandleStateW"}
+{"/rva":94987,"/size":0,"/vaddr":6442545931,"@id":"GetStartupInfoW"}
+{"/rva":102355,"/size":0,"/vaddr":6442553299,"@id":"GlobalSize"}
+{"/rva":111727,"/size":0,"/vaddr":6442562671,"@id":"MulDiv"}
+{"/rva":144440,"/size":0,"/vaddr":6442595384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":27408,"/size":139,"/vaddr":6442478352,"@id":"__imp_load_WerRegisterMemoryBlockWorker"}

@@ -1,9 +1,9 @@
-{"/rva":87398,"/size":0,"/vaddr":6442538342,"@id":"GetFullPathNameW"}
-{"/rva":104618,"/size":0,"/vaddr":6442555562,"@id":"InitializeSynchronizationBarrier"}
-{"/rva":118549,"/size":0,"/vaddr":6442569493,"@id":"ReadFileEx"}
-{"/rva":128625,"/size":0,"/vaddr":6442579569,"@id":"SetMailslotInfo"}
-{"/rva":131199,"/size":0,"/vaddr":6442582143,"@id":"SetThreadInformation"}
-{"/rva":131958,"/size":0,"/vaddr":6442582902,"@id":"SetThreadpoolStackInformation"}
-{"/rva":136760,"/size":0,"/vaddr":6442587704,"@id":"VerifyVersionInfoA"}
+{"/rva":87408,"/size":0,"/vaddr":6442538352,"@id":"GetFullPathNameW"}
+{"/rva":104628,"/size":0,"/vaddr":6442555572,"@id":"InitializeSynchronizationBarrier"}
+{"/rva":118625,"/size":0,"/vaddr":6442569569,"@id":"ReadFileEx"}
+{"/rva":128701,"/size":0,"/vaddr":6442579645,"@id":"SetMailslotInfo"}
+{"/rva":131275,"/size":0,"/vaddr":6442582219,"@id":"SetThreadInformation"}
+{"/rva":132034,"/size":0,"/vaddr":6442582978,"@id":"SetThreadpoolStackInformation"}
+{"/rva":136836,"/size":0,"/vaddr":6442587780,"@id":"VerifyVersionInfoA"}
 {"/rva":155896,"/size":0,"/vaddr":6442606840,"@id":"__imp_AppPolicyGetCreateFileAccess"}
 {"/rva":26419,"/size":18,"/vaddr":6442477363,"@id":"__imp_load_GetPackageId"}

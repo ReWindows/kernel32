@@ -1,6 +1,6 @@
-{"/rva":75912,"/size":0,"/vaddr":6442526856,"@id":"FindVolumeMountPointClose"}
+{"/rva":75922,"/size":0,"/vaddr":6442526866,"@id":"FindVolumeMountPointClose"}
 {"/rva":15616,"/size":256,"/vaddr":6442466560,"@id":"GetApplicationRestartSettingsWorker_Forwarder"}
-{"/rva":97875,"/size":0,"/vaddr":6442548819,"@id":"GetThreadGroupAffinity"}
-{"/rva":136908,"/size":0,"/vaddr":6442587852,"@id":"VirtualAlloc"}
+{"/rva":97885,"/size":0,"/vaddr":6442548829,"@id":"GetThreadGroupAffinity"}
+{"/rva":136984,"/size":0,"/vaddr":6442587928,"@id":"VirtualAlloc"}
 {"/rva":25408,"/size":12,"/vaddr":6442476352,"@id":"_guard_check_icall_nop"}
-{"/rva":143298,"/size":0,"/vaddr":6442594242,"@id":"lstrcmpi"}
+{"/rva":143374,"/size":0,"/vaddr":6442594318,"@id":"lstrcmpi"}

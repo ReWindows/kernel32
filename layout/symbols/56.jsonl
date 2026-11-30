@@ -1,8 +1,8 @@
-{"/rva":61832,"/size":0,"/vaddr":6442512776,"@id":"CreateDirectoryExW"}
-{"/rva":62279,"/size":0,"/vaddr":6442513223,"@id":"CreateEventW"}
-{"/rva":67182,"/size":0,"/vaddr":6442518126,"@id":"DeleteCriticalSection"}
-{"/rva":80722,"/size":0,"/vaddr":6442531666,"@id":"GetConsoleAliasesLengthA"}
-{"/rva":115661,"/size":0,"/vaddr":6442566605,"@id":"PurgeComm"}
-{"/rva":144284,"/size":0,"/vaddr":6442595228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":61842,"/size":0,"/vaddr":6442512786,"@id":"CreateDirectoryExW"}
+{"/rva":62289,"/size":0,"/vaddr":6442513233,"@id":"CreateEventW"}
+{"/rva":67192,"/size":0,"/vaddr":6442518136,"@id":"DeleteCriticalSection"}
+{"/rva":80732,"/size":0,"/vaddr":6442531676,"@id":"GetConsoleAliasesLengthA"}
+{"/rva":115671,"/size":0,"/vaddr":6442566615,"@id":"PurgeComm"}
+{"/rva":144360,"/size":0,"/vaddr":6442595304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":27904,"/size":8,"/vaddr":6442478848,"@id":"_guard_dispatch_icall_nop"}
 {"/rva":156072,"/size":0,"/vaddr":6442607016,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLA"}

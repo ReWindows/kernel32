@@ -1,6 +1,6 @@
-{"/rva":83831,"/size":0,"/vaddr":6442534775,"@id":"GetDateFormatA"}
+{"/rva":83841,"/size":0,"/vaddr":6442534785,"@id":"GetDateFormatA"}
 {"/rva":6480,"/size":304,"/vaddr":6442457424,"@id":"GetPackageFamilyName_Forwarder"}
-{"/rva":110522,"/size":0,"/vaddr":6442561466,"@id":"LocateXStateFeature"}
-{"/rva":122902,"/size":0,"/vaddr":6442573846,"@id":"RtlVirtualUnwind"}
-{"/rva":139870,"/size":0,"/vaddr":6442590814,"@id":"WerUnregisterAppLocalDump"}
+{"/rva":110532,"/size":0,"/vaddr":6442561476,"@id":"LocateXStateFeature"}
+{"/rva":122978,"/size":0,"/vaddr":6442573922,"@id":"RtlVirtualUnwind"}
+{"/rva":139946,"/size":0,"/vaddr":6442590890,"@id":"WerUnregisterAppLocalDump"}
 {"/rva":156048,"/size":0,"/vaddr":6442606992,"@id":"__imp_WerUnregisterFileWorker"}

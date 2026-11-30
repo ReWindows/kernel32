@@ -1,9 +1,9 @@
-{"/rva":62807,"/size":0,"/vaddr":6442513751,"@id":"CreateFileMappingNumaW"}
-{"/rva":64851,"/size":0,"/vaddr":6442515795,"@id":"CreateSemaphoreExA"}
-{"/rva":67102,"/size":0,"/vaddr":6442518046,"@id":"DeleteBoundaryDescriptor"}
-{"/rva":76715,"/size":0,"/vaddr":6442527659,"@id":"FormatMessageA"}
-{"/rva":88429,"/size":0,"/vaddr":6442539373,"@id":"GetLogicalProcessorInformation"}
-{"/rva":95544,"/size":0,"/vaddr":6442546488,"@id":"GetSystemCpuSetInformation"}
-{"/rva":102283,"/size":0,"/vaddr":6442553227,"@id":"GlobalReAlloc"}
-{"/rva":129292,"/size":0,"/vaddr":6442580236,"@id":"SetProcessDynamicEnforcedCetCompatibleRanges"}
+{"/rva":62817,"/size":0,"/vaddr":6442513761,"@id":"CreateFileMappingNumaW"}
+{"/rva":64861,"/size":0,"/vaddr":6442515805,"@id":"CreateSemaphoreExA"}
+{"/rva":67112,"/size":0,"/vaddr":6442518056,"@id":"DeleteBoundaryDescriptor"}
+{"/rva":76725,"/size":0,"/vaddr":6442527669,"@id":"FormatMessageA"}
+{"/rva":88439,"/size":0,"/vaddr":6442539383,"@id":"GetLogicalProcessorInformation"}
+{"/rva":95554,"/size":0,"/vaddr":6442546498,"@id":"GetSystemCpuSetInformation"}
+{"/rva":102293,"/size":0,"/vaddr":6442553237,"@id":"GlobalReAlloc"}
+{"/rva":129368,"/size":0,"/vaddr":6442580312,"@id":"SetProcessDynamicEnforcedCetCompatibleRanges"}
 {"/rva":149280,"/size":0,"/vaddr":6442600224,"@id":"__hmod__api_ms_win_appmodel_runtime_l1_1_2_dll"}

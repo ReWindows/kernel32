@@ -1,7 +1,7 @@
-{"/rva":65689,"/size":0,"/vaddr":6442516633,"@id":"CreateThreadpoolWait"}
-{"/rva":77670,"/size":0,"/vaddr":6442528614,"@id":"GetActiveProcessorCount"}
+{"/rva":65699,"/size":0,"/vaddr":6442516643,"@id":"CreateThreadpoolWait"}
+{"/rva":77680,"/size":0,"/vaddr":6442528624,"@id":"GetActiveProcessorCount"}
 {"/rva":15344,"/size":0,"/vaddr":6442466288,"@id":"GetApplicationRecoveryCallbackWorker"}
-{"/rva":85957,"/size":0,"/vaddr":6442536901,"@id":"GetFileAttributesTransactedW"}
-{"/rva":88995,"/size":0,"/vaddr":6442539939,"@id":"GetMaximumProcessorGroupCount"}
-{"/rva":104787,"/size":0,"/vaddr":6442555731,"@id":"InterlockedFlushSList"}
-{"/rva":117371,"/size":0,"/vaddr":6442568315,"@id":"QueueUserAPC"}
+{"/rva":85967,"/size":0,"/vaddr":6442536911,"@id":"GetFileAttributesTransactedW"}
+{"/rva":89005,"/size":0,"/vaddr":6442539949,"@id":"GetMaximumProcessorGroupCount"}
+{"/rva":104797,"/size":0,"/vaddr":6442555741,"@id":"InterlockedFlushSList"}
+{"/rva":117381,"/size":0,"/vaddr":6442568325,"@id":"QueueUserAPC"}

@@ -1,6 +1,6 @@
-{"/rva":60063,"/size":0,"/vaddr":6442511007,"@id":"CompareCalendarDates"}
-{"/rva":92323,"/size":0,"/vaddr":6442543267,"@id":"GetPrivateProfileStringA"}
+{"/rva":60073,"/size":0,"/vaddr":6442511017,"@id":"CompareCalendarDates"}
+{"/rva":92333,"/size":0,"/vaddr":6442543277,"@id":"GetPrivateProfileStringA"}
 {"/rva":149376,"/size":0,"/vaddr":6442600320,"@id":"HotPatchSpareGlobal15"}
-{"/rva":106131,"/size":0,"/vaddr":6442557075,"@id":"IsValidCodePage"}
-{"/rva":110188,"/size":0,"/vaddr":6442561132,"@id":"LocalReAlloc"}
-{"/rva":140903,"/size":0,"/vaddr":6442591847,"@id":"Wow64GetThreadContext"}
+{"/rva":106141,"/size":0,"/vaddr":6442557085,"@id":"IsValidCodePage"}
+{"/rva":110198,"/size":0,"/vaddr":6442561142,"@id":"LocalReAlloc"}
+{"/rva":140979,"/size":0,"/vaddr":6442591923,"@id":"Wow64GetThreadContext"}

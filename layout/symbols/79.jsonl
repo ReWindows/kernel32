@@ -1,9 +1,9 @@
-{"/rva":60140,"/size":0,"/vaddr":6442511084,"@id":"CompareFileTime"}
-{"/rva":72295,"/size":0,"/vaddr":6442523239,"@id":"ExpandEnvironmentStringsA"}
-{"/rva":80647,"/size":0,"/vaddr":6442531591,"@id":"GetConsoleAliasesA"}
-{"/rva":91474,"/size":0,"/vaddr":6442542418,"@id":"GetOverlappedResult"}
+{"/rva":60150,"/size":0,"/vaddr":6442511094,"@id":"CompareFileTime"}
+{"/rva":72305,"/size":0,"/vaddr":6442523249,"@id":"ExpandEnvironmentStringsA"}
+{"/rva":80657,"/size":0,"/vaddr":6442531601,"@id":"GetConsoleAliasesA"}
+{"/rva":91484,"/size":0,"/vaddr":6442542428,"@id":"GetOverlappedResult"}
 {"/rva":149416,"/size":0,"/vaddr":6442600360,"@id":"HotPatchSpareGlobal5"}
-{"/rva":118858,"/size":0,"/vaddr":6442569802,"@id":"RegCreateKeyExW"}
-{"/rva":127577,"/size":0,"/vaddr":6442578521,"@id":"SetFirmwareEnvironmentVariableA"}
+{"/rva":118934,"/size":0,"/vaddr":6442569878,"@id":"RegCreateKeyExW"}
+{"/rva":127653,"/size":0,"/vaddr":6442578597,"@id":"SetFirmwareEnvironmentVariableA"}
 {"/rva":23648,"/size":0,"/vaddr":6442474592,"@id":"SetUmsThreadInformation"}
 {"/rva":29216,"/size":0,"/vaddr":6442480160,"@id":"__imp_EnumResourceLanguagesExA"}

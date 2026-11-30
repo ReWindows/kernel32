@@ -1,6 +1,6 @@
-{"/rva":63237,"/size":0,"/vaddr":6442514181,"@id":"CreateHardLinkTransactedW"}
-{"/rva":107116,"/size":0,"/vaddr":6442558060,"@id":"K32EnumProcesses"}
-{"/rva":120068,"/size":0,"/vaddr":6442571012,"@id":"ReleaseActCtx"}
-{"/rva":125224,"/size":0,"/vaddr":6442576168,"@id":"SetConsoleTitleA"}
-{"/rva":134946,"/size":0,"/vaddr":6442585890,"@id":"TransactNamedPipe"}
-{"/rva":141856,"/size":0,"/vaddr":6442592800,"@id":"WriteFile"}
+{"/rva":63247,"/size":0,"/vaddr":6442514191,"@id":"CreateHardLinkTransactedW"}
+{"/rva":107126,"/size":0,"/vaddr":6442558070,"@id":"K32EnumProcesses"}
+{"/rva":120144,"/size":0,"/vaddr":6442571088,"@id":"ReleaseActCtx"}
+{"/rva":125300,"/size":0,"/vaddr":6442576244,"@id":"SetConsoleTitleA"}
+{"/rva":135022,"/size":0,"/vaddr":6442585966,"@id":"TransactNamedPipe"}
+{"/rva":141932,"/size":0,"/vaddr":6442592876,"@id":"WriteFile"}

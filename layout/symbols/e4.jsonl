@@ -1,10 +1,10 @@
-{"/rva":79587,"/size":0,"/vaddr":6442530531,"@id":"GetCommandLineW"}
-{"/rva":81875,"/size":0,"/vaddr":6442532819,"@id":"GetConsoleOutputCP"}
-{"/rva":100753,"/size":0,"/vaddr":6442551697,"@id":"GetVolumePathNameW"}
+{"/rva":79597,"/size":0,"/vaddr":6442530541,"@id":"GetCommandLineW"}
+{"/rva":81885,"/size":0,"/vaddr":6442532829,"@id":"GetConsoleOutputCP"}
+{"/rva":100763,"/size":0,"/vaddr":6442551707,"@id":"GetVolumePathNameW"}
 {"/rva":27324,"/size":0,"/vaddr":6442478268,"@id":"IsWerRegisterFileWorkerPresent"}
-{"/rva":110581,"/size":0,"/vaddr":6442561525,"@id":"LockFile"}
-{"/rva":113938,"/size":0,"/vaddr":6442564882,"@id":"PeekNamedPipe"}
-{"/rva":121195,"/size":0,"/vaddr":6442572139,"@id":"ReplaceFileA"}
-{"/rva":134816,"/size":0,"/vaddr":6442585760,"@id":"TlsGetValue"}
+{"/rva":110591,"/size":0,"/vaddr":6442561535,"@id":"LockFile"}
+{"/rva":113948,"/size":0,"/vaddr":6442564892,"@id":"PeekNamedPipe"}
+{"/rva":121271,"/size":0,"/vaddr":6442572215,"@id":"ReplaceFileA"}
+{"/rva":134892,"/size":0,"/vaddr":6442585836,"@id":"TlsGetValue"}
 {"/rva":155928,"/size":0,"/vaddr":6442606872,"@id":"__imp_AppPolicyGetMediaFoundationCodecLoading"}
 {"/rva":29112,"/size":0,"/vaddr":6442480056,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

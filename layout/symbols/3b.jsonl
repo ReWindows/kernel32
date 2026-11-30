@@ -1,8 +1,8 @@
-{"/rva":61538,"/size":0,"/vaddr":6442512482,"@id":"CreateBoundaryDescriptorW"}
-{"/rva":76844,"/size":0,"/vaddr":6442527788,"@id":"FreeConsole"}
-{"/rva":86118,"/size":0,"/vaddr":6442537062,"@id":"GetFileInformationByHandle"}
-{"/rva":103283,"/size":0,"/vaddr":6442554227,"@id":"HeapValidate"}
-{"/rva":104955,"/size":0,"/vaddr":6442555899,"@id":"InterlockedPushEntrySList"}
+{"/rva":61548,"/size":0,"/vaddr":6442512492,"@id":"CreateBoundaryDescriptorW"}
+{"/rva":76854,"/size":0,"/vaddr":6442527798,"@id":"FreeConsole"}
+{"/rva":86128,"/size":0,"/vaddr":6442537072,"@id":"GetFileInformationByHandle"}
+{"/rva":103293,"/size":0,"/vaddr":6442554237,"@id":"HeapValidate"}
+{"/rva":104965,"/size":0,"/vaddr":6442555909,"@id":"InterlockedPushEntrySList"}
 {"/rva":18640,"/size":0,"/vaddr":6442469584,"@id":"IsBadWritePtr"}
 {"/rva":8912,"/size":0,"/vaddr":6442459856,"@id":"PackageFamilyNameFromId"}
-{"/rva":131703,"/size":0,"/vaddr":6442582647,"@id":"SetThreadSelectedCpuSets"}
+{"/rva":131779,"/size":0,"/vaddr":6442582723,"@id":"SetThreadSelectedCpuSets"}
