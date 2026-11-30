@@ -1,12 +1,3 @@
-{"/rva":234432,"/size":16,"/vaddr":6442685376,"@id":"AddScopedPolicyIDAceStub"}
-{"/procedure_size":69,"/rva":299860,"/size":69,"/vaddr":6442750804,"@id":"CopyLangDataFromReg"}
-{"/procedure_size":24,"/rva":158712,"/size":24,"/vaddr":6442609656,"@id":"DeleteFileTransactedW$fin$0"}
-{"/rva":236064,"/size":0,"/vaddr":6442687008,"@id":"GetDateFormatA"}
-{"/rva":136688,"/size":0,"/vaddr":6442587632,"@id":"LocateXStateFeature"}
-{"/rva":148696,"/size":24,"/vaddr":6442599640,"@id":"RtlVirtualUnwind"}
-{"/procedure_size":61,"/rva":11740,"/size":61,"/vaddr":6442462684,"@id":"StringCbCopyW"}
-{"/rva":483216,"/size":0,"/vaddr":6442934160,"@id":"__imp_ExpandEnvironmentStringsA"}
-{"/rva":480752,"/size":0,"/vaddr":6442931696,"@id":"__imp_ReadFileScatter"}
-{"/rva":485472,"/size":0,"/vaddr":6442936416,"@id":"__imp_SetComputerNameA"}
-{"/rva":482704,"/size":0,"/vaddr":6442933648,"@id":"__imp_UnmapViewOfFile"}
-{"/rva":485488,"/size":0,"/vaddr":6442936432,"@id":"api-ms-win-core-sysinfo-l1-2-3_NULL_THUNK_DATA"}
+{"/rva":45717,"/size":0,"/vaddr":6442496661,"@id":"GetDateFormatA"}
+{"/rva":70348,"/size":0,"/vaddr":6442521292,"@id":"LocateXStateFeature"}
+{"/rva":81937,"/size":0,"/vaddr":6442532881,"@id":"RtlVirtualUnwind"}
