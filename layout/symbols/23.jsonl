@@ -3,14 +3,14 @@
 {"/rva":543232,"/size":0,"/vaddr":6442994176,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGues@"}
 {"/rva":79268,"/size":132,"/vaddr":6442530212,"@id":"BaseDllGetVariableName"}
 {"/procedure_size":34,"/rva":141330,"/size":34,"/vaddr":6442592274,"@id":"BaseDllMapResourceIdA$fin$0"}
-{"/rva":216768,"/size":16,"/vaddr":6442667712,"@id":"EnumCalendarInfoExWStub"}
-{"/rva":397904,"/size":96,"/vaddr":6442848848,"@id":"GetConsoleCharType"}
-{"/rva":218704,"/size":16,"/vaddr":6442669648,"@id":"NlsEventDataDescCreateStub"}
-{"/rva":463760,"/size":208,"/vaddr":6442914704,"@id":"SdbpCheckMatchingDevice"}
+{"/rva":216784,"/size":16,"/vaddr":6442667728,"@id":"EnumCalendarInfoExWStub"}
+{"/rva":397920,"/size":96,"/vaddr":6442848864,"@id":"GetConsoleCharType"}
+{"/rva":218720,"/size":16,"/vaddr":6442669664,"@id":"NlsEventDataDescCreateStub"}
+{"/rva":463776,"/size":208,"/vaddr":6442914720,"@id":"SdbpCheckMatchingDevice"}
 {"/rva":136768,"/size":16,"/vaddr":6442587712,"@id":"SetConsoleCursorInfo"}
-{"/rva":398336,"/size":96,"/vaddr":6442849280,"@id":"SetConsoleCursorMode"}
+{"/rva":398352,"/size":96,"/vaddr":6442849296,"@id":"SetConsoleCursorMode"}
 {"/rva":136944,"/size":16,"/vaddr":6442587888,"@id":"WriteConsoleOutputA"}
-{"/rva":247584,"/size":48,"/vaddr":6442698528,"@id":"ZombifyActCtxWorker"}
+{"/rva":247600,"/size":48,"/vaddr":6442698544,"@id":"ZombifyActCtxWorker"}
 {"/rva":643320,"/size":0,"/vaddr":6443094264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-2"}
 {"/rva":492880,"/size":0,"/vaddr":6442943824,"@id":"__imp_GetExitCodeThread"}
 {"/rva":491408,"/size":0,"/vaddr":6442942352,"@id":"__imp_GetNLSVersionEx"}
@@ -19,5 +19,5 @@
 {"/rva":492584,"/size":0,"/vaddr":6442943528,"@id":"__imp_PssWalkMarkerFree"}
 {"/rva":497864,"/size":0,"/vaddr":6442948808,"@id":"__imp__stricmp"}
 {"/rva":496696,"/size":0,"/vaddr":6442947640,"@id":"__imp_wcscpy_s"}
-{"/rva":396096,"/size":112,"/vaddr":6442847040,"@id":"_lopen"}
+{"/rva":396112,"/size":112,"/vaddr":6442847056,"@id":"_lopen"}
 {"/rva":204640,"/size":32,"/vaddr":6442655584,"@id":"uaw_wcslen"}

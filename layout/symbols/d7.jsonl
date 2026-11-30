@@ -1,4 +1,4 @@
-{"/rva":248708,"/size":6040,"/vaddr":6442699652,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
+{"/rva":248724,"/size":6040,"/vaddr":6442699668,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
 {"/rva":543624,"/size":0,"/vaddr":6442994568,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":555952,"/size":0,"/vaddr":6443006896,"@id":"??_C@_1BG@PHPBFEKI@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":518088,"/size":0,"/vaddr":6442969032,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs?$AA?$AA@"}
@@ -7,10 +7,10 @@
 {"/rva":109456,"/size":112,"/vaddr":6442560400,"@id":"BasepTpIoCallback"}
 {"/rva":126080,"/size":0,"/vaddr":6442577024,"@id":"CreateThreadpoolCleanupGroup"}
 {"/rva":209856,"/size":32,"/vaddr":6442660800,"@id":"EnumResourceTypesW"}
-{"/rva":294636,"/size":48,"/vaddr":6442745580,"@id":"GetUmAlQuraDaysInYearHelper"}
+{"/rva":294652,"/size":48,"/vaddr":6442745596,"@id":"GetUmAlQuraDaysInYearHelper"}
 {"/rva":133920,"/size":16,"/vaddr":6442584864,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/rva":129936,"/size":304,"/vaddr":6442580880,"@id":"Process32NextW"}
-{"/rva":218928,"/size":16,"/vaddr":6442669872,"@id":"PssWalkMarkerSeekToBeginningStub"}
+{"/rva":218944,"/size":16,"/vaddr":6442669888,"@id":"PssWalkMarkerSeekToBeginningStub"}
 {"/rva":641940,"/size":0,"/vaddr":6443092884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"__imp_CreateProcessA"}
 {"/rva":489520,"/size":0,"/vaddr":6442940464,"@id":"__imp_DebugBreak"}

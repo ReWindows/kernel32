@@ -2,11 +2,11 @@
 {"/rva":110832,"/size":16,"/vaddr":6442561776,"@id":"EnumCalendarInfoExExStub"}
 {"/rva":485088,"/size":0,"/vaddr":6442936032,"@id":"ModernFakeExePathSuffix"}
 {"/rva":136256,"/size":16,"/vaddr":6442587200,"@id":"PeekConsoleInputW"}
-{"/rva":219040,"/size":16,"/vaddr":6442669984,"@id":"QueryProcessAffinityUpdateModeStub"}
-{"/rva":424144,"/size":320,"/vaddr":6442875088,"@id":"QuirkIsEnabled2Worker"}
-{"/rva":463600,"/size":160,"/vaddr":6442914544,"@id":"SdbpGetProcessHostGuestArchitectures"}
-{"/rva":386864,"/size":64,"/vaddr":6442837808,"@id":"SetProcessAffinityMask"}
-{"/rva":220672,"/size":16,"/vaddr":6442671616,"@id":"SetProcessPreferredUILanguagesStub"}
+{"/rva":219056,"/size":16,"/vaddr":6442670000,"@id":"QueryProcessAffinityUpdateModeStub"}
+{"/rva":424160,"/size":320,"/vaddr":6442875104,"@id":"QuirkIsEnabled2Worker"}
+{"/rva":463616,"/size":160,"/vaddr":6442914560,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":386880,"/size":64,"/vaddr":6442837824,"@id":"SetProcessAffinityMask"}
+{"/rva":220688,"/size":16,"/vaddr":6442671632,"@id":"SetProcessPreferredUILanguagesStub"}
 {"/rva":642320,"/size":0,"/vaddr":6443093264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":490048,"/size":0,"/vaddr":6442940992,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":497432,"/size":0,"/vaddr":6442948376,"@id":"__imp_NtReadFile"}
@@ -14,7 +14,7 @@
 {"/rva":487944,"/size":0,"/vaddr":6442938888,"@id":"__imp_OpenPackageInfoByFullNameForUser"}
 {"/rva":490648,"/size":0,"/vaddr":6442941592,"@id":"__imp_ReadDirectoryChangesExW"}
 {"/rva":493088,"/size":0,"/vaddr":6442944032,"@id":"__imp_SetProcessPriorityBoost"}
-{"/rva":515632,"/size":0,"/vaddr":6442966576,"@id":"__real@3f198867422e78b9"}
+{"/rva":515648,"/size":0,"/vaddr":6442966592,"@id":"__real@3f198867422e78b9"}
 {"/rva":556904,"/size":0,"/vaddr":6443007848,"@id":"__real@405179999999999a"}
 {"/rva":524780,"/size":0,"/vaddr":6442975724,"@id":"pXWSeparator"}
 {"/rva":495256,"/size":0,"/vaddr":6442946200,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

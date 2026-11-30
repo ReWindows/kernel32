@@ -1,7 +1,7 @@
 {"/rva":505968,"/size":0,"/vaddr":6442956912,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams?$CI@"}
 {"/rva":519368,"/size":0,"/vaddr":6442970312,"@id":"??_C@_0DE@EGOAMOEI@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
-{"/rva":338624,"/size":280,"/vaddr":6442789568,"@id":"AddLocalAlternateComputerNameW"}
-{"/rva":216000,"/size":0,"/vaddr":6442666944,"@id":"CallbackMayRunLong"}
+{"/rva":338640,"/size":280,"/vaddr":6442789584,"@id":"AddLocalAlternateComputerNameW"}
+{"/rva":216016,"/size":0,"/vaddr":6442666960,"@id":"CallbackMayRunLong"}
 {"/rva":110160,"/size":96,"/vaddr":6442561104,"@id":"CreateProcessAStub"}
 {"/rva":122080,"/size":16,"/vaddr":6442573024,"@id":"DeactivateActCtxStub"}
 {"/rva":89776,"/size":16,"/vaddr":6442540720,"@id":"FlsGetValueStub"}
@@ -9,7 +9,7 @@
 {"/rva":134832,"/size":16,"/vaddr":6442585776,"@id":"GetFileSize"}
 {"/rva":4192,"/size":0,"/vaddr":6442455136,"@id":"GetNumberFormatW#1"}
 {"/rva":122896,"/size":0,"/vaddr":6442573840,"@id":"HeapSetInformation"}
-{"/rva":218320,"/size":16,"/vaddr":6442669264,"@id":"K32GetDeviceDriverFileNameAStub"}
+{"/rva":218336,"/size":16,"/vaddr":6442669280,"@id":"K32GetDeviceDriverFileNameAStub"}
 {"/rva":136336,"/size":16,"/vaddr":6442587280,"@id":"SetConsoleCtrlHandler"}
 {"/rva":116080,"/size":224,"/vaddr":6442567024,"@id":"SetInformationJobObject"}
 {"/rva":488688,"/size":0,"/vaddr":6442939632,"@id":"__imp_AllocConsole"}
@@ -21,7 +21,7 @@
 {"/rva":493888,"/size":0,"/vaddr":6442944832,"@id":"__imp_RtlRaiseException"}
 {"/rva":488992,"/size":0,"/vaddr":6442939936,"@id":"__imp_ScrollConsoleScreenBufferW"}
 {"/rva":492832,"/size":0,"/vaddr":6442943776,"@id":"__imp_TlsFree"}
-{"/rva":515648,"/size":0,"/vaddr":6442966592,"@id":"__real@3ff0000000000000"}
+{"/rva":515664,"/size":0,"/vaddr":6442966608,"@id":"__real@3ff0000000000000"}
 {"/rva":556864,"/size":0,"/vaddr":6443007808,"@id":"__real@404aa66666666666"}
 {"/rva":557808,"/size":0,"/vaddr":6443008752,"@id":"__real@411b2d4c72617c1c"}
 {"/rva":488792,"/size":0,"/vaddr":6442939736,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

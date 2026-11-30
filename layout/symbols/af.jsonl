@@ -1,14 +1,14 @@
 {"/rva":539128,"/size":0,"/vaddr":6442990072,"@id":"??_C@_0CG@HMLJLHLN@Buffer?5allocated?5was?5not?5large?5e@"}
-{"/rva":299224,"/size":40,"/vaddr":6442750168,"@id":"?AdjustMonth@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHH@Z"}
-{"/rva":306552,"/size":752,"/vaddr":6442757496,"@id":"?EquationOfTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
+{"/rva":299240,"/size":40,"/vaddr":6442750184,"@id":"?AdjustMonth@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHH@Z"}
+{"/rva":306568,"/size":752,"/vaddr":6442757512,"@id":"?EquationOfTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":28972,"/size":116,"/vaddr":6442479916,"@id":"CompatCacheMapQuirksTable"}
-{"/rva":216784,"/size":16,"/vaddr":6442667728,"@id":"EnumCalendarInfoWStub"}
+{"/rva":216800,"/size":16,"/vaddr":6442667744,"@id":"EnumCalendarInfoWStub"}
 {"/rva":137104,"/size":16,"/vaddr":6442588048,"@id":"GetConsoleAliasExesA"}
 {"/rva":122592,"/size":16,"/vaddr":6442573536,"@id":"GetLocaleInfoWStub"}
-{"/rva":301496,"/size":152,"/vaddr":6442752440,"@id":"GetPersianDaysInMonth"}
+{"/rva":301512,"/size":152,"/vaddr":6442752456,"@id":"GetPersianDaysInMonth"}
 {"/rva":135104,"/size":16,"/vaddr":6442586048,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/rva":624369,"/size":0,"/vaddr":6443075313,"@id":"IsEnclaveTypeSupported"}
-{"/rva":218576,"/size":16,"/vaddr":6442669520,"@id":"LCMapStringAStub"}
+{"/rva":218592,"/size":16,"/vaddr":6442669536,"@id":"LCMapStringAStub"}
 {"/rva":110288,"/size":0,"/vaddr":6442561232,"@id":"ProcessIdToSessionId"}
 {"/rva":691176,"/size":0,"/vaddr":6443142120,"@id":"UserWaitForInputIdleRoutine"}
 {"/rva":118848,"/size":16,"/vaddr":6442569792,"@id":"WerRegisterMemoryBlockStub"}
@@ -17,4 +17,4 @@
 {"/rva":493120,"/size":0,"/vaddr":6442944064,"@id":"__imp_SetProcessInformation"}
 {"/rva":495104,"/size":0,"/vaddr":6442946048,"@id":"__imp_Wow64DisableWow64FsRedirection"}
 {"/rva":690624,"/size":0,"/vaddr":6443141568,"@id":"g_ExpectedAlgorithm"}
-{"/procedure_size":24,"/rva":396333,"/size":24,"/vaddr":6442847277,"@id":"lstrcatW$filt$0"}
+{"/procedure_size":24,"/rva":396349,"/size":24,"/vaddr":6442847293,"@id":"lstrcatW$filt$0"}

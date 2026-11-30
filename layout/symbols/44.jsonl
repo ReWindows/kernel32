@@ -1,15 +1,15 @@
 {"/rva":544152,"/size":0,"/vaddr":6442995096,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5fa@"}
 {"/rva":551440,"/size":0,"/vaddr":6443002384,"@id":"??_C@_19GNHEEAFN@?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
 {"/rva":551296,"/size":0,"/vaddr":6443002240,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":299264,"/size":112,"/vaddr":6442750208,"@id":"?FixedFromPersian@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@HHH@Z"}
+{"/rva":299280,"/size":112,"/vaddr":6442750224,"@id":"?FixedFromPersian@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@HHH@Z"}
 {"/rva":127968,"/size":528,"/vaddr":6442578912,"@id":"CreateActCtxA"}
-{"/rva":216688,"/size":0,"/vaddr":6442667632,"@id":"DebugBreak"}
-{"/rva":217488,"/size":16,"/vaddr":6442668432,"@id":"GetEraNameCountedStringStub"}
-{"/rva":304288,"/size":108,"/vaddr":6442755232,"@id":"GetHijriDayOfYear"}
+{"/rva":216704,"/size":0,"/vaddr":6442667648,"@id":"DebugBreak"}
+{"/rva":217504,"/size":16,"/vaddr":6442668448,"@id":"GetEraNameCountedStringStub"}
+{"/rva":304304,"/size":108,"/vaddr":6442755248,"@id":"GetHijriDayOfYear"}
 {"/rva":124496,"/size":0,"/vaddr":6442575440,"@id":"GetSystemDefaultUILanguage"}
 {"/rva":30048,"/size":464,"/vaddr":6442480992,"@id":"GetTimeFormatWWorker"}
 {"/rva":30640,"/size":80,"/vaddr":6442481584,"@id":"IsValidCalDateTime"}
-{"/rva":218352,"/size":0,"/vaddr":6442669296,"@id":"K32GetMappedFileNameA"}
+{"/rva":218368,"/size":0,"/vaddr":6442669312,"@id":"K32GetMappedFileNameA"}
 {"/rva":108912,"/size":0,"/vaddr":6442559856,"@id":"K32GetProcessImageFileNameW"}
 {"/rva":135824,"/size":16,"/vaddr":6442586768,"@id":"SetCommState"}
 {"/rva":690652,"/size":0,"/vaddr":6443141596,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
@@ -18,4 +18,4 @@
 {"/rva":496456,"/size":0,"/vaddr":6442947400,"@id":"__imp_NtSetInformationThread"}
 {"/procedure_size":22,"/rva":142528,"/size":22,"/vaddr":6442593472,"@id":"`WerpCheckOkToRegister'::`1'::fin$1"}
 {"/rva":89664,"/size":0,"/vaddr":6442540608,"@id":"lstrlenW"}
-{"/rva":510384,"/size":0,"/vaddr":6442961328,"@id":"surrogateLowerCasing"}
+{"/rva":510400,"/size":0,"/vaddr":6442961344,"@id":"surrogateLowerCasing"}

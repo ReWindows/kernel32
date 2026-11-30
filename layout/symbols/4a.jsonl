@@ -1,5 +1,5 @@
 {"/rva":544512,"/size":0,"/vaddr":6442995456,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock?$AA@"}
-{"/rva":516504,"/size":0,"/vaddr":6442967448,"@id":"??_C@_1DE@OKDNAFCL@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
+{"/rva":516520,"/size":0,"/vaddr":6442967464,"@id":"??_C@_1DE@OKDNAFCL@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
 {"/rva":486680,"/size":0,"/vaddr":6442937624,"@id":"BaseDllIniDefaultUserKeyPath"}
 {"/rva":126448,"/size":16,"/vaddr":6442577392,"@id":"ChangeTimerQueueTimerStub"}
 {"/rva":612129,"/size":0,"/vaddr":6443063073,"@id":"FindPackagesByPackageFamily"}
@@ -7,12 +7,12 @@
 {"/rva":205808,"/size":151,"/vaddr":6442656752,"@id":"GetFullPathNameTransactedA"}
 {"/rva":32088,"/size":36,"/vaddr":6442483032,"@id":"GetLocaleNullStringFromArrayInPool"}
 {"/rva":619262,"/size":0,"/vaddr":6443070206,"@id":"GetProcessDefaultCpuSets"}
-{"/procedure_size":60,"/rva":383829,"/size":60,"/vaddr":6442834773,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
+{"/procedure_size":60,"/rva":383845,"/size":60,"/vaddr":6442834789,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":133936,"/size":16,"/vaddr":6442584880,"@id":"InitializeCriticalSectionEx"}
-{"/rva":293032,"/size":160,"/vaddr":6442743976,"@id":"IsValidGregBasedDateTime"}
-{"/rva":218832,"/size":16,"/vaddr":6442669776,"@id":"PssDuplicateSnapshotStub"}
+{"/rva":293048,"/size":160,"/vaddr":6442743992,"@id":"IsValidGregBasedDateTime"}
+{"/rva":218848,"/size":16,"/vaddr":6442669792,"@id":"PssDuplicateSnapshotStub"}
 {"/rva":128688,"/size":16,"/vaddr":6442579632,"@id":"QueryProcessCycleTimeStub"}
-{"/rva":398624,"/size":80,"/vaddr":6442849568,"@id":"SetConsoleNlsMode"}
+{"/rva":398640,"/size":80,"/vaddr":6442849584,"@id":"SetConsoleNlsMode"}
 {"/rva":206224,"/size":112,"/vaddr":6442657168,"@id":"Wow64GetThreadSelectorEntry"}
 {"/rva":642120,"/size":0,"/vaddr":6443093064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":488048,"/size":0,"/vaddr":6442938992,"@id":"__imp_BaseDllFreeResourceId"}

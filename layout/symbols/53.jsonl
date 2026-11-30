@@ -3,11 +3,11 @@
 {"/rva":535136,"/size":0,"/vaddr":6442986080,"@id":"??_C@_0FA@FDAENFKF@WER?1ReportFault?3?$CFu?3?5ERROR?5Update@"}
 {"/rva":525208,"/size":0,"/vaddr":6442976152,"@id":"??_C@_1BE@JGLKKBGB@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAI?$AAd?$AA?$AA@"}
 {"/rva":510128,"/size":0,"/vaddr":6442961072,"@id":"??_C@_1FC@BADDNJG@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":447340,"/size":373,"/vaddr":6442898284,"@id":"AslpFileGetExeWrapper"}
+{"/rva":447356,"/size":373,"/vaddr":6442898300,"@id":"AslpFileGetExeWrapper"}
 {"/rva":62608,"/size":96,"/vaddr":6442513552,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":519536,"/size":0,"/vaddr":6442970480,"@id":"ComputeServerDisallowedHashes"}
-{"/rva":303628,"/size":100,"/vaddr":6442754572,"@id":"ConvertHijriDateTimeToSystemTime"}
-{"/rva":367552,"/size":176,"/vaddr":6442818496,"@id":"CopyFileExA"}
+{"/rva":303644,"/size":100,"/vaddr":6442754588,"@id":"ConvertHijriDateTimeToSystemTime"}
+{"/rva":367568,"/size":176,"/vaddr":6442818512,"@id":"CopyFileExA"}
 {"/rva":29792,"/size":80,"/vaddr":6442480736,"@id":"CptpQuirkIsEnabledForPackage"}
 {"/rva":508672,"/size":0,"/vaddr":6442959616,"@id":"GUID_BasepAllowResourceConversion"}
 {"/rva":137152,"/size":16,"/vaddr":6442588096,"@id":"GetConsoleAliasExesW"}
@@ -16,7 +16,7 @@
 {"/rva":134016,"/size":16,"/vaddr":6442584960,"@id":"OpenWaitableTimerW"}
 {"/rva":629662,"/size":0,"/vaddr":6443080606,"@id":"RaiseFailFastException"}
 {"/rva":136880,"/size":16,"/vaddr":6442587824,"@id":"SetConsoleTitleW"}
-{"/rva":221088,"/size":0,"/vaddr":6442672032,"@id":"WerRegisterExcludedMemoryBlock"}
+{"/rva":221104,"/size":0,"/vaddr":6442672048,"@id":"WerRegisterExcludedMemoryBlock"}
 {"/rva":641980,"/size":0,"/vaddr":6443092924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":490912,"/size":0,"/vaddr":6442941856,"@id":"__imp_CancelIo"}
 {"/rva":494792,"/size":0,"/vaddr":6442945736,"@id":"__imp_DeleteTimerQueueEx"}

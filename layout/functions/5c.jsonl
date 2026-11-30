@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":294340,"/size":92,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247632,"/size":80,"@id":"GetComPlusPackageInstallStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291608,"/size":212,"@id":"GetEraOffsets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294356,"/size":92,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247648,"/size":80,"@id":"GetComPlusPackageInstallStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291624,"/size":212,"@id":"GetEraOffsets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73168,"/size":32,"@id":"GlobalGetAtomNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":16,"@id":"InitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114560,"/size":16,"@id":"SetEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220848,"/size":16,"@id":"SetVolumeMountPointWStub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327152,"/size":6392,"@id":"SortGetHashCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220864,"/size":16,"@id":"SetVolumeMountPointWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327168,"/size":6392,"@id":"SortGetHashCode"}

@@ -4,12 +4,12 @@
 {"/rva":541144,"/size":0,"/vaddr":6442992088,"@id":"??_C@_0CC@NDNNDPAJ@Failed?5to?5split?5the?5wildcard?5pat@"}
 {"/rva":535944,"/size":0,"/vaddr":6442986888,"@id":"??_C@_0DF@IONFOFH@WER?1ReportFault?3?$CFu?3?5ERROR?5MapVie@"}
 {"/rva":506944,"/size":0,"/vaddr":6442957888,"@id":"??_C@_1IO@IFIKODCG@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":370432,"/size":163,"/vaddr":6442821376,"@id":"CreateDirectoryTransactedW"}
+{"/rva":370448,"/size":163,"/vaddr":6442821392,"@id":"CreateDirectoryTransactedW"}
 {"/rva":556456,"/size":0,"/vaddr":6443007400,"@id":"DnsApiDllString"}
-{"/rva":217408,"/size":16,"/vaddr":6442668352,"@id":"GetCurrencyFormatExStub"}
+{"/rva":217424,"/size":16,"/vaddr":6442668368,"@id":"GetCurrencyFormatExStub"}
 {"/procedure_size":32,"/rva":141184,"/size":32,"/vaddr":6442592128,"@id":"InternalFindAtom$filt$0"}
-{"/rva":478724,"/size":280,"/vaddr":6442929668,"@id":"IsVolumeOnCSV"}
-{"/rva":219040,"/size":0,"/vaddr":6442669984,"@id":"QueryProcessAffinityUpdateMode"}
+{"/rva":478740,"/size":280,"/vaddr":6442929684,"@id":"IsVolumeOnCSV"}
+{"/rva":219056,"/size":0,"/vaddr":6442670000,"@id":"QueryProcessAffinityUpdateMode"}
 {"/rva":494392,"/size":0,"/vaddr":6442945336,"@id":"__imp_InitializeSynchronizationBarrier"}
 {"/rva":493240,"/size":0,"/vaddr":6442944184,"@id":"__imp_K32EnumPageFilesA"}
 {"/rva":491880,"/size":0,"/vaddr":6442942824,"@id":"__imp_VirtualFreeEx"}

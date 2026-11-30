@@ -2,12 +2,12 @@
 {"/rva":551016,"/size":0,"/vaddr":6443001960,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header?$AA@"}
 {"/rva":527080,"/size":0,"/vaddr":6442978024,"@id":"??_C@_1BK@IFMJHIFN@?$AA?2?$AAi?$AAn?$AAi?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAu?$AAp?$AAd?$AA?$AA@"}
 {"/rva":506656,"/size":0,"/vaddr":6442957600,"@id":"??_C@_1CA@CMOMACCM@?$AAs?$AAo?$AAr?$AAt?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?4?$AAn?$AAl?$AAs?$AA?$AA@"}
-{"/rva":356248,"/size":360,"/vaddr":6442807192,"@id":"BackupWriteSecurityData"}
-{"/rva":340044,"/size":472,"/vaddr":6442790988,"@id":"BaseIsNetBiosNameInUse"}
-{"/rva":216432,"/size":0,"/vaddr":6442667376,"@id":"CreateProcessInternalW"}
+{"/rva":356264,"/size":360,"/vaddr":6442807208,"@id":"BackupWriteSecurityData"}
+{"/rva":340060,"/size":472,"/vaddr":6442791004,"@id":"BaseIsNetBiosNameInUse"}
+{"/rva":216448,"/size":0,"/vaddr":6442667392,"@id":"CreateProcessInternalW"}
 {"/rva":112704,"/size":0,"/vaddr":6442563648,"@id":"GetLocaleInfoEx"}
 {"/rva":627850,"/size":0,"/vaddr":6443078794,"@id":"PackageIdFromFullName"}
-{"/rva":219616,"/size":0,"/vaddr":6442670560,"@id":"RegFlushKey"}
+{"/rva":219632,"/size":0,"/vaddr":6442670576,"@id":"RegFlushKey"}
 {"/rva":6992,"/size":3552,"/vaddr":6442457936,"@id":"SortGetSortKey"}
 {"/rva":122928,"/size":0,"/vaddr":6442573872,"@id":"TerminateThread"}
 {"/rva":639352,"/size":0,"/vaddr":6443090296,"@id":"WaitForThreadpoolTimerCallbacks"}
