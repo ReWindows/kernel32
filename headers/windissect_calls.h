@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1631411845U || rva >= image_size) return nullptr;
+if (live_timestamp != 1648872604U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "3d8d6e9167a79f8ad0799f53c26cad5b837be09463ff8a21319ac0d7c4d1ad03"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "517df0d56b1af602ea1db56b122907fe99c9b7382803b93f1ea8cd558b679881"; }
 
 // RVA 0x12A0; ?BackupSeek@@YAHPEAXKKPEAK10@Z; PE export.
 [[nodiscard]] inline std::int32_t global_BackupSeek(void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4, void* p5) {
