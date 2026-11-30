@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":337472,"/size":128,"@id":"?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60752,"/size":248,"@id":"CompatCachepGetProcessCommandline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235584,"/size":32,"@id":"DeleteSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337248,"/size":128,"@id":"?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60736,"/size":248,"@id":"CompatCachepGetProcessCommandline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235360,"/size":32,"@id":"DeleteSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":336,"@id":"FindActCtxSectionGuidWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148224,"/size":16,"@id":"GetConsoleHistoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144272,"/size":16,"@id":"GetCurrentProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146912,"/size":16,"@id":"NlsGetCacheUpdateCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122528,"/size":20,"@id":"SetEnvironmentVariableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242416,"/size":32,"@id":"SetFileApisToOEM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148160,"/size":16,"@id":"GetConsoleHistoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144208,"/size":16,"@id":"GetCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146848,"/size":16,"@id":"NlsGetCacheUpdateCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122464,"/size":20,"@id":"SetEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242192,"/size":32,"@id":"SetFileApisToOEM"}

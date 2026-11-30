@@ -4,13 +4,13 @@
 {"/rva":573776,"/size":0,"/vaddr":6443024720,"@id":"??_C@_0DO@LKOEHPPP@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":573248,"/size":0,"/vaddr":6443024192,"@id":"??_C@_0GC@LLNPCBNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpNtWo@"}
 {"/rva":553472,"/size":0,"/vaddr":6443004416,"@id":"??_C@_1BM@EBPMKFLG@?$AAN?$AAu?$AAl?$AAl?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAN?$AAS?$AAI?$AAS@"}
-{"/rva":251296,"/size":5193,"/vaddr":6442702240,"@id":"BaseCheckVDMp"}
-{"/procedure_size":94,"/rva":388103,"/size":94,"/vaddr":6442839047,"@id":"BaseDllWriteApplicationVariables$fin$1"}
-{"/rva":111216,"/size":0,"/vaddr":6442562160,"@id":"CreateProcessW"}
-{"/rva":238624,"/size":32,"/vaddr":6442689568,"@id":"K32GetModuleBaseNameWStub"}
-{"/rva":110608,"/size":0,"/vaddr":6442561552,"@id":"QueryFullProcessImageNameW"}
-{"/rva":242672,"/size":0,"/vaddr":6442693616,"@id":"SetSystemTime"}
-{"/rva":318192,"/size":208,"/vaddr":6442769136,"@id":"UpdateGregBasedYearAndEra"}
+{"/rva":251072,"/size":5193,"/vaddr":6442702016,"@id":"BaseCheckVDMp"}
+{"/procedure_size":94,"/rva":387879,"/size":94,"/vaddr":6442838823,"@id":"BaseDllWriteApplicationVariables$fin$1"}
+{"/rva":111152,"/size":0,"/vaddr":6442562096,"@id":"CreateProcessW"}
+{"/rva":238400,"/size":32,"/vaddr":6442689344,"@id":"K32GetModuleBaseNameWStub"}
+{"/rva":110544,"/size":0,"/vaddr":6442561488,"@id":"QueryFullProcessImageNameW"}
+{"/rva":242448,"/size":0,"/vaddr":6442693392,"@id":"SetSystemTime"}
+{"/rva":317968,"/size":208,"/vaddr":6442768912,"@id":"UpdateGregBasedYearAndEra"}
 {"/rva":534536,"/size":0,"/vaddr":6442985480,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":535840,"/size":0,"/vaddr":6442986784,"@id":"__imp_DbgUiGetThreadDebugObject"}
 {"/rva":528656,"/size":0,"/vaddr":6442979600,"@id":"__imp_RaiseException"}
@@ -18,4 +18,4 @@
 {"/rva":535992,"/size":0,"/vaddr":6442986936,"@id":"__imp_RtlCharToInteger"}
 {"/rva":532016,"/size":0,"/vaddr":6442982960,"@id":"__imp_UpdateProcThreadAttribute"}
 {"/rva":537368,"/size":0,"/vaddr":6442988312,"@id":"__imp__vsnwprintf"}
-{"/rva":149233,"/size":18,"/vaddr":6442600177,"@id":"__imp_load_RpcStringFreeW"}
+{"/rva":149169,"/size":18,"/vaddr":6442600113,"@id":"__imp_load_RpcStringFreeW"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459440,"/size":96,"@id":"BaseFlushAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269280,"/size":29,"@id":"ConvertStopBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126880,"/size":32,"@id":"GetEnvironmentStrings#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459216,"/size":96,"@id":"BaseFlushAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269056,"/size":29,"@id":"ConvertStopBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126816,"/size":32,"@id":"GetEnvironmentStrings#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6880,"/size":32,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435788,"/size":308,"@id":"GetPolicyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322404,"/size":84,"@id":"HebrewToAbsolute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301856,"/size":208,"@id":"IsCalendarLeapYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435564,"/size":308,"@id":"GetPolicyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322180,"/size":84,"@id":"HebrewToAbsolute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301632,"/size":208,"@id":"IsCalendarLeapYear"}
