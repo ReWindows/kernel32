@@ -1,10 +1,10 @@
-{"/rva":535440,"/size":0,"/vaddr":6442986384,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData?$AA@"}
-{"/rva":542640,"/size":0,"/vaddr":6442993584,"@id":"??_C@_0BH@NDLGFCPD@NtReadFile?5failed?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":521032,"/size":0,"/vaddr":6442971976,"@id":"??_C@_1BC@MLJJDKHA@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
-{"/rva":509360,"/size":0,"/vaddr":6442960304,"@id":"BasepDataAttributeType"}
+{"/rva":535904,"/size":0,"/vaddr":6442986848,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData?$AA@"}
+{"/rva":542632,"/size":0,"/vaddr":6442993576,"@id":"??_C@_0BH@NDLGFCPD@NtReadFile?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":521544,"/size":0,"/vaddr":6442972488,"@id":"??_C@_1BC@MLJJDKHA@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
+{"/rva":509872,"/size":0,"/vaddr":6442960816,"@id":"BasepDataAttributeType"}
 {"/procedure_size":24,"/rva":269787,"/size":24,"/vaddr":6442720731,"@id":"CopyFileTransactedA$fin$0"}
 {"/rva":355424,"/size":16,"/vaddr":6442806368,"@id":"EndUpdateResourceA"}
-{"/rva":529576,"/size":0,"/vaddr":6442980520,"@id":"GUID_DRVMAIN_SDB"}
+{"/rva":530056,"/size":0,"/vaddr":6442981000,"@id":"GUID_DRVMAIN_SDB"}
 {"/rva":286160,"/size":16,"/vaddr":6442737104,"@id":"GetApplicationRestartSettingsStub"}
 {"/rva":311552,"/size":0,"/vaddr":6442762496,"@id":"GetBinaryType"}
 {"/rva":277568,"/size":48,"/vaddr":6442728512,"@id":"GetNumaProximityNode"}

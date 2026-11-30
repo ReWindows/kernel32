@@ -1,6 +1,6 @@
-{"/rva":538152,"/size":0,"/vaddr":6442989096,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5type@"}
-{"/rva":522304,"/size":0,"/vaddr":6442973248,"@id":"??_C@_0EB@OFKMMGNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
-{"/rva":511880,"/size":0,"/vaddr":6442962824,"@id":"??_C@_1CK@KABAJBPL@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5?$AA?5?$AA?$CF?$AAs?$AA?$CF?$AAc?$AA?$AA@"}
+{"/rva":538616,"/size":0,"/vaddr":6442989560,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5type@"}
+{"/rva":522816,"/size":0,"/vaddr":6442973760,"@id":"??_C@_0EB@OFKMMGNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
+{"/rva":512392,"/size":0,"/vaddr":6442963336,"@id":"??_C@_1CK@KABAJBPL@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5?$AA?5?$AA?$CF?$AAs?$AA?$CF?$AAc?$AA?$AA@"}
 {"/rva":499280,"/size":0,"/vaddr":6442950224,"@id":"??_C@_1HA@IBBOEJHO@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":436392,"/size":388,"/vaddr":6442887336,"@id":"?ReportMessageFromText@CMessageMapper@FSPErrorMessages@@AEAAJPEBGK@Z"}
 {"/rva":385092,"/size":88,"/vaddr":6442836036,"@id":"AbsoluteToUmAlQura"}
@@ -20,7 +20,7 @@
 {"/rva":384884,"/size":208,"/vaddr":6442835828,"@id":"IsGregorianLeapDay"}
 {"/rva":249984,"/size":240,"/vaddr":6442700928,"@id":"IsNativeVhdBoot"}
 {"/rva":130192,"/size":96,"/vaddr":6442581136,"@id":"LoadImageFile"}
-{"/rva":509184,"/size":0,"/vaddr":6442960128,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
+{"/rva":509696,"/size":0,"/vaddr":6442960640,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
 {"/rva":145024,"/size":16,"/vaddr":6442595968,"@id":"ReadProcessMemoryStub"}
 {"/rva":288800,"/size":16,"/vaddr":6442739744,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":290464,"/size":280,"/vaddr":6442741408,"@id":"SetTermsrvAppInstallMode"}

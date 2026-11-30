@@ -1,6 +1,6 @@
-{"/rva":541736,"/size":0,"/vaddr":6442992680,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5faile@"}
-{"/rva":507264,"/size":0,"/vaddr":6442958208,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
-{"/rva":520832,"/size":0,"/vaddr":6442971776,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":541728,"/size":0,"/vaddr":6442992672,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5faile@"}
+{"/rva":507776,"/size":0,"/vaddr":6442958720,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
+{"/rva":521344,"/size":0,"/vaddr":6442972288,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":589491,"/size":0,"/vaddr":6443040435,"@id":"AcquireSRWLockExclusive"}
 {"/rva":138944,"/size":64,"/vaddr":6442589888,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
 {"/rva":593120,"/size":0,"/vaddr":6443044064,"@id":"CloseThreadpoolTimer"}
@@ -12,10 +12,10 @@
 {"/procedure_size":154,"/rva":111536,"/size":154,"/vaddr":6442562480,"@id":"IsGeoIDExcluded"}
 {"/rva":389536,"/size":152,"/vaddr":6442840480,"@id":"IsValidHebrewDateTime"}
 {"/rva":122144,"/size":0,"/vaddr":6442573088,"@id":"LocalAlloc"}
-{"/rva":509168,"/size":0,"/vaddr":6442960112,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
+{"/rva":509680,"/size":0,"/vaddr":6442960624,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
 {"/rva":288560,"/size":16,"/vaddr":6442739504,"@id":"RegSaveKeyExAStub"}
 {"/rva":147024,"/size":16,"/vaddr":6442597968,"@id":"SetEnvironmentVariableAStub"}
-{"/rva":503952,"/size":0,"/vaddr":6442954896,"@id":"SxsManifestSuffix"}
+{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"SxsManifestSuffix"}
 {"/rva":184448,"/size":0,"/vaddr":6442635392,"@id":"WaitNamedPipeW"}
 {"/rva":488576,"/size":0,"/vaddr":6442939520,"@id":"__imp_NtClose"}
 {"/rva":545600,"/size":0,"/vaddr":6442996544,"@id":"__xmm@bea01b2b29a4692bbf246f22cd8a61ee"}

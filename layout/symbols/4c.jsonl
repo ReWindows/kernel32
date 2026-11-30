@@ -1,7 +1,7 @@
-{"/rva":538416,"/size":0,"/vaddr":6442989360,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match?$AA@"}
-{"/rva":527888,"/size":0,"/vaddr":6442978832,"@id":"??_C@_0EL@MKPENMEL@WER?1ReportFault?3?$CFu?3?5WARNING?5RtlW@"}
+{"/rva":538880,"/size":0,"/vaddr":6442989824,"@id":"??_C@_0BN@IOMIMCFC@Failed?5to?5read?5text?5to?5match?$AA@"}
+{"/rva":528400,"/size":0,"/vaddr":6442979344,"@id":"??_C@_0EL@MKPENMEL@WER?1ReportFault?3?$CFu?3?5WARNING?5RtlW@"}
 {"/rva":502416,"/size":0,"/vaddr":6442953360,"@id":"??_C@_0FF@NKEODFOC@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProce@"}
-{"/rva":541496,"/size":0,"/vaddr":6442992440,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":541488,"/size":0,"/vaddr":6442992432,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":502208,"/size":0,"/vaddr":6442953152,"@id":"??_C@_1CK@MAEJBEDN@?$AAN?$AAe?$AAt?$AAw?$AAo?$AAr?$AAk?$AA?5?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":498000,"/size":0,"/vaddr":6442948944,"@id":"??_C@_1FI@NFHHBBKK@?$AA?$CF?$AA0?$AA8?$AAI?$AA3?$AA2?$AAx?$AA?7?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4?$AAx?$AA?7?$AA?$CF?$AA0?$AA1?$AA6?$AAI?$AA6?$AA4?$AAx?$AA?7?$AA?$CF?$AA0?$AA4?$AAh?$AAx?$AA?7@"}
 {"/rva":249712,"/size":0,"/vaddr":6442700656,"@id":"Beep"}
@@ -20,7 +20,7 @@
 {"/rva":629088,"/size":0,"/vaddr":6443080032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-1"}
 {"/rva":485240,"/size":0,"/vaddr":6442936184,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":488280,"/size":0,"/vaddr":6442939224,"@id":"__imp_RtlLookupAtomInAtomTable"}
-{"/rva":507728,"/size":0,"/vaddr":6442958672,"@id":"__real@400921fb54442d18"}
+{"/rva":508240,"/size":0,"/vaddr":6442959184,"@id":"__real@400921fb54442d18"}
 {"/rva":544520,"/size":0,"/vaddr":6442995464,"@id":"__real@4058c00000000000"}
 {"/rva":184624,"/size":336,"/vaddr":6442635568,"@id":"__report_gsfailure"}
 {"/rva":485752,"/size":0,"/vaddr":6442936696,"@id":"api-ms-win-core-systemtopology-l1-1-0_NULL_THUNK_DATA"}
