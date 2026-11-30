@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7172,"/size":252,"@id":"CompatCachepSetFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112816,"/size":96,"@id":"OpenMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140480,"/size":16,"@id":"OpenMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378448,"/size":1012,"@id":"PrivMoveFileIdentityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226512,"/size":16,"@id":"RegDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378704,"/size":1012,"@id":"PrivMoveFileIdentityW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226768,"/size":16,"@id":"RegDeleteValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143456,"/size":16,"@id":"SetConsoleWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146952,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147208,"/size":36,"@id":"__GSHandlerCheck"}

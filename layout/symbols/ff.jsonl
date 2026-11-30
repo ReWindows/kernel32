@@ -1,12 +1,12 @@
 {"/rva":512764,"/size":0,"/vaddr":6442963708,"@id":"??_C@_00CNPNBAHC@?$AA@"}
-{"/rva":518480,"/size":0,"/vaddr":6442969424,"@id":"??_C@_1BK@CABPEANJ@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAe?$AAr?$AAM?$AAa?$AAi?$AAn?$AA?$AA@"}
+{"/rva":518496,"/size":0,"/vaddr":6442969440,"@id":"??_C@_1BK@CABPEANJ@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAe?$AAr?$AAM?$AAa?$AAi?$AAn?$AA?$AA@"}
 {"/rva":120608,"/size":0,"/vaddr":6442571552,"@id":"CompareStringA"}
 {"/rva":143088,"/size":16,"/vaddr":6442594032,"@id":"GetConsoleOriginalTitleW"}
 {"/rva":133200,"/size":0,"/vaddr":6442584144,"@id":"GetErrorMode"}
-{"/rva":225488,"/size":16,"/vaddr":6442676432,"@id":"K32EmptyWorkingSetStub"}
+{"/rva":225744,"/size":16,"/vaddr":6442676688,"@id":"K32EmptyWorkingSetStub"}
 {"/rva":133264,"/size":16,"/vaddr":6442584208,"@id":"RegOpenCurrentUserStub"}
-{"/rva":463508,"/size":452,"/vaddr":6442914452,"@id":"SdbpOpenLocalDatabaseEx"}
-{"/rva":443168,"/size":36,"/vaddr":6442894112,"@id":"ULongLongMult"}
+{"/rva":463764,"/size":452,"/vaddr":6442914708,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/rva":443424,"/size":36,"/vaddr":6442894368,"@id":"ULongLongMult"}
 {"/rva":106656,"/size":16,"/vaddr":6442557600,"@id":"VirtualFreeStub"}
 {"/rva":495232,"/size":0,"/vaddr":6442946176,"@id":"__imp_EnumResourceLanguagesExW"}
 {"/rva":493328,"/size":0,"/vaddr":6442944272,"@id":"__imp_GetConsoleTitleA"}

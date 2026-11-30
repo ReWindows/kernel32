@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449236,"/size":976,"@id":"AslFileAllocAndGetAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449492,"/size":976,"@id":"AslFileAllocAndGetAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":16,"@id":"DeleteTimerQueueEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":32,"@id":"FreeLibraryAndExitThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111312,"/size":240,"@id":"GetAbsoluteDateFromGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400912,"/size":32,"@id":"GetConsoleInputWaitHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243824,"/size":143,"@id":"GetLongPathNameTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369056,"/size":143,"@id":"GetLongPathNameTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401168,"/size":32,"@id":"GetConsoleInputWaitHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244080,"/size":143,"@id":"GetLongPathNameTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369312,"/size":143,"@id":"GetLongPathNameTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":16,"@id":"GetModuleHandleExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224752,"/size":16,"@id":"GetNLSVersionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225008,"/size":16,"@id":"GetNLSVersionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131200,"/size":16,"@id":"ReturnMem16Data"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467952,"/size":320,"@id":"SdbpGetPathAppraiser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468208,"/size":320,"@id":"SdbpGetPathAppraiser"}

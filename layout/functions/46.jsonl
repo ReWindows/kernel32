@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130352,"/size":16,"@id":"BaseCheckAppcompatCacheExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215904,"/size":224,"@id":"DuplicateEncryptionInfoFileExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216400,"/size":16,"@id":"EnumSystemFirmwareTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402432,"/size":96,"@id":"GetConsoleNlsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370512,"/size":352,"@id":"GetNamedPipeHandleStateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216160,"/size":224,"@id":"DuplicateEncryptionInfoFileExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":16,"@id":"EnumSystemFirmwareTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402688,"/size":96,"@id":"GetConsoleNlsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370768,"/size":352,"@id":"GetNamedPipeHandleStateA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129984,"/size":160,"@id":"GetPrivateProfileSectionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141552,"/size":16,"@id":"GetVolumeInformationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119168,"/size":16,"@id":"LocalLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91232,"/size":64,"@id":"SkipPathTypeIndicator_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128688,"/size":16,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419950,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420206,"/size":54,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116208,"/size":268,"@id":"timeEndPeriod"}

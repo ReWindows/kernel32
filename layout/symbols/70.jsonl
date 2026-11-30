@@ -1,12 +1,12 @@
-{"/rva":546600,"/size":0,"/vaddr":6442997544,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed?5@"}
-{"/rva":524080,"/size":0,"/vaddr":6442975024,"@id":"??_C@_1CA@GEBJJGBB@?$AAU?$AAT?$AAC?$AAL?$AAi?$AAm?$AAi?$AAt?$AAT?$AAi?$AAm?$AAe?$AAo?$AAu?$AAt?$AA?$AA@"}
+{"/rva":546616,"/size":0,"/vaddr":6442997560,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed?5@"}
+{"/rva":524096,"/size":0,"/vaddr":6442975040,"@id":"??_C@_1CA@GEBJJGBB@?$AAU?$AAT?$AAC?$AAL?$AAi?$AAm?$AAi?$AAt?$AAT?$AAi?$AAm?$AAe?$AAo?$AAu?$AAt?$AA?$AA@"}
 {"/rva":143584,"/size":16,"/vaddr":6442594528,"@id":"AddConsoleAliasA"}
 {"/rva":34812,"/size":1252,"/vaddr":6442485756,"@id":"BaseDllOpenIniFileOnDisk"}
 {"/rva":125824,"/size":48,"/vaddr":6442576768,"@id":"BasepSxsActivationContextNotification"}
-{"/rva":528560,"/size":0,"/vaddr":6442979504,"@id":"HebrewTable"}
+{"/rva":528576,"/size":0,"/vaddr":6442979520,"@id":"HebrewTable"}
 {"/rva":115664,"/size":48,"/vaddr":6442566608,"@id":"InitializeFusionPolicy"}
-{"/rva":226256,"/size":16,"/vaddr":6442677200,"@id":"QueryIdleProcessorCycleTimeExStub"}
-{"/rva":227632,"/size":16,"/vaddr":6442678576,"@id":"RtlRestoreContextStub"}
+{"/rva":226512,"/size":16,"/vaddr":6442677456,"@id":"QueryIdleProcessorCycleTimeExStub"}
+{"/rva":227888,"/size":16,"/vaddr":6442678832,"@id":"RtlRestoreContextStub"}
 {"/rva":142944,"/size":16,"/vaddr":6442593888,"@id":"WriteConsoleW"}
 {"/rva":499416,"/size":0,"/vaddr":6442950360,"@id":"__imp_EventRegister"}
 {"/rva":493392,"/size":0,"/vaddr":6442944336,"@id":"__imp_GetConsoleAliasExesLengthA"}
