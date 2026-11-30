@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":260852,"/size":596,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76960,"/size":408,"@id":"BaseDllAppendBufferToResultBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387488,"/size":256,"@id":"GetFirmwareEnvironmentVariableExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":16,"@id":"GetLargestConsoleWindowSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297160,"/size":424,"@id":"GregorianToHebrew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130352,"/size":288,"@id":"Process32FirstW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129888,"/size":16,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113192,"/size":84,"@id":"lstrcmpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260500,"/size":596,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77584,"/size":408,"@id":"BaseDllAppendBufferToResultBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387136,"/size":256,"@id":"GetFirmwareEnvironmentVariableExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137232,"/size":16,"@id":"GetLargestConsoleWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296792,"/size":424,"@id":"GregorianToHebrew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130976,"/size":288,"@id":"Process32FirstW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130512,"/size":16,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113816,"/size":84,"@id":"lstrcmpA"}
