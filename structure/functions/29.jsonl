@@ -1,9 +1,1 @@
-{"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW","EnumUILanguagesWStub"]}
-{"@id":"Feature_CompatPreallocatedVelocity64251953__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity64251953__private_IsEnabledFallback"]}
-{"@id":"IsValidGregorianYear","symbol_ids":["IsValidGregorianYear"]}
-{"@id":"OpenJobObjectA","symbol_ids":["OpenJobObjectA"]}
-{"@id":"SetProcessPreferredUILanguages","symbol_ids":["SetProcessPreferredUILanguages","SetProcessPreferredUILanguagesStub"]}
-{"@id":"SetThreadpoolThreadMinimum","symbol_ids":["SetThreadpoolThreadMinimum","SetThreadpoolThreadMinimumStub"]}
-{"@id":"WerRegisterMemoryBlockWorker","symbol_ids":["WerRegisterMemoryBlockWorker"]}
-{"@id":"WerpReadPeb32FromProcess","symbol_ids":["WerpReadPeb32FromProcess"]}
-{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}
+{"@id":"WerRegisterMemoryBlockWorker","symbol_ids":["WerRegisterMemoryBlockWorker","WerRegisterMemoryBlockWorker_Forwarder"]}

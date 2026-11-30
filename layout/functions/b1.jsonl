@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176940,"/size":440,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424032,"/size":300,"@id":"AbsoluteToHijri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497272,"/size":352,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124752,"/size":40,"@id":"AslFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275984,"/size":192,"@id":"GetPrivateProfileSectionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260496,"/size":32,"@id":"GetThreadPriorityBoost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411800,"/size":280,"@id":"GetWeekOfYearFullDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374992,"/size":32,"@id":"LocalUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460272,"/size":592,"@id":"SetVolumeNameForRoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476816,"/size":220,"@id":"VDMConsoleOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328744,"/size":35,"@id":"WerpGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6720,"/size":205,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}

@@ -1,11 +1,1 @@
-{"@id":"BaseRevertToSelf","symbol_ids":["BaseRevertToSelf"]}
-{"@id":"CreateBoundaryDescriptorW","symbol_ids":["CreateBoundaryDescriptorW","CreateBoundaryDescriptorWStub"]}
-{"@id":"Feature_CompatPreallocatedVelocity64251982__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251982__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_FixBug32772516__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_FixBug32772516__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"FreeConsole","symbol_ids":["FreeConsole"]}
-{"@id":"GetFileInformationByHandle","symbol_ids":["GetFileInformationByHandle"]}
-{"@id":"HeapValidate","symbol_ids":["HeapValidate","HeapValidateStub"]}
-{"@id":"IsBadWritePtr","symbol_ids":["IsBadWritePtr"]}
-{"@id":"RtlULongLongMult","symbol_ids":["RtlULongLongMult"]}
-{"@id":"SdbpGetFileTimestamp","symbol_ids":["SdbpGetFileTimestamp"]}
-{"@id":"TermsrvConvertSysRootToUserDir","symbol_ids":["TermsrvConvertSysRootToUserDir"]}
+{"@id":"PackageFamilyNameFromId","symbol_ids":["PackageFamilyNameFromId","PackageFamilyNameFromId_Forwarder"]}
