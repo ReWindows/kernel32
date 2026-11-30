@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":68,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6618,"/size":18,"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6353,"/size":18,"@id":"__imp_load_GetPackagePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517188,"/size":60,"@id":"AslpMemoryCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112868,"/size":472,"@id":"CompatCachepGetPackageAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326708,"/size":156,"@id":"GetFirstDayWeekOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258996,"/size":172,"@id":"IsTSAppCompatEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360960,"/size":12,"@id":"ReleasePackageVirtualizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138252,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96352,"/size":116,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393312,"/size":32,"@id":"VDMOperationStarted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358192,"/size":16,"@id":"WriteFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541559,"/size":12,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":128,"@id":"_tlgEnableCallback"}
