@@ -1,9 +1,0 @@
-{"@id":"AslEnvVarQuery","symbol_ids":["AslEnvVarQuery"]}
-{"@id":"ConvertDataBits","symbol_ids":["ConvertDataBits"]}
-{"@id":"GetProfileStringW","symbol_ids":["GetProfileStringW"]}
-{"@id":"K32GetProcessImageFileNameA","symbol_ids":["K32GetProcessImageFileNameA","K32GetProcessImageFileNameAStub"]}
-{"@id":"NtTerminateProcess","symbol_ids":["NtTerminateProcess"]}
-{"@id":"ReadFileScatter","symbol_ids":["ReadFileScatter"]}
-{"@id":"SetProcessPriorityBoost","symbol_ids":["SetProcessPriorityBoost","SetProcessPriorityBoostStub"]}
-{"@id":"SortCompareString","symbol_ids":["SortCompareString"]}
-{"@id":"__imp_load_GetCurrentPackageVirtualizationContext","symbol_ids":["__imp_load_GetCurrentPackageVirtualizationContext"]}

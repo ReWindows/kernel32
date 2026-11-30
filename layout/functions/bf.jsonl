@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405776,"/size":112,"@id":"BeginUpdateResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220608,"/size":32,"@id":"CreateWaitableTimerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285376,"/size":32,"@id":"DisconnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257936,"/size":32,"@id":"GetSystemTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87648,"/size":388,"@id":"InitializeSortInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182468,"/size":140,"@id":"LookupSortIdInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358720,"/size":16,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525056,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265632,"/size":464,"@id":"SdbpMergeAreTagValuesEqual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517488,"/size":264,"@id":"SdbpOpenDatabaseInMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59968,"/size":192,"@id":"SetThreadAffinityMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400112,"/size":16,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19488,"/size":272,"@id":"BeginUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23552,"/size":272,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
