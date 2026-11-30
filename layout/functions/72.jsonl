@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":321308,"/size":80,"@id":"AdjustHijriDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42444,"/size":228,"@id":"AslPackageAliasEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234752,"/size":16,"@id":"CheckTokenCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411844,"/size":84,"@id":"CopyDateTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148936,"/size":12,"@id":"DbgPrintEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150032,"/size":16,"@id":"FindFirstFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90400,"/size":1140,"@id":"GetLongPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367972,"/size":132,"@id":"GrowBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300532,"/size":376,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239664,"/size":120,"@id":"Toolhelp32ReadProcessMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111376,"/size":16,"@id":"lstrlen"}

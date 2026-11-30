@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6606,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367720,"/size":68,"@id":"ComputeRequestSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373664,"/size":733,"@id":"GetBinaryTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":264,"@id":"GetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114704,"/size":16,"@id":"GetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412768,"/size":776,"@id":"LZDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237392,"/size":16,"@id":"NormalizeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380544,"/size":112,"@id":"OpenSemaphoreA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346064,"/size":92,"@id":"SortIsDefinedString"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329840,"/size":80,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242976,"/size":307,"@id":"CommConfigDialogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153984,"/size":1658,"@id":"CreateToolhelp32Snapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110320,"/size":16,"@id":"GetThreadLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378080,"/size":1230,"@id":"OpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237520,"/size":16,"@id":"PssQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446272,"/size":248,"@id":"SdbpCheckRuntimePlatformV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59928,"/size":192,"@id":"SdbpGetCurrentSKU"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239088,"/size":16,"@id":"SetStdHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239104,"/size":16,"@id":"SetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92464,"/size":16,"@id":"Sleep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118304,"/size":496,"@id":"ThpCreateRawSnap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114736,"/size":224,"@id":"TimeInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158031,"/size":32,"@id":"WerpGetFlags$filt$0"}

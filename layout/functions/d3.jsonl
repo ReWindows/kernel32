@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6376,"/size":120,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464556,"/size":363,"@id":"AslpFileHasActiveMarkWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367636,"/size":84,"@id":"ComputeRemainingSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150720,"/size":16,"@id":"LockFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129184,"/size":16,"@id":"VirtualQueryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153320,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156405,"/size":22,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}
