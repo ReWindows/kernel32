@@ -1,13 +1,12 @@
 {
   "dependencies": [
-    "KERNELBASE.dll",
     "ntdll.dll"
   ],
   "file": "kernel32.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "4E79D7A58C705A753A97CAF347FAF0C0",
+  "pdb_guid": "4105093C77FEFD3E571326E384A84EBF",
   "pdb_name": "kernel32.pdb",
-  "sha256": "61314ec71059dc533b45f01cb8bf487c648eaa783e83d924245da37470c8fde6",
-  "timestamp": "3881596261"
+  "sha256": "c240cc08f9e02ccf558ad52e6983450b3e3f3c1e6d8d1c020dc721a8f591997c",
+  "timestamp": "2850938914"
 }

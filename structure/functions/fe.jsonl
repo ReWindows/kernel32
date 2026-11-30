@@ -1,9 +1,1 @@
-{"@id":"BaseDllReadSectionNames","symbol_ids":["BaseDllReadSectionNames"]}
-{"@id":"Feature_FixBug32793759__private_IsEnabledFallback","symbol_ids":["Feature_FixBug32793759__private_IsEnabledFallback"]}
-{"@id":"GetFriendlyUi$fin$1","symbol_ids":["GetFriendlyUi$fin$1"]}
-{"@id":"GetProcessTimes","symbol_ids":["GetProcessTimes","GetProcessTimesStub"]}
-{"@id":"GetSystemDirectoryA","symbol_ids":["GetSystemDirectoryA","GetSystemDirectoryAStub"]}
-{"@id":"ResolveLocaleName","symbol_ids":["ResolveLocaleName","ResolveLocaleNameStub"]}
-{"@id":"SetCalendarInfoA","symbol_ids":["SetCalendarInfoA"]}
-{"@id":"TermsrvSetValueKey","symbol_ids":["TermsrvSetValueKey"]}
-{"@id":"WerpIsProcessInAeDebugExclusionList","symbol_ids":["WerpIsProcessInAeDebugExclusionList"]}
+{"@id":"ParseApplicationUserModelId","symbol_ids":["ParseApplicationUserModelId","ParseApplicationUserModelId_Forwarder"]}
