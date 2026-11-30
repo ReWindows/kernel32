@@ -1,3 +1,10 @@
-{"/rva":61890,"/size":0,"/vaddr":6442512834,"@id":"CreateDirectoryTransactedW"}
-{"/rva":116738,"/size":0,"/vaddr":6442567682,"@id":"QueryProcessAffinityUpdateMode"}
-{"/rva":40564,"/size":0,"/vaddr":6442491508,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":526064,"/size":0,"/vaddr":6442977008,"@id":"??_C@_1EM@FDODICLC@?$AA$?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AA?2?$AA$?$AAR?$AAe?$AAp?$AAa?$AAr?$AAs@"}
+{"/rva":371120,"/size":163,"/vaddr":6442822064,"@id":"CreateDirectoryTransactedW"}
+{"/rva":555832,"/size":0,"/vaddr":6443006776,"@id":"DnsApiDllString"}
+{"/rva":220288,"/size":16,"/vaddr":6442671232,"@id":"GetCurrencyFormatExStub"}
+{"/procedure_size":32,"/rva":146239,"/size":32,"/vaddr":6442597183,"@id":"InternalFindAtom$filt$0"}
+{"/rva":480316,"/size":284,"/vaddr":6442931260,"@id":"IsVolumeOnCSV"}
+{"/rva":222048,"/size":0,"/vaddr":6442672992,"@id":"QueryProcessAffinityUpdateMode"}
+{"/rva":494488,"/size":0,"/vaddr":6442945432,"@id":"__imp_InitializeSynchronizationBarrier"}
+{"/rva":493328,"/size":0,"/vaddr":6442944272,"@id":"__imp_K32EnumPageFilesA"}
+{"/rva":491984,"/size":0,"/vaddr":6442942928,"@id":"__imp_VirtualFreeEx"}

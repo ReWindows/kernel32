@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":294428,"/size":172,"@id":"AdjustGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371488,"/size":192,"@id":"CreateFileMappingNumaA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109632,"/size":48,"@id":"CreateSemaphoreA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380400,"/size":560,"@id":"FindFirstVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14752,"/size":192,"@id":"GetCalendarSupportedDateRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114016,"/size":16,"@id":"GetProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363168,"/size":48,"@id":"GetProfileStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100464,"/size":320,"@id":"Module32NextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66672,"/size":336,"@id":"QueryActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":972,"@id":"WerpGetDebugger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91696,"/size":16,"@id":"WideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142224,"/size":16,"@id":"WriteConsoleOutputCharacterA"}

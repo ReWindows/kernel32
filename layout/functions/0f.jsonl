@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24656,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":288,"@id":"AppPolicyGetCreateFileAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354560,"/size":376,"@id":"BackupWriteAlternateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355176,"/size":104,"@id":"BackupWriteEaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358352,"/size":80,"@id":"BaseWriteErrorElevationRequiredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277344,"/size":48,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108640,"/size":80,"@id":"CreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275248,"/size":572,"@id":"EndUpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297964,"/size":80,"@id":"GetUmAlQuraDaysInMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390416,"/size":247,"@id":"LocalFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374467,"/size":24,"@id":"MoveFileTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45116,"/size":132,"@id":"RtlStringCchCopyW"}
