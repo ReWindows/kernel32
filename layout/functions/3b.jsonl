@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10848,"/size":288,"@id":"PackageFamilyNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343024,"/size":320,"@id":"BaseRemoveAltNetBiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360156,"/size":164,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127264,"/size":16,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141312,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139936,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114672,"/size":16,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388112,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395616,"/size":32,"@id":"TermsrvConvertSysRootToUserDir"}
