@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452888,"/size":204,"@id":"AslpFileGetExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341968,"/size":48,"@id":"GetAtomNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65440,"/size":24,"@id":"GlobalAddAtomW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301772,"/size":412,"@id":"GregorianToUmAlQura"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247712,"/size":96,"@id":"RegisterWowExec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479876,"/size":460,"@id":"SdbpOpenCompressedDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419460,"/size":490,"@id":"WerpRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367056,"/size":112,"@id":"WritePrivateProfileStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108560,"/size":16,"@id":"lstrcmpW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6656,"/size":288,"@id":"GetPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26724,"/size":16,"@id":"_encoded_null"}
