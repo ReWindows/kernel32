@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145312,"/size":16,"@id":"FindNextFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412544,"/size":16,"@id":"FindNextVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159872,"/size":32,"@id":"GetAppContainerNamedObjectPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145248,"/size":16,"@id":"FindNextFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412320,"/size":16,"@id":"FindNextVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159648,"/size":32,"@id":"GetAppContainerNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":32,"@id":"GlobalAddAtomA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146112,"/size":16,"@id":"SetFilePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372784,"/size":520,"@id":"SetIoRateControlInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146048,"/size":16,"@id":"SetFilePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372560,"/size":520,"@id":"SetIoRateControlInformationJobObject"}
