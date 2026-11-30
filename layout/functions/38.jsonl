@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":371896,"/size":268,"@id":"BaseParseDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100952,"/size":268,"@id":"CompatCachepGetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323752,"/size":124,"@id":"ConvertSystemTimeToGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":16,"@id":"FindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424132,"/size":29,"@id":"GetFullPathNameTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72876,"/size":164,"@id":"SdbpGetSystemSdbFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247440,"/size":32,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303576,"/size":104,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278448,"/size":32,"@id":"WerpInitiateRemoteRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455352,"/size":132,"@id":"WerpRecoveryInvokedRemotely"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453784,"/size":334,"@id":"WerpUnregisterFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164594,"/size":24,"@id":"lstrcpyW$filt$0"}
