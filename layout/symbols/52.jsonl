@@ -1,8 +1,8 @@
-{"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"DeleteFileA"}
-{"/rva":64374,"/size":0,"/vaddr":6442515318,"@id":"FindFirstFileNameW"}
+{"/rva":57314,"/size":0,"/vaddr":6442508258,"@id":"DeleteFileA"}
+{"/rva":64384,"/size":0,"/vaddr":6442515328,"@id":"FindFirstFileNameW"}
 {"/rva":8912,"/size":0,"/vaddr":6442459856,"@id":"GetCurrentApplicationUserModelId"}
-{"/rva":96750,"/size":0,"/vaddr":6442547694,"@id":"IsProcessInJob"}
-{"/rva":123146,"/size":0,"/vaddr":6442574090,"@id":"SetThreadLocale"}
-{"/rva":136140,"/size":0,"/vaddr":6442587084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":96843,"/size":0,"/vaddr":6442547787,"@id":"IsProcessInJob"}
+{"/rva":123239,"/size":0,"/vaddr":6442574183,"@id":"SetThreadLocale"}
+{"/rva":136236,"/size":0,"/vaddr":6442587180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":147768,"/size":0,"/vaddr":6442598712,"@id":"__imp_WinExec"}
 {"/rva":5481,"/size":18,"/vaddr":6442456425,"@id":"__imp_load_GetPackageFullName"}

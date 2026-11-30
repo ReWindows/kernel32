@@ -1,10 +1,10 @@
-{"/rva":57439,"/size":0,"/vaddr":6442508383,"@id":"DeleteFileW"}
-{"/rva":61549,"/size":0,"/vaddr":6442512493,"@id":"EnumSystemLanguageGroupsW"}
-{"/rva":83160,"/size":0,"/vaddr":6442534104,"@id":"GetProcessAffinityMask"}
-{"/rva":83658,"/size":0,"/vaddr":6442534602,"@id":"GetProcessHeaps"}
-{"/rva":122726,"/size":0,"/vaddr":6442573670,"@id":"SetThreadExecutionState"}
-{"/rva":125549,"/size":0,"/vaddr":6442576493,"@id":"SleepConditionVariableCS"}
-{"/rva":126419,"/size":0,"/vaddr":6442577363,"@id":"TerminateProcess"}
+{"/rva":57449,"/size":0,"/vaddr":6442508393,"@id":"DeleteFileW"}
+{"/rva":61559,"/size":0,"/vaddr":6442512503,"@id":"EnumSystemLanguageGroupsW"}
+{"/rva":83170,"/size":0,"/vaddr":6442534114,"@id":"GetProcessAffinityMask"}
+{"/rva":83668,"/size":0,"/vaddr":6442534612,"@id":"GetProcessHeaps"}
+{"/rva":122819,"/size":0,"/vaddr":6442573763,"@id":"SetThreadExecutionState"}
+{"/rva":125642,"/size":0,"/vaddr":6442576586,"@id":"SleepConditionVariableCS"}
+{"/rva":126512,"/size":0,"/vaddr":6442577456,"@id":"TerminateProcess"}
 {"/rva":25376,"/size":0,"/vaddr":6442476320,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":25168,"/size":0,"/vaddr":6442476112,"@id":"__imp_LoadLibraryW"}
 {"/rva":25416,"/size":0,"/vaddr":6442476360,"@id":"__xi_z"}

@@ -1,9 +1,9 @@
 {"/rva":7248,"/size":0,"/vaddr":6442458192,"@id":"AppPolicyGetClrCompat"}
-{"/rva":73268,"/size":0,"/vaddr":6442524212,"@id":"GetCurrentDirectoryA"}
+{"/rva":73278,"/size":0,"/vaddr":6442524222,"@id":"GetCurrentDirectoryA"}
 {"/rva":9040,"/size":128,"/vaddr":6442459984,"@id":"GetCurrentPackageFamilyName_Forwarder"}
-{"/rva":84641,"/size":0,"/vaddr":6442535585,"@id":"GetProcessWorkingSetSizeEx"}
-{"/rva":101546,"/size":0,"/vaddr":6442552490,"@id":"LocaleNameToLCID"}
-{"/rva":103800,"/size":0,"/vaddr":6442554744,"@id":"OpenJobObjectW"}
-{"/rva":132859,"/size":0,"/vaddr":6442583803,"@id":"Wow64EnableWow64FsRedirection"}
+{"/rva":84651,"/size":0,"/vaddr":6442535595,"@id":"GetProcessWorkingSetSizeEx"}
+{"/rva":101639,"/size":0,"/vaddr":6442552583,"@id":"LocaleNameToLCID"}
+{"/rva":103893,"/size":0,"/vaddr":6442554837,"@id":"OpenJobObjectW"}
+{"/rva":132952,"/size":0,"/vaddr":6442583896,"@id":"Wow64EnableWow64FsRedirection"}
 {"/rva":147872,"/size":0,"/vaddr":6442598816,"@id":"__imp_GetApplicationRecoveryCallbackWorker"}
 {"/rva":25288,"/size":0,"/vaddr":6442476232,"@id":"__imp_GetTickCount"}

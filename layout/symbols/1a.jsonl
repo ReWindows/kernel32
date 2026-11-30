@@ -1,9 +1,9 @@
-{"/rva":45418,"/size":0,"/vaddr":6442496362,"@id":"AddAtomA"}
-{"/rva":66821,"/size":0,"/vaddr":6442517765,"@id":"FlushViewOfFile"}
-{"/rva":69983,"/size":0,"/vaddr":6442520927,"@id":"GetCompressedFileSizeA"}
-{"/rva":99539,"/size":0,"/vaddr":6442550483,"@id":"K32GetWsChangesEx"}
-{"/rva":107593,"/size":0,"/vaddr":6442558537,"@id":"QueryIoRateControlInformationJobObject"}
-{"/rva":147520,"/size":0,"/vaddr":6442598464,"@id":"__imp_GetPackageFamilyName"}
+{"/rva":45428,"/size":0,"/vaddr":6442496372,"@id":"AddAtomA"}
+{"/rva":66831,"/size":0,"/vaddr":6442517775,"@id":"FlushViewOfFile"}
+{"/rva":69993,"/size":0,"/vaddr":6442520937,"@id":"GetCompressedFileSizeA"}
+{"/rva":99632,"/size":0,"/vaddr":6442550576,"@id":"K32GetWsChangesEx"}
+{"/rva":107686,"/size":0,"/vaddr":6442558630,"@id":"QueryIoRateControlInformationJobObject"}
+{"/rva":147504,"/size":0,"/vaddr":6442598448,"@id":"__imp_GetPackageFamilyName"}
 {"/rva":4941,"/size":12,"/vaddr":6442455885,"@id":"_initterm_e"}
 {"/rva":31192,"/size":0,"/vaddr":6442482136,"@id":"api-ms-win-appmodel-runtime-l1-1-2_NULL_THUNK_DATA_DLB"}
 {"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"api-ms-win-core-crt-l1-1-0_NULL_THUNK_DATA"}

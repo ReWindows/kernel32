@@ -1,5 +1,5 @@
-{"/rva":51893,"/size":0,"/vaddr":6442502837,"@id":"CreateEnclave"}
-{"/rva":85077,"/size":0,"/vaddr":6442536021,"@id":"GetProfileSectionW"}
-{"/rva":109898,"/size":0,"/vaddr":6442560842,"@id":"ReclaimVirtualMemory"}
-{"/rva":125309,"/size":0,"/vaddr":6442576253,"@id":"SetupComm"}
+{"/rva":51903,"/size":0,"/vaddr":6442502847,"@id":"CreateEnclave"}
+{"/rva":85087,"/size":0,"/vaddr":6442536031,"@id":"GetProfileSectionW"}
+{"/rva":109991,"/size":0,"/vaddr":6442560935,"@id":"ReclaimVirtualMemory"}
+{"/rva":125402,"/size":0,"/vaddr":6442576346,"@id":"SetupComm"}
 {"/rva":5728,"/size":18,"/vaddr":6442456672,"@id":"__imp_load_FindPackagesByPackageFamily"}

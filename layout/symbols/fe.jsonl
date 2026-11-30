@@ -1,9 +1,9 @@
 {"/rva":14416,"/size":208,"/vaddr":6442465360,"@id":"CreateUmsCompletionList_Forwarder"}
-{"/rva":84406,"/size":0,"/vaddr":6442535350,"@id":"GetProcessTimes"}
-{"/rva":85984,"/size":0,"/vaddr":6442536928,"@id":"GetStringTypeExA"}
-{"/rva":86700,"/size":0,"/vaddr":6442537644,"@id":"GetSystemDirectoryA"}
+{"/rva":84416,"/size":0,"/vaddr":6442535360,"@id":"GetProcessTimes"}
+{"/rva":85994,"/size":0,"/vaddr":6442536938,"@id":"GetStringTypeExA"}
+{"/rva":86710,"/size":0,"/vaddr":6442537654,"@id":"GetSystemDirectoryA"}
 {"/rva":12016,"/size":0,"/vaddr":6442462960,"@id":"ParseApplicationUserModelId"}
-{"/rva":113102,"/size":0,"/vaddr":6442564046,"@id":"ResolveLocaleName"}
-{"/rva":115044,"/size":0,"/vaddr":6442565988,"@id":"SetCalendarInfoA"}
+{"/rva":113195,"/size":0,"/vaddr":6442564139,"@id":"ResolveLocaleName"}
+{"/rva":115137,"/size":0,"/vaddr":6442566081,"@id":"SetCalendarInfoA"}
 {"/rva":29224,"/size":0,"/vaddr":6442480168,"@id":"api-ms-win-appmodel-runtime-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":25256,"/size":0,"/vaddr":6442476200,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

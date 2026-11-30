@@ -1,8 +1,8 @@
-{"/rva":57251,"/size":0,"/vaddr":6442508195,"@id":"DeleteFile2W"}
+{"/rva":57261,"/size":0,"/vaddr":6442508205,"@id":"DeleteFile2W"}
 {"/rva":9424,"/size":160,"/vaddr":6442460368,"@id":"GetCurrentPackageInfo_Forwarder"}
-{"/rva":85226,"/size":0,"/vaddr":6442536170,"@id":"GetProfileStringW"}
-{"/rva":99236,"/size":0,"/vaddr":6442550180,"@id":"K32GetProcessImageFileNameA"}
-{"/rva":109767,"/size":0,"/vaddr":6442560711,"@id":"ReadFileScatter"}
-{"/rva":121429,"/size":0,"/vaddr":6442572373,"@id":"SetProcessPriorityBoost"}
+{"/rva":85236,"/size":0,"/vaddr":6442536180,"@id":"GetProfileStringW"}
+{"/rva":99329,"/size":0,"/vaddr":6442550273,"@id":"K32GetProcessImageFileNameA"}
+{"/rva":109860,"/size":0,"/vaddr":6442560804,"@id":"ReadFileScatter"}
+{"/rva":121522,"/size":0,"/vaddr":6442572466,"@id":"SetProcessPriorityBoost"}
 {"/rva":28936,"/size":0,"/vaddr":6442479880,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_localization_l1_1_0_dll"}
 {"/rva":139328,"/size":0,"/vaddr":6442590272,"@id":"__security_cookie_complement"}

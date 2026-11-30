@@ -1,10 +1,10 @@
-{"/rva":60657,"/size":0,"/vaddr":6442511601,"@id":"EnumResourceNamesExA"}
-{"/rva":66742,"/size":0,"/vaddr":6442517686,"@id":"FlushProcessWriteBuffers"}
-{"/rva":87709,"/size":0,"/vaddr":6442538653,"@id":"GetSystemWindowsDirectoryA"}
-{"/rva":88309,"/size":0,"/vaddr":6442539253,"@id":"GetTempPath2W"}
-{"/rva":118221,"/size":0,"/vaddr":6442569165,"@id":"SetEvent"}
-{"/rva":128530,"/size":0,"/vaddr":6442579474,"@id":"VerLanguageNameA"}
+{"/rva":60667,"/size":0,"/vaddr":6442511611,"@id":"EnumResourceNamesExA"}
+{"/rva":66752,"/size":0,"/vaddr":6442517696,"@id":"FlushProcessWriteBuffers"}
+{"/rva":87802,"/size":0,"/vaddr":6442538746,"@id":"GetSystemWindowsDirectoryA"}
+{"/rva":88402,"/size":0,"/vaddr":6442539346,"@id":"GetTempPath2W"}
+{"/rva":118314,"/size":0,"/vaddr":6442569258,"@id":"SetEvent"}
+{"/rva":128623,"/size":0,"/vaddr":6442579567,"@id":"VerLanguageNameA"}
 {"/rva":25360,"/size":0,"/vaddr":6442476304,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":4680,"/size":16,"/vaddr":6442455624,"@id":"_decode_pointer"}
-{"/rva":135000,"/size":0,"/vaddr":6442585944,"@id":"_lwrite"}
+{"/rva":135093,"/size":0,"/vaddr":6442586037,"@id":"_lwrite"}
 {"/rva":29280,"/size":0,"/vaddr":6442480224,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLN"}

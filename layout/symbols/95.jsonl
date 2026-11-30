@@ -1,10 +1,10 @@
 {"/rva":8016,"/size":128,"/vaddr":6442458960,"@id":"AppPolicyGetThreadInitializationType_Forwarder"}
-{"/rva":54087,"/size":0,"/vaddr":6442505031,"@id":"CreatePipe"}
-{"/rva":70305,"/size":0,"/vaddr":6442521249,"@id":"GetComputerNameExA"}
-{"/rva":81578,"/size":0,"/vaddr":6442532522,"@id":"GetNumberFormatA"}
-{"/rva":87552,"/size":0,"/vaddr":6442538496,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/rva":94832,"/size":0,"/vaddr":6442545776,"@id":"InitializeConditionVariable"}
-{"/rva":106948,"/size":0,"/vaddr":6442557892,"@id":"QueryDepthSList"}
+{"/rva":54097,"/size":0,"/vaddr":6442505041,"@id":"CreatePipe"}
+{"/rva":70315,"/size":0,"/vaddr":6442521259,"@id":"GetComputerNameExA"}
+{"/rva":81588,"/size":0,"/vaddr":6442532532,"@id":"GetNumberFormatA"}
+{"/rva":87645,"/size":0,"/vaddr":6442538589,"@id":"GetSystemTimePreciseAsFileTime"}
+{"/rva":94925,"/size":0,"/vaddr":6442545869,"@id":"InitializeConditionVariable"}
+{"/rva":107041,"/size":0,"/vaddr":6442557985,"@id":"QueryDepthSList"}
 {"/rva":14352,"/size":32,"/vaddr":6442465296,"@id":"WriteProfileStringA"}
 {"/rva":13984,"/size":16,"/vaddr":6442464928,"@id":"WriteTapemark"}
 {"/rva":147904,"/size":0,"/vaddr":6442598848,"@id":"__imp_GetApplicationRestartSettingsWorker"}

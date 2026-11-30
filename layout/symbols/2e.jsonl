@@ -1,8 +1,8 @@
-{"/rva":58055,"/size":0,"/vaddr":6442508999,"@id":"DeleteVolumeMountPointW"}
-{"/rva":58826,"/size":0,"/vaddr":6442509770,"@id":"DosPathToSessionPathW"}
+{"/rva":58065,"/size":0,"/vaddr":6442509009,"@id":"DeleteVolumeMountPointW"}
+{"/rva":58836,"/size":0,"/vaddr":6442509780,"@id":"DosPathToSessionPathW"}
 {"/rva":10624,"/size":160,"/vaddr":6442461568,"@id":"GetPackagePath_Forwarder"}
-{"/rva":83949,"/size":0,"/vaddr":6442534893,"@id":"GetProcessIoCounters"}
-{"/rva":92786,"/size":0,"/vaddr":6442543730,"@id":"GlobalFlags"}
-{"/rva":113925,"/size":0,"/vaddr":6442564869,"@id":"RtlIsEcCode"}
+{"/rva":83959,"/size":0,"/vaddr":6442534903,"@id":"GetProcessIoCounters"}
+{"/rva":92879,"/size":0,"/vaddr":6442543823,"@id":"GlobalFlags"}
+{"/rva":114018,"/size":0,"/vaddr":6442564962,"@id":"RtlIsEcCode"}
 {"/rva":28968,"/size":0,"/vaddr":6442479912,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_updateresource_l1_1_0_dll"}
 {"/rva":147856,"/size":0,"/vaddr":6442598800,"@id":"__imp_WerpNotifyLoadStringResourceWorker"}

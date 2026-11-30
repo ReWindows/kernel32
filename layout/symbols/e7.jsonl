@@ -1,9 +1,9 @@
-{"/rva":62418,"/size":0,"/vaddr":6442513362,"@id":"ExitProcess"}
+{"/rva":62428,"/size":0,"/vaddr":6442513372,"@id":"ExitProcess"}
 {"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"LZStart"}
-{"/rva":104146,"/size":0,"/vaddr":6442555090,"@id":"OpenProcess"}
-{"/rva":108112,"/size":0,"/vaddr":6442559056,"@id":"QueryProtectedPolicy"}
-{"/rva":111670,"/size":0,"/vaddr":6442562614,"@id":"ReleaseSemaphore"}
-{"/rva":127836,"/size":0,"/vaddr":6442578780,"@id":"UnmapViewOfFile"}
-{"/rva":131148,"/size":0,"/vaddr":6442582092,"@id":"WerRegisterCustomMetadata"}
+{"/rva":104239,"/size":0,"/vaddr":6442555183,"@id":"OpenProcess"}
+{"/rva":108205,"/size":0,"/vaddr":6442559149,"@id":"QueryProtectedPolicy"}
+{"/rva":111763,"/size":0,"/vaddr":6442562707,"@id":"ReleaseSemaphore"}
+{"/rva":127929,"/size":0,"/vaddr":6442578873,"@id":"UnmapViewOfFile"}
+{"/rva":131241,"/size":0,"/vaddr":6442582185,"@id":"WerRegisterCustomMetadata"}
 {"/rva":5197,"/size":0,"/vaddr":6442456141,"@id":"__tailMerge_api_ms_win_appmodel_runtime_l1_1_0_dll"}
 {"/rva":29368,"/size":0,"/vaddr":6442480312,"@id":"ext-ms-win-kernel32-localization-l1-1-0_NULL_THUNK_DATA_DLN"}
