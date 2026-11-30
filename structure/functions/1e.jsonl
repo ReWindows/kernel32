@@ -1,1 +1,15 @@
-{"@id":"GetUmsSystemThreadInformation","symbol_ids":["GetUmsSystemThreadInformation","GetUmsSystemThreadInformation_Forwarder"]}
+{"@id":"AdjustPersianDays","symbol_ids":["AdjustPersianDays"]}
+{"@id":"BackupWriteTxFsData","symbol_ids":["BackupWriteTxFsData"]}
+{"@id":"Feature_FixBug32793759__private_IsEnabledDeviceUsage","symbol_ids":["Feature_FixBug32793759__private_IsEnabledDeviceUsage"]}
+{"@id":"GenerateConsoleCtrlEvent","symbol_ids":["GenerateConsoleCtrlEvent"]}
+{"@id":"GetSystemWow64DirectoryA","symbol_ids":["GetSystemWow64DirectoryA"]}
+{"@id":"IsNormalizedString","symbol_ids":["IsNormalizedString","IsNormalizedStringStub"]}
+{"@id":"LZOpenFileA","symbol_ids":["LZOpenFileA"]}
+{"@id":"LongCompareString","symbol_ids":["LongCompareString"]}
+{"@id":"OpenConsoleWStub","symbol_ids":["OpenConsoleWStub"]}
+{"@id":"ReadConsoleOutputCharacterW","symbol_ids":["ReadConsoleOutputCharacterW"]}
+{"@id":"ResetEvent","symbol_ids":["ResetEvent"]}
+{"@id":"SdbInitDatabaseEx$filt$1","symbol_ids":["SdbInitDatabaseEx$filt$1"]}
+{"@id":"UnregisterWait","symbol_ids":["UnregisterWait"]}
+{"@id":"WerUnregisterExcludedMemoryBlock","symbol_ids":["WerUnregisterExcludedMemoryBlock","WerUnregisterExcludedMemoryBlockStub"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26688,"/size":384,"@id":"DequeueUmsCompletionListItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134284,"/size":56,"@id":"AslImageFileToArchitecture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442384,"/size":60,"@id":"BackupWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436020,"/size":212,"@id":"BaseRemoveMultiValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214192,"/size":80,"@id":"BasepIsTestSigningEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425552,"/size":304,"@id":"EnumSystemGeoNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":448,"@id":"GetVolumePathNamesForVolumeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260160,"/size":32,"@id":"K32GetModuleFileNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284144,"/size":32,"@id":"RegQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360304,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532248,"/size":136,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310368,"/size":466,"@id":"WerpAddRuntimeDllToPEB"}

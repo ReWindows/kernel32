@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":338772,"/size":36,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324756,"/size":148,"@id":"BackupReadBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290464,"/size":32,"@id":"BasepGetPackagedAppInfoForFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249672,"/size":176,"@id":"BasepGetPeb32FromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267440,"/size":32,"@id":"GetCommandLineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359760,"/size":16,"@id":"GetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358544,"/size":16,"@id":"GetVolumePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96324,"/size":28,"@id":"HaveEraRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187640,"/size":60,"@id":"IsTerminalServerCompatible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358592,"/size":16,"@id":"LockFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226096,"/size":32,"@id":"PeekNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209160,"/size":220,"@id":"RegQueryDWordW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450752,"/size":320,"@id":"ReplaceFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207092,"/size":120,"@id":"RtlStringCbCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538224,"/size":144,"@id":"TlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431084,"/size":76,"@id":"wil_details_GetNtDllProcedureAddress"}
