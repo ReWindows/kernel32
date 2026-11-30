@@ -1,9 +1,8 @@
-{"/rva":9824,"/size":0,"/vaddr":6442460768,"@id":"AppPolicyGetShowDeveloperDiagnostic"}
-{"/rva":80676,"/size":0,"/vaddr":6442531620,"@id":"CreateSemaphoreExW"}
-{"/rva":27072,"/size":384,"/vaddr":6442478016,"@id":"EnterUmsSchedulingMode_Forwarder"}
-{"/rva":87312,"/size":0,"/vaddr":6442538256,"@id":"EnumSystemLanguageGroupsA"}
-{"/rva":102026,"/size":0,"/vaddr":6442552970,"@id":"GetFileAttributesTransactedA"}
-{"/rva":112714,"/size":0,"/vaddr":6442563658,"@id":"GetSystemDirectoryW"}
-{"/rva":131199,"/size":0,"/vaddr":6442582143,"@id":"PowerCreateRequest"}
-{"/rva":37576,"/size":0,"/vaddr":6442488520,"@id":"__imp_TerminateProcess"}
-{"/rva":6317,"/size":18,"/vaddr":6442457261,"@id":"__imp_load_GetCurrentApplicationUserModelId"}
+{"/rva":7888,"/size":0,"/vaddr":6442458832,"@id":"AppPolicyGetShowDeveloperDiagnostic"}
+{"/rva":54820,"/size":0,"/vaddr":6442505764,"@id":"CreateSemaphoreExW"}
+{"/rva":15488,"/size":208,"/vaddr":6442466432,"@id":"EnterUmsSchedulingMode_Forwarder"}
+{"/rva":61456,"/size":0,"/vaddr":6442512400,"@id":"EnumSystemLanguageGroupsA"}
+{"/rva":76170,"/size":0,"/vaddr":6442527114,"@id":"GetFileAttributesTransactedA"}
+{"/rva":86858,"/size":0,"/vaddr":6442537802,"@id":"GetSystemDirectoryW"}
+{"/rva":105343,"/size":0,"/vaddr":6442556287,"@id":"PowerCreateRequest"}
+{"/rva":5517,"/size":18,"/vaddr":6442456461,"@id":"__imp_load_GetCurrentApplicationUserModelId"}

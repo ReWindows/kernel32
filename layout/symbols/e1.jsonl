@@ -1,8 +1,7 @@
-{"/rva":39288,"/size":0,"/vaddr":6442490232,"@id":"??_C@_1CI@DNEFOGLH@?$AAG?$AAe?$AAt?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAP?$AAa?$AAc?$AAk?$AAa@"}
-{"/rva":77196,"/size":0,"/vaddr":6442528140,"@id":"CreateConsoleScreenBuffer"}
-{"/rva":80458,"/size":0,"/vaddr":6442531402,"@id":"CreateRemoteThreadEx"}
-{"/rva":83053,"/size":0,"/vaddr":6442533997,"@id":"DeleteFile2A"}
-{"/rva":116186,"/size":0,"/vaddr":6442567130,"@id":"GetTimeZoneInformation"}
-{"/rva":125967,"/size":0,"/vaddr":6442576911,"@id":"LCMapStringW"}
-{"/rva":154951,"/size":0,"/vaddr":6442605895,"@id":"VirtualAllocExNuma"}
-{"/rva":176552,"/size":0,"/vaddr":6442627496,"@id":"__imp_WerSetFlagsWorker"}
+{"/rva":51340,"/size":0,"/vaddr":6442502284,"@id":"CreateConsoleScreenBuffer"}
+{"/rva":54602,"/size":0,"/vaddr":6442505546,"@id":"CreateRemoteThreadEx"}
+{"/rva":57197,"/size":0,"/vaddr":6442508141,"@id":"DeleteFile2A"}
+{"/rva":90330,"/size":0,"/vaddr":6442541274,"@id":"GetTimeZoneInformation"}
+{"/rva":100111,"/size":0,"/vaddr":6442551055,"@id":"LCMapStringW"}
+{"/rva":129095,"/size":0,"/vaddr":6442580039,"@id":"VirtualAllocExNuma"}
+{"/rva":147880,"/size":0,"/vaddr":6442598824,"@id":"__imp_WerSetFlagsWorker"}

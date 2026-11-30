@@ -1,8 +1,7 @@
-{"/rva":43312,"/size":0,"/vaddr":6442494256,"@id":"??_C@_1DM@DNLPBJJH@?$AAD?$AAe?$AAq?$AAu?$AAe?$AAu?$AAe?$AAU?$AAm?$AAs?$AAC?$AAo?$AAm?$AAp?$AAl@"}
-{"/rva":19488,"/size":0,"/vaddr":6442470432,"@id":"BeginUpdateResourceA"}
-{"/rva":81883,"/size":0,"/vaddr":6442532827,"@id":"CreateWaitableTimerA"}
-{"/rva":84342,"/size":0,"/vaddr":6442535286,"@id":"DisconnectNamedPipe"}
-{"/rva":113572,"/size":0,"/vaddr":6442564516,"@id":"GetSystemTimes"}
-{"/rva":135607,"/size":0,"/vaddr":6442586551,"@id":"ReadFile"}
-{"/rva":148278,"/size":0,"/vaddr":6442599222,"@id":"SetThreadAffinityMask"}
-{"/rva":23552,"/size":0,"/vaddr":6442474496,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
+{"/rva":12320,"/size":0,"/vaddr":6442463264,"@id":"BeginUpdateResourceA"}
+{"/rva":56027,"/size":0,"/vaddr":6442506971,"@id":"CreateWaitableTimerA"}
+{"/rva":58486,"/size":0,"/vaddr":6442509430,"@id":"DisconnectNamedPipe"}
+{"/rva":87716,"/size":0,"/vaddr":6442538660,"@id":"GetSystemTimes"}
+{"/rva":109751,"/size":0,"/vaddr":6442560695,"@id":"ReadFile"}
+{"/rva":122422,"/size":0,"/vaddr":6442573366,"@id":"SetThreadAffinityMask"}
+{"/rva":13680,"/size":0,"/vaddr":6442464624,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}

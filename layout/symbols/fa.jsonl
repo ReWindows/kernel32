@@ -1,5 +1,5 @@
-{"/rva":116718,"/size":0,"/vaddr":6442567662,"@id":"GetUserDefaultLocaleName"}
-{"/rva":119103,"/size":0,"/vaddr":6442570047,"@id":"GlobalMemoryStatus"}
-{"/rva":119667,"/size":0,"/vaddr":6442570611,"@id":"HeapAlloc"}
-{"/rva":120631,"/size":0,"/vaddr":6442571575,"@id":"InitOnceExecuteOnce"}
-{"/rva":125560,"/size":0,"/vaddr":6442576504,"@id":"K32InitializeProcessForWsWatch"}
+{"/rva":90862,"/size":0,"/vaddr":6442541806,"@id":"GetUserDefaultLocaleName"}
+{"/rva":93247,"/size":0,"/vaddr":6442544191,"@id":"GlobalMemoryStatus"}
+{"/rva":93811,"/size":0,"/vaddr":6442544755,"@id":"HeapAlloc"}
+{"/rva":94775,"/size":0,"/vaddr":6442545719,"@id":"InitOnceExecuteOnce"}
+{"/rva":99704,"/size":0,"/vaddr":6442550648,"@id":"K32InitializeProcessForWsWatch"}

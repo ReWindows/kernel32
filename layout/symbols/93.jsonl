@@ -1,6 +1,5 @@
-{"/rva":77749,"/size":0,"/vaddr":6442528693,"@id":"CreateEnclave"}
-{"/rva":110933,"/size":0,"/vaddr":6442561877,"@id":"GetProfileSectionW"}
-{"/rva":135841,"/size":0,"/vaddr":6442586785,"@id":"ReclaimVirtualMemory"}
-{"/rva":151182,"/size":0,"/vaddr":6442602126,"@id":"SetupComm"}
-{"/rva":6528,"/size":18,"/vaddr":6442457472,"@id":"__imp_load_FindPackagesByPackageFamily"}
-{"/rva":37656,"/size":0,"/vaddr":6442488600,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":51893,"/size":0,"/vaddr":6442502837,"@id":"CreateEnclave"}
+{"/rva":85077,"/size":0,"/vaddr":6442536021,"@id":"GetProfileSectionW"}
+{"/rva":109985,"/size":0,"/vaddr":6442560929,"@id":"ReclaimVirtualMemory"}
+{"/rva":125326,"/size":0,"/vaddr":6442576270,"@id":"SetupComm"}
+{"/rva":5728,"/size":18,"/vaddr":6442456672,"@id":"__imp_load_FindPackagesByPackageFamily"}

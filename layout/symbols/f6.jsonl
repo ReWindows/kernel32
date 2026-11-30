@@ -1,8 +1,8 @@
-{"/rva":79693,"/size":0,"/vaddr":6442530637,"@id":"CreateMutexExW"}
-{"/rva":105668,"/size":0,"/vaddr":6442556612,"@id":"GetModuleHandleA"}
-{"/rva":123930,"/size":0,"/vaddr":6442574874,"@id":"K32EnumPageFilesW"}
-{"/rva":128049,"/size":0,"/vaddr":6442578993,"@id":"Module32First"}
-{"/rva":145210,"/size":0,"/vaddr":6442596154,"@id":"SetFirmwareEnvironmentVariableExA"}
-{"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"WerpNotifyLoadStringResourceWorker"}
-{"/rva":162016,"/size":0,"/vaddr":6442612960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":176344,"/size":0,"/vaddr":6442627288,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLA"}
+{"/rva":53837,"/size":0,"/vaddr":6442504781,"@id":"CreateMutexExW"}
+{"/rva":79812,"/size":0,"/vaddr":6442530756,"@id":"GetModuleHandleA"}
+{"/rva":98074,"/size":0,"/vaddr":6442549018,"@id":"K32EnumPageFilesW"}
+{"/rva":102193,"/size":0,"/vaddr":6442553137,"@id":"Module32First"}
+{"/rva":119354,"/size":0,"/vaddr":6442570298,"@id":"SetFirmwareEnvironmentVariableExA"}
+{"/rva":13760,"/size":0,"/vaddr":6442464704,"@id":"WerpNotifyLoadStringResourceWorker"}
+{"/rva":136140,"/size":0,"/vaddr":6442587084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":147672,"/size":0,"/vaddr":6442598616,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLA"}

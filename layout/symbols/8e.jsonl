@@ -1,8 +1,7 @@
-{"/rva":43472,"/size":0,"/vaddr":6442494416,"@id":"??_C@_1CC@LIJAADMJ@?$AAE?$AAx?$AAe?$AAc?$AAu?$AAt?$AAe?$AAU?$AAm?$AAs?$AAT?$AAh?$AAr?$AAe?$AAa@"}
-{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"CreateUmsThreadContext"}
-{"/rva":87160,"/size":0,"/vaddr":6442538104,"@id":"EnumSystemGeoID"}
-{"/rva":22304,"/size":256,"/vaddr":6442473248,"@id":"WerRegisterMemoryBlockWorker_Forwarder"}
-{"/rva":162216,"/size":0,"/vaddr":6442613160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":7761,"/size":18,"/vaddr":6442458705,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
-{"/rva":7815,"/size":18,"/vaddr":6442458759,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}
-{"/rva":160597,"/size":0,"/vaddr":6442611541,"@id":"_lclose"}
+{"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"CreateUmsThreadContext"}
+{"/rva":61304,"/size":0,"/vaddr":6442512248,"@id":"EnumSystemGeoID"}
+{"/rva":13328,"/size":80,"/vaddr":6442464272,"@id":"WerRegisterMemoryBlockWorker_Forwarder"}
+{"/rva":136320,"/size":0,"/vaddr":6442587264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":6961,"/size":18,"/vaddr":6442457905,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
+{"/rva":7015,"/size":18,"/vaddr":6442457959,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}
+{"/rva":134741,"/size":0,"/vaddr":6442585685,"@id":"_lclose"}

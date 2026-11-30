@@ -1,8 +1,8 @@
-{"/rva":87570,"/size":0,"/vaddr":6442538514,"@id":"EnumSystemLocalesEx"}
-{"/rva":97112,"/size":0,"/vaddr":6442548056,"@id":"GetConsoleCP"}
-{"/rva":107673,"/size":0,"/vaddr":6442558617,"@id":"GetNumberOfConsoleInputEvents"}
-{"/rva":128177,"/size":0,"/vaddr":6442579121,"@id":"Module32Next"}
-{"/rva":130022,"/size":0,"/vaddr":6442580966,"@id":"OpenPrivateNamespaceW"}
-{"/rva":17552,"/size":320,"/vaddr":6442468496,"@id":"PackageFamilyNameFromId_Forwarder"}
-{"/rva":20576,"/size":0,"/vaddr":6442471520,"@id":"UpdateResourceA"}
-{"/rva":176320,"/size":0,"/vaddr":6442627264,"@id":"__imp_ParseApplicationUserModelId"}
+{"/rva":61714,"/size":0,"/vaddr":6442512658,"@id":"EnumSystemLocalesEx"}
+{"/rva":71256,"/size":0,"/vaddr":6442522200,"@id":"GetConsoleCP"}
+{"/rva":81817,"/size":0,"/vaddr":6442532761,"@id":"GetNumberOfConsoleInputEvents"}
+{"/rva":102321,"/size":0,"/vaddr":6442553265,"@id":"Module32Next"}
+{"/rva":104166,"/size":0,"/vaddr":6442555110,"@id":"OpenPrivateNamespaceW"}
+{"/rva":11392,"/size":144,"/vaddr":6442462336,"@id":"PackageFamilyNameFromId_Forwarder"}
+{"/rva":12640,"/size":0,"/vaddr":6442463584,"@id":"UpdateResourceA"}
+{"/rva":147648,"/size":0,"/vaddr":6442598592,"@id":"__imp_ParseApplicationUserModelId"}

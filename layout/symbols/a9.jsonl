@@ -1,8 +1,7 @@
-{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"GetUmsCompletionListEvent"}
-{"/rva":129940,"/size":0,"/vaddr":6442580884,"@id":"OpenPrivateNamespaceA"}
-{"/rva":141545,"/size":0,"/vaddr":6442592489,"@id":"SetComputerNameExW"}
-{"/rva":142439,"/size":0,"/vaddr":6442593383,"@id":"SetConsoleOutputCP"}
-{"/rva":144921,"/size":0,"/vaddr":6442595865,"@id":"SetFilePointerEx"}
-{"/rva":20896,"/size":0,"/vaddr":6442471840,"@id":"UpdateResourceW"}
-{"/rva":22832,"/size":0,"/vaddr":6442473776,"@id":"WerSetFlagsWorker"}
-{"/rva":37568,"/size":0,"/vaddr":6442488512,"@id":"__imp_GetCurrentProcess"}
+{"/rva":16320,"/size":0,"/vaddr":6442467264,"@id":"GetUmsCompletionListEvent"}
+{"/rva":104084,"/size":0,"/vaddr":6442555028,"@id":"OpenPrivateNamespaceA"}
+{"/rva":115689,"/size":0,"/vaddr":6442566633,"@id":"SetComputerNameExW"}
+{"/rva":116583,"/size":0,"/vaddr":6442567527,"@id":"SetConsoleOutputCP"}
+{"/rva":119065,"/size":0,"/vaddr":6442570009,"@id":"SetFilePointerEx"}
+{"/rva":12784,"/size":0,"/vaddr":6442463728,"@id":"UpdateResourceW"}
+{"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"WerSetFlagsWorker"}

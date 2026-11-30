@@ -1,7 +1,7 @@
-{"/rva":82592,"/size":0,"/vaddr":6442533536,"@id":"DefineDosDeviceA"}
-{"/rva":90441,"/size":0,"/vaddr":6442541385,"@id":"FindFirstStreamW"}
-{"/rva":97607,"/size":0,"/vaddr":6442548551,"@id":"GetConsoleDisplayMode"}
-{"/rva":7520,"/size":205,"/vaddr":6442458464,"@id":"IsWerpNotifyUseStringResourceWorkerPresent"}
-{"/rva":144530,"/size":0,"/vaddr":6442595474,"@id":"SetFileAttributesW"}
-{"/rva":159107,"/size":0,"/vaddr":6442610051,"@id":"WriteConsoleA"}
-{"/rva":7428,"/size":18,"/vaddr":6442458372,"@id":"__imp_load_EndUpdateResourceW"}
+{"/rva":56736,"/size":0,"/vaddr":6442507680,"@id":"DefineDosDeviceA"}
+{"/rva":64585,"/size":0,"/vaddr":6442515529,"@id":"FindFirstStreamW"}
+{"/rva":71751,"/size":0,"/vaddr":6442522695,"@id":"GetConsoleDisplayMode"}
+{"/rva":6720,"/size":205,"/vaddr":6442457664,"@id":"IsWerpNotifyUseStringResourceWorkerPresent"}
+{"/rva":118674,"/size":0,"/vaddr":6442569618,"@id":"SetFileAttributesW"}
+{"/rva":133251,"/size":0,"/vaddr":6442584195,"@id":"WriteConsoleA"}
+{"/rva":6628,"/size":18,"/vaddr":6442457572,"@id":"__imp_load_EndUpdateResourceW"}

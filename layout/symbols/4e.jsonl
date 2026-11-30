@@ -1,9 +1,7 @@
-{"/rva":43280,"/size":0,"/vaddr":6442494224,"@id":"??_C@_0BO@GGFJEFKK@DequeueUmsCompletionListItems@"}
-{"/rva":43936,"/size":0,"/vaddr":6442494880,"@id":"??_C@_1DA@PHNJECOA@?$AAS?$AAe?$AAt?$AAU?$AAm?$AAs?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAI?$AAn?$AAf@"}
-{"/rva":41360,"/size":0,"/vaddr":6442492304,"@id":"??_C@_1DK@MNFDKIJN@?$AAA?$AAp?$AAp?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAG?$AAe?$AAt?$AAC?$AAr?$AAe@"}
-{"/rva":73756,"/size":0,"/vaddr":6442524700,"@id":"CancelIo"}
-{"/rva":84271,"/size":0,"/vaddr":6442535215,"@id":"DiscardVirtualMemory"}
-{"/rva":106914,"/size":0,"/vaddr":6442557858,"@id":"GetNumaHighestNodeNumber"}
-{"/rva":147115,"/size":0,"/vaddr":6442598059,"@id":"SetProcessMitigationPolicy"}
-{"/rva":7198,"/size":0,"/vaddr":6442458142,"@id":"__tailMerge_ext_ms_win_kernel32_updateresource_l1_1_0_dll"}
-{"/rva":161388,"/size":0,"/vaddr":6442612332,"@id":"lstrcmpiW"}
+{"/rva":27088,"/size":0,"/vaddr":6442478032,"@id":"??_C@_0BO@GGFJEFKK@DequeueUmsCompletionListItems@"}
+{"/rva":47900,"/size":0,"/vaddr":6442498844,"@id":"CancelIo"}
+{"/rva":58415,"/size":0,"/vaddr":6442509359,"@id":"DiscardVirtualMemory"}
+{"/rva":81058,"/size":0,"/vaddr":6442532002,"@id":"GetNumaHighestNodeNumber"}
+{"/rva":121259,"/size":0,"/vaddr":6442572203,"@id":"SetProcessMitigationPolicy"}
+{"/rva":6398,"/size":0,"/vaddr":6442457342,"@id":"__tailMerge_ext_ms_win_kernel32_updateresource_l1_1_0_dll"}
+{"/rva":135532,"/size":0,"/vaddr":6442586476,"@id":"lstrcmpiW"}

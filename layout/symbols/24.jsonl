@@ -1,6 +1,6 @@
-{"/rva":91034,"/size":0,"/vaddr":6442541978,"@id":"FindNextFileA"}
-{"/rva":91443,"/size":0,"/vaddr":6442542387,"@id":"FindNextVolumeMountPointW"}
-{"/rva":94120,"/size":0,"/vaddr":6442545064,"@id":"GetAppContainerNamedObjectPath"}
-{"/rva":118251,"/size":0,"/vaddr":6442569195,"@id":"GlobalAddAtomA"}
-{"/rva":144861,"/size":0,"/vaddr":6442595805,"@id":"SetFilePointer"}
-{"/rva":145725,"/size":0,"/vaddr":6442596669,"@id":"SetIoRateControlInformationJobObject"}
+{"/rva":65178,"/size":0,"/vaddr":6442516122,"@id":"FindNextFileA"}
+{"/rva":65587,"/size":0,"/vaddr":6442516531,"@id":"FindNextVolumeMountPointW"}
+{"/rva":68264,"/size":0,"/vaddr":6442519208,"@id":"GetAppContainerNamedObjectPath"}
+{"/rva":92395,"/size":0,"/vaddr":6442543339,"@id":"GlobalAddAtomA"}
+{"/rva":119005,"/size":0,"/vaddr":6442569949,"@id":"SetFilePointer"}
+{"/rva":119869,"/size":0,"/vaddr":6442570813,"@id":"SetIoRateControlInformationJobObject"}

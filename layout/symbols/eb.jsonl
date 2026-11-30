@@ -1,5 +1,4 @@
-{"/rva":29024,"/size":400,"/vaddr":6442479968,"@id":"GetUmsSystemThreadInformation_Forwarder"}
-{"/rva":126441,"/size":0,"/vaddr":6442577385,"@id":"LoadLibraryA"}
-{"/rva":137309,"/size":0,"/vaddr":6442588253,"@id":"ReleaseMutexWhenCallbackReturns"}
-{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"__imp_RtlCaptureContext"}
-{"/rva":6888,"/size":18,"/vaddr":6442457832,"@id":"__imp_load_AppPolicyGetCreateFileAccess"}
+{"/rva":16544,"/size":224,"/vaddr":6442467488,"@id":"GetUmsSystemThreadInformation_Forwarder"}
+{"/rva":100585,"/size":0,"/vaddr":6442551529,"@id":"LoadLibraryA"}
+{"/rva":111453,"/size":0,"/vaddr":6442562397,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":6088,"/size":18,"/vaddr":6442457032,"@id":"__imp_load_AppPolicyGetCreateFileAccess"}

@@ -1,6 +1,6 @@
-{"/rva":133356,"/size":0,"/vaddr":6442584300,"@id":"QueryIdleProcessorCycleTimeEx"}
-{"/rva":142200,"/size":0,"/vaddr":6442593144,"@id":"SetConsoleMode"}
-{"/rva":29840,"/size":400,"/vaddr":6442480784,"@id":"SetUmsThreadInformation_Forwarder"}
-{"/rva":156585,"/size":0,"/vaddr":6442607529,"@id":"WakeAllConditionVariable"}
-{"/rva":37876,"/size":0,"/vaddr":6442488820,"@id":"__guard_fids_table"}
-{"/rva":7446,"/size":18,"/vaddr":6442458390,"@id":"__imp_load_UpdateResourceW"}
+{"/rva":107500,"/size":0,"/vaddr":6442558444,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/rva":116344,"/size":0,"/vaddr":6442567288,"@id":"SetConsoleMode"}
+{"/rva":17024,"/size":256,"/vaddr":6442467968,"@id":"SetUmsThreadInformation_Forwarder"}
+{"/rva":130729,"/size":0,"/vaddr":6442581673,"@id":"WakeAllConditionVariable"}
+{"/rva":25452,"/size":0,"/vaddr":6442476396,"@id":"__guard_fids_table"}
+{"/rva":6646,"/size":18,"/vaddr":6442457590,"@id":"__imp_load_UpdateResourceW"}
