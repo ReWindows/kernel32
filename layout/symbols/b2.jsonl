@@ -4,10 +4,10 @@
 {"/rva":494992,"/size":0,"/vaddr":6442945936,"@id":"??_C@_1CA@CMOMACCM@?$AAs?$AAo?$AAr?$AAt?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?4?$AAn?$AAl?$AAs?$AA?$AA@"}
 {"/rva":233688,"/size":364,"/vaddr":6442684632,"@id":"BackupWriteSecurityData"}
 {"/rva":237316,"/size":480,"/vaddr":6442688260,"@id":"BaseIsNetBiosNameInUse"}
-{"/rva":271952,"/size":0,"/vaddr":6442722896,"@id":"CreateProcessInternalW"}
+{"/rva":271968,"/size":0,"/vaddr":6442722912,"@id":"CreateProcessInternalW"}
 {"/rva":132688,"/size":0,"/vaddr":6442583632,"@id":"GetLocaleInfoEx"}
 {"/rva":611212,"/size":0,"/vaddr":6443062156,"@id":"PackageIdFromFullName"}
-{"/rva":274800,"/size":0,"/vaddr":6442725744,"@id":"RegFlushKey"}
+{"/rva":274816,"/size":0,"/vaddr":6442725760,"@id":"RegFlushKey"}
 {"/rva":18000,"/size":4228,"/vaddr":6442468944,"@id":"SortGetSortKey"}
 {"/rva":139968,"/size":0,"/vaddr":6442590912,"@id":"TerminateThread"}
 {"/rva":622595,"/size":0,"/vaddr":6443073539,"@id":"WaitForThreadpoolTimerCallbacks"}

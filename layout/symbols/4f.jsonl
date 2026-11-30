@@ -1,8 +1,8 @@
 {"/rva":497320,"/size":0,"/vaddr":6442948264,"@id":"??_C@_1BK@HGNHJGKH@?$AAL?$AAO?$AAC?$AAA?$AAL?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA?$AA?$AA@"}
-{"/rva":271504,"/size":16,"/vaddr":6442722448,"@id":"BaseDumpAppcompatCacheStub"}
+{"/rva":271520,"/size":16,"/vaddr":6442722464,"@id":"BaseDumpAppcompatCacheStub"}
 {"/rva":153696,"/size":16,"/vaddr":6442604640,"@id":"DuplicateHandle"}
 {"/rva":144560,"/size":16,"/vaddr":6442595504,"@id":"GetTimeZoneInformationForYearStub"}
-{"/rva":275264,"/size":32,"/vaddr":6442726208,"@id":"RtlCopyMemoryStub"}
+{"/rva":275280,"/size":32,"/vaddr":6442726224,"@id":"RtlCopyMemoryStub"}
 {"/rva":141552,"/size":0,"/vaddr":6442592496,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/rva":621182,"/size":0,"/vaddr":6443072126,"@id":"TryAcquireSRWLockShared"}
 {"/rva":143600,"/size":0,"/vaddr":6442594544,"@id":"VerifyConsoleIoHandle"}

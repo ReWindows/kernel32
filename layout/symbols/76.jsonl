@@ -3,10 +3,10 @@
 {"/rva":494384,"/size":0,"/vaddr":6442945328,"@id":"??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":538432,"/size":0,"/vaddr":6442989376,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CF?$AA0?$AA4?$AAX?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":516080,"/size":0,"/vaddr":6442967024,"@id":"??_C@_1JK@MFHBEJBD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":443100,"/size":112,"/vaddr":6442894044,"@id":"AslStringXmlSanitize"}
+{"/rva":443116,"/size":112,"/vaddr":6442894060,"@id":"AslStringXmlSanitize"}
 {"/rva":155904,"/size":16,"/vaddr":6442606848,"@id":"CreateFiber"}
-{"/rva":506192,"/size":0,"/vaddr":6442957136,"@id":"FECLIENT_DLL_STRING"}
-{"/rva":273248,"/size":0,"/vaddr":6442724192,"@id":"GetSystemWindowsDirectoryA#1"}
+{"/rva":506208,"/size":0,"/vaddr":6442957152,"@id":"FECLIENT_DLL_STRING"}
+{"/rva":273264,"/size":0,"/vaddr":6442724208,"@id":"GetSystemWindowsDirectoryA#1"}
 {"/rva":91104,"/size":0,"/vaddr":6442542048,"@id":"GetTickCount"}
 {"/rva":77264,"/size":140,"/vaddr":6442528208,"@id":"OpenSortIdKey"}
 {"/rva":126720,"/size":0,"/vaddr":6442577664,"@id":"RegEnumKeyExW"}

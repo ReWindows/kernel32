@@ -1,7 +1,7 @@
 {"/rva":539768,"/size":0,"/vaddr":6442990712,"@id":"??_C@_0BP@MGGGHBBL@AslpFileGetClrVersionAttribute?$AA@"}
 {"/rva":518416,"/size":0,"/vaddr":6442969360,"@id":"??_C@_0EG@JPHIEAAP@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
 {"/rva":525856,"/size":0,"/vaddr":6442976800,"@id":"??_C@_0FG@CHPPKDNP@CACHE?3?5Purging?5node?5from?5the?5cac@"}
-{"/rva":341236,"/size":148,"/vaddr":6442792180,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
+{"/rva":341252,"/size":148,"/vaddr":6442792196,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
 {"/rva":86016,"/size":136,"/vaddr":6442536960,"@id":"AdjustCalendarDate"}
 {"/rva":233540,"/size":148,"/vaddr":6442684484,"@id":"BackupWriteReparseData"}
 {"/rva":143184,"/size":48,"/vaddr":6442594128,"@id":"CreateWaitableTimerW"}
@@ -9,14 +9,14 @@
 {"/rva":143920,"/size":0,"/vaddr":6442594864,"@id":"EnumTimeFormatsEx"}
 {"/rva":5040,"/size":96,"/vaddr":6442455984,"@id":"GetActiveProcessorGroupCount"}
 {"/rva":155456,"/size":16,"/vaddr":6442606400,"@id":"GetCalendarInfoEx"}
-{"/rva":350080,"/size":236,"/vaddr":6442801024,"@id":"GetCalendarWeekNumber"}
+{"/rva":350096,"/size":236,"/vaddr":6442801040,"@id":"GetCalendarWeekNumber"}
 {"/procedure_size":24,"/rva":163355,"/size":24,"/vaddr":6442614299,"@id":"MoveFileTransactedW$fin$0"}
 {"/rva":610552,"/size":0,"/vaddr":6443061496,"@id":"OpenPackageInfoByFullName"}
 {"/procedure_size":39,"/rva":121864,"/size":39,"/vaddr":6442572808,"@id":"ReadInterruptTick"}
-{"/rva":275072,"/size":0,"/vaddr":6442726016,"@id":"RegQueryValueExA"}
+{"/rva":275088,"/size":0,"/vaddr":6442726032,"@id":"RegQueryValueExA"}
 {"/rva":127328,"/size":0,"/vaddr":6442578272,"@id":"RtlLookupFunctionEntry#1"}
 {"/rva":98212,"/size":136,"/vaddr":6442549156,"@id":"SdbpGetNextTagId"}
-{"/rva":290256,"/size":110,"/vaddr":6442741200,"@id":"SetDefaultCommConfigA"}
+{"/rva":290272,"/size":110,"/vaddr":6442741216,"@id":"SetDefaultCommConfigA"}
 {"/rva":142544,"/size":48,"/vaddr":6442593488,"@id":"TrySubmitThreadpoolCallbackStub"}
 {"/rva":478760,"/size":0,"/vaddr":6442929704,"@id":"__imp_NlsUpdateSystemLocale"}
 {"/rva":482440,"/size":0,"/vaddr":6442933384,"@id":"__imp_RtlpEnsureBufferSize"}

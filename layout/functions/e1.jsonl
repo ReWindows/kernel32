@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107328,"/size":296,"@id":"BasepGetExeArchType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156288,"/size":16,"@id":"CreateConsoleScreenBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127056,"/size":16,"@id":"GetTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367444,"/size":72,"@id":"IsValidHijriDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367460,"/size":72,"@id":"IsValidHijriDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104000,"/size":16,"@id":"LCMapStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274144,"/size":16,"@id":"NlsWriteEtwEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274160,"/size":16,"@id":"NlsWriteEtwEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148768,"/size":16,"@id":"VirtualAllocExNuma"}

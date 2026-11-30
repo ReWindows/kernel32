@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156320,"/size":16,"@id":"FillConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322080,"/size":160,"@id":"FindActCtxSectionStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420468,"/size":120,"@id":"LZIsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322096,"/size":160,"@id":"FindActCtxSectionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420484,"/size":120,"@id":"LZIsCharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76720,"/size":200,"@id":"NlsPadIntToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108736,"/size":144,"@id":"TestByteMatchEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125504,"/size":16,"@id":"TlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403536,"/size":112,"@id":"UpdateJamoState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403552,"/size":112,"@id":"UpdateJamoState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146288,"/size":64,"@id":"lstrcatW"}

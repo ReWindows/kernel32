@@ -9,7 +9,7 @@
 {"/rva":129200,"/size":16,"/vaddr":6442580144,"@id":"ResumeThreadStub"}
 {"/rva":153384,"/size":12,"/vaddr":6442604328,"@id":"RtlAppendUnicodeToString"}
 {"/rva":618525,"/size":0,"/vaddr":6443069469,"@id":"SetProcessMitigationPolicy"}
-{"/rva":404040,"/size":104,"/vaddr":6442854984,"@id":"SetRegValue"}
+{"/rva":404056,"/size":104,"/vaddr":6442855000,"@id":"SetRegValue"}
 {"/rva":669816,"/size":0,"/vaddr":6443120760,"@id":"__@@_PchSym_@00@nrmpvimvoUzkkxlnkzgUhdrgxsyzxpUxlmgvcgUoryUlyquivUznwGEUkivxlnkOlyq@SwitchContext"}
 {"/rva":477120,"/size":0,"/vaddr":6442928064,"@id":"__imp_GetFileAttributesW"}
 {"/rva":478568,"/size":0,"/vaddr":6442929512,"@id":"__imp_GetThreadLocale"}

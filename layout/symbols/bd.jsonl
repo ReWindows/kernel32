@@ -5,14 +5,14 @@
 {"/rva":236144,"/size":388,"/vaddr":6442687088,"@id":"BaseAddMultiNameInReg"}
 {"/rva":237104,"/size":212,"/vaddr":6442688048,"@id":"BaseIsAltDnsFQHostname"}
 {"/rva":133368,"/size":164,"/vaddr":6442584312,"@id":"BasepGetPebFromProcess"}
-{"/rva":317152,"/size":64,"/vaddr":6442768096,"@id":"EraseTape"}
+{"/rva":317168,"/size":64,"/vaddr":6442768112,"@id":"EraseTape"}
 {"/rva":4384,"/size":656,"/vaddr":6442455328,"@id":"GetParentAppContainerMoniker"}
 {"/rva":109712,"/size":16,"/vaddr":6442560656,"@id":"GetThreadPriorityStub"}
 {"/rva":90944,"/size":16,"/vaddr":6442541888,"@id":"LCMapStringExStub"}
 {"/rva":108976,"/size":76,"/vaddr":6442559920,"@id":"Load32BitPEHeaders"}
-{"/rva":363480,"/size":360,"/vaddr":6442814424,"@id":"MuiEtwGetStringFromMultiString"}
+{"/rva":363496,"/size":360,"/vaddr":6442814440,"@id":"MuiEtwGetStringFromMultiString"}
 {"/rva":153420,"/size":12,"/vaddr":6442604364,"@id":"NtCreateSection"}
-{"/rva":422348,"/size":148,"/vaddr":6442873292,"@id":"ReadFileSync"}
+{"/rva":422364,"/size":148,"/vaddr":6442873308,"@id":"ReadFileSync"}
 {"/rva":100304,"/size":232,"/vaddr":6442551248,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":97072,"/size":120,"/vaddr":6442548016,"@id":"SdbReadWORDTag"}
 {"/rva":43072,"/size":60,"/vaddr":6442494016,"@id":"TermsrvGetWindowsDirectoryW"}

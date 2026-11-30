@@ -2,7 +2,7 @@
 {"/rva":507456,"/size":0,"/vaddr":6442958400,"@id":"??_C@_0BC@JHMLOIIH@TermsrvCORIniFile?$AA@"}
 {"/rva":539368,"/size":0,"/vaddr":6442990312,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription?$AA@"}
 {"/rva":533504,"/size":0,"/vaddr":6442984448,"@id":"??_C@_0ED@IAMMBOCA@RtlAppendUnicodeToString?5failed?5@"}
-{"/rva":501200,"/size":0,"/vaddr":6442952144,"@id":"??_C@_1BM@GBKIBMDG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAe?$AAi?$AAg?$AAh?$AAt?$AA?$AA@"}
+{"/rva":501216,"/size":0,"/vaddr":6442952160,"@id":"??_C@_1BM@GBKIBMDG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAe?$AAi?$AAg?$AAh?$AAt?$AA?$AA@"}
 {"/rva":586475,"/size":0,"/vaddr":6443037419,"@id":"AcquireSRWLockShared"}
 {"/rva":141264,"/size":0,"/vaddr":6442592208,"@id":"CancelIoEx"}
 {"/rva":50620,"/size":820,"/vaddr":6442501564,"@id":"CompatCacheLookupPackage"}
@@ -10,7 +10,7 @@
 {"/rva":135152,"/size":0,"/vaddr":6442586096,"@id":"GetEnvironmentStrings"}
 {"/rva":126240,"/size":0,"/vaddr":6442577184,"@id":"GetLocalTime"}
 {"/rva":129184,"/size":16,"/vaddr":6442580128,"@id":"GetModuleHandleExWStub"}
-{"/rva":281904,"/size":592,"/vaddr":6442732848,"@id":"Heap32First"}
+{"/rva":281920,"/size":592,"/vaddr":6442732864,"@id":"Heap32First"}
 {"/rva":104208,"/size":64,"/vaddr":6442555152,"@id":"VerifyVersionInfoW"}
 {"/rva":625748,"/size":0,"/vaddr":6443076692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":475912,"/size":0,"/vaddr":6442926856,"@id":"__imp_BaseDumpAppcompatCache"}

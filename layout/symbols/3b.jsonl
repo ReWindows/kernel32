@@ -3,7 +3,7 @@
 {"/rva":533096,"/size":0,"/vaddr":6442984040,"@id":"??_C@_0CG@CEIAABEP@Failed?5to?5convert?5guid?5to?5string@"}
 {"/rva":508580,"/size":0,"/vaddr":6442959524,"@id":"??_C@_13COJANIEC@?$AA0?$AA?$AA@"}
 {"/rva":496088,"/size":0,"/vaddr":6442947032,"@id":"??_C@_1CC@CEEDBKEJ@?$AAL?$AAo?$AAa?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
-{"/rva":367872,"/size":64,"/vaddr":6442818816,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
+{"/rva":367888,"/size":64,"/vaddr":6442818832,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
 {"/rva":249236,"/size":172,"/vaddr":6442700180,"@id":"BaseRevertToSelf"}
 {"/rva":132768,"/size":0,"/vaddr":6442583712,"@id":"CreateBoundaryDescriptorW"}
 {"/rva":156368,"/size":16,"/vaddr":6442607312,"@id":"FreeConsole"}
@@ -12,10 +12,10 @@
 {"/rva":154752,"/size":16,"/vaddr":6442605696,"@id":"GetFileInformationByHandle"}
 {"/rva":121056,"/size":0,"/vaddr":6442572000,"@id":"HeapValidate"}
 {"/rva":607601,"/size":0,"/vaddr":6443058545,"@id":"InterlockedPushEntrySList"}
-{"/rva":267600,"/size":144,"/vaddr":6442718544,"@id":"IsBadWritePtr"}
+{"/rva":267616,"/size":144,"/vaddr":6442718560,"@id":"IsBadWritePtr"}
 {"/rva":611100,"/size":0,"/vaddr":6443062044,"@id":"PackageFamilyNameFromId"}
-{"/rva":274368,"/size":16,"/vaddr":6442725312,"@id":"PssWalkSnapshotStub"}
-{"/rva":266352,"/size":32,"/vaddr":6442717296,"@id":"SetMessageWaitingIndicator"}
+{"/rva":274384,"/size":16,"/vaddr":6442725328,"@id":"PssWalkSnapshotStub"}
+{"/rva":266368,"/size":32,"/vaddr":6442717312,"@id":"SetMessageWaitingIndicator"}
 {"/rva":619276,"/size":0,"/vaddr":6443070220,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":44800,"/size":64,"/vaddr":6442495744,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":481968,"/size":0,"/vaddr":6442932912,"@id":"__imp_CopyContext"}

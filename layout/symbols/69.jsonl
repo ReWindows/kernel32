@@ -1,10 +1,10 @@
 {"/rva":670264,"/size":0,"/vaddr":6443121208,"@id":"BaseStaticServerData"}
-{"/procedure_size":79,"/rva":288251,"/size":79,"/vaddr":6442739195,"@id":"CommConfigDialogW$fin$0"}
-{"/procedure_size":201,"/rva":315688,"/size":201,"/vaddr":6442766632,"@id":"ConvertDtrControl"}
+{"/procedure_size":79,"/rva":288267,"/size":79,"/vaddr":6442739211,"@id":"CommConfigDialogW$fin$0"}
+{"/procedure_size":201,"/rva":315704,"/size":201,"/vaddr":6442766648,"@id":"ConvertDtrControl"}
 {"/rva":71304,"/size":920,"/vaddr":6442522248,"@id":"DoFormatTime"}
 {"/rva":144416,"/size":16,"/vaddr":6442595360,"@id":"GetProcessVersionStub"}
 {"/rva":114624,"/size":0,"/vaddr":6442565568,"@id":"ReadProcessMemory"}
-{"/rva":275184,"/size":16,"/vaddr":6442726128,"@id":"RegUnLoadKeyAStub"}
+{"/rva":275200,"/size":16,"/vaddr":6442726144,"@id":"RegUnLoadKeyAStub"}
 {"/rva":144448,"/size":16,"/vaddr":6442595392,"@id":"SetCachedSigningLevelStub"}
 {"/rva":154144,"/size":16,"/vaddr":6442605088,"@id":"WaitForMultipleObjects"}
 {"/rva":154192,"/size":16,"/vaddr":6442605136,"@id":"WaitForSingleObjectEx"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57732,"/size":45,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467648,"/size":204,"@id":"AslpFileGetSizeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467664,"/size":204,"@id":"AslpFileGetSizeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233376,"/size":164,"@id":"BackupWriteObjectId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155920,"/size":16,"@id":"CreateFiberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94992,"/size":64,"@id":"DeactivateActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418504,"/size":152,"@id":"ExtractExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418520,"/size":152,"@id":"ExtractExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156304,"/size":16,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272736,"/size":16,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":16,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153396,"/size":12,"@id":"NtReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":140,"@id":"QuirkIsEnabledForPackage4Worker"}

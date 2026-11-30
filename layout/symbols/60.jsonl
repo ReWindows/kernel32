@@ -2,10 +2,10 @@
 {"/rva":525968,"/size":0,"/vaddr":6442976912,"@id":"??_C@_15HBIJDLMI@?$AAw?$AAc?$AA?$AA@"}
 {"/rva":507112,"/size":0,"/vaddr":6442958056,"@id":"??_C@_1BG@OFEBIDHK@?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT?$AA?$AA@"}
 {"/rva":495856,"/size":0,"/vaddr":6442946800,"@id":"??_C@_1EA@HOLNJKMB@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn?$AAa?$AAl?$AA?2?$AAG?$AAe?$AAo?$AA?$AA@"}
-{"/rva":370256,"/size":96,"/vaddr":6442821200,"@id":"AdjustPersianMonths"}
-{"/rva":444256,"/size":456,"/vaddr":6442895200,"@id":"AslEnvResolveVars"}
+{"/rva":370272,"/size":96,"/vaddr":6442821216,"@id":"AdjustPersianMonths"}
+{"/rva":444272,"/size":456,"/vaddr":6442895216,"@id":"AslEnvResolveVars"}
 {"/rva":251744,"/size":160,"/vaddr":6442702688,"@id":"CreateSymbolicLinkA"}
-{"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"EnumSystemLocalesAStub"}
+{"/rva":272608,"/size":16,"/vaddr":6442723552,"@id":"EnumSystemLocalesAStub"}
 {"/rva":33088,"/size":32,"/vaddr":6442484032,"@id":"GlobalAddAtomExW"}
 {"/rva":135616,"/size":160,"/vaddr":6442586560,"@id":"GlobalHandle"}
 {"/rva":608225,"/size":0,"/vaddr":6443059169,"@id":"IsThreadpoolTimerSet"}
