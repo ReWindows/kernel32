@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107176,"/size":1092,"@id":"AslPathIsTemporaryInternetFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340304,"/size":12,"@id":"BaseExitThreadPoolThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141072,"/size":16,"@id":"GetDiskFreeSpaceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374448,"/size":28,"@id":"MoveFileWithProgressA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372464,"/size":96,"@id":"OpenWaitableTimerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227024,"/size":16,"@id":"RegDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70096,"/size":16,"@id":"WerRegisterMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145643,"/size":37,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53752,"/size":1092,"@id":"AslPathIsTemporaryInternetFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340576,"/size":12,"@id":"BaseExitThreadPoolThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141872,"/size":16,"@id":"GetDiskFreeSpaceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374720,"/size":28,"@id":"MoveFileWithProgressA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372736,"/size":96,"@id":"OpenWaitableTimerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227200,"/size":16,"@id":"RegDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127296,"/size":16,"@id":"WerRegisterMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146587,"/size":37,"@id":"wcscmp"}

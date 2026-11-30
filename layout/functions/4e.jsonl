@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":408836,"/size":202,"@id":"?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72768,"/size":16,"@id":"CancelIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369652,"/size":24,"@id":"CopyFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71152,"/size":16,"@id":"GetNumaHighestNodeNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139800,"/size":6,"@id":"RtlAppendUnicodeToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337808,"/size":84,"@id":"SetRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":16,"@id":"lstrcmpiW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409012,"/size":202,"@id":"?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":16,"@id":"CancelIo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369924,"/size":24,"@id":"CopyFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128352,"/size":16,"@id":"GetNumaHighestNodeNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140600,"/size":6,"@id":"RtlAppendUnicodeToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338080,"/size":84,"@id":"SetRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90432,"/size":16,"@id":"lstrcmpiW"}

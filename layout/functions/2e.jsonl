@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":328860,"/size":60,"@id":"AddBytesToHash"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341732,"/size":96,"@id":"BaseEnumAltDnsFQHostnames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140736,"/size":16,"@id":"DeleteVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384304,"/size":330,"@id":"DosPathToSessionPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70448,"/size":64,"@id":"GetProcessIoCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68768,"/size":320,"@id":"GlobalFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448536,"/size":112,"@id":"SdbGetBinaryTagData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145619,"/size":6,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329132,"/size":60,"@id":"AddBytesToHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342004,"/size":96,"@id":"BaseEnumAltDnsFQHostnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141536,"/size":16,"@id":"DeleteVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384576,"/size":330,"@id":"DosPathToSessionPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127648,"/size":64,"@id":"GetProcessIoCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126000,"/size":320,"@id":"GlobalFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448712,"/size":112,"@id":"SdbGetBinaryTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146563,"/size":6,"@id":"memcmp"}
