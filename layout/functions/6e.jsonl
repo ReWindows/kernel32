@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":467460,"/size":477,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398552,"/size":108,"@id":"CheckWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144752,"/size":16,"@id":"CreateHardLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382096,"/size":24,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130016,"/size":16,"@id":"DisableThreadLibraryCalls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129808,"/size":16,"@id":"GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385232,"/size":240,"@id":"Heap32ListFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148808,"/size":12,"@id":"NtClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406640,"/size":16,"@id":"SetConsoleNumberOfCommandsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116192,"/size":32,"@id":"TermsrvCreateRegEntry"}
