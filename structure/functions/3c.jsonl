@@ -1,0 +1,9 @@
+{"@id":"BaseSetMultiNameInReg","symbol_ids":["BaseSetMultiNameInReg"]}
+{"@id":"CreateBoundaryDescriptorA","symbol_ids":["CreateBoundaryDescriptorA"]}
+{"@id":"FindFirstIndexOfString","symbol_ids":["FindFirstIndexOfString"]}
+{"@id":"GetCurrentThread","symbol_ids":["GetCurrentThread"]}
+{"@id":"GetTimeFormatAWorker","symbol_ids":["GetTimeFormatAWorker"]}
+{"@id":"LocalHandle","symbol_ids":["LocalHandle"]}
+{"@id":"ReadInBuf","symbol_ids":["ReadInBuf"]}
+{"@id":"SetStdHandle","symbol_ids":["SetStdHandle","SetStdHandleStub"]}
+{"@id":"ZombifyActCtx","symbol_ids":["ZombifyActCtx","ZombifyActCtxStub"]}

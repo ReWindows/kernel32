@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":368284,"/size":164,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126960,"/size":16,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151248,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149632,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":16,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141408,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"TermsrvConvertSysRootToUserDir"}

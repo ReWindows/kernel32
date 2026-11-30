@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":253233,"/size":111,"@id":"BaseCreateVDMEnvironment$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414980,"/size":356,"@id":"BasepCheckDotLocalExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115440,"/size":16,"@id":"CreateFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236128,"/size":16,"@id":"EnumSystemLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115376,"/size":64,"@id":"GetExitCodeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348105,"/size":96,"@id":"GetLongPathNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397728,"/size":96,"@id":"GetTapeParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128028,"/size":84,"@id":"OOBECompleteWnfCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238816,"/size":16,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239264,"/size":16,"@id":"SetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372960,"/size":336,"@id":"WritePrivateProfileStructA"}
