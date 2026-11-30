@@ -1,14 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301136,"/size":88,"@id":"AbsoluteToUmAlQura"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":16,"@id":"AddRefActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223504,"/size":16,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215652,"/size":508,"@id":"CopyNCryptEfsProtector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118080,"/size":64,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224640,"/size":16,"@id":"FatalAppExitW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115504,"/size":16,"@id":"FormatMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119264,"/size":16,"@id":"GetACP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225440,"/size":16,"@id":"GetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225648,"/size":16,"@id":"IsDBCSLeadByteEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298532,"/size":196,"@id":"IsGregorianLeapDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":240,"@id":"IsNativeVhdBoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6560,"/size":96,"@id":"LoadImageFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396656,"/size":260,"@id":"SetTermsrvAppInstallMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29379,"/size":18,"@id":"__imp_load_WerpNotifyLoadStringResourceWorker"}
