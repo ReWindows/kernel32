@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319836,"/size":70,"@id":"CopyLangDataFromReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412574,"/size":29,"@id":"DeleteFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157792,"/size":32,"@id":"GetDateFormatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244944,"/size":32,"@id":"LocateXStateFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319964,"/size":70,"@id":"CopyLangDataFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412702,"/size":29,"@id":"DeleteFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157920,"/size":32,"@id":"GetDateFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245072,"/size":32,"@id":"LocateXStateFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80800,"/size":80,"@id":"RtlVirtualUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508432,"/size":208,"@id":"SdbGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508560,"/size":208,"@id":"SdbGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76496,"/size":104,"@id":"StringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248688,"/size":32,"@id":"WerUnregisterAppLocalDump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248816,"/size":32,"@id":"WerUnregisterAppLocalDump"}

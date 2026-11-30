@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369664,"/size":128,"@id":"BasepAnsiStringToDynamicUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369792,"/size":128,"@id":"BasepAnsiStringToDynamicUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132112,"/size":16,"@id":"CompareFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157632,"/size":32,"@id":"ExpandEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157760,"/size":32,"@id":"ExpandEnvironmentStringsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135216,"/size":16,"@id":"GetConsoleAliasesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77200,"/size":32,"@id":"GetOverlappedResult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103872,"/size":32,"@id":"RegCreateKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131272,"/size":12,"@id":"RtlpEnsureBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428448,"/size":32,"@id":"SetFirmwareEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271360,"/size":36,"@id":"SetUmsThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434172,"/size":65,"@id":"StringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428576,"/size":32,"@id":"SetFirmwareEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271488,"/size":36,"@id":"SetUmsThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434300,"/size":65,"@id":"StringLengthWorkerW"}
