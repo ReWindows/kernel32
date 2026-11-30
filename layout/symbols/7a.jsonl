@@ -5,7 +5,7 @@
 {"/rva":148502,"/size":0,"/vaddr":6442599446,"@id":"SetThreadExecutionState"}
 {"/rva":151325,"/size":0,"/vaddr":6442602269,"@id":"SleepConditionVariableCS"}
 {"/rva":152195,"/size":0,"/vaddr":6442603139,"@id":"TerminateProcess"}
-{"/rva":37792,"/size":0,"/vaddr":6442488736,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
-{"/rva":37480,"/size":0,"/vaddr":6442488424,"@id":"__imp_LoadLibraryW"}
-{"/rva":37832,"/size":0,"/vaddr":6442488776,"@id":"__xi_z"}
+{"/rva":37800,"/size":0,"/vaddr":6442488744,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
+{"/rva":37488,"/size":0,"/vaddr":6442488432,"@id":"__imp_LoadLibraryW"}
+{"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"__xi_z"}
 {"/rva":55248,"/size":0,"/vaddr":6442506192,"@id":"ext-ms-win-kernel32-process-l1-1-0_NULL_THUNK_DATA_DLN"}

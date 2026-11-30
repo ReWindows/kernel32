@@ -5,5 +5,5 @@
 {"/rva":102016,"/size":0,"/vaddr":6442552960,"@id":"GetFileAttributesTransactedA"}
 {"/rva":112617,"/size":0,"/vaddr":6442563561,"@id":"GetSystemDirectoryW"}
 {"/rva":131102,"/size":0,"/vaddr":6442582046,"@id":"PowerCreateRequest"}
-{"/rva":37568,"/size":0,"/vaddr":6442488512,"@id":"__imp_TerminateProcess"}
+{"/rva":37576,"/size":0,"/vaddr":6442488520,"@id":"__imp_TerminateProcess"}
 {"/rva":6317,"/size":18,"/vaddr":6442457261,"@id":"__imp_load_GetCurrentApplicationUserModelId"}

@@ -5,5 +5,5 @@
 {"/rva":134669,"/size":0,"/vaddr":6442585613,"@id":"ReOpenFile"}
 {"/rva":142421,"/size":0,"/vaddr":6442593365,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/rva":152334,"/size":0,"/vaddr":6442603278,"@id":"Thread32First"}
-{"/rva":37720,"/size":0,"/vaddr":6442488664,"@id":"__imp_EventSetInformation"}
-{"/rva":37512,"/size":0,"/vaddr":6442488456,"@id":"__imp_WritePrivateProfileStringW"}
+{"/rva":37728,"/size":0,"/vaddr":6442488672,"@id":"__imp_EventSetInformation"}
+{"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"__imp_WritePrivateProfileStringW"}

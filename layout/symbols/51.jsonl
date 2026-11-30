@@ -2,5 +2,5 @@
 {"/rva":99891,"/size":0,"/vaddr":6442550835,"@id":"GetCurrentThreadStackLimits"}
 {"/rva":113164,"/size":0,"/vaddr":6442564108,"@id":"GetSystemTime"}
 {"/rva":156347,"/size":0,"/vaddr":6442607291,"@id":"WaitNamedPipeA"}
-{"/rva":37760,"/size":0,"/vaddr":6442488704,"@id":"__guard_check_icall_fptr"}
+{"/rva":37768,"/size":0,"/vaddr":6442488712,"@id":"__guard_check_icall_fptr"}
 {"/rva":176520,"/size":0,"/vaddr":6442627464,"@id":"__imp_WerUnregisterMemoryBlockWorker"}

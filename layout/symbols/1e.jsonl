@@ -9,4 +9,4 @@
 {"/rva":138792,"/size":0,"/vaddr":6442589736,"@id":"ResolveDelayLoadedAPI"}
 {"/rva":153936,"/size":0,"/vaddr":6442604880,"@id":"UnregisterWait"}
 {"/rva":157899,"/size":0,"/vaddr":6442608843,"@id":"WerUnregisterExcludedMemoryBlock"}
-{"/rva":37336,"/size":0,"/vaddr":6442488280,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":37344,"/size":0,"/vaddr":6442488288,"@id":"__imp_DelayLoadFailureHook"}

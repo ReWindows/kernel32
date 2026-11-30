@@ -5,7 +5,7 @@
 {"/rva":114805,"/size":0,"/vaddr":6442565749,"@id":"GetThreadId"}
 {"/rva":117368,"/size":0,"/vaddr":6442568312,"@id":"GetVolumeNameForVolumeMountPointA"}
 {"/rva":131333,"/size":0,"/vaddr":6442582277,"@id":"PrivCopyFileExW"}
-{"/rva":37624,"/size":0,"/vaddr":6442488568,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":37632,"/size":0,"/vaddr":6442488576,"@id":"__imp_RtlVirtualUnwind"}
 {"/rva":176488,"/size":0,"/vaddr":6442627432,"@id":"__imp_UpdateResourceA"}
 {"/rva":176568,"/size":0,"/vaddr":6442627512,"@id":"__imp_WerRegisterFileWorker"}
 {"/rva":55216,"/size":0,"/vaddr":6442506160,"@id":"api-ms-win-appmodel-runtime-l1-1-2_NULL_THUNK_DATA_DLN"}
