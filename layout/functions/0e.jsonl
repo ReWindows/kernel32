@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89072,"/size":32,"@id":"GetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150096,"/size":16,"@id":"ReleaseMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248396,"/size":132,"@id":"RtlStringCbCopyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501068,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501084,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392288,"/size":16,"@id":"WriteProfileSectionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94472,"/size":900,"@id":"_BaseDllInitialize"}

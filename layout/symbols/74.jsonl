@@ -1,6 +1,6 @@
-{"/rva":583712,"/size":0,"/vaddr":6443034656,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
-{"/rva":567320,"/size":0,"/vaddr":6443018264,"@id":"??_C@_19CNLNMEBG@?$AA?4?$AAc?$AAt?$AAx@"}
-{"/rva":553952,"/size":0,"/vaddr":6443004896,"@id":"??_C@_1CM@MGBODBPC@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAp?$AAp?$AAh?$AAe@"}
+{"/rva":584128,"/size":0,"/vaddr":6443035072,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
+{"/rva":567768,"/size":0,"/vaddr":6443018712,"@id":"??_C@_19CNLNMEBG@?$AA?4?$AAc?$AAt?$AAx@"}
+{"/rva":554160,"/size":0,"/vaddr":6443005104,"@id":"??_C@_1CM@MGBODBPC@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAp?$AAp?$AAh?$AAe@"}
 {"/rva":57824,"/size":120,"/vaddr":6442508768,"@id":"BasepIsRemovableMedia"}
 {"/rva":267888,"/size":64,"/vaddr":6442718832,"@id":"BuildCommDCBAndTimeoutsA"}
 {"/rva":133184,"/size":32,"/vaddr":6442584128,"@id":"CreateBoundaryDescriptorWStub"}
@@ -8,7 +8,7 @@
 {"/rva":237536,"/size":32,"/vaddr":6442688480,"@id":"GetAppContainerNamedObjectPathStub"}
 {"/rva":325308,"/size":128,"/vaddr":6442776252,"@id":"GetHebrewDayOfYear"}
 {"/rva":151088,"/size":16,"/vaddr":6442602032,"@id":"GetTempPathA"}
-{"/rva":662737,"/size":0,"/vaddr":6443113681,"@id":"GetThreadDescription"}
+{"/rva":662721,"/size":0,"/vaddr":6443113665,"@id":"GetThreadDescription"}
 {"/rva":432784,"/size":88,"/vaddr":6442883728,"@id":"IsCompressed"}
 {"/rva":149388,"/size":12,"/vaddr":6442600332,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":428976,"/size":96,"/vaddr":6442879920,"@id":"SetConsoleHardwareState"}
@@ -17,5 +17,5 @@
 {"/rva":528416,"/size":0,"/vaddr":6442979360,"@id":"__imp_CreateFiberEx"}
 {"/rva":526704,"/size":0,"/vaddr":6442977648,"@id":"__imp_Internal_EnumTimeFormats"}
 {"/rva":531136,"/size":0,"/vaddr":6442982080,"@id":"__imp_NeedCurrentDirectoryForExePathA"}
-{"/rva":597480,"/size":0,"/vaddr":6443048424,"@id":"__real@405fa66666666666"}
+{"/rva":597464,"/size":0,"/vaddr":6443048408,"@id":"__real@405fa66666666666"}
 {"/rva":732384,"/size":0,"/vaddr":6443183328,"@id":"pfnTermsrvSyncUserIniFile"}

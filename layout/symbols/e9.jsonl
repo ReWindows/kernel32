@@ -1,14 +1,14 @@
 {"/rva":546640,"/size":0,"/vaddr":6442997584,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":575456,"/size":0,"/vaddr":6443026400,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
+{"/rva":575904,"/size":0,"/vaddr":6443026848,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
 {"/rva":550208,"/size":0,"/vaddr":6443001152,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa@"}
 {"/rva":293252,"/size":120,"/vaddr":6442744196,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/rva":525888,"/size":0,"/vaddr":6442976832,"@id":"BaseDotExeSuffixName"}
+{"/rva":526016,"/size":0,"/vaddr":6442976960,"@id":"BaseDotExeSuffixName"}
 {"/rva":235440,"/size":0,"/vaddr":6442686384,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":222932,"/size":492,"/vaddr":6442673876,"@id":"BasepLoadAppInitDlls"}
 {"/rva":134064,"/size":32,"/vaddr":6442585008,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":149824,"/size":16,"/vaddr":6442600768,"@id":"CreateEventExA"}
 {"/rva":150496,"/size":16,"/vaddr":6442601440,"@id":"FindFirstChangeNotificationA"}
-{"/rva":656785,"/size":0,"/vaddr":6443107729,"@id":"GetCurrentPackageInfo"}
+{"/rva":656769,"/size":0,"/vaddr":6443107713,"@id":"GetCurrentPackageInfo"}
 {"/rva":89552,"/size":0,"/vaddr":6442540496,"@id":"GetQueuedCompletionStatus"}
 {"/rva":97152,"/size":0,"/vaddr":6442548096,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":151152,"/size":16,"/vaddr":6442602096,"@id":"GetVolumeInformationW"}
@@ -21,7 +21,7 @@
 {"/rva":139728,"/size":32,"/vaddr":6442590672,"@id":"SearchPathWStub"}
 {"/rva":243712,"/size":32,"/vaddr":6442694656,"@id":"SetProcessWorkingSetSizeExStub"}
 {"/rva":130656,"/size":64,"/vaddr":6442581600,"@id":"SortCloseHandle"}
-{"/rva":560096,"/size":0,"/vaddr":6443011040,"@id":"StorageServerDisallowedHashes"}
+{"/rva":560544,"/size":0,"/vaddr":6443011488,"@id":"StorageServerDisallowedHashes"}
 {"/rva":152128,"/size":16,"/vaddr":6442603072,"@id":"SwitchToFiber"}
 {"/rva":424304,"/size":176,"/vaddr":6442875248,"@id":"TermsrvCheckIniSync"}
 {"/rva":150208,"/size":16,"/vaddr":6442601152,"@id":"WaitForMultipleObjectsEx"}

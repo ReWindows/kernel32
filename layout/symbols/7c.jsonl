@@ -1,11 +1,11 @@
-{"/rva":594856,"/size":0,"/vaddr":6443045800,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
-{"/rva":573720,"/size":0,"/vaddr":6443024664,"@id":"??_C@_0CH@IHDEKAAG@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":582752,"/size":0,"/vaddr":6443033696,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
+{"/rva":594840,"/size":0,"/vaddr":6443045784,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
+{"/rva":574168,"/size":0,"/vaddr":6443025112,"@id":"??_C@_0CH@IHDEKAAG@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":583168,"/size":0,"/vaddr":6443034112,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
 {"/rva":235344,"/size":0,"/vaddr":6442686288,"@id":"BaseCleanupAppcompatCacheSupport"}
 {"/rva":372528,"/size":244,"/vaddr":6442823472,"@id":"BasepQueryIoRateControlInformationCallback"}
 {"/rva":318860,"/size":380,"/vaddr":6442769804,"@id":"GetGregorianWeekOfYearFullDays"}
 {"/rva":238384,"/size":0,"/vaddr":6442689328,"@id":"GetProcessShutdownParameters"}
-{"/rva":661736,"/size":0,"/vaddr":6443112680,"@id":"GetStagedPackagePathByFullName"}
+{"/rva":661720,"/size":0,"/vaddr":6443112664,"@id":"GetStagedPackagePathByFullName"}
 {"/rva":148272,"/size":0,"/vaddr":6442599216,"@id":"GetThreadUILanguage"}
 {"/rva":122784,"/size":0,"/vaddr":6442573728,"@id":"QueryActCtxW"}
 {"/rva":431248,"/size":96,"/vaddr":6442882192,"@id":"SetConsoleFont"}
@@ -17,6 +17,6 @@
 {"/rva":532160,"/size":0,"/vaddr":6442983104,"@id":"__imp_RegSaveKeyExW"}
 {"/rva":534200,"/size":0,"/vaddr":6442985144,"@id":"__imp_RtlDisableThreadProfiling"}
 {"/rva":536824,"/size":0,"/vaddr":6442987768,"@id":"__imp_ZwQuerySystemInformation"}
-{"/rva":596128,"/size":0,"/vaddr":6443047072,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":596112,"/size":0,"/vaddr":6443047056,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":148336,"/size":36,"/vaddr":6442599280,"@id":"__security_check_cookie"}
 {"/rva":550048,"/size":0,"/vaddr":6443000992,"@id":"__sz_RPCRT4_dll"}

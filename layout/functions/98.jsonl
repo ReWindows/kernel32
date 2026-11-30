@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88736,"/size":144,"@id":"IsBadReadPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233824,"/size":80,"@id":"IsBadStringPtrA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138800,"/size":32,"@id":"RtlCaptureStackBackTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494676,"/size":160,"@id":"SdbReadQWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494692,"/size":160,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495088,"/size":376,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130560,"/size":32,"@id":"SetUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444928,"/size":2368,"@id":"WerpLaunchAeDebug"}

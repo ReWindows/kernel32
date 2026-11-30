@@ -1,13 +1,13 @@
-{"/rva":595320,"/size":0,"/vaddr":6443046264,"@id":"??_C@_0BL@IBJIFFMD@SdbpCheckPackageAttributes@"}
-{"/rva":583032,"/size":0,"/vaddr":6443033976,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":580640,"/size":0,"/vaddr":6443031584,"@id":"??_C@_0EB@LHOBINCJ@AslPathBuildSignatureForInterne@"}
+{"/rva":595304,"/size":0,"/vaddr":6443046248,"@id":"??_C@_0BL@IBJIFFMD@SdbpCheckPackageAttributes@"}
+{"/rva":583448,"/size":0,"/vaddr":6443034392,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":581056,"/size":0,"/vaddr":6443032000,"@id":"??_C@_0EB@LHOBINCJ@AslPathBuildSignatureForInterne@"}
 {"/rva":322708,"/size":100,"/vaddr":6442773652,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
 {"/rva":237664,"/size":32,"/vaddr":6442688608,"@id":"GetCachedSigningLevelStub"}
 {"/rva":273840,"/size":80,"/vaddr":6442724784,"@id":"GetComPlusPackageInstallStatus"}
 {"/rva":319828,"/size":264,"/vaddr":6442770772,"@id":"GetEraOffsets"}
 {"/rva":75392,"/size":40,"/vaddr":6442526336,"@id":"GlobalGetAtomNameW"}
 {"/rva":239200,"/size":0,"/vaddr":6442690144,"@id":"InitializeContext"}
-{"/rva":668102,"/size":0,"/vaddr":6443119046,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/rva":668086,"/size":0,"/vaddr":6443119030,"@id":"LocalSystemTimeToLocalFileTime"}
 {"/rva":130224,"/size":32,"/vaddr":6442581168,"@id":"RaiseExceptionStub"}
 {"/rva":122944,"/size":0,"/vaddr":6442573888,"@id":"SetEnvironmentVariableA"}
 {"/rva":244000,"/size":16,"/vaddr":6442694944,"@id":"SetVolumeMountPointWStub"}
@@ -17,4 +17,4 @@
 {"/rva":533056,"/size":0,"/vaddr":6442984000,"@id":"__imp_GetVersionExW"}
 {"/rva":535312,"/size":0,"/vaddr":6442986256,"@id":"__imp_NtFsControlFile"}
 {"/rva":534416,"/size":0,"/vaddr":6442985360,"@id":"__imp_NtQueryInstallUILanguage"}
-{"/rva":598096,"/size":0,"/vaddr":6443049040,"@id":"__real@40e193e4680105b9"}
+{"/rva":598080,"/size":0,"/vaddr":6443049024,"@id":"__real@40e193e4680105b9"}

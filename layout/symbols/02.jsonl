@@ -1,9 +1,9 @@
-{"/rva":589664,"/size":0,"/vaddr":6443040608,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":587992,"/size":0,"/vaddr":6443038936,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
-{"/rva":594920,"/size":0,"/vaddr":6443045864,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
-{"/rva":571848,"/size":0,"/vaddr":6443022792,"@id":"??_C@_0DI@INPCKCCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5done?5@"}
-{"/rva":551280,"/size":0,"/vaddr":6443002224,"@id":"??_C@_1CA@PGNOOACL@?$AAS?$AAB?$AA_?$AAE?$AAN?$AAA?$AAB?$AAL?$AAE?$AA_?$AAT?$AAR?$AAA?$AAC?$AAE@"}
-{"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
+{"/rva":589648,"/size":0,"/vaddr":6443040592,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
+{"/rva":587976,"/size":0,"/vaddr":6443038920,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":594904,"/size":0,"/vaddr":6443045848,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
+{"/rva":572296,"/size":0,"/vaddr":6443023240,"@id":"??_C@_0DI@INPCKCCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5done?5@"}
+{"/rva":551488,"/size":0,"/vaddr":6443002432,"@id":"??_C@_1CA@PGNOOACL@?$AAS?$AAB?$AA_?$AAE?$AAN?$AAA?$AAB?$AAL?$AAE?$AA_?$AAT?$AAR?$AAA?$AAC?$AAE@"}
+{"/rva":568256,"/size":0,"/vaddr":6443019200,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
 {"/rva":337336,"/size":76,"/vaddr":6442788280,"@id":"?NormalizeLongitude@Longitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":438564,"/size":438,"/vaddr":6442889508,"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z"}
 {"/rva":235472,"/size":0,"/vaddr":6442686416,"@id":"BaseInitAppcompatCacheSupport"}
@@ -16,7 +16,7 @@
 {"/rva":244240,"/size":32,"/vaddr":6442695184,"@id":"UnregisterBadMemoryNotificationStub"}
 {"/rva":99584,"/size":0,"/vaddr":6442550528,"@id":"VirtualAlloc"}
 {"/rva":156352,"/size":139,"/vaddr":6442607296,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":685056,"/size":0,"/vaddr":6443136000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
+{"/rva":685040,"/size":0,"/vaddr":6443135984,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
 {"/rva":531392,"/size":0,"/vaddr":6442982336,"@id":"__imp_QueryProcessAffinityUpdateMode"}
 {"/rva":535088,"/size":0,"/vaddr":6442986032,"@id":"__imp_RtlEqualSid"}
 {"/rva":534776,"/size":0,"/vaddr":6442985720,"@id":"__imp_RtlGetUmsCompletionListEvent"}

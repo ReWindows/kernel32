@@ -1,4 +1,4 @@
-{"/rva":589968,"/size":0,"/vaddr":6443040912,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
+{"/rva":589952,"/size":0,"/vaddr":6443040896,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":293080,"/size":172,"/vaddr":6442744024,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
 {"/rva":29184,"/size":136,"/vaddr":6442480128,"@id":"AdjustCalendarDate"}
 {"/rva":155248,"/size":451,"/vaddr":6442606192,"@id":"AicFinishPackageActivation"}
@@ -11,7 +11,7 @@
 {"/rva":151648,"/size":16,"/vaddr":6442602592,"@id":"GetCalendarInfoEx"}
 {"/rva":302448,"/size":228,"/vaddr":6442753392,"@id":"GetCalendarWeekNumber"}
 {"/procedure_size":29,"/rva":160576,"/size":29,"/vaddr":6442611520,"@id":"MoveFileTransactedW$fin$0"}
-{"/rva":669120,"/size":0,"/vaddr":6443120064,"@id":"OpenPackageInfoByFullName"}
+{"/rva":669104,"/size":0,"/vaddr":6443120048,"@id":"OpenPackageInfoByFullName"}
 {"/procedure_size":40,"/rva":113288,"/size":40,"/vaddr":6442564232,"@id":"ReadInterruptTick"}
 {"/rva":242448,"/size":0,"/vaddr":6442693392,"@id":"RegQueryValueExA"}
 {"/rva":119536,"/size":0,"/vaddr":6442570480,"@id":"RtlLookupFunctionEntry#1"}

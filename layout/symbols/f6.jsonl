@@ -1,8 +1,8 @@
-{"/rva":559184,"/size":0,"/vaddr":6443010128,"@id":"??_C@_0CI@MMKEEBNH@SXS?3?5?$CFs?$CI?$CJ?5Bad?5lpApplication?5nam@"}
+{"/rva":559632,"/size":0,"/vaddr":6443010576,"@id":"??_C@_0CI@MMKEEBNH@SXS?3?5?$CFs?$CI?$CJ?5Bad?5lpApplication?5nam@"}
 {"/rva":550248,"/size":0,"/vaddr":6443001192,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":564976,"/size":0,"/vaddr":6443015920,"@id":"??_C@_1BK@JLAJAIHB@?$AA?$CF?$AA?4?$AA1?$AA6?$AAl?$AAs?$AA?$HM?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
-{"/rva":558344,"/size":0,"/vaddr":6443009288,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
-{"/rva":585064,"/size":0,"/vaddr":6443036008,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":565424,"/size":0,"/vaddr":6443016368,"@id":"??_C@_1BK@JLAJAIHB@?$AA?$CF?$AA?4?$AA1?$AA6?$AAl?$AAs?$AA?$HM?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
+{"/rva":558792,"/size":0,"/vaddr":6443009736,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
+{"/rva":556088,"/size":0,"/vaddr":6443007032,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":292576,"/size":64,"/vaddr":6442743520,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
 {"/rva":460084,"/size":76,"/vaddr":6442911028,"@id":"AslFileClose"}
 {"/rva":66364,"/size":424,"/vaddr":6442517308,"@id":"AslFileMappingCreate"}
@@ -18,8 +18,8 @@
 {"/rva":112144,"/size":0,"/vaddr":6442563088,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":244912,"/size":32,"/vaddr":6442695856,"@id":"WriteProcessMemoryStub"}
 {"/rva":732192,"/size":0,"/vaddr":6443183136,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUyzhvUdrmDCUxorvmgUwzbglmzUlyquivUznwGEUyzhvwooOlyq@kernel32"}
-{"/rva":685776,"/size":0,"/vaddr":6443136720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":684096,"/size":0,"/vaddr":6443135040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":685760,"/size":0,"/vaddr":6443136704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":684080,"/size":0,"/vaddr":6443135024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":527976,"/size":0,"/vaddr":6442978920,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":531128,"/size":0,"/vaddr":6442982072,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":761872,"/size":0,"/vaddr":6443212816,"@id":"__imp_RpcBindingFromStringBindingW"}

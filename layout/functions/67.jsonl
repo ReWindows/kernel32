@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47368,"/size":132,"@id":"GetSystemWindowsDirectoryW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116816,"/size":32,"@id":"OpenThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243136,"/size":32,"@id":"RtlUnwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505184,"/size":80,"@id":"SdbpCheckOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505200,"/size":80,"@id":"SdbpCheckOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151872,"/size":16,"@id":"SetCommConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274368,"/size":16,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438529,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}

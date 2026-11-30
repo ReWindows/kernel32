@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323676,"/size":80,"@id":"IsValidUmAlQuraDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240784,"/size":32,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151312,"/size":16,"@id":"RemoveDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501584,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506004,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501600,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506020,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70112,"/size":72,"@id":"SdbpGetTagHeadSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93072,"/size":32,"@id":"TermsrvOpenRegEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112548,"/size":172,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

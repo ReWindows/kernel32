@@ -1,6 +1,6 @@
-{"/rva":590584,"/size":0,"/vaddr":6443041528,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":590568,"/size":0,"/vaddr":6443041512,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
 {"/rva":295532,"/size":552,"/vaddr":6442746476,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
-{"/rva":513624,"/size":200,"/vaddr":6442964568,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/rva":513640,"/size":200,"/vaddr":6442964584,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/rva":223424,"/size":160,"/vaddr":6442674368,"@id":"BeepImplementation"}
 {"/rva":396592,"/size":176,"/vaddr":6442847536,"@id":"CopyFileA"}
 {"/rva":237280,"/size":32,"/vaddr":6442688224,"@id":"FatalAppExitAStub"}
@@ -10,9 +10,9 @@
 {"/rva":242192,"/size":128,"/vaddr":6442693136,"@id":"RegQueryInfoKeyAStub"}
 {"/rva":472096,"/size":152,"/vaddr":6442923040,"@id":"RtlStringCbCopyNW"}
 {"/procedure_size":32,"/rva":160073,"/size":32,"/vaddr":6442611017,"@id":"ThpCreateRawSnap$filt$0"}
-{"/rva":684976,"/size":0,"/vaddr":6443135920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":684960,"/size":0,"/vaddr":6443135904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":527288,"/size":0,"/vaddr":6442978232,"@id":"__imp_GetNumberOfConsoleInputEvents"}
 {"/rva":535336,"/size":0,"/vaddr":6442986280,"@id":"__imp_LdrAddRefDll"}
 {"/rva":533472,"/size":0,"/vaddr":6442984416,"@id":"__imp_SetDynamicTimeZoneInformation"}
-{"/rva":597536,"/size":0,"/vaddr":6443048480,"@id":"__real@4062f8ac083126e9"}
+{"/rva":597520,"/size":0,"/vaddr":6443048464,"@id":"__real@4062f8ac083126e9"}
 {"/rva":156551,"/size":12,"/vaddr":6442607495,"@id":"memset"}

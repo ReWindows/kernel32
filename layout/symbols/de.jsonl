@@ -1,6 +1,6 @@
-{"/rva":588328,"/size":0,"/vaddr":6443039272,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
+{"/rva":588312,"/size":0,"/vaddr":6443039256,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":327792,"/size":116,"/vaddr":6442778736,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/rva":644408,"/size":0,"/vaddr":6443095352,"@id":"AppPolicyGetThreadInitializationType"}
+{"/rva":644392,"/size":0,"/vaddr":6443095336,"@id":"AppPolicyGetThreadInitializationType"}
 {"/rva":325044,"/size":92,"/vaddr":6442775988,"@id":"ConvertSystemTimeToHebrewDateTime"}
 {"/rva":152064,"/size":16,"/vaddr":6442603008,"@id":"ConvertThreadToFiberEx"}
 {"/rva":37708,"/size":120,"/vaddr":6442488652,"@id":"CptpGetEnvironmentVariable"}
@@ -12,12 +12,12 @@
 {"/rva":241824,"/size":0,"/vaddr":6442692768,"@id":"RegEnumValueW"}
 {"/rva":106768,"/size":32,"/vaddr":6442557712,"@id":"SetThreadLocaleStub"}
 {"/rva":521424,"/size":0,"/vaddr":6442972368,"@id":"StringTableInstallers"}
-{"/rva":557864,"/size":0,"/vaddr":6443008808,"@id":"UACUnhandledErrorElevationRequired"}
-{"/rva":684356,"/size":0,"/vaddr":6443135300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":558312,"/size":0,"/vaddr":6443009256,"@id":"UACUnhandledErrorElevationRequired"}
+{"/rva":684340,"/size":0,"/vaddr":6443135284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":531600,"/size":0,"/vaddr":6442982544,"@id":"__imp_GetProcessHandleCount"}
 {"/rva":529480,"/size":0,"/vaddr":6442980424,"@id":"__imp_GetQueuedCompletionStatus"}
 {"/rva":532352,"/size":0,"/vaddr":6442983296,"@id":"__imp_RegLoadKeyW"}
 {"/rva":761928,"/size":0,"/vaddr":6443212872,"@id":"__imp_RpcStringFreeW"}
 {"/rva":536808,"/size":0,"/vaddr":6442987752,"@id":"__imp_RtlNtPathNameToDosPathName"}
-{"/rva":597600,"/size":0,"/vaddr":6443048544,"@id":"__real@4066de6666666666"}
+{"/rva":597584,"/size":0,"/vaddr":6443048528,"@id":"__real@4066de6666666666"}
 {"/rva":534072,"/size":0,"/vaddr":6442985016,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

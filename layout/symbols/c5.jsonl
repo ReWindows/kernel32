@@ -8,11 +8,11 @@
 {"/rva":237904,"/size":0,"/vaddr":6442688848,"@id":"GetEnabledXStateFeatures"}
 {"/rva":238416,"/size":32,"/vaddr":6442689360,"@id":"GetProcessWorkingSetSizeExStub"}
 {"/rva":240544,"/size":0,"/vaddr":6442691488,"@id":"NotifyMountMgr"}
-{"/rva":669443,"/size":0,"/vaddr":6443120387,"@id":"OpenThreadToken"}
+{"/rva":669427,"/size":0,"/vaddr":6443120371,"@id":"OpenThreadToken"}
 {"/rva":272096,"/size":64,"/vaddr":6442723040,"@id":"PrepareTape"}
 {"/rva":135088,"/size":32,"/vaddr":6442586032,"@id":"QueueUserWorkItemStub"}
 {"/rva":241360,"/size":0,"/vaddr":6442692304,"@id":"RegDeleteKeyExA"}
-{"/rva":502544,"/size":312,"/vaddr":6442953488,"@id":"SdbpCheckMatchingText"}
+{"/rva":502560,"/size":312,"/vaddr":6442953504,"@id":"SdbpCheckMatchingText"}
 {"/rva":429312,"/size":112,"/vaddr":6442880256,"@id":"SetConsolePalette"}
 {"/rva":243456,"/size":0,"/vaddr":6442694400,"@id":"SetDynamicTimeZoneInformation"}
 {"/rva":10048,"/size":3024,"/vaddr":6442460992,"@id":"SortFindString"}
@@ -22,5 +22,5 @@
 {"/rva":534608,"/size":0,"/vaddr":6442985552,"@id":"__imp_RtlDoesFileExists_U"}
 {"/rva":536184,"/size":0,"/vaddr":6442987128,"@id":"__imp_RtlQueryProcessDebugInformation"}
 {"/rva":533512,"/size":0,"/vaddr":6442984456,"@id":"__imp_SetTimeZoneInformation"}
-{"/rva":598184,"/size":0,"/vaddr":6443049128,"@id":"__real@40f193e33de3fbbd"}
-{"/rva":598608,"/size":0,"/vaddr":6443049552,"@id":"__xmm@bfc72f5dbb9cf9a03f99c9d5a187a4a5"}
+{"/rva":598168,"/size":0,"/vaddr":6443049112,"@id":"__real@40f193e33de3fbbd"}
+{"/rva":598592,"/size":0,"/vaddr":6443049536,"@id":"__xmm@bfc72f5dbb9cf9a03f99c9d5a187a4a5"}

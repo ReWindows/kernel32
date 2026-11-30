@@ -1,7 +1,7 @@
-{"/rva":553644,"/size":0,"/vaddr":6443004588,"@id":"??_C@_05PEIPJGAE@?$CBsfx?$CB@"}
-{"/rva":558812,"/size":0,"/vaddr":6443009756,"@id":"??_C@_06HMBJFBMK@XON?$DNON@"}
-{"/rva":580432,"/size":0,"/vaddr":6443031376,"@id":"??_C@_0BO@CPEFNMGF@AslPathBuildSignatureLongpath@"}
-{"/rva":551696,"/size":0,"/vaddr":6443002640,"@id":"??_C@_1BK@IMCFOCEA@?$AA?2?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":553852,"/size":0,"/vaddr":6443004796,"@id":"??_C@_05PEIPJGAE@?$CBsfx?$CB@"}
+{"/rva":559260,"/size":0,"/vaddr":6443010204,"@id":"??_C@_06HMBJFBMK@XON?$DNON@"}
+{"/rva":580848,"/size":0,"/vaddr":6443031792,"@id":"??_C@_0BO@CPEFNMGF@AslPathBuildSignatureLongpath@"}
+{"/rva":551904,"/size":0,"/vaddr":6443002848,"@id":"??_C@_1BK@IMCFOCEA@?$AA?2?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":549024,"/size":0,"/vaddr":6442999968,"@id":"??_C@_1BK@OADCIHHB@?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":547424,"/size":0,"/vaddr":6442998368,"@id":"??_C@_1GM@OIFCPHHB@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":235152,"/size":32,"/vaddr":6442686096,"@id":"AllocateUserPhysicalPagesNumaStub"}
@@ -9,12 +9,12 @@
 {"/rva":105104,"/size":352,"/vaddr":6442556048,"@id":"ByteMatch"}
 {"/rva":235920,"/size":0,"/vaddr":6442686864,"@id":"CreateHardLinkA"}
 {"/procedure_size":133,"/rva":271136,"/size":133,"/vaddr":6442722080,"@id":"DeviceNameCompare"}
-{"/rva":556968,"/size":0,"/vaddr":6443007912,"@id":"FREEFILEPROTECTORLIST_NAME"}
+{"/rva":557416,"/size":0,"/vaddr":6443008360,"@id":"FREEFILEPROTECTORLIST_NAME"}
 {"/rva":99552,"/size":0,"/vaddr":6442550496,"@id":"FlsGetValue"}
 {"/rva":132768,"/size":32,"/vaddr":6442583712,"@id":"GetDateFormatWStub"}
 {"/rva":150832,"/size":16,"/vaddr":6442601776,"@id":"GetFileAttributesA"}
 {"/procedure_size":108,"/rva":249904,"/size":108,"/vaddr":6442700848,"@id":"GetFriendlyMatchComm"}
-{"/rva":669603,"/size":0,"/vaddr":6443120547,"@id":"PackageFamilyNameFromFullName"}
+{"/rva":669587,"/size":0,"/vaddr":6443120531,"@id":"PackageFamilyNameFromFullName"}
 {"/rva":240880,"/size":0,"/vaddr":6442691824,"@id":"PssWalkMarkerRewind"}
 {"/rva":148144,"/size":0,"/vaddr":6442599088,"@id":"ReadDirectoryChangesW"}
 {"/rva":69620,"/size":136,"/vaddr":6442520564,"@id":"SdbFindFirstTagRef"}

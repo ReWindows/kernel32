@@ -1,8 +1,8 @@
-{"/rva":590736,"/size":0,"/vaddr":6443041680,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
-{"/rva":593192,"/size":0,"/vaddr":6443044136,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
-{"/rva":588048,"/size":0,"/vaddr":6443038992,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
-{"/rva":586000,"/size":0,"/vaddr":6443036944,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
-{"/rva":572264,"/size":0,"/vaddr":6443023208,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":590720,"/size":0,"/vaddr":6443041664,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
+{"/rva":593176,"/size":0,"/vaddr":6443044120,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
+{"/rva":588032,"/size":0,"/vaddr":6443038976,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
+{"/rva":585984,"/size":0,"/vaddr":6443036928,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
+{"/rva":572712,"/size":0,"/vaddr":6443023656,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":549264,"/size":0,"/vaddr":6443000208,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":60852,"/size":404,"/vaddr":6442511796,"@id":"AslPathIsTemporaryDirectory"}
 {"/rva":152256,"/size":16,"/vaddr":6442603200,"@id":"CreatePseudoConsole"}
@@ -10,7 +10,7 @@
 {"/rva":139856,"/size":32,"/vaddr":6442590800,"@id":"ExpandEnvironmentStringsAStub"}
 {"/rva":545784,"/size":0,"/vaddr":6442996728,"@id":"GUID_DEFAULT_SORT_ID"}
 {"/rva":153360,"/size":16,"/vaddr":6442604304,"@id":"GetConsoleAliasesW"}
-{"/rva":655943,"/size":0,"/vaddr":6443106887,"@id":"GetConsoleInputExeNameW"}
+{"/rva":655927,"/size":0,"/vaddr":6443106871,"@id":"GetConsoleInputExeNameW"}
 {"/rva":24608,"/size":764,"/vaddr":6442475552,"@id":"GetGeoInfoW"}
 {"/rva":238032,"/size":0,"/vaddr":6442688976,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":322808,"/size":140,"/vaddr":6442773752,"@id":"GetUmAlQuraDayOfYear"}
@@ -23,5 +23,5 @@
 {"/rva":527560,"/size":0,"/vaddr":6442978504,"@id":"__imp_ReadConsoleOutputAttribute"}
 {"/rva":534824,"/size":0,"/vaddr":6442985768,"@id":"__imp_RtlCreateEnvironment"}
 {"/rva":536952,"/size":0,"/vaddr":6442987896,"@id":"__imp_RtlFreeHeap"}
-{"/rva":597512,"/size":0,"/vaddr":6443048456,"@id":"__real@4062433333333333"}
+{"/rva":597496,"/size":0,"/vaddr":6443048440,"@id":"__real@4062433333333333"}
 {"/rva":522224,"/size":0,"/vaddr":6442973168,"@id":"_load_config_used"}

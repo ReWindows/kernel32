@@ -1,4 +1,4 @@
-{"/rva":585144,"/size":0,"/vaddr":6443036088,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm@"}
+{"/rva":556168,"/size":0,"/vaddr":6443007112,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm@"}
 {"/rva":100176,"/size":460,"/vaddr":6442551120,"@id":"BaseCheckElevation"}
 {"/rva":101420,"/size":212,"/vaddr":6442552364,"@id":"BasepCheckFusion"}
 {"/rva":545896,"/size":0,"/vaddr":6442996840,"@id":"CompatUserModeQueryStart"}
@@ -22,5 +22,5 @@
 {"/rva":528272,"/size":0,"/vaddr":6442979216,"@id":"__imp_GetLastError"}
 {"/rva":531176,"/size":0,"/vaddr":6442982120,"@id":"__imp_PssWalkSnapshot"}
 {"/rva":536112,"/size":0,"/vaddr":6442987056,"@id":"__imp_RtlDeregisterWait"}
-{"/rva":597336,"/size":0,"/vaddr":6443048280,"@id":"__real@404ff592b7fe08af"}
+{"/rva":597320,"/size":0,"/vaddr":6443048264,"@id":"__real@404ff592b7fe08af"}
 {"/rva":733040,"/size":0,"/vaddr":6443183984,"@id":"gpTermsrvCopyIniFile"}

@@ -1,8 +1,8 @@
-{"/rva":587968,"/size":0,"/vaddr":6443038912,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
-{"/rva":571904,"/size":0,"/vaddr":6443022848,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
-{"/rva":552768,"/size":0,"/vaddr":6443003712,"@id":"??_C@_0O@HEPPOCF@JR?4Inno?4Setup@"}
-{"/rva":558128,"/size":0,"/vaddr":6443009072,"@id":"??_C@_1BG@MHMNFMEJ@?$AAS?$AAE?$AAR?$AAI?$AAA?$AAL?$AAC?$AAO?$AAM?$AAM@"}
-{"/rva":558592,"/size":0,"/vaddr":6443009536,"@id":"??_C@_1CK@KABAJBPL@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5@"}
+{"/rva":587952,"/size":0,"/vaddr":6443038896,"@id":"??_C@_0BG@PJIIIGBK@FileSize?5?5?5?5?5?5?3?5?$CFI64u@"}
+{"/rva":572352,"/size":0,"/vaddr":6443023296,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
+{"/rva":552976,"/size":0,"/vaddr":6443003920,"@id":"??_C@_0O@HEPPOCF@JR?4Inno?4Setup@"}
+{"/rva":558576,"/size":0,"/vaddr":6443009520,"@id":"??_C@_1BG@MHMNFMEJ@?$AAS?$AAE?$AAR?$AAI?$AAA?$AAL?$AAC?$AAO?$AAM?$AAM@"}
+{"/rva":559040,"/size":0,"/vaddr":6443009984,"@id":"??_C@_1CK@KABAJBPL@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5@"}
 {"/rva":547536,"/size":0,"/vaddr":6442998480,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":367848,"/size":268,"/vaddr":6442818792,"@id":"BaseParseDnsName"}
 {"/rva":100952,"/size":268,"/vaddr":6442551896,"@id":"CompatCachepGetFlags"}
@@ -18,5 +18,5 @@
 {"/rva":531664,"/size":0,"/vaddr":6442982608,"@id":"__imp_GetProcessPriorityBoost"}
 {"/rva":532848,"/size":0,"/vaddr":6442983792,"@id":"__imp_OpenMutexW"}
 {"/rva":532208,"/size":0,"/vaddr":6442983152,"@id":"__imp_RegQueryValueExW"}
-{"/rva":598368,"/size":0,"/vaddr":6443049312,"@id":"__xmm@3f6f7d73c9257860bee2dfd694ccab3f"}
+{"/rva":598352,"/size":0,"/vaddr":6443049296,"@id":"__xmm@3f6f7d73c9257860bee2dfd694ccab3f"}
 {"/procedure_size":24,"/rva":160546,"/size":24,"/vaddr":6442611490,"@id":"lstrcpyW$filt$0"}

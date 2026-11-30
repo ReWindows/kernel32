@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150800,"/size":16,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241072,"/size":32,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72736,"/size":96,"@id":"SdbpInitializeMatchers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508304,"/size":28,"@id":"SdbpMatchOne"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":28,"@id":"SdbpMatchOne"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":16,"@id":"SetFileInformationByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151456,"/size":16,"@id":"SetFileValidData"}

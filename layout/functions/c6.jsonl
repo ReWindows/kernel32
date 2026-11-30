@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134288,"/size":32,"@id":"MoveFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149292,"/size":12,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71076,"/size":356,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496432,"/size":988,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496448,"/size":988,"@id":"SdbResolveDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72332,"/size":72,"@id":"SdbpGetBinaryRuntimePlatform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122848,"/size":32,"@id":"TermsrvDeleteKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265992,"/size":344,"@id":"Upload16BitUTCData"}

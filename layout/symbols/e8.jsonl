@@ -1,6 +1,6 @@
-{"/rva":560592,"/size":0,"/vaddr":6443011536,"@id":"??_C@_0BB@DGDDHAAA@PADDINGXXPADDING@"}
-{"/rva":588824,"/size":0,"/vaddr":6443039768,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
-{"/rva":592664,"/size":0,"/vaddr":6443043608,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
+{"/rva":561040,"/size":0,"/vaddr":6443011984,"@id":"??_C@_0BB@DGDDHAAA@PADDINGXXPADDING@"}
+{"/rva":588808,"/size":0,"/vaddr":6443039752,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
+{"/rva":592648,"/size":0,"/vaddr":6443043592,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
 {"/rva":235152,"/size":0,"/vaddr":6442686096,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":71516,"/size":120,"/vaddr":6442522460,"@id":"AslFileMappingDelete"}
 {"/rva":65540,"/size":140,"/vaddr":6442516484,"@id":"AslFileMappingEnsureMappedAs"}
@@ -28,4 +28,4 @@
 {"/rva":534272,"/size":0,"/vaddr":6442985216,"@id":"__imp_RtlSubAuthorityCountSid"}
 {"/rva":528816,"/size":0,"/vaddr":6442979760,"@id":"__imp_SetFileValidData"}
 {"/rva":536744,"/size":0,"/vaddr":6442987688,"@id":"__imp_ZwOpenFile"}
-{"/rva":598112,"/size":0,"/vaddr":6443049056,"@id":"__real@40e1940b6eac8605"}
+{"/rva":598096,"/size":0,"/vaddr":6443049040,"@id":"__real@40e1940b6eac8605"}

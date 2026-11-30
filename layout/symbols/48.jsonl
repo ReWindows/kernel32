@@ -1,7 +1,7 @@
-{"/rva":558152,"/size":0,"/vaddr":6443009096,"@id":"??_C@_0BF@MLHPGPJF@drvCommConfigDialogW@"}
-{"/rva":570576,"/size":0,"/vaddr":6443021520,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
-{"/rva":567932,"/size":0,"/vaddr":6443018876,"@id":"??_C@_13ENNFDPBH@?$AA_@"}
-{"/rva":578016,"/size":0,"/vaddr":6443028960,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":558600,"/size":0,"/vaddr":6443009544,"@id":"??_C@_0BF@MLHPGPJF@drvCommConfigDialogW@"}
+{"/rva":571024,"/size":0,"/vaddr":6443021968,"@id":"??_C@_0DO@LCAKHDML@WER?1CrashAPI?3?$CFu?3?5ERROR?5Final?5ga@"}
+{"/rva":568380,"/size":0,"/vaddr":6443019324,"@id":"??_C@_13ENNFDPBH@?$AA_@"}
+{"/rva":556032,"/size":0,"/vaddr":6443006976,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":336728,"/size":188,"/vaddr":6442787672,"@id":"?EstimatePrior@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@SANVLongitude@2345@VMomentInUniversalTime@2345@@Z"}
 {"/procedure_size":34,"/rva":155699,"/size":34,"/vaddr":6442606643,"@id":"AicFinishPackageActivation$filt$0"}
 {"/procedure_size":40,"/rva":480877,"/size":40,"/vaddr":6442931821,"@id":"AslpFileGetChecksum$filt$0"}
@@ -11,11 +11,11 @@
 {"/rva":418240,"/size":32,"/vaddr":6442869184,"@id":"GetFirmwareEnvironmentVariableA"}
 {"/rva":238000,"/size":32,"/vaddr":6442688944,"@id":"GetLargePageMinimumStub"}
 {"/rva":88240,"/size":224,"/vaddr":6442539184,"@id":"GlobalUnlock"}
-{"/rva":515480,"/size":332,"/vaddr":6442966424,"@id":"IsDiskOnCluster"}
+{"/rva":515496,"/size":332,"/vaddr":6442966440,"@id":"IsDiskOnCluster"}
 {"/rva":141456,"/size":48,"/vaddr":6442592400,"@id":"MoveFileW"}
 {"/rva":34396,"/size":84,"/vaddr":6442485340,"@id":"NlsStrLenW"}
 {"/rva":149196,"/size":12,"/vaddr":6442600140,"@id":"RtlLookupFunctionEntry"}
-{"/rva":512572,"/size":260,"/vaddr":6442963516,"@id":"RtlpQueryContainersCompatMode"}
+{"/rva":512588,"/size":260,"/vaddr":6442963532,"@id":"RtlpQueryContainersCompatMode"}
 {"/rva":243232,"/size":0,"/vaddr":6442694176,"@id":"SetCalendarInfoW"}
 {"/rva":244720,"/size":0,"/vaddr":6442695664,"@id":"WerUnregisterRuntimeExceptionModule"}
 {"/rva":447296,"/size":156,"/vaddr":6442898240,"@id":"WerpRecoveryFinished"}

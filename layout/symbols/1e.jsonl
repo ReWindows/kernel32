@@ -1,9 +1,9 @@
-{"/rva":558888,"/size":0,"/vaddr":6443009832,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
-{"/rva":560928,"/size":0,"/vaddr":6443011872,"@id":"??_C@_0BP@HKMAHHHG@CryptCATCatalogInfoFromContext@"}
-{"/rva":589312,"/size":0,"/vaddr":6443040256,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
-{"/rva":570816,"/size":0,"/vaddr":6443021760,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
-{"/rva":585216,"/size":0,"/vaddr":6443036160,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
-{"/rva":553776,"/size":0,"/vaddr":6443004720,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
+{"/rva":559336,"/size":0,"/vaddr":6443010280,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
+{"/rva":561376,"/size":0,"/vaddr":6443012320,"@id":"??_C@_0BP@HKMAHHHG@CryptCATCatalogInfoFromContext@"}
+{"/rva":589296,"/size":0,"/vaddr":6443040240,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
+{"/rva":571264,"/size":0,"/vaddr":6443022208,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
+{"/rva":556240,"/size":0,"/vaddr":6443007184,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":553984,"/size":0,"/vaddr":6443004928,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
 {"/rva":329548,"/size":104,"/vaddr":6442780492,"@id":"AdjustPersianDays"}
 {"/rva":235184,"/size":32,"/vaddr":6442686128,"@id":"AllocateUserPhysicalPagesStub"}
 {"/rva":385164,"/size":148,"/vaddr":6442836108,"@id":"BackupWriteTxFsData"}
@@ -11,7 +11,7 @@
 {"/rva":152608,"/size":16,"/vaddr":6442603552,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":151984,"/size":16,"/vaddr":6442602928,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":267424,"/size":128,"/vaddr":6442718368,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":664457,"/size":0,"/vaddr":6443115401,"@id":"HeapReAlloc"}
+{"/rva":664441,"/size":0,"/vaddr":6443115385,"@id":"HeapReAlloc"}
 {"/rva":239328,"/size":0,"/vaddr":6442690272,"@id":"IsNormalizedString"}
 {"/rva":99488,"/size":32,"/vaddr":6442550432,"@id":"LCMapStringWStub"}
 {"/rva":247152,"/size":240,"/vaddr":6442698096,"@id":"LZOpenFileA"}
@@ -20,7 +20,7 @@
 {"/rva":240848,"/size":32,"/vaddr":6442691792,"@id":"PssWalkMarkerTell"}
 {"/rva":152800,"/size":16,"/vaddr":6442603744,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":150128,"/size":16,"/vaddr":6442601072,"@id":"ResetEvent"}
-{"/rva":673993,"/size":0,"/vaddr":6443124937,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":673977,"/size":0,"/vaddr":6443124921,"@id":"ResolveDelayLoadedAPI"}
 {"/rva":79728,"/size":64,"/vaddr":6442530672,"@id":"UnregisterWait"}
 {"/rva":244336,"/size":32,"/vaddr":6442695280,"@id":"VirtualFreeExStub"}
 {"/rva":244688,"/size":0,"/vaddr":6442695632,"@id":"WerUnregisterExcludedMemoryBlock"}

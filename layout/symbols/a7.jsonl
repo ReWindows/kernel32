@@ -1,5 +1,5 @@
-{"/rva":574504,"/size":0,"/vaddr":6443025448,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
-{"/rva":587472,"/size":0,"/vaddr":6443038416,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":574952,"/size":0,"/vaddr":6443025896,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
+{"/rva":587456,"/size":0,"/vaddr":6443038400,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":381012,"/size":236,"/vaddr":6442831956,"@id":"BackupTestRestartStream"}
 {"/rva":235504,"/size":32,"/vaddr":6442686448,"@id":"BaseUpdateAppcompatCacheStub"}
 {"/rva":123824,"/size":1552,"/vaddr":6442574768,"@id":"BasepSetFileEncryptionCompression"}
@@ -12,10 +12,10 @@
 {"/rva":239296,"/size":0,"/vaddr":6442690240,"@id":"IsNLSDefinedString"}
 {"/rva":364780,"/size":132,"/vaddr":6442815724,"@id":"IsThisARootDirectory"}
 {"/rva":136848,"/size":48,"/vaddr":6442587792,"@id":"RegisterApplicationRecoveryCallback"}
-{"/rva":506272,"/size":596,"/vaddr":6442957216,"@id":"SdbpGetMatchingTextAttributes"}
+{"/rva":506288,"/size":596,"/vaddr":6442957232,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":226256,"/size":336,"/vaddr":6442677200,"@id":"SetFileShortNameW"}
 {"/rva":146752,"/size":0,"/vaddr":6442597696,"@id":"SetThreadIdealProcessor"}
-{"/rva":681649,"/size":0,"/vaddr":6443132593,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":681633,"/size":0,"/vaddr":6443132577,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":537128,"/size":0,"/vaddr":6442988072,"@id":"__guard_eh_cont_table"}
 {"/rva":527016,"/size":0,"/vaddr":6442977960,"@id":"__imp_BaseUpdateAppcompatCache"}
 {"/rva":535032,"/size":0,"/vaddr":6442985976,"@id":"__imp_LdrUnloadDll"}

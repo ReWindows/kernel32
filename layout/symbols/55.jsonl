@@ -1,6 +1,6 @@
-{"/rva":579328,"/size":0,"/vaddr":6443030272,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
+{"/rva":579744,"/size":0,"/vaddr":6443030688,"@id":"??_C@_0BK@MJABDLLC@AslPathIsOnRemovableMedia@"}
 {"/rva":548680,"/size":0,"/vaddr":6442999624,"@id":"??_C@_1BC@MAMPPFNN@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
-{"/rva":582776,"/size":0,"/vaddr":6443033720,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
+{"/rva":583192,"/size":0,"/vaddr":6443034136,"@id":"??_C@_1CM@JBIGCHCD@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF?$AA?2?$AAs?$AAy@"}
 {"/rva":334708,"/size":104,"/vaddr":6442785652,"@id":"?AsLocalTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@QEAA?AVMomentInLocalTime@2345@VLongitude@2345@@Z"}
 {"/rva":136288,"/size":16,"/vaddr":6442587232,"@id":"?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":361340,"/size":952,"/vaddr":6442812284,"@id":"AeWERQueryFileInfo"}
@@ -11,7 +11,7 @@
 {"/rva":239072,"/size":32,"/vaddr":6442690016,"@id":"HeapWalkStub"}
 {"/rva":242512,"/size":0,"/vaddr":6442693456,"@id":"RegRestoreKeyA"}
 {"/rva":243072,"/size":32,"/vaddr":6442694016,"@id":"RtlRaiseExceptionStub"}
-{"/rva":497696,"/size":384,"/vaddr":6442948640,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/rva":497712,"/size":384,"/vaddr":6442948656,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/rva":135456,"/size":48,"/vaddr":6442586400,"@id":"SetThreadpoolThreadMinimumStub"}
 {"/rva":244496,"/size":32,"/vaddr":6442695440,"@id":"WerRegisterAppLocalDumpStub"}
 {"/procedure_size":50,"/rva":443991,"/size":50,"/vaddr":6442894935,"@id":"WerpGetRecoveryRoutine$fin$0"}

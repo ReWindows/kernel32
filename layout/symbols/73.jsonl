@@ -1,12 +1,12 @@
-{"/rva":583536,"/size":0,"/vaddr":6443034480,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
-{"/rva":553744,"/size":0,"/vaddr":6443004688,"@id":"??_C@_0N@LBNCJJHP@NullsoftInst@"}
-{"/rva":490608,"/size":180,"/vaddr":6442941552,"@id":"AslpFileVerStringBlockGetValue"}
+{"/rva":583952,"/size":0,"/vaddr":6443034896,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
+{"/rva":553952,"/size":0,"/vaddr":6443004896,"@id":"??_C@_0N@LBNCJJHP@NullsoftInst@"}
+{"/rva":490628,"/size":180,"/vaddr":6442941572,"@id":"AslpFileVerStringBlockGetValue"}
 {"/procedure_size":33,"/rva":248657,"/size":33,"/vaddr":6442699601,"@id":"CommConfigDialogA$fin$0"}
 {"/rva":149920,"/size":16,"/vaddr":6442600864,"@id":"CreateMutexW"}
 {"/rva":266768,"/size":64,"/vaddr":6442717712,"@id":"DeleteUmsCompletionList"}
 {"/rva":121776,"/size":32,"/vaddr":6442572720,"@id":"GetSystemInfoStub"}
 {"/rva":89392,"/size":0,"/vaddr":6442540336,"@id":"GetTickCount64"}
-{"/rva":685356,"/size":0,"/vaddr":6443136300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
+{"/rva":685340,"/size":0,"/vaddr":6443136284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
 {"/rva":534256,"/size":0,"/vaddr":6442985200,"@id":"__imp_RtlFindActivationContextSectionGuid"}
 {"/rva":531632,"/size":0,"/vaddr":6442982576,"@id":"__imp_SetThreadIdealProcessorEx"}
 {"/rva":530456,"/size":0,"/vaddr":6442981400,"@id":"__imp_VirtualAllocEx"}

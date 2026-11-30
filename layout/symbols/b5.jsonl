@@ -1,5 +1,5 @@
-{"/rva":552592,"/size":0,"/vaddr":6443003536,"@id":"??_C@_0BL@IANPBHBI@Illustrate?4Spoon?4Installer@"}
-{"/rva":586216,"/size":0,"/vaddr":6443037160,"@id":"??_C@_0BN@JELEGGGH@AslpFileHasActiveMarkWrapper@"}
+{"/rva":552800,"/size":0,"/vaddr":6443003744,"@id":"??_C@_0BL@IANPBHBI@Illustrate?4Spoon?4Installer@"}
+{"/rva":586200,"/size":0,"/vaddr":6443037144,"@id":"??_C@_0BN@JELEGGGH@AslpFileHasActiveMarkWrapper@"}
 {"/rva":384872,"/size":292,"/vaddr":6442835816,"@id":"BackupWriteStream"}
 {"/rva":235408,"/size":0,"/vaddr":6442686352,"@id":"BaseFlushAppcompatCache"}
 {"/rva":132528,"/size":64,"/vaddr":6442583472,"@id":"CreateThreadpoolWorkStub"}
@@ -9,9 +9,9 @@
 {"/rva":4320,"/size":0,"/vaddr":6442455264,"@id":"QueryThreadCycleTime"}
 {"/rva":91100,"/size":604,"/vaddr":6442542044,"@id":"SbpCreateSwitchContext"}
 {"/procedure_size":32,"/rva":265954,"/size":32,"/vaddr":6442716898,"@id":"SetVDMCurrentDirectories$filt$1"}
-{"/rva":684496,"/size":0,"/vaddr":6443135440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":684480,"/size":0,"/vaddr":6443135424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":527456,"/size":0,"/vaddr":6442978400,"@id":"__imp_GetConsoleScreenBufferInfo"}
 {"/rva":536816,"/size":0,"/vaddr":6442987760,"@id":"__imp_RtlGetNativeSystemInformation"}
 {"/rva":534944,"/size":0,"/vaddr":6442985888,"@id":"__imp_RtlUnicodeStringToAnsiString"}
 {"/rva":535520,"/size":0,"/vaddr":6442986464,"@id":"__imp_TpCallbackMayRunLong"}
-{"/rva":683537,"/size":0,"/vaddr":6443134481,"@id":"_local_unwind#1"}
+{"/rva":683521,"/size":0,"/vaddr":6443134465,"@id":"_local_unwind#1"}

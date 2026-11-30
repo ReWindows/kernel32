@@ -1,4 +1,4 @@
-{"/rva":593864,"/size":0,"/vaddr":6443044808,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":593848,"/size":0,"/vaddr":6443044792,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
 {"/rva":435800,"/size":100,"/vaddr":6442886744,"@id":"ConsoleCallServerWithBuffers"}
 {"/rva":224736,"/size":176,"/vaddr":6442675680,"@id":"CreateDirectoryTransactedA"}
 {"/rva":87024,"/size":224,"/vaddr":6442537968,"@id":"GetFirmwareEnvironmentVariableExW"}
@@ -13,4 +13,4 @@
 {"/rva":536888,"/size":0,"/vaddr":6442987832,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
 {"/rva":528912,"/size":0,"/vaddr":6442979856,"@id":"__imp_WriteFileGather"}
 {"/rva":526296,"/size":0,"/vaddr":6442977240,"@id":"__imp_lstrcmpW"}
-{"/rva":597040,"/size":0,"/vaddr":6443047984,"@id":"__real@3fe0000000000000"}
+{"/rva":597024,"/size":0,"/vaddr":6443047968,"@id":"__real@3fe0000000000000"}

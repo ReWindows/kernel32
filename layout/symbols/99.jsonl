@@ -1,6 +1,6 @@
-{"/rva":566336,"/size":0,"/vaddr":6443017280,"@id":"??_C@_0BA@JIDJAHPK@ClientProcessId@"}
-{"/rva":590504,"/size":0,"/vaddr":6443041448,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
-{"/rva":588696,"/size":0,"/vaddr":6443039640,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
+{"/rva":566784,"/size":0,"/vaddr":6443017728,"@id":"??_C@_0BA@JIDJAHPK@ClientProcessId@"}
+{"/rva":590488,"/size":0,"/vaddr":6443041432,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
+{"/rva":588680,"/size":0,"/vaddr":6443039624,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
 {"/rva":550192,"/size":0,"/vaddr":6443001136,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
 {"/rva":293824,"/size":816,"/vaddr":6442744768,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
 {"/procedure_size":40,"/rva":481805,"/size":40,"/vaddr":6442932749,"@id":"AslpFileGetClrVersion$filt$0"}
@@ -9,9 +9,9 @@
 {"/rva":238880,"/size":32,"/vaddr":6442689824,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":77332,"/size":380,"/vaddr":6442528276,"@id":"InternalFindAtom"}
 {"/procedure_size":32,"/rva":421782,"/size":32,"/vaddr":6442872726,"@id":"LocalFlags$filt$0"}
-{"/rva":669348,"/size":0,"/vaddr":6443120292,"@id":"OpenState"}
+{"/rva":669332,"/size":0,"/vaddr":6443120276,"@id":"OpenState"}
 {"/rva":732396,"/size":0,"/vaddr":6443183340,"@id":"QuirksEtwEventEnabledCache"}
-{"/rva":511680,"/size":68,"/vaddr":6442962624,"@id":"SdbpCheckUptoVersion"}
+{"/rva":511696,"/size":68,"/vaddr":6442962640,"@id":"SdbpCheckUptoVersion"}
 {"/rva":136176,"/size":32,"/vaddr":6442587120,"@id":"SetThreadPriorityBoostStub"}
 {"/rva":135312,"/size":48,"/vaddr":6442586256,"@id":"TerminateJobObject"}
 {"/rva":88976,"/size":0,"/vaddr":6442539920,"@id":"TlsSetValue"}
@@ -23,4 +23,4 @@
 {"/rva":535192,"/size":0,"/vaddr":6442986136,"@id":"__imp_RtlInitAnsiStringEx"}
 {"/rva":534760,"/size":0,"/vaddr":6442985704,"@id":"__imp_RtlUmsThreadYield"}
 {"/rva":528256,"/size":0,"/vaddr":6442979200,"@id":"__imp_SetErrorMode"}
-{"/rva":597080,"/size":0,"/vaddr":6443048024,"@id":"__real@4008000000000000"}
+{"/rva":597064,"/size":0,"/vaddr":6443048008,"@id":"__real@4008000000000000"}

@@ -1,10 +1,10 @@
-{"/rva":591824,"/size":0,"/vaddr":6443042768,"@id":"??_C@_0BC@FMFCMILN@SdbpGetPathSystem@"}
-{"/rva":577096,"/size":0,"/vaddr":6443028040,"@id":"??_C@_0BG@KMCFDHP@AslRegistryOpenSubKey@"}
-{"/rva":586776,"/size":0,"/vaddr":6443037720,"@id":"??_C@_0BL@EJPFEEEP@AslpFileGet16BitModuleName@"}
-{"/rva":585936,"/size":0,"/vaddr":6443036880,"@id":"??_C@_0BO@ECMFKLEM@AslpFileGetHeaderAttributesNE@"}
-{"/rva":581856,"/size":0,"/vaddr":6443032800,"@id":"??_C@_0BP@NAHNFMLD@AslpPathWildcardAllocMatchNode@"}
-{"/rva":590120,"/size":0,"/vaddr":6443041064,"@id":"??_C@_0CC@JDMDHJFJ@Pulled?5out?5a?5non?9stringtable?5it@"}
-{"/rva":585032,"/size":0,"/vaddr":6443035976,"@id":"??_C@_1BO@OKEPMKJE@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":591808,"/size":0,"/vaddr":6443042752,"@id":"??_C@_0BC@FMFCMILN@SdbpGetPathSystem@"}
+{"/rva":577544,"/size":0,"/vaddr":6443028488,"@id":"??_C@_0BG@KMCFDHP@AslRegistryOpenSubKey@"}
+{"/rva":586760,"/size":0,"/vaddr":6443037704,"@id":"??_C@_0BL@EJPFEEEP@AslpFileGet16BitModuleName@"}
+{"/rva":585920,"/size":0,"/vaddr":6443036864,"@id":"??_C@_0BO@ECMFKLEM@AslpFileGetHeaderAttributesNE@"}
+{"/rva":582272,"/size":0,"/vaddr":6443033216,"@id":"??_C@_0BP@NAHNFMLD@AslpPathWildcardAllocMatchNode@"}
+{"/rva":590104,"/size":0,"/vaddr":6443041048,"@id":"??_C@_0CC@JDMDHJFJ@Pulled?5out?5a?5non?9stringtable?5it@"}
+{"/rva":556056,"/size":0,"/vaddr":6443007000,"@id":"??_C@_1BO@OKEPMKJE@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":441780,"/size":292,"/vaddr":6442892724,"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z"}
 {"/rva":112180,"/size":204,"/vaddr":6442563124,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/rva":135600,"/size":64,"/vaddr":6442586544,"@id":"CreateThreadpoolCleanupGroupStub"}
@@ -24,4 +24,4 @@
 {"/rva":529928,"/size":0,"/vaddr":6442980872,"@id":"__imp_IsValidLanguageGroup"}
 {"/rva":532744,"/size":0,"/vaddr":6442983688,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":536416,"/size":0,"/vaddr":6442987360,"@id":"__imp_RtlAllocateAndInitializeSid"}
-{"/rva":597056,"/size":0,"/vaddr":6443048000,"@id":"__real@3ff03ba4fb6df9c1"}
+{"/rva":597040,"/size":0,"/vaddr":6443047984,"@id":"__real@3ff03ba4fb6df9c1"}

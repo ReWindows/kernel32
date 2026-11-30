@@ -1,8 +1,8 @@
-{"/rva":595352,"/size":0,"/vaddr":6443046296,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
-{"/rva":595080,"/size":0,"/vaddr":6443046024,"@id":"??_C@_0BH@LIJAOKPH@SdbpCheckMatchingFiles@"}
-{"/rva":565600,"/size":0,"/vaddr":6443016544,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5activ@"}
-{"/rva":595984,"/size":0,"/vaddr":6443046928,"@id":"??_C@_1HA@JIGPIEMF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":569184,"/size":0,"/vaddr":6443020128,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":595336,"/size":0,"/vaddr":6443046280,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
+{"/rva":595064,"/size":0,"/vaddr":6443046008,"@id":"??_C@_0BH@LIJAOKPH@SdbpCheckMatchingFiles@"}
+{"/rva":566048,"/size":0,"/vaddr":6443016992,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5activ@"}
+{"/rva":595968,"/size":0,"/vaddr":6443046912,"@id":"??_C@_1HA@JIGPIEMF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":569632,"/size":0,"/vaddr":6443020576,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":545592,"/size":0,"/vaddr":6442996536,"@id":"AE_LOG"}
 {"/rva":61256,"/size":320,"/vaddr":6442512200,"@id":"CompatCachepGetPackageAlias"}
 {"/rva":235952,"/size":32,"/vaddr":6442686896,"@id":"CreateHardLinkWStub"}
@@ -10,11 +10,11 @@
 {"/rva":302676,"/size":156,"/vaddr":6442753620,"@id":"GetFirstDayWeekOfYear"}
 {"/rva":96512,"/size":112,"/vaddr":6442547456,"@id":"IsTSAppCompatEnabled"}
 {"/rva":240032,"/size":32,"/vaddr":6442690976,"@id":"K32GetWsChangesExStub"}
-{"/rva":495448,"/size":172,"/vaddr":6442946392,"@id":"SdbpReadStringRef"}
+{"/rva":495464,"/size":172,"/vaddr":6442946408,"@id":"SdbpReadStringRef"}
 {"/procedure_size":59,"/rva":118576,"/size":59,"/vaddr":6442569520,"@id":"StringCchCopyW"}
 {"/rva":266336,"/size":24,"/vaddr":6442717280,"@id":"VDMOperationStarted"}
 {"/rva":151520,"/size":16,"/vaddr":6442602464,"@id":"WriteFileEx"}
-{"/rva":684056,"/size":0,"/vaddr":6443135000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":684040,"/size":0,"/vaddr":6443134984,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":532584,"/size":0,"/vaddr":6442983528,"@id":"__imp_FindActCtxSectionStringW"}
 {"/rva":527784,"/size":0,"/vaddr":6442978728,"@id":"__imp_GetConsoleAliasExesW"}
 {"/rva":533136,"/size":0,"/vaddr":6442984080,"@id":"__imp_GetLocalTime"}

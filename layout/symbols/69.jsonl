@@ -1,11 +1,11 @@
-{"/rva":553664,"/size":0,"/vaddr":6443004608,"@id":"??_C@_04CDHOKNPC@Rar?$CB@"}
-{"/rva":587272,"/size":0,"/vaddr":6443038216,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5@"}
+{"/rva":553872,"/size":0,"/vaddr":6443004816,"@id":"??_C@_04CDHOKNPC@Rar?$CB@"}
+{"/rva":587256,"/size":0,"/vaddr":6443038200,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5@"}
 {"/rva":732152,"/size":0,"/vaddr":6443183096,"@id":"BaseStaticServerData"}
 {"/procedure_size":111,"/rva":126332,"/size":111,"/vaddr":6442577276,"@id":"CheckServer"}
 {"/procedure_size":97,"/rva":249028,"/size":97,"/vaddr":6442699972,"@id":"CommConfigDialogW$fin$0"}
 {"/procedure_size":250,"/rva":270420,"/size":250,"/vaddr":6442721364,"@id":"ConvertDtrControl"}
 {"/rva":40540,"/size":820,"/vaddr":6442491484,"@id":"DoFormatTime"}
-{"/rva":657440,"/size":0,"/vaddr":6443108384,"@id":"GetDiskSpaceInformationA"}
+{"/rva":657424,"/size":0,"/vaddr":6443108368,"@id":"GetDiskSpaceInformationA"}
 {"/rva":139424,"/size":32,"/vaddr":6442590368,"@id":"GetProcessVersionStub"}
 {"/rva":115952,"/size":0,"/vaddr":6442566896,"@id":"ReadProcessMemory"}
 {"/rva":242736,"/size":32,"/vaddr":6442693680,"@id":"RegUnLoadKeyAStub"}
@@ -13,9 +13,9 @@
 {"/rva":150192,"/size":16,"/vaddr":6442601136,"@id":"WaitForMultipleObjects"}
 {"/rva":150240,"/size":12,"/vaddr":6442601184,"@id":"WaitForSingleObjectEx"}
 {"/rva":454644,"/size":20,"/vaddr":6442905588,"@id":"WerpReportExceptionInProcessContext"}
-{"/rva":684876,"/size":0,"/vaddr":6443135820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
+{"/rva":684860,"/size":0,"/vaddr":6443135804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
 {"/rva":528560,"/size":0,"/vaddr":6442979504,"@id":"__imp_GetDriveTypeA"}
 {"/rva":526664,"/size":0,"/vaddr":6442977608,"@id":"__imp_Internal_EnumSystemCodePages"}
 {"/rva":527320,"/size":0,"/vaddr":6442978264,"@id":"__imp_ReadConsoleW"}
 {"/rva":531688,"/size":0,"/vaddr":6442982632,"@id":"__imp_SetThreadInformation"}
-{"/rva":597320,"/size":0,"/vaddr":6443048264,"@id":"__real@4047000000000000"}
+{"/rva":597304,"/size":0,"/vaddr":6443048248,"@id":"__real@4047000000000000"}
