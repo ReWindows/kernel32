@@ -1,8 +1,1 @@
-{"@id":"BasepGetMultiValueAddr","symbol_ids":["BasepGetMultiValueAddr"]}
-{"@id":"CreateFile3","symbol_ids":["CreateFile3"]}
-{"@id":"EnumCalendarInfoExEx","symbol_ids":["EnumCalendarInfoExEx","EnumCalendarInfoExExStub"]}
-{"@id":"GetExitCodeThread","symbol_ids":["GetExitCodeThread","GetExitCodeThreadStub"]}
-{"@id":"RtlFileMapFree","symbol_ids":["RtlFileMapFree"]}
-{"@id":"RtlUnicodeStringValidateSrcWorker","symbol_ids":["RtlUnicodeStringValidateSrcWorker"]}
-{"@id":"TermsrvSyncUserIniFile","symbol_ids":["TermsrvSyncUserIniFile"]}
-{"@id":"Wow64RevertWow64FsRedirection","symbol_ids":["Wow64RevertWow64FsRedirection","Wow64RevertWow64FsRedirectionStub"]}
+{"@id":"__imp_load_WerSetFlagsWorker","symbol_ids":["__imp_load_WerSetFlagsWorker"]}

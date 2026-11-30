@@ -1,9 +1,1 @@
-{"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z","symbol_ids":["?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"]}
-{"@id":"AicGetPackageActivationTokenForFilePath","symbol_ids":["AicGetPackageActivationTokenForFilePath"]}
-{"@id":"ConvertSystemTimeToHebrewDateTime","symbol_ids":["ConvertSystemTimeToHebrewDateTime"]}
-{"@id":"ConvertThreadToFiberEx","symbol_ids":["ConvertThreadToFiberEx"]}
-{"@id":"CptpGetEnvironmentVariable","symbol_ids":["CptpGetEnvironmentVariable"]}
-{"@id":"GetConsoleCommandHistoryLengthA","symbol_ids":["GetConsoleCommandHistoryLengthA"]}
-{"@id":"QueryThreadProfiling","symbol_ids":["QueryThreadProfiling"]}
-{"@id":"RegEnumValueW","symbol_ids":["RegEnumValueW","RegEnumValueWStub"]}
-{"@id":"SdbpSafeAllocAndConcatW","symbol_ids":["SdbpSafeAllocAndConcatW"]}
+{"@id":"AppPolicyGetThreadInitializationType","symbol_ids":["AppPolicyGetThreadInitializationType","AppPolicyGetThreadInitializationType_Forwarder"]}
