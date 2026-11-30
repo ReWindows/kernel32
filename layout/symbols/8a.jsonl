@@ -5,13 +5,13 @@
 {"/rva":5572,"/size":172,"/vaddr":6442456516,"@id":"ByteMatchGetAppendedDataOffset"}
 {"/rva":137824,"/size":16,"/vaddr":6442588768,"@id":"CreateSymbolicLinkWStub"}
 {"/rva":143072,"/size":16,"/vaddr":6442594016,"@id":"GetConsoleCommandHistoryLengthW"}
-{"/rva":231040,"/size":268,"/vaddr":6442681984,"@id":"GetDefaultCommConfigW"}
+{"/rva":231024,"/size":268,"/vaddr":6442681968,"@id":"GetDefaultCommConfigW"}
 {"/rva":126272,"/size":0,"/vaddr":6442577216,"@id":"IsDebuggerPresent"}
-{"/rva":303740,"/size":72,"/vaddr":6442754684,"@id":"IsValidHebrewDay"}
-{"/rva":224336,"/size":0,"/vaddr":6442675280,"@id":"PssWalkMarkerFree"}
-{"/rva":359864,"/size":52,"/vaddr":6442810808,"@id":"ResetAccessDate"}
+{"/rva":303724,"/size":72,"/vaddr":6442754668,"@id":"IsValidHebrewDay"}
+{"/rva":224320,"/size":0,"/vaddr":6442675264,"@id":"PssWalkMarkerFree"}
+{"/rva":359848,"/size":52,"/vaddr":6442810792,"@id":"ResetAccessDate"}
 {"/rva":20856,"/size":80,"/vaddr":6442471800,"@id":"SdbTagIDToTagRef"}
-{"/rva":398320,"/size":32,"/vaddr":6442849264,"@id":"TermsrvRestoreKey"}
+{"/rva":398304,"/size":32,"/vaddr":6442849248,"@id":"TermsrvRestoreKey"}
 {"/rva":526080,"/size":0,"/vaddr":6442977024,"@id":"YearsInfo"}
 {"/rva":647064,"/size":0,"/vaddr":6443098008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":499072,"/size":0,"/vaddr":6442950016,"@id":"__imp_FileTimeToSystemTime"}
@@ -21,4 +21,4 @@
 {"/rva":501576,"/size":0,"/vaddr":6442952520,"@id":"__imp_RtlCopyUnicodeString"}
 {"/rva":500216,"/size":0,"/vaddr":6442951160,"@id":"__imp_RtlDeleteUmsThreadContext"}
 {"/rva":502304,"/size":0,"/vaddr":6442953248,"@id":"__imp_ZwClose"}
-{"/rva":209968,"/size":16,"/vaddr":6442660912,"@id":"uaw_wcsicmp"}
+{"/rva":209952,"/size":16,"/vaddr":6442660896,"@id":"uaw_wcsicmp"}

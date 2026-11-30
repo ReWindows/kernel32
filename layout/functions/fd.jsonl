@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127968,"/size":16,"@id":"CreateMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133744,"/size":112,"@id":"GetFirmwareType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368208,"/size":257,"@id":"GetNamedPipeClientComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368192,"/size":257,"@id":"GetNamedPipeClientComputerNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67600,"/size":16,"@id":"GetProfileIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223264,"/size":16,"@id":"GetThreadIOPendingFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223248,"/size":16,"@id":"GetThreadIOPendingFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117280,"/size":32,"@id":"IsThreadAFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224240,"/size":16,"@id":"OpenFileById"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224224,"/size":16,"@id":"OpenFileById"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142576,"/size":16,"@id":"SetConsoleCursorPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143264,"/size":16,"@id":"SetConsoleHistoryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":16,"@id":"SetConsoleScreenBufferSize"}

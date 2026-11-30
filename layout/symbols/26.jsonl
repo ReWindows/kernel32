@@ -3,10 +3,10 @@
 {"/rva":535368,"/size":0,"/vaddr":6442986312,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":532356,"/size":0,"/vaddr":6442983300,"@id":"??_C@_13ENNFDPBH@?$AA_?$AA?$AA@"}
 {"/rva":530528,"/size":0,"/vaddr":6442981472,"@id":"??_C@_19LFKNNOGN@?$AA?2?$AAD?$AAf?$AAs?$AA?$AA@"}
-{"/rva":270708,"/size":460,"/vaddr":6442721652,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
-{"/rva":271880,"/size":288,"/vaddr":6442722824,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/rva":446216,"/size":452,"/vaddr":6442897160,"@id":"AslFileMappingGetFileKindDetail"}
-{"/rva":221280,"/size":16,"/vaddr":6442672224,"@id":"BaseCheckAppcompatCacheStub"}
+{"/rva":270692,"/size":460,"/vaddr":6442721636,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
+{"/rva":271864,"/size":288,"/vaddr":6442722808,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
+{"/rva":446200,"/size":452,"/vaddr":6442897144,"@id":"AslFileMappingGetFileKindDetail"}
+{"/rva":221264,"/size":16,"/vaddr":6442672208,"@id":"BaseCheckAppcompatCacheStub"}
 {"/rva":139456,"/size":16,"/vaddr":6442590400,"@id":"CancelWaitableTimer"}
 {"/rva":129776,"/size":0,"/vaddr":6442580720,"@id":"FindActCtxSectionStringW"}
 {"/rva":62688,"/size":120,"/vaddr":6442513632,"@id":"FindActCtxSectionStringWWorker"}
@@ -14,9 +14,9 @@
 {"/rva":140464,"/size":16,"/vaddr":6442591408,"@id":"GetDriveTypeA"}
 {"/rva":520560,"/size":0,"/vaddr":6442971504,"@id":"GregorianDaysToMonth365"}
 {"/rva":520496,"/size":0,"/vaddr":6442971440,"@id":"GregorianDaysToMonth366"}
-{"/rva":224464,"/size":0,"/vaddr":6442675408,"@id":"QueryMemoryResourceNotification"}
+{"/rva":224448,"/size":0,"/vaddr":6442675392,"@id":"QueryMemoryResourceNotification"}
 {"/rva":15768,"/size":96,"/vaddr":6442466712,"@id":"SdbpInitializeMatchers"}
-{"/rva":476144,"/size":28,"/vaddr":6442927088,"@id":"SdbpMatchOne"}
+{"/rva":476128,"/size":28,"/vaddr":6442927072,"@id":"SdbpMatchOne"}
 {"/rva":141056,"/size":16,"/vaddr":6442592000,"@id":"SetFileInformationByHandle"}
 {"/rva":141120,"/size":16,"/vaddr":6442592064,"@id":"SetFileValidData"}
 {"/rva":643926,"/size":0,"/vaddr":6443094870,"@id":"VerSetConditionMask"}

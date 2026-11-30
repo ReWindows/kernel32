@@ -1,9 +1,9 @@
 {"/rva":513400,"/size":0,"/vaddr":6442964344,"@id":"??_C@_1BK@HGNHJGKH@?$AAL?$AAO?$AAC?$AAA?$AAL?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA?$AA?$AA@"}
-{"/rva":221312,"/size":16,"/vaddr":6442672256,"@id":"BaseDumpAppcompatCacheStub"}
+{"/rva":221296,"/size":16,"/vaddr":6442672240,"@id":"BaseDumpAppcompatCacheStub"}
 {"/rva":139408,"/size":16,"/vaddr":6442590352,"@id":"DuplicateHandle"}
 {"/rva":4768,"/size":16,"/vaddr":6442455712,"@id":"GetTimeZoneInformationForYearStub"}
-{"/rva":225696,"/size":32,"/vaddr":6442676640,"@id":"RtlCopyMemoryStub"}
-{"/rva":471728,"/size":768,"/vaddr":6442922672,"@id":"SdbpCheckMatchingWildcardFiles"}
+{"/rva":225680,"/size":32,"/vaddr":6442676624,"@id":"RtlCopyMemoryStub"}
+{"/rva":471712,"/size":768,"/vaddr":6442922656,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/rva":132384,"/size":0,"/vaddr":6442583328,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/rva":643081,"/size":0,"/vaddr":6443094025,"@id":"TryAcquireSRWLockShared"}
 {"/rva":129584,"/size":0,"/vaddr":6442580528,"@id":"VerifyConsoleIoHandle"}

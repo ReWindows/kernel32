@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311760,"/size":112,"@id":"?EphemerisCorrection1700to1799@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311744,"/size":112,"@id":"?EphemerisCorrection1700to1799@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49184,"/size":220,"@id":"AslRegistryBuildUserPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7424,"/size":304,"@id":"CheckElevation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":16,"@id":"CreateSymbolicLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112880,"/size":64,"@id":"CreateThreadpoolTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":16,"@id":"FlushConsoleInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222720,"/size":16,"@id":"GetApplicationRestartSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223312,"/size":16,"@id":"GetTimeFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222704,"/size":16,"@id":"GetApplicationRestartSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223296,"/size":16,"@id":"GetTimeFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99568,"/size":16,"@id":"LocalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225824,"/size":16,"@id":"RtlRestoreContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225808,"/size":16,"@id":"RtlRestoreContext"}
