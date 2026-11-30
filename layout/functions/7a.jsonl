@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":349520,"/size":92,"@id":"?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337424,"/size":96,"@id":"?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@EEBA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349312,"/size":92,"@id":"?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337216,"/size":96,"@id":"?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@EEBA_NH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71680,"/size":1148,"@id":"BasepGetAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242848,"/size":128,"@id":"CreateProcessInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242640,"/size":128,"@id":"CreateProcessInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":16,"@id":"DeleteFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243888,"/size":32,"@id":"EnumSystemLanguageGroupsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243680,"/size":32,"@id":"EnumSystemLanguageGroupsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87424,"/size":144,"@id":"GetProcessAffinityMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244960,"/size":32,"@id":"GetProcessHeaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244752,"/size":32,"@id":"GetProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105632,"/size":64,"@id":"SetThreadExecutionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104800,"/size":32,"@id":"TerminateProcess"}

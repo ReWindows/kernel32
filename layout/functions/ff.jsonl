@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":32,"@id":"CompareStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":16,"@id":"GetConsoleOriginalTitleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159440,"/size":32,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507276,"/size":456,"@id":"SdbpOpenLocalDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486452,"/size":40,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":32,"@id":"GetErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507080,"/size":456,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486256,"/size":40,"@id":"ULongLongMult"}
