@@ -1,6 +1,5 @@
-{"/rva":130915,"/size":0,"/vaddr":6442581859,"@id":"PeekConsoleInputW"}
-{"/rva":146391,"/size":0,"/vaddr":6442597335,"@id":"SetProcessAffinityMask"}
-{"/rva":162056,"/size":0,"/vaddr":6442613000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
-{"/rva":37792,"/size":0,"/vaddr":6442488736,"@id":"__guard_xfg_dispatch_icall_fptr"}
-{"/rva":169864,"/size":0,"/vaddr":6442620808,"@id":"__hmod__ext_ms_win_kernel32_updateresource_l1_1_0_dll"}
-{"/rva":37744,"/size":0,"/vaddr":6442488688,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":105059,"/size":0,"/vaddr":6442556003,"@id":"PeekConsoleInputW"}
+{"/rva":120535,"/size":0,"/vaddr":6442571479,"@id":"SetProcessAffinityMask"}
+{"/rva":136180,"/size":0,"/vaddr":6442587124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":25368,"/size":0,"/vaddr":6442476312,"@id":"__guard_xfg_dispatch_icall_fptr"}
+{"/rva":140872,"/size":0,"/vaddr":6442591816,"@id":"__hmod__ext_ms_win_kernel32_updateresource_l1_1_0_dll"}

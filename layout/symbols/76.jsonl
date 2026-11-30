@@ -1,6 +1,5 @@
-{"/rva":40552,"/size":0,"/vaddr":6442491496,"@id":"??_C@_1CM@NEIEDKLK@?$AAG?$AAe?$AAt?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAP?$AAa?$AAc?$AAk?$AAa@"}
-{"/rva":78034,"/size":0,"/vaddr":6442528978,"@id":"CreateFiber"}
-{"/rva":115870,"/size":0,"/vaddr":6442566814,"@id":"GetTickCount"}
-{"/rva":136090,"/size":0,"/vaddr":6442587034,"@id":"RegEnumKeyExW"}
-{"/rva":140304,"/size":0,"/vaddr":6442591248,"@id":"RtlUnwindEx"}
-{"/rva":155068,"/size":0,"/vaddr":6442606012,"@id":"VirtualFreeEx"}
+{"/rva":52178,"/size":0,"/vaddr":6442503122,"@id":"CreateFiber"}
+{"/rva":90014,"/size":0,"/vaddr":6442540958,"@id":"GetTickCount"}
+{"/rva":110234,"/size":0,"/vaddr":6442561178,"@id":"RegEnumKeyExW"}
+{"/rva":114448,"/size":0,"/vaddr":6442565392,"@id":"RtlUnwindEx"}
+{"/rva":129212,"/size":0,"/vaddr":6442580156,"@id":"VirtualFreeEx"}

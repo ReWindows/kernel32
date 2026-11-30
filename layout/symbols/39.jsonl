@@ -1,9 +1,8 @@
-{"/rva":39144,"/size":0,"/vaddr":6442490088,"@id":"??_C@_1DO@HBKLDLLI@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":81128,"/size":0,"/vaddr":6442532072,"@id":"CreateThreadpool"}
-{"/rva":86332,"/size":0,"/vaddr":6442537276,"@id":"EnumResourceLanguagesExW"}
-{"/rva":87864,"/size":0,"/vaddr":6442538808,"@id":"EnumTimeFormatsW"}
-{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"GetCurrentPackageFullName"}
-{"/rva":154611,"/size":0,"/vaddr":6442605555,"@id":"VerifyScripts"}
-{"/rva":159646,"/size":0,"/vaddr":6442610590,"@id":"WriteConsoleOutputW"}
-{"/rva":37544,"/size":0,"/vaddr":6442488488,"@id":"__imp_WritePrivateProfileSectionW"}
-{"/rva":6798,"/size":18,"/vaddr":6442457742,"@id":"__imp_load_GetCurrentPackageFamilyName"}
+{"/rva":55272,"/size":0,"/vaddr":6442506216,"@id":"CreateThreadpool"}
+{"/rva":60476,"/size":0,"/vaddr":6442511420,"@id":"EnumResourceLanguagesExW"}
+{"/rva":62008,"/size":0,"/vaddr":6442512952,"@id":"EnumTimeFormatsW"}
+{"/rva":9168,"/size":0,"/vaddr":6442460112,"@id":"GetCurrentPackageFullName"}
+{"/rva":128755,"/size":0,"/vaddr":6442579699,"@id":"VerifyScripts"}
+{"/rva":133790,"/size":0,"/vaddr":6442584734,"@id":"WriteConsoleOutputW"}
+{"/rva":25224,"/size":0,"/vaddr":6442476168,"@id":"__imp_WritePrivateProfileSectionW"}
+{"/rva":5998,"/size":18,"/vaddr":6442456942,"@id":"__imp_load_GetCurrentPackageFamilyName"}

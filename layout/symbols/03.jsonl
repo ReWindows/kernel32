@@ -1,7 +1,7 @@
-{"/rva":76470,"/size":0,"/vaddr":6442527414,"@id":"CopyContext"}
-{"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsBadCodePtr"}
-{"/rva":134620,"/size":0,"/vaddr":6442585564,"@id":"RaiseException"}
-{"/rva":142973,"/size":0,"/vaddr":6442593917,"@id":"SetCriticalSectionSpinCount"}
-{"/rva":149452,"/size":0,"/vaddr":6442600396,"@id":"SetThreadSelectedCpuSetMasks"}
-{"/rva":151502,"/size":0,"/vaddr":6442602446,"@id":"SleepConditionVariableSRW"}
-{"/rva":25088,"/size":32,"/vaddr":6442476032,"@id":"WriteProfileStringW"}
+{"/rva":50614,"/size":0,"/vaddr":6442501558,"@id":"CopyContext"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"IsBadCodePtr"}
+{"/rva":108764,"/size":0,"/vaddr":6442559708,"@id":"RaiseException"}
+{"/rva":117117,"/size":0,"/vaddr":6442568061,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":123596,"/size":0,"/vaddr":6442574540,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/rva":125646,"/size":0,"/vaddr":6442576590,"@id":"SleepConditionVariableSRW"}
+{"/rva":14384,"/size":32,"/vaddr":6442465328,"@id":"WriteProfileStringW"}

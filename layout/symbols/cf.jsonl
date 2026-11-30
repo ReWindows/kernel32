@@ -1,9 +1,8 @@
-{"/rva":40080,"/size":0,"/vaddr":6442491024,"@id":"??_C@_1CM@DHLGEFHF@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAu?$AAl?$AAl?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":72973,"/size":0,"/vaddr":6442523917,"@id":"AssignProcessToJobObject"}
-{"/rva":79577,"/size":0,"/vaddr":6442530521,"@id":"CreateMutexA"}
-{"/rva":12080,"/size":320,"/vaddr":6442463024,"@id":"GetCurrentApplicationUserModelId_Forwarder"}
-{"/rva":141476,"/size":0,"/vaddr":6442592420,"@id":"SetComputerNameExA"}
-{"/rva":150908,"/size":0,"/vaddr":6442601852,"@id":"SetVolumeMountPointW"}
-{"/rva":37808,"/size":0,"/vaddr":6442488752,"@id":"__castguard_check_failure_os_handled_fptr"}
-{"/rva":6762,"/size":18,"/vaddr":6442457706,"@id":"__imp_load_PackageFamilyNameFromFullName"}
-{"/rva":37832,"/size":0,"/vaddr":6442488776,"@id":"__xi_a"}
+{"/rva":47117,"/size":0,"/vaddr":6442498061,"@id":"AssignProcessToJobObject"}
+{"/rva":53721,"/size":0,"/vaddr":6442504665,"@id":"CreateMutexA"}
+{"/rva":8912,"/size":128,"/vaddr":6442459856,"@id":"GetCurrentApplicationUserModelId_Forwarder"}
+{"/rva":115620,"/size":0,"/vaddr":6442566564,"@id":"SetComputerNameExA"}
+{"/rva":125052,"/size":0,"/vaddr":6442575996,"@id":"SetVolumeMountPointW"}
+{"/rva":25384,"/size":0,"/vaddr":6442476328,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":5962,"/size":18,"/vaddr":6442456906,"@id":"__imp_load_PackageFamilyNameFromFullName"}
+{"/rva":25408,"/size":0,"/vaddr":6442476352,"@id":"__xi_a"}

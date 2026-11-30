@@ -1,5 +1,5 @@
-{"/rva":78392,"/size":0,"/vaddr":6442529336,"@id":"CreateFileMappingFromApp"}
-{"/rva":102760,"/size":0,"/vaddr":6442553704,"@id":"GetFileTime"}
-{"/rva":137396,"/size":0,"/vaddr":6442588340,"@id":"ReleasePseudoConsole"}
-{"/rva":139204,"/size":0,"/vaddr":6442590148,"@id":"RestoreThreadPreferredUILanguages"}
-{"/rva":161099,"/size":0,"/vaddr":6442612043,"@id":"lstrcmp"}
+{"/rva":52536,"/size":0,"/vaddr":6442503480,"@id":"CreateFileMappingFromApp"}
+{"/rva":76904,"/size":0,"/vaddr":6442527848,"@id":"GetFileTime"}
+{"/rva":111540,"/size":0,"/vaddr":6442562484,"@id":"ReleasePseudoConsole"}
+{"/rva":113348,"/size":0,"/vaddr":6442564292,"@id":"RestoreThreadPreferredUILanguages"}
+{"/rva":135243,"/size":0,"/vaddr":6442586187,"@id":"lstrcmp"}

@@ -1,7 +1,7 @@
-{"/rva":88009,"/size":0,"/vaddr":6442538953,"@id":"EnumUILanguagesW"}
-{"/rva":129669,"/size":0,"/vaddr":6442580613,"@id":"OpenJobObjectA"}
-{"/rva":147211,"/size":0,"/vaddr":6442598155,"@id":"SetProcessPreferredUILanguages"}
-{"/rva":148441,"/size":0,"/vaddr":6442599385,"@id":"SetThreadDescription"}
-{"/rva":149978,"/size":0,"/vaddr":6442600922,"@id":"SetThreadpoolThreadMinimum"}
-{"/rva":153421,"/size":0,"/vaddr":6442604365,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
-{"/rva":22304,"/size":0,"/vaddr":6442473248,"@id":"WerRegisterMemoryBlockWorker"}
+{"/rva":62153,"/size":0,"/vaddr":6442513097,"@id":"EnumUILanguagesW"}
+{"/rva":103813,"/size":0,"/vaddr":6442554757,"@id":"OpenJobObjectA"}
+{"/rva":121355,"/size":0,"/vaddr":6442572299,"@id":"SetProcessPreferredUILanguages"}
+{"/rva":122585,"/size":0,"/vaddr":6442573529,"@id":"SetThreadDescription"}
+{"/rva":124122,"/size":0,"/vaddr":6442575066,"@id":"SetThreadpoolThreadMinimum"}
+{"/rva":127565,"/size":0,"/vaddr":6442578509,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/rva":13328,"/size":0,"/vaddr":6442464272,"@id":"WerRegisterMemoryBlockWorker"}

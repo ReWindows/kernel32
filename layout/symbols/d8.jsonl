@@ -1,9 +1,6 @@
-{"/rva":40656,"/size":0,"/vaddr":6442491600,"@id":"??_C@_1CC@GKACEDAA@?$AAC?$AAl?$AAo?$AAs?$AAe?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAI?$AAn?$AAf@"}
-{"/rva":42456,"/size":0,"/vaddr":6442493400,"@id":"??_C@_1DA@NBCCABBL@?$AAW?$AAe?$AAr?$AAU?$AAn?$AAr?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAF?$AAi@"}
-{"/rva":107183,"/size":0,"/vaddr":6442558127,"@id":"GetNumaNodeProcessorMaskEx"}
-{"/rva":24880,"/size":48,"/vaddr":6442475824,"@id":"GetPrivateProfileSectionNamesW"}
-{"/rva":134766,"/size":0,"/vaddr":6442585710,"@id":"ReOpenFile"}
-{"/rva":142518,"/size":0,"/vaddr":6442593462,"@id":"SetConsoleScreenBufferInfoEx"}
-{"/rva":152431,"/size":0,"/vaddr":6442603375,"@id":"Thread32First"}
-{"/rva":37728,"/size":0,"/vaddr":6442488672,"@id":"__imp_EventSetInformation"}
-{"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"__imp_WritePrivateProfileStringW"}
+{"/rva":81327,"/size":0,"/vaddr":6442532271,"@id":"GetNumaNodeProcessorMaskEx"}
+{"/rva":14176,"/size":48,"/vaddr":6442465120,"@id":"GetPrivateProfileSectionNamesW"}
+{"/rva":108910,"/size":0,"/vaddr":6442559854,"@id":"ReOpenFile"}
+{"/rva":116662,"/size":0,"/vaddr":6442567606,"@id":"SetConsoleScreenBufferInfoEx"}
+{"/rva":126575,"/size":0,"/vaddr":6442577519,"@id":"Thread32First"}
+{"/rva":25192,"/size":0,"/vaddr":6442476136,"@id":"__imp_WritePrivateProfileStringW"}

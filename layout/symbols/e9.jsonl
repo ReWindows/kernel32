@@ -1,9 +1,8 @@
-{"/rva":77864,"/size":0,"/vaddr":6442528808,"@id":"CreateEventExA"}
-{"/rva":89886,"/size":0,"/vaddr":6442540830,"@id":"FindFirstChangeNotificationA"}
-{"/rva":13360,"/size":0,"/vaddr":6442464304,"@id":"GetCurrentPackageInfo"}
-{"/rva":111164,"/size":0,"/vaddr":6442562108,"@id":"GetQueuedCompletionStatus"}
-{"/rva":113409,"/size":0,"/vaddr":6442564353,"@id":"GetSystemTimeAsFileTime"}
-{"/rva":117381,"/size":0,"/vaddr":6442568325,"@id":"GetVolumeInformationW"}
-{"/rva":151828,"/size":0,"/vaddr":6442602772,"@id":"SwitchToFiber"}
-{"/rva":155851,"/size":0,"/vaddr":6442606795,"@id":"WaitForMultipleObjectsEx"}
-{"/rva":37616,"/size":0,"/vaddr":6442488560,"@id":"__imp_RegGetValueW"}
+{"/rva":52008,"/size":0,"/vaddr":6442502952,"@id":"CreateEventExA"}
+{"/rva":64030,"/size":0,"/vaddr":6442514974,"@id":"FindFirstChangeNotificationA"}
+{"/rva":9424,"/size":0,"/vaddr":6442460368,"@id":"GetCurrentPackageInfo"}
+{"/rva":85308,"/size":0,"/vaddr":6442536252,"@id":"GetQueuedCompletionStatus"}
+{"/rva":87553,"/size":0,"/vaddr":6442538497,"@id":"GetSystemTimeAsFileTime"}
+{"/rva":91525,"/size":0,"/vaddr":6442542469,"@id":"GetVolumeInformationW"}
+{"/rva":125972,"/size":0,"/vaddr":6442576916,"@id":"SwitchToFiber"}
+{"/rva":129995,"/size":0,"/vaddr":6442580939,"@id":"WaitForMultipleObjectsEx"}

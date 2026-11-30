@@ -1,8 +1,7 @@
-{"/rva":39976,"/size":0,"/vaddr":6442490920,"@id":"??_C@_1DE@MECDPKBK@?$AAG?$AAe?$AAt?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAU@"}
-{"/rva":89801,"/size":0,"/vaddr":6442540745,"@id":"FindCloseChangeNotification"}
-{"/rva":91154,"/size":0,"/vaddr":6442542098,"@id":"FindNextFileW"}
-{"/rva":115220,"/size":0,"/vaddr":6442566164,"@id":"GetThreadPreferredUILanguages"}
-{"/rva":136539,"/size":0,"/vaddr":6442587483,"@id":"RegSetValueExW"}
-{"/rva":151565,"/size":0,"/vaddr":6442602509,"@id":"SleepEx"}
-{"/rva":176536,"/size":0,"/vaddr":6442627480,"@id":"__imp_WerRegisterRuntimeExceptionModuleWorker"}
-{"/rva":160818,"/size":0,"/vaddr":6442611762,"@id":"_lread"}
+{"/rva":63945,"/size":0,"/vaddr":6442514889,"@id":"FindCloseChangeNotification"}
+{"/rva":65298,"/size":0,"/vaddr":6442516242,"@id":"FindNextFileW"}
+{"/rva":89364,"/size":0,"/vaddr":6442540308,"@id":"GetThreadPreferredUILanguages"}
+{"/rva":110683,"/size":0,"/vaddr":6442561627,"@id":"RegSetValueExW"}
+{"/rva":125709,"/size":0,"/vaddr":6442576653,"@id":"SleepEx"}
+{"/rva":147864,"/size":0,"/vaddr":6442598808,"@id":"__imp_WerRegisterRuntimeExceptionModuleWorker"}
+{"/rva":134962,"/size":0,"/vaddr":6442585906,"@id":"_lread"}

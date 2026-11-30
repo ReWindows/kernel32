@@ -1,9 +1,7 @@
-{"/rva":74618,"/size":0,"/vaddr":6442525562,"@id":"CheckTokenMembershipEx"}
-{"/rva":86592,"/size":0,"/vaddr":6442537536,"@id":"EnumResourceNamesExW"}
-{"/rva":92308,"/size":0,"/vaddr":6442543252,"@id":"FlsSetValue"}
-{"/rva":150205,"/size":0,"/vaddr":6442601149,"@id":"SetThreadpoolWait"}
-{"/rva":154104,"/size":0,"/vaddr":6442605048,"@id":"UnregisterWaitEx"}
-{"/rva":22048,"/size":0,"/vaddr":6442472992,"@id":"WerRegisterFileWorker"}
-{"/rva":37720,"/size":0,"/vaddr":6442488664,"@id":"__imp_EventUnregister"}
-{"/rva":37384,"/size":0,"/vaddr":6442488328,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":160653,"/size":0,"/vaddr":6442611597,"@id":"_lcreat"}
+{"/rva":48762,"/size":0,"/vaddr":6442499706,"@id":"CheckTokenMembershipEx"}
+{"/rva":60736,"/size":0,"/vaddr":6442511680,"@id":"EnumResourceNamesExW"}
+{"/rva":66452,"/size":0,"/vaddr":6442517396,"@id":"FlsSetValue"}
+{"/rva":124349,"/size":0,"/vaddr":6442575293,"@id":"SetThreadpoolWait"}
+{"/rva":128248,"/size":0,"/vaddr":6442579192,"@id":"UnregisterWaitEx"}
+{"/rva":13232,"/size":0,"/vaddr":6442464176,"@id":"WerRegisterFileWorker"}
+{"/rva":134797,"/size":0,"/vaddr":6442585741,"@id":"_lcreat"}

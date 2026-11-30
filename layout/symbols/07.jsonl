@@ -1,6 +1,5 @@
-{"/rva":41600,"/size":0,"/vaddr":6442492544,"@id":"??_C@_1EM@IEJAMOAE@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":109724,"/size":0,"/vaddr":6442560668,"@id":"GetProcessInformation"}
-{"/rva":129366,"/size":0,"/vaddr":6442580310,"@id":"OpenEventW"}
-{"/rva":146239,"/size":0,"/vaddr":6442597183,"@id":"SetNamedPipeHandleState"}
-{"/rva":148859,"/size":0,"/vaddr":6442599803,"@id":"SetThreadIdealProcessorEx"}
-{"/rva":6960,"/size":139,"/vaddr":6442457904,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}
+{"/rva":83868,"/size":0,"/vaddr":6442534812,"@id":"GetProcessInformation"}
+{"/rva":103510,"/size":0,"/vaddr":6442554454,"@id":"OpenEventW"}
+{"/rva":120383,"/size":0,"/vaddr":6442571327,"@id":"SetNamedPipeHandleState"}
+{"/rva":123003,"/size":0,"/vaddr":6442573947,"@id":"SetThreadIdealProcessorEx"}
+{"/rva":6160,"/size":139,"/vaddr":6442457104,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}

@@ -1,5 +1,5 @@
-{"/rva":73039,"/size":0,"/vaddr":6442523983,"@id":"AttachConsole"}
-{"/rva":111571,"/size":0,"/vaddr":6442562515,"@id":"GetStartupInfoA"}
-{"/rva":126778,"/size":0,"/vaddr":6442577722,"@id":"LoadResource"}
-{"/rva":138219,"/size":0,"/vaddr":6442589163,"@id":"RemoveLocalAlternateComputerNameW"}
-{"/rva":7905,"/size":18,"/vaddr":6442458849,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}
+{"/rva":47183,"/size":0,"/vaddr":6442498127,"@id":"AttachConsole"}
+{"/rva":85715,"/size":0,"/vaddr":6442536659,"@id":"GetStartupInfoA"}
+{"/rva":100922,"/size":0,"/vaddr":6442551866,"@id":"LoadResource"}
+{"/rva":112363,"/size":0,"/vaddr":6442563307,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/rva":7105,"/size":18,"/vaddr":6442458049,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}

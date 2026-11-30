@@ -1,6 +1,6 @@
-{"/rva":72498,"/size":0,"/vaddr":6442523442,"@id":"AllocateUserPhysicalPagesNuma"}
-{"/rva":102589,"/size":0,"/vaddr":6442553533,"@id":"GetFileMUIPath"}
-{"/rva":110656,"/size":0,"/vaddr":6442561600,"@id":"GetProductInfo"}
-{"/rva":111403,"/size":0,"/vaddr":6442562347,"@id":"GetShortPathNameA"}
-{"/rva":112461,"/size":0,"/vaddr":6442563405,"@id":"GetSystemDefaultLocaleName"}
-{"/rva":7779,"/size":18,"/vaddr":6442458723,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}
+{"/rva":46642,"/size":0,"/vaddr":6442497586,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/rva":76733,"/size":0,"/vaddr":6442527677,"@id":"GetFileMUIPath"}
+{"/rva":84800,"/size":0,"/vaddr":6442535744,"@id":"GetProductInfo"}
+{"/rva":85547,"/size":0,"/vaddr":6442536491,"@id":"GetShortPathNameA"}
+{"/rva":86605,"/size":0,"/vaddr":6442537549,"@id":"GetSystemDefaultLocaleName"}
+{"/rva":6979,"/size":18,"/vaddr":6442457923,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}

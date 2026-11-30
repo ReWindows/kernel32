@@ -1,6 +1,6 @@
-{"/rva":75848,"/size":0,"/vaddr":6442526792,"@id":"CompareStringEx"}
-{"/rva":90166,"/size":0,"/vaddr":6442541110,"@id":"FindFirstFileExW"}
-{"/rva":116116,"/size":0,"/vaddr":6442567060,"@id":"GetTimeFormatW"}
-{"/rva":140436,"/size":0,"/vaddr":6442591380,"@id":"RtlVirtualUnwind2"}
-{"/rva":176280,"/size":0,"/vaddr":6442627224,"@id":"__imp_PackageIdFromFullName"}
-{"/rva":7887,"/size":18,"/vaddr":6442458831,"@id":"__imp_load_WerUnregisterRuntimeExceptionModuleWorker"}
+{"/rva":49992,"/size":0,"/vaddr":6442500936,"@id":"CompareStringEx"}
+{"/rva":64310,"/size":0,"/vaddr":6442515254,"@id":"FindFirstFileExW"}
+{"/rva":90260,"/size":0,"/vaddr":6442541204,"@id":"GetTimeFormatW"}
+{"/rva":114580,"/size":0,"/vaddr":6442565524,"@id":"RtlVirtualUnwind2"}
+{"/rva":147608,"/size":0,"/vaddr":6442598552,"@id":"__imp_PackageIdFromFullName"}
+{"/rva":7087,"/size":18,"/vaddr":6442458031,"@id":"__imp_load_WerUnregisterRuntimeExceptionModuleWorker"}

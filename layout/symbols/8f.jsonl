@@ -1,8 +1,8 @@
-{"/rva":89398,"/size":0,"/vaddr":6442540342,"@id":"FindActCtxSectionGuid"}
-{"/rva":94819,"/size":0,"/vaddr":6442545763,"@id":"GetCPInfoExA"}
-{"/rva":95508,"/size":0,"/vaddr":6442546452,"@id":"GetCommProperties"}
-{"/rva":99567,"/size":0,"/vaddr":6442550511,"@id":"GetCurrentProcessorNumber"}
-{"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsBadHugeWritePtr"}
-{"/rva":130848,"/size":0,"/vaddr":6442581792,"@id":"PeekConsoleInputA"}
-{"/rva":140046,"/size":0,"/vaddr":6442590990,"@id":"RtlPcToFileHeader"}
-{"/rva":176376,"/size":0,"/vaddr":6442627320,"@id":"__imp_AppPolicyGetClrCompat"}
+{"/rva":63542,"/size":0,"/vaddr":6442514486,"@id":"FindActCtxSectionGuid"}
+{"/rva":68963,"/size":0,"/vaddr":6442519907,"@id":"GetCPInfoExA"}
+{"/rva":69652,"/size":0,"/vaddr":6442520596,"@id":"GetCommProperties"}
+{"/rva":73711,"/size":0,"/vaddr":6442524655,"@id":"GetCurrentProcessorNumber"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"IsBadHugeWritePtr"}
+{"/rva":104992,"/size":0,"/vaddr":6442555936,"@id":"PeekConsoleInputA"}
+{"/rva":114190,"/size":0,"/vaddr":6442565134,"@id":"RtlPcToFileHeader"}
+{"/rva":147704,"/size":0,"/vaddr":6442598648,"@id":"__imp_AppPolicyGetClrCompat"}

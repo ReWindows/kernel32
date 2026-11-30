@@ -1,6 +1,5 @@
-{"/rva":10464,"/size":0,"/vaddr":6442461408,"@id":"AppPolicyGetWindowingModel"}
-{"/rva":10464,"/size":320,"/vaddr":6442461408,"@id":"AppPolicyGetWindowingModel_Forwarder"}
-{"/rva":26304,"/size":384,"/vaddr":6442477248,"@id":"DeleteUmsThreadContext_Forwarder"}
-{"/rva":21216,"/size":288,"/vaddr":6442472160,"@id":"GetApplicationRecoveryCallbackWorker_Forwarder"}
-{"/rva":115473,"/size":0,"/vaddr":6442566417,"@id":"GetThreadSelectedCpuSetMasks"}
-{"/rva":44264,"/size":0,"/vaddr":6442495208,"@id":"_TraceLoggingMetadata"}
+{"/rva":8144,"/size":0,"/vaddr":6442459088,"@id":"AppPolicyGetWindowingModel"}
+{"/rva":8144,"/size":128,"/vaddr":6442459088,"@id":"AppPolicyGetWindowingModel_Forwarder"}
+{"/rva":15040,"/size":208,"/vaddr":6442465984,"@id":"DeleteUmsThreadContext_Forwarder"}
+{"/rva":12928,"/size":112,"/vaddr":6442463872,"@id":"GetApplicationRecoveryCallbackWorker_Forwarder"}
+{"/rva":89617,"/size":0,"/vaddr":6442540561,"@id":"GetThreadSelectedCpuSetMasks"}

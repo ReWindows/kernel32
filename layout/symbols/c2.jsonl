@@ -1,8 +1,7 @@
-{"/rva":87717,"/size":0,"/vaddr":6442538661,"@id":"EnumTimeFormatsA"}
-{"/rva":119556,"/size":0,"/vaddr":6442570500,"@id":"Heap32ListNext"}
-{"/rva":122622,"/size":0,"/vaddr":6442573566,"@id":"IsProcessCritical"}
-{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"PackageFullNameFromId"}
-{"/rva":135474,"/size":0,"/vaddr":6442586418,"@id":"ReadDirectoryChangesExW"}
-{"/rva":157583,"/size":0,"/vaddr":6442608527,"@id":"WerSetFlags"}
-{"/rva":176224,"/size":0,"/vaddr":6442627168,"@id":"__imp_GetPackageId"}
-{"/rva":5272,"/size":72,"/vaddr":6442456216,"@id":"__raise_securityfailure"}
+{"/rva":61861,"/size":0,"/vaddr":6442512805,"@id":"EnumTimeFormatsA"}
+{"/rva":93700,"/size":0,"/vaddr":6442544644,"@id":"Heap32ListNext"}
+{"/rva":96766,"/size":0,"/vaddr":6442547710,"@id":"IsProcessCritical"}
+{"/rva":11536,"/size":0,"/vaddr":6442462480,"@id":"PackageFullNameFromId"}
+{"/rva":109618,"/size":0,"/vaddr":6442560562,"@id":"ReadDirectoryChangesExW"}
+{"/rva":131727,"/size":0,"/vaddr":6442582671,"@id":"WerSetFlags"}
+{"/rva":147552,"/size":0,"/vaddr":6442598496,"@id":"__imp_GetPackageId"}

@@ -1,7 +1,7 @@
-{"/rva":71849,"/size":0,"/vaddr":6442522793,"@id":"AddResourceAttributeAce"}
-{"/rva":72013,"/size":0,"/vaddr":6442522957,"@id":"AddScopedPolicyIDAce"}
-{"/rva":74373,"/size":0,"/vaddr":6442525317,"@id":"CheckForReadOnlyResource"}
-{"/rva":108941,"/size":0,"/vaddr":6442559885,"@id":"GetProcAddress"}
-{"/rva":148685,"/size":0,"/vaddr":6442599629,"@id":"SetThreadGroupAffinity"}
-{"/rva":37304,"/size":0,"/vaddr":6442488248,"@id":"__imp___C_specific_handler"}
-{"/rva":37680,"/size":0,"/vaddr":6442488624,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":45993,"/size":0,"/vaddr":6442496937,"@id":"AddResourceAttributeAce"}
+{"/rva":46157,"/size":0,"/vaddr":6442497101,"@id":"AddScopedPolicyIDAce"}
+{"/rva":48517,"/size":0,"/vaddr":6442499461,"@id":"CheckForReadOnlyResource"}
+{"/rva":83085,"/size":0,"/vaddr":6442534029,"@id":"GetProcAddress"}
+{"/rva":122829,"/size":0,"/vaddr":6442573773,"@id":"SetThreadGroupAffinity"}
+{"/rva":25000,"/size":0,"/vaddr":6442475944,"@id":"__imp___C_specific_handler"}
+{"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

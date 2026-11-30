@@ -1,8 +1,8 @@
-{"/rva":82114,"/size":0,"/vaddr":6442533058,"@id":"CreateWaitableTimerW"}
-{"/rva":82659,"/size":0,"/vaddr":6442533603,"@id":"DefineDosDeviceW"}
-{"/rva":87793,"/size":0,"/vaddr":6442538737,"@id":"EnumTimeFormatsEx"}
-{"/rva":93942,"/size":0,"/vaddr":6442544886,"@id":"GetActiveProcessorGroupCount"}
-{"/rva":95104,"/size":0,"/vaddr":6442546048,"@id":"GetCalendarInfoEx"}
-{"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"OpenPackageInfoByFullName"}
-{"/rva":54732,"/size":0,"/vaddr":6442505676,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_runtime_l1_1_1_dll"}
-{"/rva":6383,"/size":0,"/vaddr":6442457327,"@id":"__tailMerge_api_ms_win_appmodel_runtime_l1_1_2_dll"}
+{"/rva":56258,"/size":0,"/vaddr":6442507202,"@id":"CreateWaitableTimerW"}
+{"/rva":56803,"/size":0,"/vaddr":6442507747,"@id":"DefineDosDeviceW"}
+{"/rva":61937,"/size":0,"/vaddr":6442512881,"@id":"EnumTimeFormatsEx"}
+{"/rva":68086,"/size":0,"/vaddr":6442519030,"@id":"GetActiveProcessorGroupCount"}
+{"/rva":69248,"/size":0,"/vaddr":6442520192,"@id":"GetCalendarInfoEx"}
+{"/rva":11104,"/size":0,"/vaddr":6442462048,"@id":"OpenPackageInfoByFullName"}
+{"/rva":28872,"/size":0,"/vaddr":6442479816,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_runtime_l1_1_1_dll"}
+{"/rva":5583,"/size":0,"/vaddr":6442456527,"@id":"__tailMerge_api_ms_win_appmodel_runtime_l1_1_2_dll"}
