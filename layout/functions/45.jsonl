@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102896,"/size":32,"@id":"AreFileApisANSI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501452,"/size":568,"@id":"AslpFileQueryVersionString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501564,"/size":568,"@id":"AslpFileQueryVersionString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":32,"@id":"GetCurrentThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105888,"/size":32,"@id":"GetSystemPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":180,"@id":"SdbGetTagDataSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247664,"/size":32,"@id":"SetComputerNameEx2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439904,"/size":160,"@id":"SetConsoleKeyShortcuts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247776,"/size":32,"@id":"SetComputerNameEx2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":160,"@id":"SetConsoleKeyShortcuts"}
