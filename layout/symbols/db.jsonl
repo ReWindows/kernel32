@@ -1,4 +1,4 @@
-{"/rva":601680,"/size":0,"/vaddr":6443052624,"@id":"??_C@_0BE@EBJLCCKE@ZwClose?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":601696,"/size":0,"/vaddr":6443052640,"@id":"??_C@_0BE@EBJLCCKE@ZwClose?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":579368,"/size":0,"/vaddr":6443030312,"@id":"??_C@_0BM@DFPBFFPM@DuplicateEncryptionInfoFile@"}
 {"/rva":612688,"/size":0,"/vaddr":6443063632,"@id":"??_C@_0BO@EDLAABLF@Error?5getting?5ptr?5to?5tag?5data@"}
 {"/rva":565968,"/size":0,"/vaddr":6443016912,"@id":"??_C@_0CD@OAPJGPEI@Can?8t?5find?5DATABASE?5tag?5in?5stub@"}
@@ -19,7 +19,7 @@
 {"/rva":73556,"/size":92,"/vaddr":6442524500,"@id":"SbGetContextDetailsByGuid"}
 {"/rva":73792,"/size":336,"/vaddr":6442524736,"@id":"SbPrepareSwitchContext"}
 {"/rva":61432,"/size":120,"/vaddr":6442512376,"@id":"SdbFindFirstTag"}
-{"/rva":143372,"/size":820,"/vaddr":6442594316,"@id":"SdbpCheckApplicationTypeAttributes"}
+{"/rva":143384,"/size":808,"/vaddr":6442594328,"@id":"SdbpCheckApplicationTypeAttributes"}
 {"/rva":92512,"/size":32,"/vaddr":6442543456,"@id":"TlsAllocStub"}
 {"/rva":543744,"/size":0,"/vaddr":6442994688,"@id":"__imp_GetThreadPreferredUILanguages"}
 {"/rva":549816,"/size":0,"/vaddr":6443000760,"@id":"__imp_NtSetVolumeInformationFile"}

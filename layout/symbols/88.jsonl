@@ -12,7 +12,7 @@
 {"/rva":91328,"/size":144,"/vaddr":6442542272,"@id":"IsOOBESupported"}
 {"/rva":10560,"/size":36,"/vaddr":6442461504,"@id":"IsValidCalId"}
 {"/rva":131616,"/size":12,"/vaddr":6442582560,"@id":"NtQueryValueKey"}
-{"/rva":140716,"/size":96,"/vaddr":6442591660,"@id":"SdbFindParentTagFromAncestors"}
+{"/rva":140728,"/size":96,"/vaddr":6442591672,"@id":"SdbFindParentTagFromAncestors"}
 {"/rva":63936,"/size":144,"/vaddr":6442514880,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
 {"/rva":708616,"/size":0,"/vaddr":6443159560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-2"}
 {"/rva":709136,"/size":0,"/vaddr":6443160080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}

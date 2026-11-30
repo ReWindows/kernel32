@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365468,"/size":216,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485492,"/size":372,"@id":"AslGuidToString_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140332,"/size":132,"@id":"AslRegistryGetUInt32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140344,"/size":132,"@id":"AslRegistryGetUInt32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236160,"/size":176,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249372,"/size":36,"@id":"ConvertDosFHToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405856,"/size":217,"@id":"CopyFileTransactedW"}

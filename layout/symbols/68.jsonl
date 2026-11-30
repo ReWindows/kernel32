@@ -12,7 +12,7 @@
 {"/rva":158896,"/size":0,"/vaddr":6442609840,"@id":"K32GetModuleFileNameExA"}
 {"/rva":245344,"/size":0,"/vaddr":6442696288,"@id":"PssCaptureSnapshot"}
 {"/rva":9856,"/size":32,"/vaddr":6442460800,"@id":"RegOpenKeyExWStub"}
-{"/rva":141112,"/size":308,"/vaddr":6442592056,"@id":"SdbGetMergeStubPath"}
+{"/rva":141124,"/size":308,"/vaddr":6442592068,"@id":"SdbGetMergeStubPath"}
 {"/rva":133616,"/size":16,"/vaddr":6442584560,"@id":"SetEndOfFile"}
 {"/rva":248064,"/size":32,"/vaddr":6442699008,"@id":"SetFileApisToOEMStub"}
 {"/rva":542144,"/size":0,"/vaddr":6442993088,"@id":"__imp_FindFirstFileW"}

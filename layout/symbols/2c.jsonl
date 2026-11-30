@@ -7,7 +7,7 @@
 {"/rva":560824,"/size":0,"/vaddr":6443011768,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":365468,"/size":216,"/vaddr":6442816412,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
 {"/rva":485492,"/size":372,"/vaddr":6442936436,"@id":"AslGuidToString_UStr"}
-{"/rva":140332,"/size":132,"/vaddr":6442591276,"@id":"AslRegistryGetUInt32"}
+{"/rva":140344,"/size":132,"/vaddr":6442591288,"@id":"AslRegistryGetUInt32"}
 {"/rva":236160,"/size":176,"/vaddr":6442687104,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/rva":249372,"/size":36,"/vaddr":6442700316,"@id":"ConvertDosFHToWin32"}
 {"/rva":405856,"/size":217,"/vaddr":6442856800,"@id":"CopyFileTransactedW"}

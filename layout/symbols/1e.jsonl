@@ -35,5 +35,5 @@
 {"/rva":545320,"/size":0,"/vaddr":6442996264,"@id":"__imp_QueryPerformanceFrequency"}
 {"/rva":541096,"/size":0,"/vaddr":6442992040,"@id":"__imp_SetConsoleScreenBufferSize"}
 {"/rva":542456,"/size":0,"/vaddr":6442993400,"@id":"__imp_SetFileIoOverlappedRange"}
-{"/rva":138072,"/size":380,"/vaddr":6442589016,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/rva":138072,"/size":392,"/vaddr":6442589016,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":542880,"/size":0,"/vaddr":6442993824,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

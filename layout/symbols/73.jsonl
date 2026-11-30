@@ -7,7 +7,7 @@
 {"/rva":271056,"/size":0,"/vaddr":6442722000,"@id":"DeleteUmsCompletionList"}
 {"/rva":93664,"/size":32,"/vaddr":6442544608,"@id":"GetSystemInfoStub"}
 {"/rva":68864,"/size":0,"/vaddr":6442519808,"@id":"GetTickCount64"}
-{"/rva":142120,"/size":1024,"/vaddr":6442593064,"@id":"SdbpGetManifestedMergeStubAlloc"}
+{"/rva":142132,"/size":1024,"/vaddr":6442593076,"@id":"SdbpGetManifestedMergeStubAlloc"}
 {"/rva":710096,"/size":0,"/vaddr":6443161040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
 {"/rva":547456,"/size":0,"/vaddr":6442998400,"@id":"__imp_EnableProcessOptionalXStateFeatures"}
 {"/rva":548056,"/size":0,"/vaddr":6442999000,"@id":"__imp_RtlFindActivationContextSectionGuid"}

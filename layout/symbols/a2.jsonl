@@ -1,6 +1,6 @@
 {"/rva":609632,"/size":0,"/vaddr":6443060576,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes@"}
 {"/rva":608480,"/size":0,"/vaddr":6443059424,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":565152,"/size":0,"/vaddr":6443016096,"@id":"??_C@_0CD@JEFPKOCA@AslPathToSystemPathBuf?5failed?5?$FL@"}
+{"/rva":565176,"/size":0,"/vaddr":6443016120,"@id":"??_C@_0CD@JEFPKOCA@AslPathToSystemPathBuf?5failed?5?$FL@"}
 {"/rva":604048,"/size":0,"/vaddr":6443054992,"@id":"??_C@_0EG@OJMFCMDO@RtlStringCchPrintfW?5failed?5when@"}
 {"/rva":561304,"/size":0,"/vaddr":6443012248,"@id":"??_C@_1BA@DINDGOOJ@?$AAw?$AAi?$AAn?$AA?4?$AAi?$AAn?$AAi@"}
 {"/rva":582528,"/size":0,"/vaddr":6443033472,"@id":"??_C@_1CA@GEBJJGBB@?$AAU?$AAT?$AAC?$AAL?$AAi?$AAm?$AAi?$AAt?$AAT?$AAi?$AAm?$AAe?$AAo?$AAu?$AAt@"}
@@ -24,5 +24,5 @@
 {"/rva":621424,"/size":0,"/vaddr":6443072368,"@id":"__real@40dd3a7f7ced9168"}
 {"/rva":536960,"/size":0,"/vaddr":6442987904,"@id":"g_Methods"}
 {"/rva":159856,"/size":0,"/vaddr":6442610800,"@id":"lstrcpynAStub"}
-{"/rva":138596,"/size":252,"/vaddr":6442589540,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/rva":139684,"/size":160,"/vaddr":6442590628,"@id":"wil_details_MapReportingKind"}
+{"/rva":138608,"/size":252,"/vaddr":6442589552,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/rva":139696,"/size":160,"/vaddr":6442590640,"@id":"wil_details_MapReportingKind"}
