@@ -13,10 +13,10 @@
 {"/rva":232272,"/size":0,"/vaddr":6442683216,"@id":"GetComputerNameExA"}
 {"/rva":105072,"/size":556,"/vaddr":6442556016,"@id":"GetNumberFormatA"}
 {"/rva":145152,"/size":16,"/vaddr":6442596096,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/rva":661913,"/size":0,"/vaddr":6443112857,"@id":"InitializeConditionVariable"}
+{"/rva":661929,"/size":0,"/vaddr":6443112873,"@id":"InitializeConditionVariable"}
 {"/rva":350984,"/size":440,"/vaddr":6442801928,"@id":"IsSortingCodePointDefined"}
 {"/rva":351584,"/size":764,"/vaddr":6442802528,"@id":"MapOldHangulSortKey"}
-{"/rva":667684,"/size":0,"/vaddr":6443118628,"@id":"QueryDepthSList"}
+{"/rva":667700,"/size":0,"/vaddr":6443118644,"@id":"QueryDepthSList"}
 {"/rva":425312,"/size":64,"/vaddr":6442876256,"@id":"ShowConsoleCursor"}
 {"/rva":387744,"/size":16,"/vaddr":6442838688,"@id":"WriteProfileStringA"}
 {"/rva":266224,"/size":96,"/vaddr":6442717168,"@id":"WriteTapemark"}

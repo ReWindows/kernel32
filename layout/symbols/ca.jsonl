@@ -26,5 +26,5 @@
 {"/rva":522904,"/size":0,"/vaddr":6442973848,"@id":"__imp_OpenRegKey"}
 {"/rva":529824,"/size":0,"/vaddr":6442980768,"@id":"__imp_RegisterWaitForSingleObjectEx"}
 {"/rva":525200,"/size":0,"/vaddr":6442976144,"@id":"__imp_WriteFileEx"}
-{"/rva":595000,"/size":0,"/vaddr":6443045944,"@id":"__real@4067233333333333"}
+{"/rva":595008,"/size":0,"/vaddr":6443045952,"@id":"__real@4067233333333333"}
 {"/rva":527096,"/size":0,"/vaddr":6442978040,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

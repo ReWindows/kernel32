@@ -6,11 +6,11 @@
 {"/rva":360708,"/size":596,"/vaddr":6442811652,"@id":"BaseIsNetBiosNameInUse"}
 {"/rva":230880,"/size":0,"/vaddr":6442681824,"@id":"CreateProcessInternalW"}
 {"/rva":109760,"/size":0,"/vaddr":6442560704,"@id":"GetLocaleInfoEx"}
-{"/rva":666779,"/size":0,"/vaddr":6443117723,"@id":"PackageIdFromFullName"}
+{"/rva":666795,"/size":0,"/vaddr":6443117739,"@id":"PackageIdFromFullName"}
 {"/rva":236256,"/size":0,"/vaddr":6442687200,"@id":"RegFlushKey"}
 {"/rva":6944,"/size":4364,"/vaddr":6442457888,"@id":"SortGetSortKey"}
 {"/rva":134512,"/size":0,"/vaddr":6442585456,"@id":"TerminateThread"}
-{"/rva":678918,"/size":0,"/vaddr":6443129862,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":678934,"/size":0,"/vaddr":6443129878,"@id":"WaitForThreadpoolTimerCallbacks"}
 {"/rva":593544,"/size":0,"/vaddr":6443044488,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":523696,"/size":0,"/vaddr":6442974640,"@id":"__imp_AttachConsole"}
 {"/rva":527168,"/size":0,"/vaddr":6442978112,"@id":"__imp_DisconnectNamedPipe"}

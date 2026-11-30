@@ -10,7 +10,7 @@
 {"/rva":143984,"/size":16,"/vaddr":6442594928,"@id":"FindFirstChangeNotificationW"}
 {"/procedure_size":29,"/rva":398529,"/size":29,"/vaddr":6442849473,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
 {"/procedure_size":32,"/rva":258484,"/size":32,"/vaddr":6442709428,"@id":"GetNextVDMCommand$filt$2"}
-{"/rva":656974,"/size":0,"/vaddr":6443107918,"@id":"GetPackageFullName"}
+{"/rva":656990,"/size":0,"/vaddr":6443107934,"@id":"GetPackageFullName"}
 {"/rva":147744,"/size":12,"/vaddr":6442598688,"@id":"GetProcessesInVirtualizationContext"}
 {"/rva":234448,"/size":32,"/vaddr":6442685392,"@id":"K32GetWsChangesStub"}
 {"/rva":555312,"/size":0,"/vaddr":6443006256,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
@@ -18,10 +18,10 @@
 {"/rva":242764,"/size":100,"/vaddr":6442693708,"@id":"RtlStringCchCopyA"}
 {"/rva":140816,"/size":32,"/vaddr":6442591760,"@id":"SetThreadIdealProcessorStub"}
 {"/rva":91920,"/size":32,"/vaddr":6442542864,"@id":"TlsSetValueStub"}
-{"/rva":682968,"/size":0,"/vaddr":6443133912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-1"}
+{"/rva":682984,"/size":0,"/vaddr":6443133928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-1"}
 {"/rva":527848,"/size":0,"/vaddr":6442978792,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":531080,"/size":0,"/vaddr":6442982024,"@id":"__imp_RtlDeactivateActivationContext"}
 {"/rva":532496,"/size":0,"/vaddr":6442983440,"@id":"__imp_RtlGetThreadErrorMode"}
 {"/rva":527128,"/size":0,"/vaddr":6442978072,"@id":"__imp_SetNamedPipeHandleState"}
 {"/rva":526992,"/size":0,"/vaddr":6442977936,"@id":"__imp_SetSystemFileCacheSize"}
-{"/rva":595008,"/size":0,"/vaddr":6443045952,"@id":"__real@4068a33333333333"}
+{"/rva":595016,"/size":0,"/vaddr":6443045960,"@id":"__real@4068a33333333333"}

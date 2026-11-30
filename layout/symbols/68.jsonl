@@ -17,7 +17,7 @@
 {"/rva":524928,"/size":0,"/vaddr":6442975872,"@id":"__imp_FindFirstFileW"}
 {"/rva":529984,"/size":0,"/vaddr":6442980928,"@id":"__imp_GetApplicationRecoveryCallback"}
 {"/rva":532856,"/size":0,"/vaddr":6442983800,"@id":"__imp_NtQueryTimerResolution"}
-{"/rva":595648,"/size":0,"/vaddr":6443046592,"@id":"__real@4107d43800000000"}
-{"/rva":595840,"/size":0,"/vaddr":6443046784,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
+{"/rva":595656,"/size":0,"/vaddr":6443046600,"@id":"__real@4107d43800000000"}
+{"/rva":595856,"/size":0,"/vaddr":6443046800,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
 {"/rva":142680,"/size":12,"/vaddr":6442593624,"@id":"_wcsicmp"}
 {"/procedure_size":24,"/rva":448010,"/size":24,"/vaddr":6442898954,"@id":"`WerpHeapFree'::`1'::fin$0"}

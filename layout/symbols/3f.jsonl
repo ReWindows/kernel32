@@ -12,11 +12,11 @@
 {"/rva":315648,"/size":72,"/vaddr":6442766592,"@id":"IsValidUmAlQuraMonth"}
 {"/rva":123840,"/size":144,"/vaddr":6442574784,"@id":"PowerSetRequest"}
 {"/rva":96392,"/size":152,"/vaddr":6442547336,"@id":"SbpIsTraceEnabled"}
-{"/rva":673851,"/size":0,"/vaddr":6443124795,"@id":"SetLastConsoleEventActive"}
+{"/rva":673867,"/size":0,"/vaddr":6443124811,"@id":"SetLastConsoleEventActive"}
 {"/rva":339200,"/size":3540,"/vaddr":6442790144,"@id":"SkipUnsortable"}
 {"/rva":100216,"/size":2724,"/vaddr":6442551160,"@id":"TokenExtCreateEnvironment"}
 {"/rva":110396,"/size":168,"/vaddr":6442561340,"@id":"WerpSetFlags"}
 {"/rva":239344,"/size":0,"/vaddr":6442690288,"@id":"Wow64SuspendThread"}
-{"/rva":682448,"/size":0,"/vaddr":6443133392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":682464,"/size":0,"/vaddr":6443133408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":528408,"/size":0,"/vaddr":6442979352,"@id":"__imp_K32EnumProcessModulesEx"}
 {"/rva":524616,"/size":0,"/vaddr":6442975560,"@id":"__imp_SetThreadErrorMode"}

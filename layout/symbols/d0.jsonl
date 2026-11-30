@@ -10,14 +10,14 @@
 {"/rva":126128,"/size":32,"/vaddr":6442577072,"@id":"CancelIoExStub"}
 {"/rva":261280,"/size":0,"/vaddr":6442712224,"@id":"ExecuteUmsThread"}
 {"/rva":143536,"/size":16,"/vaddr":6442594480,"@id":"OpenSemaphoreW"}
-{"/rva":666386,"/size":0,"/vaddr":6443117330,"@id":"OpenStateExplicit"}
+{"/rva":666402,"/size":0,"/vaddr":6443117346,"@id":"OpenStateExplicit"}
 {"/procedure_size":94,"/rva":400879,"/size":94,"/vaddr":6442851823,"@id":"PrivMoveFileIdentityW$fin$0"}
 {"/rva":109088,"/size":0,"/vaddr":6442560032,"@id":"QueryUnbiasedInterruptTime"}
 {"/rva":526984,"/size":0,"/vaddr":6442977928,"@id":"__imp_CreateFileMappingNumaW"}
 {"/rva":524176,"/size":0,"/vaddr":6442975120,"@id":"__imp_GetConsoleCommandHistoryLengthW"}
 {"/rva":528784,"/size":0,"/vaddr":6442979728,"@id":"__imp_RegFlushKey"}
 {"/rva":148015,"/size":18,"/vaddr":6442598959,"@id":"__imp_load_RpcBindingSetAuthInfoExW"}
-{"/rva":594392,"/size":0,"/vaddr":6443045336,"@id":"__real@3f33deda158aabc0"}
-{"/rva":595224,"/size":0,"/vaddr":6443046168,"@id":"__real@4075580000000000"}
+{"/rva":594400,"/size":0,"/vaddr":6443045344,"@id":"__real@3f33deda158aabc0"}
+{"/rva":595232,"/size":0,"/vaddr":6443046176,"@id":"__real@4075580000000000"}
 {"/rva":526160,"/size":0,"/vaddr":6442977104,"@id":"api-ms-win-core-libraryloader-l1-2-2_NULL_THUNK_DATA"}
 {"/rva":529408,"/size":0,"/vaddr":6442980352,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

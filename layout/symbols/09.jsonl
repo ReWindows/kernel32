@@ -2,7 +2,7 @@
 {"/rva":579312,"/size":0,"/vaddr":6443030256,"@id":"??_C@_0CJ@HKNPFDI@RtlUnicodeStringCbCatStringN?5fa@"}
 {"/rva":580696,"/size":0,"/vaddr":6443031640,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
 {"/rva":574856,"/size":0,"/vaddr":6443025800,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
-{"/rva":640180,"/size":0,"/vaddr":6443091124,"@id":"AppPolicyGetClrCompat"}
+{"/rva":640196,"/size":0,"/vaddr":6443091140,"@id":"AppPolicyGetClrCompat"}
 {"/rva":488180,"/size":220,"/vaddr":6442939124,"@id":"AslpFileStringTokenize"}
 {"/rva":513700,"/size":312,"/vaddr":6442964644,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/rva":131376,"/size":32,"/vaddr":6442582320,"@id":"CreateActCtxWStub"}
@@ -29,6 +29,6 @@
 {"/rva":527584,"/size":0,"/vaddr":6442978528,"@id":"__imp_PssDuplicateSnapshot"}
 {"/rva":530584,"/size":0,"/vaddr":6442981528,"@id":"__imp_RtlTimeFieldsToTime"}
 {"/rva":533376,"/size":0,"/vaddr":6442984320,"@id":"__imp_memmove"}
-{"/rva":595232,"/size":0,"/vaddr":6443046176,"@id":"__real@407569999999999a"}
+{"/rva":595240,"/size":0,"/vaddr":6443046184,"@id":"__real@407569999999999a"}
 {"/rva":541776,"/size":0,"/vaddr":6442992720,"@id":"pDigitRanges"}
 {"/rva":530144,"/size":0,"/vaddr":6442981088,"@id":"api-ms-win-core-wow64-l1-1-0_NULL_THUNK_DATA"}

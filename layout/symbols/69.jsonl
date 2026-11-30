@@ -5,7 +5,7 @@
 {"/procedure_size":97,"/rva":243374,"/size":97,"/vaddr":6442694318,"@id":"CommConfigDialogW$fin$0"}
 {"/procedure_size":250,"/rva":264276,"/size":250,"/vaddr":6442715220,"@id":"ConvertDtrControl"}
 {"/rva":45048,"/size":824,"/vaddr":6442495992,"@id":"DoFormatTime"}
-{"/rva":653974,"/size":0,"/vaddr":6443104918,"@id":"GetDiskSpaceInformationA"}
+{"/rva":653990,"/size":0,"/vaddr":6443104934,"@id":"GetDiskSpaceInformationA"}
 {"/rva":134544,"/size":32,"/vaddr":6442585488,"@id":"GetProcessVersionStub"}
 {"/rva":109296,"/size":0,"/vaddr":6442560240,"@id":"ReadProcessMemory"}
 {"/rva":237120,"/size":32,"/vaddr":6442688064,"@id":"RegUnLoadKeyAStub"}
@@ -13,9 +13,9 @@
 {"/rva":143664,"/size":16,"/vaddr":6442594608,"@id":"WaitForMultipleObjects"}
 {"/rva":143712,"/size":12,"/vaddr":6442594656,"@id":"WaitForSingleObjectEx"}
 {"/rva":453076,"/size":20,"/vaddr":6442904020,"@id":"WerpReportExceptionInProcessContext"}
-{"/rva":682328,"/size":0,"/vaddr":6443133272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
+{"/rva":682344,"/size":0,"/vaddr":6443133288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
 {"/rva":525304,"/size":0,"/vaddr":6442976248,"@id":"__imp_GetDriveTypeA"}
 {"/rva":522968,"/size":0,"/vaddr":6442973912,"@id":"__imp_Internal_EnumSystemCodePages"}
 {"/rva":523640,"/size":0,"/vaddr":6442974584,"@id":"__imp_ReadConsoleW"}
 {"/rva":528048,"/size":0,"/vaddr":6442978992,"@id":"__imp_SetThreadInformation"}
-{"/rva":594712,"/size":0,"/vaddr":6443045656,"@id":"__real@4047000000000000"}
+{"/rva":594720,"/size":0,"/vaddr":6443045664,"@id":"__real@4047000000000000"}

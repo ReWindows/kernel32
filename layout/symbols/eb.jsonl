@@ -6,7 +6,7 @@
 {"/rva":25932,"/size":168,"/vaddr":6442476876,"@id":"ConvertSystemTimeToGregorianDateTime"}
 {"/rva":335136,"/size":452,"/vaddr":6442786080,"@id":"FindLastIndexOfString"}
 {"/rva":129040,"/size":0,"/vaddr":6442579984,"@id":"LoadLibraryA"}
-{"/rva":670239,"/size":0,"/vaddr":6443121183,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":670255,"/size":0,"/vaddr":6443121199,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/rva":528696,"/size":0,"/vaddr":6442979640,"@id":"__imp_RegEnumValueA"}
 {"/rva":528912,"/size":0,"/vaddr":6442979856,"@id":"__imp_RtlCaptureContext"}
 {"/rva":532800,"/size":0,"/vaddr":6442983744,"@id":"__imp_RtlFreeSid"}

@@ -17,7 +17,7 @@
 {"/rva":238736,"/size":32,"/vaddr":6442689680,"@id":"UnregisterBadMemoryNotificationStub"}
 {"/rva":100096,"/size":0,"/vaddr":6442551040,"@id":"VirtualAlloc"}
 {"/rva":149176,"/size":139,"/vaddr":6442600120,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":682488,"/size":0,"/vaddr":6443133432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
+{"/rva":682504,"/size":0,"/vaddr":6443133448,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
 {"/rva":527872,"/size":0,"/vaddr":6442978816,"@id":"__imp_QueryProcessAffinityUpdateMode"}
 {"/rva":531312,"/size":0,"/vaddr":6442982256,"@id":"__imp_RtlEqualSid"}
 {"/rva":523080,"/size":0,"/vaddr":6442974024,"@id":"__imp_SetFileApisToANSI"}

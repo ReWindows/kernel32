@@ -19,7 +19,7 @@
 {"/rva":532304,"/size":0,"/vaddr":6442983248,"@id":"__imp_RtlEqualString"}
 {"/rva":530016,"/size":0,"/vaddr":6442980960,"@id":"__imp_WerUnregisterAdditionalProcess"}
 {"/rva":523960,"/size":0,"/vaddr":6442974904,"@id":"__imp_WriteConsoleOutputA"}
-{"/rva":595376,"/size":0,"/vaddr":6443046320,"@id":"__real@40c804c49ba5e354"}
-{"/rva":732744,"/size":0,"/vaddr":6443183688,"@id":"gpTermsrvCORIniFile"}
+{"/rva":595384,"/size":0,"/vaddr":6443046328,"@id":"__real@40c804c49ba5e354"}
+{"/rva":732728,"/size":0,"/vaddr":6443183672,"@id":"gpTermsrvCORIniFile"}
 {"/rva":128112,"/size":64,"/vaddr":6442579056,"@id":"lstrcatA"}
 {"/rva":529832,"/size":0,"/vaddr":6442980776,"@id":"api-ms-win-core-threadpool-private-l1-1-0_NULL_THUNK_DATA"}

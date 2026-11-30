@@ -9,12 +9,12 @@
 {"/rva":379716,"/size":92,"/vaddr":6442830660,"@id":"ComputeRemainingSize"}
 {"/rva":231600,"/size":32,"/vaddr":6442682544,"@id":"EnumResourceLanguagesExWStub"}
 {"/rva":144736,"/size":16,"/vaddr":6442595680,"@id":"LockFileEx"}
-{"/rva":676299,"/size":0,"/vaddr":6443127243,"@id":"SetWaitableTimerEx"}
+{"/rva":676315,"/size":0,"/vaddr":6443127259,"@id":"SetWaitableTimerEx"}
 {"/rva":114416,"/size":0,"/vaddr":6442565360,"@id":"VirtualQueryEx"}
 {"/rva":149076,"/size":100,"/vaddr":6442600020,"@id":"__GSHandlerCheckCommon"}
-{"/rva":681708,"/size":0,"/vaddr":6443132652,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-4"}
+{"/rva":681724,"/size":0,"/vaddr":6443132668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-4"}
 {"/rva":526664,"/size":0,"/vaddr":6442977608,"@id":"__imp_EnumTimeFormatsEx"}
 {"/rva":525360,"/size":0,"/vaddr":6442976304,"@id":"__imp_GetCompressedFileSizeW"}
 {"/rva":532760,"/size":0,"/vaddr":6442983704,"@id":"__imp_RtlOemStringToUnicodeString"}
-{"/rva":595472,"/size":0,"/vaddr":6443046416,"@id":"__real@40e0fb27c6a7ef9e"}
+{"/rva":595480,"/size":0,"/vaddr":6443046424,"@id":"__real@40e0fb27c6a7ef9e"}
 {"/procedure_size":27,"/rva":435455,"/size":27,"/vaddr":6442886399,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

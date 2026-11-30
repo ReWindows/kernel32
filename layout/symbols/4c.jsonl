@@ -19,10 +19,10 @@
 {"/rva":146384,"/size":16,"/vaddr":6442597328,"@id":"ScrollConsoleScreenBufferA"}
 {"/rva":109264,"/size":32,"/vaddr":6442560208,"@id":"SetErrorModeStub"}
 {"/rva":421336,"/size":936,"/vaddr":6442872280,"@id":"TermsrvIniSyncLoop"}
-{"/rva":682888,"/size":0,"/vaddr":6443133832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-1"}
+{"/rva":682904,"/size":0,"/vaddr":6443133848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-1"}
 {"/rva":529328,"/size":0,"/vaddr":6442980272,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":531992,"/size":0,"/vaddr":6442982936,"@id":"__imp_RtlLookupAtomInAtomTable"}
 {"/rva":553416,"/size":0,"/vaddr":6443004360,"@id":"__real@400921fb54442d18"}
-{"/rva":594832,"/size":0,"/vaddr":6443045776,"@id":"__real@4058c00000000000"}
+{"/rva":594840,"/size":0,"/vaddr":6443045784,"@id":"__real@4058c00000000000"}
 {"/rva":141872,"/size":336,"/vaddr":6442592816,"@id":"__report_gsfailure"}
 {"/rva":529728,"/size":0,"/vaddr":6442980672,"@id":"api-ms-win-core-systemtopology-l1-1-0_NULL_THUNK_DATA"}

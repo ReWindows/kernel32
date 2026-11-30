@@ -7,13 +7,13 @@
 {"/procedure_size":114,"/rva":389787,"/size":114,"/vaddr":6442840731,"@id":"GetShortPathNameA$fin$0"}
 {"/rva":313212,"/size":208,"/vaddr":6442764156,"@id":"IsValidGregBasedDate"}
 {"/rva":233872,"/size":0,"/vaddr":6442684816,"@id":"IsValidLanguageGroup"}
-{"/rva":675999,"/size":0,"/vaddr":6443126943,"@id":"SetThreadpoolWaitEx"}
+{"/rva":676015,"/size":0,"/vaddr":6443126959,"@id":"SetThreadpoolWaitEx"}
 {"/rva":731776,"/size":0,"/vaddr":6443182720,"@id":"TDD_MAXRESOLUTION"}
 {"/rva":137880,"/size":424,"/vaddr":6442588824,"@id":"ThpAllocateSnapshotSection"}
 {"/rva":104224,"/size":0,"/vaddr":6442555168,"@id":"VirtualFree"}
 {"/procedure_size":29,"/rva":444631,"/size":29,"/vaddr":6442895575,"@id":"WerpRegisterRecovery$fin$0"}
 {"/rva":145040,"/size":16,"/vaddr":6442595984,"@id":"WriteFileGather"}
-{"/rva":621768,"/size":0,"/vaddr":6443072712,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_oobe_query_l1_1_0_dll"}
+{"/rva":621784,"/size":0,"/vaddr":6443072728,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_oobe_query_l1_1_0_dll"}
 {"/rva":524952,"/size":0,"/vaddr":6442975896,"@id":"__imp_FindFirstFileA"}
 {"/rva":524872,"/size":0,"/vaddr":6442975816,"@id":"__imp_FlushFileBuffers"}
 {"/rva":528232,"/size":0,"/vaddr":6442979176,"@id":"__imp_K32GetMappedFileNameA"}

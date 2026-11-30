@@ -5,7 +5,7 @@
 {"/rva":548496,"/size":0,"/vaddr":6442999440,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":384220,"/size":756,"/vaddr":6442835164,"@id":"BaseDllWriteSection"}
 {"/rva":155216,"/size":0,"/vaddr":6442606160,"@id":"ContinueDebugEvent"}
-{"/rva":647359,"/size":0,"/vaddr":6443098303,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":647375,"/size":0,"/vaddr":6443098319,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/rva":155376,"/size":32,"/vaddr":6442606320,"@id":"FindNLSStringStub"}
 {"/rva":388048,"/size":80,"/vaddr":6442838992,"@id":"GetBinaryTypeA"}
 {"/rva":145216,"/size":16,"/vaddr":6442596160,"@id":"GetEnvironmentStringsA"}
@@ -18,5 +18,5 @@
 {"/rva":524784,"/size":0,"/vaddr":6442975728,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":531432,"/size":0,"/vaddr":6442982376,"@id":"__imp_RtlWow64LogMessageInEventLogger"}
 {"/rva":529552,"/size":0,"/vaddr":6442980496,"@id":"__imp_SetLocalTime"}
-{"/rva":595440,"/size":0,"/vaddr":6443046384,"@id":"__real@40ded11f8d4fdf3b"}
+{"/rva":595448,"/size":0,"/vaddr":6443046392,"@id":"__real@40ded11f8d4fdf3b"}
 {"/rva":528176,"/size":0,"/vaddr":6442979120,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

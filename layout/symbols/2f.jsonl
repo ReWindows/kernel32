@@ -8,9 +8,9 @@
 {"/rva":155472,"/size":0,"/vaddr":6442606416,"@id":"GetCompressedFileSizeW"}
 {"/rva":108896,"/size":64,"/vaddr":6442559840,"@id":"GetCurrentActCtxWorker"}
 {"/rva":224208,"/size":64,"/vaddr":6442675152,"@id":"GetNamedPipeServerSessionId"}
-{"/rva":657017,"/size":0,"/vaddr":6443107961,"@id":"GetPackageId"}
+{"/rva":657033,"/size":0,"/vaddr":6443107977,"@id":"GetPackageId"}
 {"/rva":89584,"/size":0,"/vaddr":6442540528,"@id":"HeapFree"}
-{"/rva":662013,"/size":0,"/vaddr":6443112957,"@id":"InitializeCriticalSection"}
+{"/rva":662029,"/size":0,"/vaddr":6443112973,"@id":"InitializeCriticalSection"}
 {"/rva":234000,"/size":32,"/vaddr":6442684944,"@id":"K32EnumPageFilesAStub"}
 {"/rva":532936,"/size":0,"/vaddr":6442983880,"@id":"NlsMbCodePageTag"}
 {"/rva":220304,"/size":80,"/vaddr":6442671248,"@id":"SetFileShortNameA"}
@@ -20,6 +20,6 @@
 {"/rva":527832,"/size":0,"/vaddr":6442978776,"@id":"__imp_GetProcessIdOfThread"}
 {"/rva":529504,"/size":0,"/vaddr":6442980448,"@id":"__imp_GetVersion"}
 {"/rva":525760,"/size":0,"/vaddr":6442976704,"@id":"__imp_HeapValidate"}
-{"/rva":595792,"/size":0,"/vaddr":6443046736,"@id":"__xmm@402745bc87db2b34403c50f850df15a5"}
+{"/rva":595808,"/size":0,"/vaddr":6443046752,"@id":"__xmm@402745bc87db2b34403c50f850df15a5"}
 {"/rva":369160,"/size":0,"/vaddr":6442820104,"@id":"_tlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
 {"/rva":107200,"/size":0,"/vaddr":6442558144,"@id":"lstrcmpWStub"}

@@ -8,7 +8,7 @@
 {"/rva":91984,"/size":32,"/vaddr":6442542928,"@id":"GetProcessHeapStub"}
 {"/rva":115312,"/size":0,"/vaddr":6442566256,"@id":"GetSystemInfo"}
 {"/rva":51688,"/size":136,"/vaddr":6442502632,"@id":"GetSystemWindowsDirectoryW"}
-{"/rva":661858,"/size":0,"/vaddr":6443112802,"@id":"InitOnceInitialize"}
+{"/rva":661874,"/size":0,"/vaddr":6443112818,"@id":"InitOnceInitialize"}
 {"/rva":432112,"/size":40,"/vaddr":6442883056,"@id":"Initialize16BitCriticalSection"}
 {"/rva":121296,"/size":0,"/vaddr":6442572240,"@id":"IsWow64Process"}
 {"/rva":236016,"/size":80,"/vaddr":6442686960,"@id":"RegEnumKeyExWStub"}
@@ -23,4 +23,4 @@
 {"/rva":530264,"/size":0,"/vaddr":6442981208,"@id":"__imp_GetEnabledXStateFeatures"}
 {"/rva":528032,"/size":0,"/vaddr":6442978976,"@id":"__imp_GetThreadInformation"}
 {"/rva":533104,"/size":0,"/vaddr":6442984048,"@id":"__imp_ZwEnumerateKey"}
-{"/rva":595520,"/size":0,"/vaddr":6443046464,"@id":"__real@40e1d5a000000000"}
+{"/rva":595528,"/size":0,"/vaddr":6443046472,"@id":"__real@40e1d5a000000000"}

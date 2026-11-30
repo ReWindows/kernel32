@@ -15,6 +15,6 @@
 {"/procedure_size":40,"/rva":260362,"/size":40,"/vaddr":6442711306,"@id":"SetVDMCurrentDirectories$fin$0"}
 {"/rva":529136,"/size":0,"/vaddr":6442980080,"@id":"__imp_EnterCriticalSection"}
 {"/rva":530240,"/size":0,"/vaddr":6442981184,"@id":"__imp_InitializeContext"}
-{"/rva":594384,"/size":0,"/vaddr":6443045328,"@id":"__real@3ed80816651a0203"}
-{"/rva":594768,"/size":0,"/vaddr":6443045712,"@id":"__real@4052000000000000"}
+{"/rva":594392,"/size":0,"/vaddr":6443045336,"@id":"__real@3ed80816651a0203"}
+{"/rva":594776,"/size":0,"/vaddr":6443045720,"@id":"__real@4052000000000000"}
 {"/rva":553456,"/size":0,"/vaddr":6443004400,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}

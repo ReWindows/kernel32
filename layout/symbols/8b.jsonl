@@ -13,7 +13,7 @@
 {"/rva":510752,"/size":68,"/vaddr":6442961696,"@id":"SdbpCheckFromVersion"}
 {"/rva":238112,"/size":0,"/vaddr":6442689056,"@id":"SetFileIoOverlappedRange"}
 {"/rva":266016,"/size":80,"/vaddr":6442716960,"@id":"SetTapeParameters"}
-{"/rva":682908,"/size":0,"/vaddr":6443133852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":682924,"/size":0,"/vaddr":6443133868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":525816,"/size":0,"/vaddr":6442976760,"@id":"__imp_CreateIoCompletionPort"}
 {"/rva":526080,"/size":0,"/vaddr":6442977024,"@id":"__imp_FreeLibrary"}
 {"/rva":523512,"/size":0,"/vaddr":6442974456,"@id":"__imp_GetCommProperties"}

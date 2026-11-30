@@ -1,6 +1,6 @@
 {"/rva":587664,"/size":0,"/vaddr":6443038608,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
 {"/rva":541728,"/size":0,"/vaddr":6442992672,"@id":"??_C@_1BO@JHOBKEAA@?$AAO?$AAO?$AAB?$AAE?$AAI?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAe?$AAs?$AAs@"}
-{"/rva":639485,"/size":0,"/vaddr":6443090429,"@id":"AcquireSRWLockShared"}
+{"/rva":639501,"/size":0,"/vaddr":6443090445,"@id":"AcquireSRWLockShared"}
 {"/rva":126128,"/size":0,"/vaddr":6442577072,"@id":"CancelIoEx"}
 {"/rva":52700,"/size":836,"/vaddr":6442503644,"@id":"CompatCacheLookupPackage"}
 {"/rva":268208,"/size":16,"/vaddr":6442719152,"@id":"GetApplicationRestartSettingsWorker"}
@@ -9,7 +9,7 @@
 {"/rva":123808,"/size":32,"/vaddr":6442574752,"@id":"GetModuleHandleExWStub"}
 {"/rva":401296,"/size":640,"/vaddr":6442852240,"@id":"Heap32First"}
 {"/rva":92832,"/size":80,"/vaddr":6442543776,"@id":"VerifyVersionInfoW"}
-{"/rva":682548,"/size":0,"/vaddr":6443133492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":682564,"/size":0,"/vaddr":6443133508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":523376,"/size":0,"/vaddr":6442974320,"@id":"__imp_BaseDumpAppcompatCache"}
 {"/rva":526608,"/size":0,"/vaddr":6442977552,"@id":"__imp_GetUILanguageInfo"}
 {"/rva":532144,"/size":0,"/vaddr":6442983088,"@id":"__imp_NtQueryInformationJobObject"}

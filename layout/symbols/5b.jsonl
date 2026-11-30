@@ -17,7 +17,7 @@
 {"/rva":145008,"/size":16,"/vaddr":6442595952,"@id":"WriteFile"}
 {"/rva":529048,"/size":0,"/vaddr":6442979992,"@id":"__imp_FoldStringW"}
 {"/rva":528968,"/size":0,"/vaddr":6442979912,"@id":"__imp_ZombifyActCtx"}
-{"/rva":594776,"/size":0,"/vaddr":6443045720,"@id":"__real@4053800000000000"}
+{"/rva":594784,"/size":0,"/vaddr":6443045728,"@id":"__real@4053800000000000"}
 {"/procedure_size":24,"/rva":153223,"/size":24,"/vaddr":6442604167,"@id":"lstrcatA$filt$0"}
 {"/rva":116720,"/size":0,"/vaddr":6442567664,"@id":"lstrcmpAStub"}
 {"/rva":142872,"/size":12,"/vaddr":6442593816,"@id":"wcsrchr"}

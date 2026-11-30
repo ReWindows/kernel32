@@ -20,9 +20,9 @@
 {"/rva":149520,"/size":128,"/vaddr":6442600464,"@id":"TlsGetValue"}
 {"/rva":526680,"/size":0,"/vaddr":6442977624,"@id":"__imp_EnumSystemCodePagesW"}
 {"/rva":532480,"/size":0,"/vaddr":6442983424,"@id":"__imp_RtlCreateBoundaryDescriptor"}
-{"/rva":595176,"/size":0,"/vaddr":6443046120,"@id":"__real@40736428f5c28f5c"}
-{"/rva":595272,"/size":0,"/vaddr":6443046216,"@id":"__real@4093169eb851eb85"}
-{"/rva":595512,"/size":0,"/vaddr":6443046456,"@id":"__real@40e19418a00cfb3b"}
+{"/rva":595184,"/size":0,"/vaddr":6443046128,"@id":"__real@40736428f5c28f5c"}
+{"/rva":595280,"/size":0,"/vaddr":6443046224,"@id":"__real@4093169eb851eb85"}
+{"/rva":595520,"/size":0,"/vaddr":6443046464,"@id":"__real@40e19418a00cfb3b"}
 {"/rva":524544,"/size":0,"/vaddr":6442975488,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
 {"/rva":525856,"/size":0,"/vaddr":6442976800,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":761952,"/size":0,"/vaddr":6443212896,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLA"}
