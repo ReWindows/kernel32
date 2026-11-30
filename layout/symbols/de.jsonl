@@ -1,6 +1,6 @@
 {"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"AppPolicyGetThreadInitializationType"}
-{"/rva":60852,"/size":0,"/vaddr":6442511796,"@id":"ConvertThreadToFiberEx"}
-{"/rva":81120,"/size":0,"/vaddr":6442532064,"@id":"GetConsoleCommandHistoryLengthA"}
+{"/rva":60832,"/size":0,"/vaddr":6442511776,"@id":"ConvertThreadToFiberEx"}
+{"/rva":81100,"/size":0,"/vaddr":6442532044,"@id":"GetConsoleCommandHistoryLengthA"}
 {"/rva":21776,"/size":368,"/vaddr":6442472720,"@id":"GetCurrentUmsThread_Forwarder"}
-{"/rva":119176,"/size":0,"/vaddr":6442570120,"@id":"RegEnumValueW"}
+{"/rva":119044,"/size":0,"/vaddr":6442569988,"@id":"RegEnumValueW"}
 {"/rva":17104,"/size":240,"/vaddr":6442468048,"@id":"WerUnregisterFileWorker_Forwarder"}

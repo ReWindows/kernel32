@@ -738,8 +738,6 @@ extern "C" {
 // Export: GetTapeParameters (ABI unverified)
 // Export: GetTempFileNameA (ABI unverified)
 // Export: GetTempFileNameW (ABI unverified)
-// Export: GetTempPath2A (ABI unverified)
-// Export: GetTempPath2W (ABI unverified)
 // Export: GetTempPathA (ABI unverified)
 // Export: GetTempPathW (ABI unverified)
 // Export: GetThreadContext (ABI unverified)

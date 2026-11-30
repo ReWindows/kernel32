@@ -1,6 +1,6 @@
-{"/rva":58074,"/size":0,"/vaddr":6442509018,"@id":"CallNamedPipeW"}
-{"/rva":58912,"/size":0,"/vaddr":6442509856,"@id":"CheckRemoteDebuggerPresent"}
+{"/rva":58054,"/size":0,"/vaddr":6442508998,"@id":"CallNamedPipeW"}
+{"/rva":58892,"/size":0,"/vaddr":6442509836,"@id":"CheckRemoteDebuggerPresent"}
 {"/rva":10464,"/size":0,"/vaddr":6442461408,"@id":"GetPackagesByPackageFamily"}
 {"/rva":149328,"/size":0,"/vaddr":6442600272,"@id":"HotPatchSpareGlobal4"}
-{"/rva":124359,"/size":0,"/vaddr":6442575303,"@id":"SetConsoleCP"}
-{"/rva":137392,"/size":0,"/vaddr":6442588336,"@id":"VirtualProtect"}
+{"/rva":124227,"/size":0,"/vaddr":6442575171,"@id":"SetConsoleCP"}
+{"/rva":137260,"/size":0,"/vaddr":6442588204,"@id":"VirtualProtect"}

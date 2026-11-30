@@ -1,5 +1,5 @@
-{"/rva":59329,"/size":0,"/vaddr":6442510273,"@id":"ClosePrivateNamespace"}
-{"/rva":87671,"/size":0,"/vaddr":6442538615,"@id":"GetHandleInformation"}
+{"/rva":59309,"/size":0,"/vaddr":6442510253,"@id":"ClosePrivateNamespace"}
+{"/rva":87651,"/size":0,"/vaddr":6442538595,"@id":"GetHandleInformation"}
 {"/rva":149424,"/size":0,"/vaddr":6442600368,"@id":"HotPatchSpareGlobal16"}
-{"/rva":103732,"/size":0,"/vaddr":6442554676,"@id":"InitOnceComplete"}
-{"/rva":117572,"/size":0,"/vaddr":6442568516,"@id":"QueueUserWorkItem"}
+{"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"InitOnceComplete"}
+{"/rva":117440,"/size":0,"/vaddr":6442568384,"@id":"QueueUserWorkItem"}

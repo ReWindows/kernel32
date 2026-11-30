@@ -1,5 +1,5 @@
-{"/rva":93221,"/size":0,"/vaddr":6442544165,"@id":"GetProcessInformation"}
-{"/rva":112458,"/size":0,"/vaddr":6442563402,"@id":"OpenEventW"}
-{"/rva":128836,"/size":0,"/vaddr":6442579780,"@id":"SetNamedPipeHandleState"}
-{"/rva":131246,"/size":0,"/vaddr":6442582190,"@id":"SetThreadIdealProcessorEx"}
+{"/rva":93201,"/size":0,"/vaddr":6442544145,"@id":"GetProcessInformation"}
+{"/rva":112326,"/size":0,"/vaddr":6442563270,"@id":"OpenEventW"}
+{"/rva":128704,"/size":0,"/vaddr":6442579648,"@id":"SetNamedPipeHandleState"}
+{"/rva":131114,"/size":0,"/vaddr":6442582058,"@id":"SetThreadIdealProcessorEx"}
 {"/rva":27080,"/size":18,"/vaddr":6442478024,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}

@@ -1,10 +1,10 @@
 {"/rva":13536,"/size":304,"/vaddr":6442464480,"@id":"AppPolicyGetClrCompat_Forwarder"}
-{"/rva":59934,"/size":0,"/vaddr":6442510878,"@id":"CloseThreadpoolWait"}
-{"/rva":62126,"/size":0,"/vaddr":6442513070,"@id":"CreateEventA"}
-{"/rva":66992,"/size":0,"/vaddr":6442517936,"@id":"DelayLoadFailureHook"}
-{"/rva":69862,"/size":0,"/vaddr":6442520806,"@id":"EnumDateFormatsExW"}
-{"/rva":78419,"/size":0,"/vaddr":6442529363,"@id":"GetAtomNameW"}
-{"/rva":102014,"/size":0,"/vaddr":6442552958,"@id":"GlobalGetAtomNameA"}
-{"/rva":118041,"/size":0,"/vaddr":6442568985,"@id":"ReadConsoleOutputA"}
+{"/rva":59914,"/size":0,"/vaddr":6442510858,"@id":"CloseThreadpoolWait"}
+{"/rva":62106,"/size":0,"/vaddr":6442513050,"@id":"CreateEventA"}
+{"/rva":66972,"/size":0,"/vaddr":6442517916,"@id":"DelayLoadFailureHook"}
+{"/rva":69842,"/size":0,"/vaddr":6442520786,"@id":"EnumDateFormatsExW"}
+{"/rva":78399,"/size":0,"/vaddr":6442529343,"@id":"GetAtomNameW"}
+{"/rva":101882,"/size":0,"/vaddr":6442552826,"@id":"GlobalGetAtomNameA"}
+{"/rva":117909,"/size":0,"/vaddr":6442568853,"@id":"ReadConsoleOutputA"}
 {"/rva":18640,"/size":0,"/vaddr":6442469584,"@id":"SetProcessDEPPolicy"}
 {"/rva":155704,"/size":0,"/vaddr":6442606648,"@id":"__imp_GetPackageFullName"}
