@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13328,"/size":80,"@id":"WerRegisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421840,"/size":32,"@id":"EnumUILanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100364,"/size":64,"@id":"IsValidGregorianYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467472,"/size":128,"@id":"OpenJobObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425808,"/size":32,"@id":"SetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307040,"/size":60,"@id":"SetThreadpoolThreadMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435456,"/size":16,"@id":"WerRegisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370896,"/size":385,"@id":"WerpReadPeb32FromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391872,"/size":264,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
