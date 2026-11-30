@@ -2,16 +2,16 @@
 {"/rva":528112,"/size":0,"/vaddr":6442979056,"@id":"??_C@_0BJ@EENDKEFE@BasepSxsCreateFileStream?$AA@"}
 {"/rva":541544,"/size":0,"/vaddr":6442992488,"@id":"??_C@_0CH@MMHNBCOF@Failed?5to?5compute?5the?5path?5lengt@"}
 {"/rva":520384,"/size":0,"/vaddr":6442971328,"@id":"??_C@_17JCBKHJFJ@?$AAM?$AAU?$AAI?$AA?$AA@"}
-{"/procedure_size":40,"/rva":453392,"/size":40,"/vaddr":6442904336,"@id":"AslpFileQuery16BitModuleName$filt$0"}
+{"/procedure_size":40,"/rva":453408,"/size":40,"/vaddr":6442904352,"@id":"AslpFileQuery16BitModuleName$filt$0"}
 {"/rva":136144,"/size":16,"/vaddr":6442587088,"@id":"AttachConsole"}
-{"/rva":340516,"/size":184,"/vaddr":6442791460,"@id":"BaseMultiByteToWideCharWithAlloc"}
+{"/rva":340532,"/size":184,"/vaddr":6442791476,"@id":"BaseMultiByteToWideCharWithAlloc"}
 {"/rva":122976,"/size":544,"/vaddr":6442573920,"@id":"GetStartupInfoA"}
 {"/rva":85920,"/size":64,"/vaddr":6442536864,"@id":"GlobalFreeStub"}
 {"/rva":104912,"/size":0,"/vaddr":6442555856,"@id":"LoadResource"}
-{"/rva":218624,"/size":16,"/vaddr":6442669568,"@id":"MapUserPhysicalPagesStub"}
-{"/rva":343008,"/size":544,"/vaddr":6442793952,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/rva":218640,"/size":16,"/vaddr":6442669584,"@id":"MapUserPhysicalPagesStub"}
+{"/rva":343024,"/size":544,"/vaddr":6442793968,"@id":"RemoveLocalAlternateComputerNameW"}
 {"/rva":485952,"/size":0,"/vaddr":6442936896,"@id":"SXSManifestInstallers"}
-{"/rva":241084,"/size":36,"/vaddr":6442692028,"@id":"_TlgKeywordOn"}
+{"/rva":241100,"/size":36,"/vaddr":6442692044,"@id":"_TlgKeywordOn"}
 {"/rva":493968,"/size":0,"/vaddr":6442944912,"@id":"__imp_DeactivateActCtx"}
 {"/rva":488304,"/size":0,"/vaddr":6442939248,"@id":"__imp_EnumSystemLanguageGroupsW"}
 {"/rva":494192,"/size":0,"/vaddr":6442945136,"@id":"__imp_OpenWaitableTimerW"}
@@ -20,4 +20,4 @@
 {"/rva":557000,"/size":0,"/vaddr":6443007944,"@id":"__real@405ccccccccccccd"}
 {"/rva":557560,"/size":0,"/vaddr":6443008504,"@id":"__real@40dd3a7f7ced9168"}
 {"/rva":485392,"/size":0,"/vaddr":6442936336,"@id":"g_Methods"}
-{"/rva":221248,"/size":0,"/vaddr":6442672192,"@id":"lstrcpynAStub"}
+{"/rva":221264,"/size":0,"/vaddr":6442672208,"@id":"lstrcpynAStub"}

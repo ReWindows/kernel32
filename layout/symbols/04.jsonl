@@ -4,11 +4,11 @@
 {"/rva":542992,"/size":0,"/vaddr":6442993936,"@id":"??_C@_0HA@EFIDDFNE@Invalid?5combination?5of?5Host?1Curr@"}
 {"/rva":521400,"/size":0,"/vaddr":6442972344,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":545080,"/size":0,"/vaddr":6442996024,"@id":"??_C@_1BI@KBKGFMKH@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAn?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":407660,"/size":120,"/vaddr":6442858604,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
-{"/rva":216560,"/size":80,"/vaddr":6442667504,"@id":"CreateRemoteThreadStub"}
+{"/rva":407676,"/size":120,"/vaddr":6442858620,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
+{"/rva":216576,"/size":80,"/vaddr":6442667520,"@id":"CreateRemoteThreadStub"}
 {"/rva":134912,"/size":16,"/vaddr":6442585856,"@id":"GetFinalPathNameByHandleW"}
 {"/rva":124512,"/size":16,"/vaddr":6442575456,"@id":"GetProcessIdOfThreadStub"}
-{"/rva":342912,"/size":96,"/vaddr":6442793856,"@id":"RemoveLocalAlternateComputerNameA"}
+{"/rva":342928,"/size":96,"/vaddr":6442793872,"@id":"RemoveLocalAlternateComputerNameA"}
 {"/rva":488296,"/size":0,"/vaddr":6442939240,"@id":"__imp_EnumSystemLocalesEx"}
 {"/rva":494648,"/size":0,"/vaddr":6442945592,"@id":"__imp_GetSystemTimePreciseAsFileTime"}
 {"/rva":494400,"/size":0,"/vaddr":6442945344,"@id":"__imp_SignalObjectAndWait"}

@@ -1,4 +1,4 @@
-{"/rva":455500,"/size":124,"/vaddr":6442906444,"@id":"AslpHasStarForceWrapper"}
+{"/rva":455516,"/size":124,"/vaddr":6442906460,"@id":"AslpHasStarForceWrapper"}
 {"/rva":607042,"/size":0,"/vaddr":6443057986,"@id":"CreateEnclave"}
 {"/rva":209824,"/size":32,"/vaddr":6442660768,"@id":"EnumResourceTypesA"}
 {"/rva":31196,"/size":68,"/vaddr":6442482140,"@id":"GetGregorianDayOfWeekHelper"}
@@ -6,7 +6,7 @@
 {"/rva":124896,"/size":16,"/vaddr":6442575840,"@id":"K32EnumProcessModulesStub"}
 {"/rva":630163,"/size":0,"/vaddr":6443081107,"@id":"ReclaimVirtualMemory"}
 {"/rva":40856,"/size":232,"/vaddr":6442491800,"@id":"RtlStringCchCatW"}
-{"/rva":220528,"/size":16,"/vaddr":6442671472,"@id":"SetComputerNameWStub"}
+{"/rva":220544,"/size":16,"/vaddr":6442671488,"@id":"SetComputerNameWStub"}
 {"/rva":135856,"/size":16,"/vaddr":6442586800,"@id":"SetupComm"}
 {"/rva":642440,"/size":0,"/vaddr":6443093384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-1"}
 {"/rva":496232,"/size":0,"/vaddr":6442947176,"@id":"__imp_CsrAllocateCaptureBuffer"}

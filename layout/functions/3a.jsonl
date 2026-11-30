@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407396,"/size":240,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435120,"/size":116,"@id":"AslRegWildcardFindNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449570,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407412,"/size":240,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435136,"/size":116,"@id":"AslRegWildcardFindNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449586,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109136,"/size":224,"@id":"BasepIsProcessAllowed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271216,"/size":528,"@id":"BeginUpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271232,"/size":528,"@id":"BeginUpdateResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":16,"@id":"ExpungeConsoleCommandHistoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122256,"/size":16,"@id":"FindResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214528,"/size":16,"@id":"IsBadHugeReadPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227102,"/size":27,"@id":"SetDefaultCommConfigA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214544,"/size":16,"@id":"IsBadHugeReadPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227118,"/size":27,"@id":"SetDefaultCommConfigA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133160,"/size":152,"@id":"__security_init_cookie_ex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204544,"/size":32,"@id":"uaw_wcschr"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119896,"/size":104,"@id":"CheckServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225036,"/size":79,"@id":"CommConfigDialogW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244536,"/size":201,"@id":"ConvertDtrControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225052,"/size":79,"@id":"CommConfigDialogW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244552,"/size":201,"@id":"ConvertDtrControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32124,"/size":868,"@id":"DoFormatTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103440,"/size":16,"@id":"ReadProcessMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134128,"/size":16,"@id":"WaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134176,"/size":6,"@id":"WaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420628,"/size":19,"@id":"WerpReportExceptionInProcessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420644,"/size":19,"@id":"WerpReportExceptionInProcessContext"}

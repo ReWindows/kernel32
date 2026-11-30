@@ -3,9 +3,9 @@
 {"/rva":540432,"/size":0,"/vaddr":6442991376,"@id":"??_C@_0DL@EKCNADOF@AslPathBuildSignatureForDirector@"}
 {"/rva":526128,"/size":0,"/vaddr":6442977072,"@id":"??_C@_13COJANIEC@?$AA0?$AA?$AA@"}
 {"/rva":509168,"/size":0,"/vaddr":6442960112,"@id":"??_C@_1CC@CEEDBKEJ@?$AAL?$AAo?$AAa?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
-{"/rva":298704,"/size":64,"/vaddr":6442749648,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
-{"/rva":340936,"/size":312,"/vaddr":6442791880,"@id":"BaseRemoveAltNetBiosName"}
-{"/rva":357732,"/size":172,"/vaddr":6442808676,"@id":"BaseRevertToSelf"}
+{"/rva":298720,"/size":64,"/vaddr":6442749664,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
+{"/rva":340952,"/size":312,"/vaddr":6442791896,"@id":"BaseRemoveAltNetBiosName"}
+{"/rva":357748,"/size":172,"/vaddr":6442808692,"@id":"BaseRevertToSelf"}
 {"/rva":124736,"/size":0,"/vaddr":6442575680,"@id":"CreateBoundaryDescriptorW"}
 {"/rva":136160,"/size":16,"/vaddr":6442587104,"@id":"FreeConsole"}
 {"/rva":125152,"/size":16,"/vaddr":6442576096,"@id":"GetComputerNameExWStub"}
@@ -13,10 +13,10 @@
 {"/rva":134816,"/size":16,"/vaddr":6442585760,"@id":"GetFileInformationByHandle"}
 {"/rva":110256,"/size":0,"/vaddr":6442561200,"@id":"HeapValidate"}
 {"/rva":623951,"/size":0,"/vaddr":6443074895,"@id":"InterlockedPushEntrySList"}
-{"/rva":385520,"/size":144,"/vaddr":6442836464,"@id":"IsBadWritePtr"}
+{"/rva":385536,"/size":144,"/vaddr":6442836480,"@id":"IsBadWritePtr"}
 {"/rva":627738,"/size":0,"/vaddr":6443078682,"@id":"PackageFamilyNameFromId"}
-{"/rva":218960,"/size":16,"/vaddr":6442669904,"@id":"PssWalkSnapshotStub"}
-{"/rva":211808,"/size":32,"/vaddr":6442662752,"@id":"SetMessageWaitingIndicator"}
+{"/rva":218976,"/size":16,"/vaddr":6442669920,"@id":"PssWalkSnapshotStub"}
+{"/rva":211824,"/size":32,"/vaddr":6442662768,"@id":"SetMessageWaitingIndicator"}
 {"/rva":636018,"/size":0,"/vaddr":6443086962,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":72240,"/size":32,"/vaddr":6442523184,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":495176,"/size":0,"/vaddr":6442946120,"@id":"__imp_CopyContext"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":264464,"/size":472,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405872,"/size":68,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270268,"/size":384,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264480,"/size":472,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405888,"/size":68,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270284,"/size":384,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208189,"/size":32,"@id":"BasepCopyEncryption$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96384,"/size":16,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":16,"@id":"GetTimeFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217952,"/size":16,"@id":"GetTimeFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94672,"/size":284,"@id":"LoadAppInitDlls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136272,"/size":16,"@id":"ReadConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130720,"/size":16,"@id":"RegOpenCurrentUser"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56060,"/size":156,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471744,"/size":272,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471760,"/size":272,"@id":"SdbpMatchList"}

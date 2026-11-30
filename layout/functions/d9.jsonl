@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357328,"/size":60,"@id":"ComputeRequestSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357344,"/size":60,"@id":"ComputeRequestSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83568,"/size":784,"@id":"GetBinaryTypeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123536,"/size":260,"@id":"GetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89216,"/size":16,"@id":"GetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401800,"/size":772,"@id":"LZDecode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218736,"/size":16,"@id":"NormalizeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371712,"/size":112,"@id":"OpenSemaphoreA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333984,"/size":84,"@id":"SortIsDefinedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221136,"/size":16,"@id":"WerUnregisterCustomMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401816,"/size":772,"@id":"LZDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218752,"/size":16,"@id":"NormalizeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371728,"/size":112,"@id":"OpenSemaphoreA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334000,"/size":84,"@id":"SortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221152,"/size":16,"@id":"WerUnregisterCustomMetadata"}

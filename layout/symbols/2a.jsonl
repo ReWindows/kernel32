@@ -2,13 +2,13 @@
 {"/rva":518272,"/size":0,"/vaddr":6442969216,"@id":"??_C@_15DOHNAJB@?$AA?9?$AAw?$AA?$AA@"}
 {"/rva":510216,"/size":0,"/vaddr":6442961160,"@id":"??_C@_1BC@OLEKLNFL@?$AAH?$AAe?$AAa?$AAd?$AAl?$AAe?$AAs?$AAs?$AA?$AA@"}
 {"/rva":122064,"/size":0,"/vaddr":6442573008,"@id":"ActivateActCtx"}
-{"/rva":301128,"/size":296,"/vaddr":6442752072,"@id":"ConvertSystemTimeToPersianDateTime"}
+{"/rva":301144,"/size":296,"/vaddr":6442752088,"@id":"ConvertSystemTimeToPersianDateTime"}
 {"/rva":618413,"/size":0,"/vaddr":6443069357,"@id":"GetOverlappedResultEx"}
-{"/rva":301800,"/size":120,"/vaddr":6442752744,"@id":"GetPersianDifferenceInDays"}
-{"/rva":217808,"/size":0,"/vaddr":6442668752,"@id":"GetSystemFileCacheSize"}
+{"/rva":301816,"/size":120,"/vaddr":6442752760,"@id":"GetPersianDifferenceInDays"}
+{"/rva":217824,"/size":0,"/vaddr":6442668768,"@id":"GetSystemFileCacheSize"}
 {"/rva":99296,"/size":72,"/vaddr":6442550240,"@id":"LUAIsUIAToken"}
 {"/rva":635075,"/size":0,"/vaddr":6443086019,"@id":"SetProcessDefaultCpuSets"}
-{"/rva":220688,"/size":0,"/vaddr":6442671632,"@id":"SetProcessWorkingSetSizeEx"}
+{"/rva":220704,"/size":0,"/vaddr":6442671648,"@id":"SetProcessWorkingSetSizeEx"}
 {"/rva":84512,"/size":0,"/vaddr":6442535456,"@id":"TlsGetValue#1"}
 {"/rva":494520,"/size":0,"/vaddr":6442945464,"@id":"__imp_GetVersionExA"}
 {"/rva":493320,"/size":0,"/vaddr":6442944264,"@id":"__imp_K32GetDeviceDriverFileNameW"}
