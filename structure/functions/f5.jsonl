@@ -1,1 +1,7 @@
-{"@id":"WerRegisterFileWorker","symbol_ids":["WerRegisterFileWorker","WerRegisterFileWorker_Forwarder"]}
+{"@id":"BaseDllDeleteApplicationVariables","symbol_ids":["BaseDllDeleteApplicationVariables"]}
+{"@id":"CheckTokenMembershipEx","symbol_ids":["CheckTokenMembershipEx","CheckTokenMembershipExStub"]}
+{"@id":"EnumResourceNamesExW","symbol_ids":["EnumResourceNamesExW","EnumResourceNamesExWStub"]}
+{"@id":"FlsSetValue","symbol_ids":["FlsSetValue","FlsSetValueStub"]}
+{"@id":"UnregisterWaitEx","symbol_ids":["UnregisterWaitEx","UnregisterWaitExStub"]}
+{"@id":"WerRegisterFileWorker","symbol_ids":["WerRegisterFileWorker"]}
+{"@id":"_lcreat","symbol_ids":["_lcreat"]}

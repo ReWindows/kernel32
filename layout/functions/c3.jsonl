@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15776,"/size":8,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29536,"/size":288,"@id":"BasepProbeForDllManifest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101056,"/size":704,"@id":"BasepQueryAppCompat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224688,"/size":32,"@id":"EnumResourceNamesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225584,"/size":16,"@id":"GetSystemWindowsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":16,"@id":"SetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72896,"/size":16,"@id":"VerLanguageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416072,"/size":702,"@id":"WerpRegisterFile"}

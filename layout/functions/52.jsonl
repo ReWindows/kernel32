@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":268864,"/size":596,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223632,"/size":16,"@id":"BaseCheckAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464960,"/size":440,"@id":"BasepGetNameNonVolatile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":64,"@id":"CheckForReadOnlyResourceFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140704,"/size":16,"@id":"DeleteFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140880,"/size":16,"@id":"FindFirstFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244047,"/size":24,"@id":"GetLongPathNameTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47080,"/size":120,"@id":"GetSystemDirectoryW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71184,"/size":16,"@id":"IsProcessInJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139782,"/size":6,"@id":"NtWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120048,"/size":120,"@id":"SdbpReadTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":16,"@id":"SetThreadLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422154,"/size":24,"@id":"`WerpGetLastError'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418759,"/size":32,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}
