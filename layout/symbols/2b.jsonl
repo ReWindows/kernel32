@@ -13,7 +13,7 @@
 {"/rva":437200,"/size":96,"/vaddr":6442888144,"@id":"OpenConsoleW"}
 {"/procedure_size":39,"/rva":405954,"/size":39,"/vaddr":6442856898,"@id":"OpenFile$fin$0"}
 {"/rva":18720,"/size":416,"/vaddr":6442469664,"@id":"QueryActCtxSettingsWWorker"}
-{"/rva":752128,"/size":0,"/vaddr":6443203072,"@id":"SystemRangeStart"}
+{"/rva":752136,"/size":0,"/vaddr":6443203080,"@id":"SystemRangeStart"}
 {"/rva":246480,"/size":0,"/vaddr":6442697424,"@id":"UnregisterBadMemoryNotification"}
 {"/rva":4592,"/size":0,"/vaddr":6442455536,"@id":"VirtualProtectEx"}
 {"/rva":543888,"/size":0,"/vaddr":6442994832,"@id":"__imp_CsrFreeCaptureBuffer"}

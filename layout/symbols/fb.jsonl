@@ -20,5 +20,5 @@
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"__imp_NtQueryVolumeInformationFile"}
 {"/rva":543576,"/size":0,"/vaddr":6442994520,"@id":"__imp_RtlCreateActivationContext"}
 {"/rva":535904,"/size":0,"/vaddr":6442986848,"@id":"__imp_lstrlenA"}
-{"/rva":140704,"/size":316,"/vaddr":6442591648,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/rva":138312,"/size":316,"/vaddr":6442589256,"@id":"wil_details_GetCurrentFeatureEnabledState"}
 {"/rva":542792,"/size":0,"/vaddr":6442993736,"@id":"api-ms-win-core-windowserrorreporting-l1-1-2_NULL_THUNK_DATA"}

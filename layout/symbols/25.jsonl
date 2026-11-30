@@ -1,7 +1,7 @@
 {"/rva":340380,"/size":44,"/vaddr":6442791324,"@id":"??$is_negative@N@@YA_NN@Z"}
 {"/rva":575036,"/size":0,"/vaddr":6443025980,"@id":"??_C@_06LBKAHNNN@GIPEND@"}
 {"/rva":599984,"/size":0,"/vaddr":6443050928,"@id":"??_C@_0BI@KNFLDNF@AslPathWildcardFindNext@"}
-{"/rva":560848,"/size":0,"/vaddr":6443011792,"@id":"??_C@_0BJ@DKBPALBH@SdbpGetMergeSdbsDisabled@"}
+{"/rva":560904,"/size":0,"/vaddr":6443011848,"@id":"??_C@_0BJ@DKBPALBH@SdbpGetMergeSdbsDisabled@"}
 {"/rva":605536,"/size":0,"/vaddr":6443056480,"@id":"??_C@_0BO@PDLAAKIB@AslpFileGetChecksumAttributes@"}
 {"/rva":583992,"/size":0,"/vaddr":6443034936,"@id":"??_C@_0CO@NCCCEOJD@BasepAllocateActivationContextA@"}
 {"/rva":576672,"/size":0,"/vaddr":6443027616,"@id":"??_C@_1BG@NOLOJABN@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AAR?$AAO?$AAO?$AAT@"}
@@ -24,5 +24,5 @@
 {"/rva":540488,"/size":0,"/vaddr":6442991432,"@id":"__imp_TerminateThread"}
 {"/rva":542920,"/size":0,"/vaddr":6442993864,"@id":"__imp_Wow64GetThreadContext"}
 {"/rva":545216,"/size":0,"/vaddr":6442996160,"@id":"__imp_strcpy_s"}
-{"/rva":569168,"/size":0,"/vaddr":6443020112,"@id":"__real@3f76d5cfaacd9e84"}
+{"/rva":569152,"/size":0,"/vaddr":6443020096,"@id":"__real@3f76d5cfaacd9e84"}
 {"/rva":753560,"/size":0,"/vaddr":6443204504,"@id":"gpTermsrvUpdateAllUserMenu"}
