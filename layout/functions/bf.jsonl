@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17600,"/size":256,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439036,"/size":580,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298080,"/size":112,"@id":"BeginUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101820,"/size":1828,"@id":"CompatCacheLookupExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401184,"/size":32,"@id":"CreateWaitableTimerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139104,"/size":32,"@id":"DisconnectNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130192,"/size":32,"@id":"GetSystemTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352072,"/size":344,"@id":"InitializeSortInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42356,"/size":132,"@id":"LookupSortIdInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151264,"/size":16,"@id":"ReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504640,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495976,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127216,"/size":176,"@id":"SetThreadAffinityMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274384,"/size":16,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
