@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":331420,"/size":132,"@id":"??0PersianCalendar@Calendars@Globalization@Windows@@QEAA@PEAUCALDATETIME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54808,"/size":1832,"@id":"CompatCacheLookupAndWriteToProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121168,"/size":32,"@id":"CreateIoCompletionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135664,"/size":48,"@id":"DeleteTimerQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313388,"/size":132,"@id":"GetCurrencyFormatW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255221,"/size":48,"@id":"GetFriendlyUi$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436592,"/size":240,"@id":"InitGlobalBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245440,"/size":32,"@id":"RegDeleteKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128476,"/size":40,"@id":"SbGetProcessSwitchContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19008,"/size":64,"@id":"DeleteTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26702,"/size":18,"@id":"__imp_load_PackageIdFromFullName"}

@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368368,"/size":217,"@id":"BaseCreateThreadPoolThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392244,"/size":544,"@id":"BaseDllReadApplicationVariables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241776,"/size":32,"@id":"GetCompressedFileSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116448,"/size":64,"@id":"GetCurrentActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233600,"/size":64,"@id":"GetNamedPipeServerSessionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87408,"/size":32,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230224,"/size":80,"@id":"SetFileShortNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132224,"/size":32,"@id":"WerRegisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271800,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5872,"/size":304,"@id":"GetPackageId"}
