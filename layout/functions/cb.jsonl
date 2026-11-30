@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63640,"/size":124,"@id":"AslPathToSystemPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242816,"/size":32,"@id":"EnumSystemCodePagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442144,"/size":32,"@id":"GetConsoleKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242496,"/size":32,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441824,"/size":32,"@id":"GetConsoleKeyboardLayoutNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99584,"/size":256,"@id":"IsFullTrustIntegrityToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134688,"/size":16,"@id":"ReadConsoleOutputCharacterA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84064,"/size":96,"@id":"RegisterWaitForSingleObject"}

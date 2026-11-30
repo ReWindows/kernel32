@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296764,"/size":500,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303136,"/size":444,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229530,"/size":38,"@id":"BasepCopyEncryption$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296444,"/size":500,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302816,"/size":444,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229210,"/size":38,"@id":"BasepCopyEncryption$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":32,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158448,"/size":32,"@id":"GetTimeFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":32,"@id":"GetTimeFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77232,"/size":280,"@id":"LoadAppInitDlls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134288,"/size":16,"@id":"ReadConsoleA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105696,"/size":32,"@id":"RegOpenCurrentUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146356,"/size":1000,"@id":"SdbMergeIsEntryUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146032,"/size":1000,"@id":"SdbMergeIsEntryUpdated"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62272,"/size":156,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520580,"/size":396,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520228,"/size":396,"@id":"SdbpMatchList"}
