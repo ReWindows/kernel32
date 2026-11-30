@@ -1,8 +1,8 @@
 {"/rva":563672,"/size":0,"/vaddr":6443014616,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams@"}
-{"/rva":588440,"/size":0,"/vaddr":6443039384,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":606656,"/size":0,"/vaddr":6443057600,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
-{"/rva":610912,"/size":0,"/vaddr":6443061856,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
-{"/rva":571296,"/size":0,"/vaddr":6443022240,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
+{"/rva":588472,"/size":0,"/vaddr":6443039416,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":606728,"/size":0,"/vaddr":6443057672,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
+{"/rva":610992,"/size":0,"/vaddr":6443061936,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
+{"/rva":571312,"/size":0,"/vaddr":6443022256,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
 {"/rva":499092,"/size":528,"/vaddr":6442950036,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/rva":164612,"/size":555,"/vaddr":6442615556,"@id":"AslpFileQueryExportName_Mn"}
 {"/rva":135840,"/size":0,"/vaddr":6442586784,"@id":"BaseIsAppcompatInfrastructureDisabled"}
@@ -22,4 +22,4 @@
 {"/rva":541464,"/size":0,"/vaddr":6442992408,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":543816,"/size":0,"/vaddr":6442994760,"@id":"__imp_OpenFileMappingW"}
 {"/rva":549704,"/size":0,"/vaddr":6443000648,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":613248,"/size":0,"/vaddr":6443064192,"@id":"__real@40e193ed16411f85"}
+{"/rva":613280,"/size":0,"/vaddr":6443064224,"@id":"__real@40e193ed16411f85"}

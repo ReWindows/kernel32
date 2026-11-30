@@ -1,11 +1,11 @@
-{"/rva":598920,"/size":0,"/vaddr":6443049864,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed@"}
-{"/rva":599536,"/size":0,"/vaddr":6443050480,"@id":"??_C@_0CJ@HKNPFDI@RtlUnicodeStringCbCatStringN?5fa@"}
-{"/rva":600912,"/size":0,"/vaddr":6443051856,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
-{"/rva":595040,"/size":0,"/vaddr":6443045984,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
-{"/rva":660905,"/size":0,"/vaddr":6443111849,"@id":"AppPolicyGetClrCompat"}
+{"/rva":599048,"/size":0,"/vaddr":6443049992,"@id":"??_C@_0CF@NDDHIDNG@AslpPathWildcardPushNode?5failed@"}
+{"/rva":599632,"/size":0,"/vaddr":6443050576,"@id":"??_C@_0CJ@HKNPFDI@RtlUnicodeStringCbCatStringN?5fa@"}
+{"/rva":601008,"/size":0,"/vaddr":6443051952,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
+{"/rva":595160,"/size":0,"/vaddr":6443046104,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
+{"/rva":660957,"/size":0,"/vaddr":6443111901,"@id":"AppPolicyGetClrCompat"}
 {"/rva":500784,"/size":232,"/vaddr":6442951728,"@id":"AslpFileStringTokenize"}
 {"/rva":526260,"/size":312,"/vaddr":6442977204,"@id":"BasepGetNameNonVolatileFromReg"}
-{"/rva":664040,"/size":0,"/vaddr":6443114984,"@id":"CheckIsMSIXPackage"}
+{"/rva":664092,"/size":0,"/vaddr":6443115036,"@id":"CheckIsMSIXPackage"}
 {"/rva":136400,"/size":32,"/vaddr":6442587344,"@id":"CreateActCtxWStub"}
 {"/rva":536752,"/size":0,"/vaddr":6442987696,"@id":"Feature_Standalone_24_06_NonSec__private_requiresFeatures"}
 {"/rva":136080,"/size":0,"/vaddr":6442587024,"@id":"GetCurrentDirectoryA"}
@@ -31,6 +31,6 @@
 {"/rva":544496,"/size":0,"/vaddr":6442995440,"@id":"__imp_PssDuplicateSnapshot"}
 {"/rva":547488,"/size":0,"/vaddr":6442998432,"@id":"__imp_RtlTimeFieldsToTime"}
 {"/rva":550384,"/size":0,"/vaddr":6443001328,"@id":"__imp_memmove"}
-{"/rva":612984,"/size":0,"/vaddr":6443063928,"@id":"__real@407569999999999a"}
+{"/rva":613016,"/size":0,"/vaddr":6443063960,"@id":"__real@407569999999999a"}
 {"/rva":558448,"/size":0,"/vaddr":6443009392,"@id":"pDigitRanges"}
 {"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"api-ms-win-core-wow64-l1-1-0_NULL_THUNK_DATA"}

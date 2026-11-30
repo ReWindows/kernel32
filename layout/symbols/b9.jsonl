@@ -1,8 +1,8 @@
-{"/rva":603864,"/size":0,"/vaddr":6443054808,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
-{"/rva":596720,"/size":0,"/vaddr":6443047664,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":597736,"/size":0,"/vaddr":6443048680,"@id":"??_C@_0CN@CDMGIAFG@AslPathBuildSignatureForInterne@"}
+{"/rva":603792,"/size":0,"/vaddr":6443054736,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
+{"/rva":596800,"/size":0,"/vaddr":6443047744,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":597872,"/size":0,"/vaddr":6443048816,"@id":"??_C@_0CN@CDMGIAFG@AslPathBuildSignatureForInterne@"}
 {"/rva":558664,"/size":0,"/vaddr":6443009608,"@id":"??_C@_17BOCHJNM@?$AA?2?$AA?$CD?$AA?$CB@"}
-{"/rva":609152,"/size":0,"/vaddr":6443060096,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
+{"/rva":609256,"/size":0,"/vaddr":6443060200,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
 {"/rva":350736,"/size":80,"/vaddr":6442801680,"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":79728,"/size":48,"/vaddr":6442530672,"@id":"BasepMapModuleHandle"}
 {"/rva":133856,"/size":0,"/vaddr":6442584800,"@id":"CreateThreadpoolWait"}
@@ -11,7 +11,7 @@
 {"/rva":413584,"/size":189,"/vaddr":6442864528,"@id":"GetFileAttributesTransactedW"}
 {"/rva":142080,"/size":96,"/vaddr":6442593024,"@id":"GetMaximumProcessorGroupCount"}
 {"/rva":137472,"/size":32,"/vaddr":6442588416,"@id":"GetNumberFormatExStub"}
-{"/rva":682492,"/size":0,"/vaddr":6443133436,"@id":"InterlockedFlushSList"}
+{"/rva":682622,"/size":0,"/vaddr":6443133566,"@id":"InterlockedFlushSList"}
 {"/rva":150160,"/size":12,"/vaddr":6442601104,"@id":"NtOpenFile"}
 {"/rva":123936,"/size":0,"/vaddr":6442574880,"@id":"QueueUserAPC"}
 {"/rva":502132,"/size":120,"/vaddr":6442953076,"@id":"RtlStringCbLengthW"}
@@ -21,4 +21,4 @@
 {"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":549624,"/size":0,"/vaddr":6443000568,"@id":"__imp_NtQuerySystemEnvironmentValueEx"}
 {"/rva":540432,"/size":0,"/vaddr":6442991376,"@id":"__imp_SetCommBreak"}
-{"/rva":612488,"/size":0,"/vaddr":6443063432,"@id":"__real@4050000000000000"}
+{"/rva":612520,"/size":0,"/vaddr":6443063464,"@id":"__real@4050000000000000"}

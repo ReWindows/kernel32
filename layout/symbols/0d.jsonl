@@ -1,7 +1,7 @@
-{"/rva":576948,"/size":0,"/vaddr":6443027892,"@id":"??_C@_06GEAFFINC@STOP?$DN?$CD@"}
-{"/rva":602752,"/size":0,"/vaddr":6443053696,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
-{"/rva":566592,"/size":0,"/vaddr":6443017536,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
-{"/rva":606720,"/size":0,"/vaddr":6443057664,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
+{"/rva":576980,"/size":0,"/vaddr":6443027924,"@id":"??_C@_06GEAFFINC@STOP?$DN?$CD@"}
+{"/rva":602888,"/size":0,"/vaddr":6443053832,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
+{"/rva":566528,"/size":0,"/vaddr":6443017472,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
+{"/rva":606648,"/size":0,"/vaddr":6443057592,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
 {"/rva":59468,"/size":456,"/vaddr":6442510412,"@id":"CompatCachepUserPermLayerExists"}
 {"/rva":148656,"/size":144,"/vaddr":6442599600,"@id":"DeleteFileTransactedW"}
 {"/rva":98048,"/size":208,"/vaddr":6442548992,"@id":"GetSystemPowerStatus"}
@@ -9,10 +9,10 @@
 {"/rva":121680,"/size":32,"/vaddr":6442572624,"@id":"ReleaseActCtxWorker"}
 {"/rva":244768,"/size":144,"/vaddr":6442695712,"@id":"RtlStringCchPrintfW"}
 {"/rva":261392,"/size":324,"/vaddr":6442712336,"@id":"SetDefaultCommConfigW"}
-{"/rva":695552,"/size":0,"/vaddr":6443146496,"@id":"SetThreadpoolTimer"}
+{"/rva":695682,"/size":0,"/vaddr":6443146626,"@id":"SetThreadpoolTimer"}
 {"/rva":41360,"/size":168,"/vaddr":6442492304,"@id":"SortGetHandle"}
 {"/rva":331820,"/size":96,"/vaddr":6442782764,"@id":"UpdateGregBasedDayOfWeek"}
-{"/rva":701112,"/size":0,"/vaddr":6443152056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":701240,"/size":0,"/vaddr":6443152184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":548936,"/size":0,"/vaddr":6442999880,"@id":"__imp_NtFindAtom"}
 {"/rva":548560,"/size":0,"/vaddr":6442999504,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":545720,"/size":0,"/vaddr":6442996664,"@id":"__imp_RegOpenKeyExA"}
@@ -22,6 +22,6 @@
 {"/rva":549576,"/size":0,"/vaddr":6443000520,"@id":"__imp_RtlSwitchedVVI"}
 {"/rva":549808,"/size":0,"/vaddr":6443000752,"@id":"__imp_RtlWow64EnableFsRedirection"}
 {"/rva":154997,"/size":18,"/vaddr":6442605941,"@id":"__imp_load_RpcBindingFree"}
-{"/rva":612712,"/size":0,"/vaddr":6443063656,"@id":"__real@406440f5c28f5c29"}
+{"/rva":612744,"/size":0,"/vaddr":6443063688,"@id":"__real@406440f5c28f5c29"}
 {"/rva":124480,"/size":0,"/vaddr":6442575424,"@id":"lstrcpy"}
 {"/rva":753752,"/size":0,"/vaddr":6443204696,"@id":"pfnWowGlobalFreeHook"}
