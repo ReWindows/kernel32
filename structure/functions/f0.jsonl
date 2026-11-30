@@ -1,13 +1,2 @@
-{"@id":"BaseGetVdmConfigInfo","symbol_ids":["BaseGetVdmConfigInfo"]}
-{"@id":"ByteMatch","symbol_ids":["ByteMatch"]}
-{"@id":"CreateHardLinkA","symbol_ids":["CreateHardLinkA","CreateHardLinkAStub"]}
-{"@id":"DeviceNameCompare","symbol_ids":["DeviceNameCompare"]}
-{"@id":"FlsGetValue","symbol_ids":["FlsGetValue","FlsGetValueStub"]}
-{"@id":"GetFileAttributesA","symbol_ids":["GetFileAttributesA"]}
-{"@id":"GetFriendlyMatchComm","symbol_ids":["GetFriendlyMatchComm"]}
-{"@id":"PssWalkMarkerRewind","symbol_ids":["PssWalkMarkerRewind","PssWalkMarkerSeekToBeginning","PssWalkMarkerSeekToBeginningStub"]}
-{"@id":"ReadDirectoryChangesW","symbol_ids":["ReadDirectoryChangesW","ReadDirectoryChangesWStub"]}
-{"@id":"SdbFindFirstTagRef","symbol_ids":["SdbFindFirstTagRef"]}
-{"@id":"TraceLoggingUnregister","symbol_ids":["TraceLoggingUnregister"]}
-{"@id":"WerpSetFlags$fin$0","symbol_ids":["WerpSetFlags$fin$0"]}
-{"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0","symbol_ids":["`WerpAddRuntimeDllToPEB'::`1'::fin$0"]}
+{"@id":"PackageFamilyNameFromFullName","symbol_ids":["PackageFamilyNameFromFullName","PackageFamilyNameFromFullName_Forwarder"]}
+{"@id":"__imp_load_ClosePackageInfo","symbol_ids":["__imp_load_ClosePackageInfo"]}
