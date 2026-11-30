@@ -9,11 +9,11 @@
 {"/rva":138548,"/size":12,"/vaddr":6442589492,"@id":"NtMapViewOfSection"}
 {"/rva":218144,"/size":248,"/vaddr":6442669088,"@id":"RaiseInvalid16BitExeError"}
 {"/rva":692564,"/size":0,"/vaddr":6443143508,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUuzfogivkUoryUlyquivUznwGEUkivxlnkOlyq@FaultRepLib"}
-{"/rva":642916,"/size":0,"/vaddr":6443093860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
+{"/rva":642932,"/size":0,"/vaddr":6443093876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
 {"/rva":487888,"/size":0,"/vaddr":6442938832,"@id":"__imp_GlobalFree"}
 {"/rva":490888,"/size":0,"/vaddr":6442941832,"@id":"__imp_HeapSetInformation"}
 {"/rva":488928,"/size":0,"/vaddr":6442939872,"@id":"__imp_SetConsoleScreenBufferInfoEx"}
 {"/rva":495112,"/size":0,"/vaddr":6442946056,"@id":"__imp_WerRegisterCustomMetadata"}
-{"/rva":557408,"/size":0,"/vaddr":6443008352,"@id":"__xmm@befbf1601a96051a3f6b545a52e55dc6"}
+{"/rva":557424,"/size":0,"/vaddr":6443008368,"@id":"__xmm@befbf1601a96051a3f6b545a52e55dc6"}
 {"/rva":129760,"/size":48,"/vaddr":6442580704,"@id":"lstrcpyW"}
 {"/rva":493184,"/size":0,"/vaddr":6442944128,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

@@ -1,4 +1,4 @@
-{"/rva":540136,"/size":0,"/vaddr":6442991080,"@id":"??_C@_0BH@FBHBCBNC@AslPathToSystemPathBuf@"}
+{"/rva":540152,"/size":0,"/vaddr":6442991096,"@id":"??_C@_0BH@FBHBCBNC@AslPathToSystemPathBuf@"}
 {"/rva":510352,"/size":0,"/vaddr":6442961296,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
 {"/rva":341960,"/size":60,"/vaddr":6442792904,"@id":"BaseSetAltDnsFQHostname"}
 {"/rva":59352,"/size":88,"/vaddr":6442510296,"@id":"BasepSxsCloseHandles"}
@@ -16,6 +16,6 @@
 {"/procedure_size":34,"/rva":243857,"/size":34,"/vaddr":6442694801,"@id":"SetVDMCurrentDirectories$fin$0"}
 {"/rva":494232,"/size":0,"/vaddr":6442945176,"@id":"__imp_EnterCriticalSection"}
 {"/rva":495256,"/size":0,"/vaddr":6442946200,"@id":"__imp_InitializeContext"}
-{"/rva":555872,"/size":0,"/vaddr":6443006816,"@id":"__real@3ed80816651a0203"}
-{"/rva":556256,"/size":0,"/vaddr":6443007200,"@id":"__real@4052000000000000"}
+{"/rva":555888,"/size":0,"/vaddr":6443006832,"@id":"__real@3ed80816651a0203"}
+{"/rva":556272,"/size":0,"/vaddr":6443007216,"@id":"__real@4052000000000000"}
 {"/rva":515296,"/size":0,"/vaddr":6442966240,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}

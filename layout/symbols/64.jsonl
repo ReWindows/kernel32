@@ -1,9 +1,9 @@
 {"/rva":309156,"/size":96,"/vaddr":6442760100,"@id":"??$PolynomialSum@PEBNN@CalendricalCalculations@Calendars@Globalization@Windows@@YANPEBN0N@Z"}
-{"/rva":547080,"/size":0,"/vaddr":6442998024,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
-{"/rva":537816,"/size":0,"/vaddr":6442988760,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
+{"/rva":547096,"/size":0,"/vaddr":6442998040,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
+{"/rva":536752,"/size":0,"/vaddr":6442987696,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
 {"/rva":509608,"/size":0,"/vaddr":6442960552,"@id":"??_C@_1BM@MKPHKNOG@?$AAP?$AAE?$AAB?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
 {"/rva":509640,"/size":0,"/vaddr":6442960584,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
-{"/rva":551112,"/size":0,"/vaddr":6443002056,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
+{"/rva":551128,"/size":0,"/vaddr":6443002072,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
 {"/rva":514336,"/size":0,"/vaddr":6442965280,"@id":"??_C@_1FC@GAGNECEB@?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?5?$AAc?$AAo?$AAu?$AAl?$AAd?$AAn?$AA?8?$AAt?$AA?5@"}
 {"/rva":238048,"/size":56,"/vaddr":6442688992,"@id":"BaseDestroyVDMEnvironment"}
 {"/procedure_size":32,"/rva":146038,"/size":32,"/vaddr":6442596982,"@id":"BaseDllMapResourceIdA$filt$1"}
@@ -21,10 +21,10 @@
 {"/rva":4112,"/size":80,"/vaddr":6442455056,"@id":"RtlVirtualUnwindStub"}
 {"/rva":140960,"/size":16,"/vaddr":6442591904,"@id":"SetCommTimeouts"}
 {"/rva":388368,"/size":32,"/vaddr":6442839312,"@id":"SetFirmwareEnvironmentVariableW"}
-{"/rva":642776,"/size":0,"/vaddr":6443093720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
+{"/rva":642792,"/size":0,"/vaddr":6443093736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
 {"/rva":490920,"/size":0,"/vaddr":6442941864,"@id":"__imp_DeviceIoControl"}
 {"/rva":489536,"/size":0,"/vaddr":6442940480,"@id":"__imp_GetTimeFormatA"}
 {"/rva":492640,"/size":0,"/vaddr":6442943584,"@id":"__imp_PssWalkMarkerSetPosition"}
 {"/rva":496264,"/size":0,"/vaddr":6442947208,"@id":"__imp_RtlFreeAnsiString"}
 {"/rva":498504,"/size":0,"/vaddr":6442949448,"@id":"__imp_memcpy"}
-{"/rva":556536,"/size":0,"/vaddr":6443007480,"@id":"__real@406e01a9fbe76c8b"}
+{"/rva":556552,"/size":0,"/vaddr":6443007496,"@id":"__real@406e01a9fbe76c8b"}

@@ -14,7 +14,7 @@
 {"/rva":223328,"/size":16,"/vaddr":6442674272,"@id":"RtlCompareMemoryStub"}
 {"/procedure_size":110,"/rva":347464,"/size":110,"/vaddr":6442798408,"@id":"RtlStringCopyWideCharArrayWorker"}
 {"/rva":420860,"/size":228,"/vaddr":6442871804,"@id":"WerpReportFault"}
-{"/rva":641516,"/size":0,"/vaddr":6443092460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":641532,"/size":0,"/vaddr":6443092476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":488024,"/size":0,"/vaddr":6442938968,"@id":"__imp_AppContainerLookupMoniker"}
 {"/rva":492912,"/size":0,"/vaddr":6442943856,"@id":"__imp_CreateRemoteThreadEx"}
 {"/rva":488744,"/size":0,"/vaddr":6442939688,"@id":"__imp_GetConsoleCP"}
@@ -23,5 +23,5 @@
 {"/rva":490592,"/size":0,"/vaddr":6442941536,"@id":"__imp_ReadDirectoryChangesW"}
 {"/rva":495552,"/size":0,"/vaddr":6442946496,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":490408,"/size":0,"/vaddr":6442941352,"@id":"__imp_SetFileAttributesW"}
-{"/rva":556400,"/size":0,"/vaddr":6443007344,"@id":"__real@4062566666666666"}
+{"/rva":556416,"/size":0,"/vaddr":6443007360,"@id":"__real@4062566666666666"}
 {"/rva":112320,"/size":32,"/vaddr":6442563264,"@id":"_lclose"}

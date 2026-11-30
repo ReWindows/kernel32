@@ -18,7 +18,7 @@
 {"/rva":493368,"/size":0,"/vaddr":6442944312,"@id":"__imp_K32GetProcessImageFileNameW"}
 {"/rva":496304,"/size":0,"/vaddr":6442947248,"@id":"__imp_RtlUnicodeStringToOemString"}
 {"/rva":497920,"/size":0,"/vaddr":6442948864,"@id":"__imp_strrchr"}
-{"/rva":556024,"/size":0,"/vaddr":6443006968,"@id":"__real@4024000000000000"}
-{"/rva":556688,"/size":0,"/vaddr":6443007632,"@id":"__real@4074b431f8a0902e"}
-{"/rva":557296,"/size":0,"/vaddr":6443008240,"@id":"__xmm@402fb0e9f6a93f294013786594af4f0e"}
+{"/rva":556040,"/size":0,"/vaddr":6443006984,"@id":"__real@4024000000000000"}
+{"/rva":556704,"/size":0,"/vaddr":6443007648,"@id":"__real@4074b431f8a0902e"}
+{"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"__xmm@402fb0e9f6a93f294013786594af4f0e"}
 {"/rva":498528,"/size":0,"/vaddr":6442949472,"@id":"ntdll_NULL_THUNK_DATA"}

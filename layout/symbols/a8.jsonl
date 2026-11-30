@@ -1,6 +1,6 @@
-{"/rva":547936,"/size":0,"/vaddr":6442998880,"@id":"??_C@_0BI@GIECIBFC@Failed?5to?5open?5database@"}
-{"/rva":553192,"/size":0,"/vaddr":6443004136,"@id":"??_C@_0CC@GNBGCCDF@SdbpCheckMatchingWildcardRegist@"}
-{"/rva":537968,"/size":0,"/vaddr":6442988912,"@id":"??_C@_0ED@ELLGCAP@RtlGetFullPathName_UEx?5failed?5t@"}
+{"/rva":547952,"/size":0,"/vaddr":6442998896,"@id":"??_C@_0BI@GIECIBFC@Failed?5to?5open?5database@"}
+{"/rva":553208,"/size":0,"/vaddr":6443004152,"@id":"??_C@_0CC@GNBGCCDF@SdbpCheckMatchingWildcardRegist@"}
+{"/rva":536912,"/size":0,"/vaddr":6442987856,"@id":"??_C@_0ED@ELLGCAP@RtlGetFullPathName_UEx?5failed?5t@"}
 {"/rva":271964,"/size":208,"/vaddr":6442722908,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/rva":417228,"/size":609,"/vaddr":6442868172,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":441856,"/size":336,"/vaddr":6442892800,"@id":"AslEnvGetSystem32DirPathBuf"}
@@ -18,12 +18,12 @@
 {"/rva":226752,"/size":176,"/vaddr":6442677696,"@id":"LZOpenFileW"}
 {"/rva":212240,"/size":32,"/vaddr":6442663184,"@id":"LocalShrink"}
 {"/rva":136720,"/size":16,"/vaddr":6442587664,"@id":"OutputDebugStringAStub"}
-{"/rva":643176,"/size":0,"/vaddr":6443094120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l2-2-0"}
-{"/rva":642856,"/size":0,"/vaddr":6443093800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-0"}
+{"/rva":643192,"/size":0,"/vaddr":6443094136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l2-2-0"}
+{"/rva":642872,"/size":0,"/vaddr":6443093816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-0"}
 {"/rva":488296,"/size":0,"/vaddr":6442939240,"@id":"__imp_FatalAppExitW"}
 {"/rva":493408,"/size":0,"/vaddr":6442944352,"@id":"__imp_K32GetWsChanges"}
 {"/rva":495832,"/size":0,"/vaddr":6442946776,"@id":"__imp_NtDeleteValueKey"}
 {"/rva":496256,"/size":0,"/vaddr":6442947200,"@id":"__imp_NtRaiseHardError"}
 {"/rva":488864,"/size":0,"/vaddr":6442939808,"@id":"__imp_PeekConsoleInputA"}
 {"/rva":495496,"/size":0,"/vaddr":6442946440,"@id":"__imp_RtlLCIDToCultureName"}
-{"/rva":556056,"/size":0,"/vaddr":6443007000,"@id":"__real@402e000000000000"}
+{"/rva":556072,"/size":0,"/vaddr":6443007016,"@id":"__real@402e000000000000"}

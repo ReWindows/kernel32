@@ -1,7 +1,7 @@
-{"/rva":552304,"/size":0,"/vaddr":6443003248,"@id":"??_C@_0BI@GDKMDOJI@SdbpResolveMatchingFile@"}
-{"/rva":539208,"/size":0,"/vaddr":6442990152,"@id":"??_C@_0BI@JDJLOLIB@RtlSizeTAdd?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":549464,"/size":0,"/vaddr":6443000408,"@id":"??_C@_0CH@KPGAADEN@TagID?50x?$CF08X?0?5Tag?5?$CF04X?5not?5BINA@"}
-{"/rva":551096,"/size":0,"/vaddr":6443002040,"@id":"??_C@_1O@KKPPJBFG@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm@"}
+{"/rva":552320,"/size":0,"/vaddr":6443003264,"@id":"??_C@_0BI@GDKMDOJI@SdbpResolveMatchingFile@"}
+{"/rva":539224,"/size":0,"/vaddr":6442990168,"@id":"??_C@_0BI@JDJLOLIB@RtlSizeTAdd?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":549480,"/size":0,"/vaddr":6443000424,"@id":"??_C@_0CH@KPGAADEN@TagID?50x?$CF08X?0?5Tag?5?$CF04X?5not?5BINA@"}
+{"/rva":551112,"/size":0,"/vaddr":6443002056,"@id":"??_C@_1O@KKPPJBFG@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm@"}
 {"/rva":302400,"/size":208,"/vaddr":6442753344,"@id":"?AddMonths@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":33800,"/size":296,"/vaddr":6442484744,"@id":"AslPathCombine"}
 {"/rva":447020,"/size":460,"/vaddr":6442897964,"@id":"AslpFileGetClrVersion"}
@@ -15,7 +15,7 @@
 {"/rva":126560,"/size":16,"/vaddr":6442577504,"@id":"GetTimeZoneInformationStub"}
 {"/procedure_size":29,"/rva":146274,"/size":29,"/vaddr":6442597218,"@id":"GlobalUnlock$fin$1"}
 {"/rva":127312,"/size":0,"/vaddr":6442578256,"@id":"HeapDestroy"}
-{"/rva":623194,"/size":0,"/vaddr":6443074138,"@id":"InitializeSRWLock"}
+{"/rva":623210,"/size":0,"/vaddr":6443074154,"@id":"InitializeSRWLock"}
 {"/rva":221728,"/size":0,"/vaddr":6442672672,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/rva":127488,"/size":16,"/vaddr":6442578432,"@id":"VerLanguageNameAStub"}
 {"/rva":138284,"/size":12,"/vaddr":6442589228,"@id":"__C_specific_handler"}
@@ -23,9 +23,9 @@
 {"/rva":488072,"/size":0,"/vaddr":6442939016,"@id":"__imp_CheckGroupPolicyEnabled"}
 {"/rva":490568,"/size":0,"/vaddr":6442941512,"@id":"__imp_GetTempFileNameA"}
 {"/rva":492992,"/size":0,"/vaddr":6442943936,"@id":"__imp_SetProcessAffinityUpdateMode"}
-{"/rva":556896,"/size":0,"/vaddr":6443007840,"@id":"__real@40da43d2b020c49c"}
-{"/rva":556912,"/size":0,"/vaddr":6443007856,"@id":"__real@40deb3579db22d0e"}
-{"/rva":557120,"/size":0,"/vaddr":6443008064,"@id":"__real@40fb708000000000"}
+{"/rva":556912,"/size":0,"/vaddr":6443007856,"@id":"__real@40da43d2b020c49c"}
+{"/rva":556928,"/size":0,"/vaddr":6443007872,"@id":"__real@40deb3579db22d0e"}
+{"/rva":557136,"/size":0,"/vaddr":6443008080,"@id":"__real@40fb708000000000"}
 {"/rva":691936,"/size":0,"/vaddr":6443142880,"@id":"g_Upload16BitCriticalSection"}
 {"/rva":691320,"/size":0,"/vaddr":6443142264,"@id":"hSortIdKey"}
 {"/rva":489816,"/size":0,"/vaddr":6442940760,"@id":"api-ms-win-core-fibers-l1-1-0_NULL_THUNK_DATA"}

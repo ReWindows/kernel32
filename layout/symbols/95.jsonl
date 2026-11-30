@@ -1,7 +1,7 @@
-{"/rva":542584,"/size":0,"/vaddr":6442993528,"@id":"??_C@_0BI@EDMELJOD@AslEnvGetProcessWowInfo@"}
-{"/rva":551176,"/size":0,"/vaddr":6443002120,"@id":"??_C@_1BG@KDDEGGCL@?$AA?2?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr@"}
+{"/rva":542600,"/size":0,"/vaddr":6442993544,"@id":"??_C@_0BI@EDMELJOD@AslEnvGetProcessWowInfo@"}
+{"/rva":551192,"/size":0,"/vaddr":6443002136,"@id":"??_C@_1BG@KDDEGGCL@?$AA?2?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr@"}
 {"/rva":513632,"/size":0,"/vaddr":6442964576,"@id":"??_C@_1EE@GIJGGIJB@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AA?5?$AAS@"}
-{"/rva":541360,"/size":0,"/vaddr":6442992304,"@id":"??_C@_1HM@GHDLPNLE@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAl?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAh?$AAx?$AA?9?$AA?$CF?$AA0@"}
+{"/rva":541376,"/size":0,"/vaddr":6442992320,"@id":"??_C@_1HM@GHDLPNLE@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAl?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAh?$AAx?$AA?9?$AA?$CF?$AA0@"}
 {"/rva":506336,"/size":0,"/vaddr":6442957280,"@id":"??_C@_1IG@FBFPKBHA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":304540,"/size":96,"/vaddr":6442755484,"@id":"AdjustPersianYears"}
 {"/rva":458680,"/size":60,"/vaddr":6442909624,"@id":"AslpFilePartialViewFree"}
@@ -12,10 +12,10 @@
 {"/rva":136704,"/size":0,"/vaddr":6442587648,"@id":"GetComputerNameExA"}
 {"/rva":107408,"/size":536,"/vaddr":6442558352,"@id":"GetNumberFormatA"}
 {"/rva":140656,"/size":16,"/vaddr":6442591600,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/rva":622753,"/size":0,"/vaddr":6443073697,"@id":"InitializeConditionVariable"}
+{"/rva":622769,"/size":0,"/vaddr":6443073713,"@id":"InitializeConditionVariable"}
 {"/rva":333184,"/size":432,"/vaddr":6442784128,"@id":"IsSortingCodePointDefined"}
 {"/rva":333772,"/size":744,"/vaddr":6442784716,"@id":"MapOldHangulSortKey"}
-{"/rva":628469,"/size":0,"/vaddr":6443079413,"@id":"QueryDepthSList"}
+{"/rva":628485,"/size":0,"/vaddr":6443079429,"@id":"QueryDepthSList"}
 {"/rva":397744,"/size":64,"/vaddr":6442848688,"@id":"ShowConsoleCursor"}
 {"/rva":364240,"/size":16,"/vaddr":6442815184,"@id":"WriteProfileStringA"}
 {"/rva":249728,"/size":96,"/vaddr":6442700672,"@id":"WriteTapemark"}

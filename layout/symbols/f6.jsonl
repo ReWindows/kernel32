@@ -2,7 +2,7 @@
 {"/rva":524128,"/size":0,"/vaddr":6442975072,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":524144,"/size":0,"/vaddr":6442975088,"@id":"??_C@_1BK@JLAJAIHB@?$AA?$CF?$AA?4?$AA1?$AA6?$AAl?$AAs?$AA?$HM?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
 {"/rva":517776,"/size":0,"/vaddr":6442968720,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
-{"/rva":544248,"/size":0,"/vaddr":6442995192,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":544264,"/size":0,"/vaddr":6442995208,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":269376,"/size":64,"/vaddr":6442720320,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
 {"/rva":53048,"/size":392,"/vaddr":6442503992,"@id":"AslFileMappingCreate"}
 {"/rva":138944,"/size":16,"/vaddr":6442589888,"@id":"CreateMutexExW"}
@@ -16,7 +16,7 @@
 {"/rva":387936,"/size":240,"/vaddr":6442838880,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":108944,"/size":0,"/vaddr":6442559888,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":224336,"/size":16,"/vaddr":6442675280,"@id":"WriteProcessMemoryStub"}
-{"/rva":641636,"/size":0,"/vaddr":6443092580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":641652,"/size":0,"/vaddr":6443092596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":489472,"/size":0,"/vaddr":6442940416,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":492616,"/size":0,"/vaddr":6442943560,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":497696,"/size":0,"/vaddr":6442948640,"@id":"__imp_RtlFindActivationContextSectionString"}

@@ -1,7 +1,7 @@
 {"/rva":518220,"/size":0,"/vaddr":6442969164,"@id":"??_C@_06GEAFFINC@STOP?$DN?$CD@"}
-{"/rva":545880,"/size":0,"/vaddr":6442996824,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
-{"/rva":544528,"/size":0,"/vaddr":6442995472,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
-{"/rva":550272,"/size":0,"/vaddr":6443001216,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
+{"/rva":545896,"/size":0,"/vaddr":6442996840,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
+{"/rva":544544,"/size":0,"/vaddr":6442995488,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
+{"/rva":550288,"/size":0,"/vaddr":6443001232,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
 {"/rva":46136,"/size":436,"/vaddr":6442497080,"@id":"CompatCachepUserPermLayerExists"}
 {"/rva":136304,"/size":112,"/vaddr":6442587248,"@id":"DeleteFileTransactedW"}
 {"/rva":99904,"/size":192,"/vaddr":6442550848,"@id":"GetSystemPowerStatus"}
@@ -9,10 +9,10 @@
 {"/rva":116448,"/size":16,"/vaddr":6442567392,"@id":"ReleaseActCtxWorker"}
 {"/rva":218392,"/size":136,"/vaddr":6442669336,"@id":"RtlStringCchPrintfW"}
 {"/rva":230432,"/size":284,"/vaddr":6442681376,"@id":"SetDefaultCommConfigW"}
-{"/rva":636056,"/size":0,"/vaddr":6443087000,"@id":"SetThreadpoolTimer"}
+{"/rva":636072,"/size":0,"/vaddr":6443087016,"@id":"SetThreadpoolTimer"}
 {"/rva":27216,"/size":168,"/vaddr":6442478160,"@id":"SortGetHandle"}
 {"/rva":296964,"/size":96,"/vaddr":6442747908,"@id":"UpdateGregBasedDayOfWeek"}
-{"/rva":641616,"/size":0,"/vaddr":6443092560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":641632,"/size":0,"/vaddr":6443092576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":497112,"/size":0,"/vaddr":6442948056,"@id":"__imp_NtFindAtom"}
 {"/rva":496640,"/size":0,"/vaddr":6442947584,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":493720,"/size":0,"/vaddr":6442944664,"@id":"__imp_RegOpenKeyExA"}
@@ -21,6 +21,6 @@
 {"/rva":496656,"/size":0,"/vaddr":6442947600,"@id":"__imp_RtlGetCurrentProcessorNumberEx"}
 {"/rva":497712,"/size":0,"/vaddr":6442948656,"@id":"__imp_RtlSwitchedVVI"}
 {"/rva":497952,"/size":0,"/vaddr":6442948896,"@id":"__imp_RtlWow64EnableFsRedirection"}
-{"/rva":556448,"/size":0,"/vaddr":6443007392,"@id":"__real@406440f5c28f5c29"}
+{"/rva":556464,"/size":0,"/vaddr":6443007408,"@id":"__real@406440f5c28f5c29"}
 {"/rva":117200,"/size":0,"/vaddr":6442568144,"@id":"lstrcpy"}
 {"/rva":691472,"/size":0,"/vaddr":6443142416,"@id":"pfnWowGlobalFreeHook"}

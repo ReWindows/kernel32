@@ -1,6 +1,6 @@
 {"/rva":509672,"/size":0,"/vaddr":6442960616,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2@"}
 {"/rva":517808,"/size":0,"/vaddr":6442968752,"@id":"??_C@_1EK@HDPMBLCK@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
-{"/rva":601957,"/size":0,"/vaddr":6443052901,"@id":"AppPolicyGetCreateFileAccess"}
+{"/rva":601973,"/size":0,"/vaddr":6443052917,"@id":"AppPolicyGetCreateFileAccess"}
 {"/rva":354608,"/size":376,"/vaddr":6442805552,"@id":"BackupWriteAlternateData"}
 {"/rva":355224,"/size":104,"/vaddr":6442806168,"@id":"BackupWriteEaData"}
 {"/rva":126704,"/size":0,"/vaddr":6442577648,"@id":"BaseCheckAppcompatCacheWorker"}
@@ -9,14 +9,14 @@
 {"/rva":108560,"/size":0,"/vaddr":6442559504,"@id":"CreateThread"}
 {"/rva":275296,"/size":572,"/vaddr":6442726240,"@id":"EndUpdateResourceW"}
 {"/rva":298012,"/size":80,"/vaddr":6442748956,"@id":"GetUmAlQuraDaysInMonth"}
-{"/rva":623417,"/size":0,"/vaddr":6443074361,"@id":"InterlockedPopEntrySList"}
+{"/rva":623433,"/size":0,"/vaddr":6443074377,"@id":"InterlockedPopEntrySList"}
 {"/rva":221104,"/size":16,"/vaddr":6442672048,"@id":"IsDBCSLeadByteExStub"}
 {"/rva":390464,"/size":247,"/vaddr":6442841408,"@id":"LocalFlags"}
 {"/procedure_size":24,"/rva":374515,"/size":24,"/vaddr":6442825459,"@id":"MoveFileTransactedA$fin$0"}
 {"/rva":517328,"/size":0,"/vaddr":6442968272,"@id":"NLS_ETW_EVENT_SET_USER_GEO_ID"}
 {"/rva":221952,"/size":0,"/vaddr":6442672896,"@id":"PssWalkMarkerGetPositionStub"}
 {"/rva":45036,"/size":132,"/vaddr":6442495980,"@id":"RtlStringCchCopyW"}
-{"/rva":635984,"/size":0,"/vaddr":6443086928,"@id":"SetThreadpoolThreadMaximum"}
+{"/rva":636000,"/size":0,"/vaddr":6443086944,"@id":"SetThreadpoolThreadMaximum"}
 {"/rva":491112,"/size":0,"/vaddr":6442942056,"@id":"__imp_EnumResourceTypesExW"}
 {"/rva":495208,"/size":0,"/vaddr":6442946152,"@id":"__imp_GetSystemWow64Directory2W"}
 {"/rva":491424,"/size":0,"/vaddr":6442942368,"@id":"__imp_GetThreadUILanguage"}

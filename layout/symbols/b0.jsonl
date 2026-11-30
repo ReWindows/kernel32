@@ -1,9 +1,9 @@
 {"/rva":302216,"/size":120,"/vaddr":6442753160,"@id":"??0PersianCalendar@Calendars@Globalization@Windows@@QEAA@PEAUCALDATETIME@@@Z"}
 {"/rva":527048,"/size":0,"/vaddr":6442977992,"@id":"??_C@_08HMNLLIFN@SZDD?$II?p?83@"}
 {"/rva":511352,"/size":0,"/vaddr":6442962296,"@id":"??_C@_0BJ@GPOAMCLL@AslpPathWildcardPeekNode@"}
-{"/rva":539136,"/size":0,"/vaddr":6442990080,"@id":"??_C@_0CH@PFHBJKJ@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
+{"/rva":539152,"/size":0,"/vaddr":6442990096,"@id":"??_C@_0CH@PFHBJKJ@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
 {"/rva":531664,"/size":0,"/vaddr":6442982608,"@id":"??_C@_0EB@ELPKNILM@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
-{"/rva":546080,"/size":0,"/vaddr":6442997024,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
+{"/rva":546096,"/size":0,"/vaddr":6442997040,"@id":"??_C@_0FA@BMENCCAD@AslpFileGetChecksumAttributes?5c@"}
 {"/rva":525840,"/size":0,"/vaddr":6442976784,"@id":"??_C@_1DC@LBKFJEMD@?$AAO?$AAo?$AAb?$AAe?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt?$AAe?$AAW?$AAn?$AAf@"}
 {"/rva":40652,"/size":1828,"/vaddr":6442491596,"@id":"CompatCacheLookupAndWriteToProcess"}
 {"/rva":117280,"/size":0,"/vaddr":6442568224,"@id":"CreateIoCompletionPort"}
@@ -25,4 +25,4 @@
 {"/rva":498144,"/size":0,"/vaddr":6442949088,"@id":"__imp_RtlGetNtSystemRoot"}
 {"/rva":498360,"/size":0,"/vaddr":6442949304,"@id":"__imp_RtlSetThreadPoolStartFunc"}
 {"/rva":498312,"/size":0,"/vaddr":6442949256,"@id":"__imp_ZwUnmapViewOfSection"}
-{"/rva":556288,"/size":0,"/vaddr":6443007232,"@id":"__real@4055800000000000"}
+{"/rva":556304,"/size":0,"/vaddr":6443007248,"@id":"__real@4055800000000000"}

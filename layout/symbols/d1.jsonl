@@ -1,8 +1,8 @@
 {"/rva":518156,"/size":0,"/vaddr":6442969100,"@id":"??_C@_01IHBHIGKO@?0@"}
 {"/rva":531920,"/size":0,"/vaddr":6442982864,"@id":"??_C@_0GA@HHBMMGGA@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
 {"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":541280,"/size":0,"/vaddr":6442992224,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
-{"/rva":537624,"/size":0,"/vaddr":6442988568,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":541296,"/size":0,"/vaddr":6442992240,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
+{"/rva":536560,"/size":0,"/vaddr":6442987504,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":139392,"/size":16,"/vaddr":6442590336,"@id":"CreateFileA"}
 {"/rva":126224,"/size":16,"/vaddr":6442577168,"@id":"CreateMemoryResourceNotificationStub"}
 {"/rva":220000,"/size":0,"/vaddr":6442670944,"@id":"EnumSystemLocalesA"}
@@ -26,5 +26,5 @@
 {"/rva":497992,"/size":0,"/vaddr":6442948936,"@id":"__imp_RtlGetAppContainerSidType"}
 {"/rva":497760,"/size":0,"/vaddr":6442948704,"@id":"__imp_RtlInitString"}
 {"/rva":495096,"/size":0,"/vaddr":6442946040,"@id":"__imp_WerUnregisterCustomMetadata"}
-{"/rva":556568,"/size":0,"/vaddr":6443007512,"@id":"__real@406f266666666666"}
+{"/rva":556584,"/size":0,"/vaddr":6443007528,"@id":"__real@406f266666666666"}
 {"/rva":494840,"/size":0,"/vaddr":6442945784,"@id":"api-ms-win-core-systemtopology-l1-1-1_NULL_THUNK_DATA"}

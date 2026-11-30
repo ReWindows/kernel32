@@ -1,11 +1,11 @@
 {"/rva":519752,"/size":0,"/vaddr":6442970696,"@id":"??_C@_06EIHDEOEJ@?4rsrc1@"}
-{"/rva":552912,"/size":0,"/vaddr":6443003856,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
-{"/rva":537920,"/size":0,"/vaddr":6442988864,"@id":"??_C@_0M@PBAKELIA@AslFileOpen@"}
+{"/rva":552928,"/size":0,"/vaddr":6443003872,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
+{"/rva":536856,"/size":0,"/vaddr":6442987800,"@id":"??_C@_0M@PBAKELIA@AslFileOpen@"}
 {"/rva":520760,"/size":0,"/vaddr":6442971704,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":512344,"/size":0,"/vaddr":6442963288,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":133276,"/size":548,"/vaddr":6442584220,"@id":"BaseDllWriteSection"}
 {"/rva":219024,"/size":0,"/vaddr":6442669968,"@id":"ContinueDebugEvent"}
-{"/rva":608777,"/size":0,"/vaddr":6443059721,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":608793,"/size":0,"/vaddr":6443059737,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/rva":220128,"/size":16,"/vaddr":6442671072,"@id":"FindNLSStringStub"}
 {"/rva":364512,"/size":80,"/vaddr":6442815456,"@id":"GetBinaryTypeA"}
 {"/rva":140720,"/size":16,"/vaddr":6442591664,"@id":"GetEnvironmentStringsA"}
@@ -20,5 +20,5 @@
 {"/rva":490240,"/size":0,"/vaddr":6442941184,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":496456,"/size":0,"/vaddr":6442947400,"@id":"__imp_RtlWow64LogMessageInEventLogger"}
 {"/rva":494544,"/size":0,"/vaddr":6442945488,"@id":"__imp_SetLocalTime"}
-{"/rva":556928,"/size":0,"/vaddr":6443007872,"@id":"__real@40ded11f8d4fdf3b"}
+{"/rva":556944,"/size":0,"/vaddr":6443007888,"@id":"__real@40ded11f8d4fdf3b"}
 {"/rva":493280,"/size":0,"/vaddr":6442944224,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

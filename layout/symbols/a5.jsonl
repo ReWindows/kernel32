@@ -1,8 +1,8 @@
-{"/rva":551512,"/size":0,"/vaddr":6443002456,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
+{"/rva":551528,"/size":0,"/vaddr":6443002472,"@id":"??_C@_0BE@MNHDHJED@SdbGetPathCustomSdb@"}
 {"/rva":517392,"/size":0,"/vaddr":6442968336,"@id":"??_C@_0BH@OFCNEPNH@CM_Get_Device_ID_ListW@"}
 {"/rva":529520,"/size":0,"/vaddr":6442980464,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6@"}
-{"/rva":553024,"/size":0,"/vaddr":6443003968,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
-{"/rva":539968,"/size":0,"/vaddr":6442990912,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
+{"/rva":553040,"/size":0,"/vaddr":6443003984,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
+{"/rva":539984,"/size":0,"/vaddr":6442990928,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":518352,"/size":0,"/vaddr":6442969296,"@id":"??_C@_1BA@BHONIPK@?$AA?2?$AAW?$AAi?$AAn?$AAS?$AAx?$AAs@"}
 {"/procedure_size":40,"/rva":444866,"/size":40,"/vaddr":6442895810,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/rva":10124,"/size":316,"/vaddr":6442461068,"@id":"BaseCheckDetectionMethods"}
@@ -22,9 +22,9 @@
 {"/rva":473596,"/size":816,"/vaddr":6442924540,"@id":"SdbpResolveMatchingFile"}
 {"/rva":91152,"/size":224,"/vaddr":6442542096,"@id":"SortChangeCase"}
 {"/rva":224320,"/size":16,"/vaddr":6442675264,"@id":"Wow64RevertWow64FsRedirectionStub"}
-{"/rva":642396,"/size":0,"/vaddr":6443093340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":642412,"/size":0,"/vaddr":6443093356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":494384,"/size":0,"/vaddr":6442945328,"@id":"__imp_CreateMutexExA"}
 {"/rva":489328,"/size":0,"/vaddr":6442940272,"@id":"__imp_GetConsoleAliasesA"}
 {"/rva":497840,"/size":0,"/vaddr":6442948784,"@id":"__imp_RtlQueryWnfStateData"}
 {"/rva":492552,"/size":0,"/vaddr":6442943496,"@id":"__imp_SearchPathW"}
-{"/rva":556792,"/size":0,"/vaddr":6443007736,"@id":"__real@40a6060000000000"}
+{"/rva":556808,"/size":0,"/vaddr":6443007752,"@id":"__real@40a6060000000000"}

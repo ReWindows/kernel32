@@ -1,8 +1,8 @@
 {"/rva":518288,"/size":0,"/vaddr":6442969232,"@id":"??_C@_07MDPPMGMC@IDSR?$DNON@"}
-{"/rva":548568,"/size":0,"/vaddr":6442999512,"@id":"??_C@_0BA@GCHIOJFL@SdbReadDWORDTag@"}
-{"/rva":538096,"/size":0,"/vaddr":6442989040,"@id":"??_C@_0BJ@KKJIPBPI@NtCreateFile?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":537520,"/size":0,"/vaddr":6442988464,"@id":"??_C@_0CE@JCOOOONA@AslEnvGetProcessWowInfo?5failed?5@"}
-{"/rva":554632,"/size":0,"/vaddr":6443005576,"@id":"??_C@_0CK@DJJDHFIA@Unable?5to?5allocate?5process?5hist@"}
+{"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"??_C@_0BA@GCHIOJFL@SdbReadDWORDTag@"}
+{"/rva":537040,"/size":0,"/vaddr":6442987984,"@id":"??_C@_0BJ@KKJIPBPI@NtCreateFile?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":536456,"/size":0,"/vaddr":6442987400,"@id":"??_C@_0CE@JCOOOONA@AslEnvGetProcessWowInfo?5failed?5@"}
+{"/rva":554648,"/size":0,"/vaddr":6443005592,"@id":"??_C@_0CK@DJJDHFIA@Unable?5to?5allocate?5process?5hist@"}
 {"/rva":416872,"/size":315,"/vaddr":6442867816,"@id":"?WerpInitiateRecovery@@YAJPEAUWER_RECOVERY_INFO@@@Z"}
 {"/procedure_size":40,"/rva":452714,"/size":40,"/vaddr":6442903658,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
 {"/rva":457032,"/size":229,"/vaddr":6442907976,"@id":"AslpFileLargeGetChecksum"}
@@ -20,10 +20,10 @@
 {"/rva":113808,"/size":16,"/vaddr":6442564752,"@id":"SetErrorModeStub"}
 {"/rva":394044,"/size":880,"/vaddr":6442844988,"@id":"TermsrvIniSyncLoop"}
 {"/rva":244420,"/size":156,"/vaddr":6442695364,"@id":"_TlgWrite"}
-{"/rva":642956,"/size":0,"/vaddr":6443093900,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-1"}
+{"/rva":642972,"/size":0,"/vaddr":6443093916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l2-1-1"}
 {"/rva":494208,"/size":0,"/vaddr":6442945152,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":497104,"/size":0,"/vaddr":6442948048,"@id":"__imp_RtlLookupAtomInAtomTable"}
 {"/rva":515248,"/size":0,"/vaddr":6442966192,"@id":"__real@400921fb54442d18"}
-{"/rva":556320,"/size":0,"/vaddr":6443007264,"@id":"__real@4058c00000000000"}
+{"/rva":556336,"/size":0,"/vaddr":6443007280,"@id":"__real@4058c00000000000"}
 {"/rva":137488,"/size":336,"/vaddr":6442588432,"@id":"__report_gsfailure"}
 {"/rva":494824,"/size":0,"/vaddr":6442945768,"@id":"api-ms-win-core-systemtopology-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
-{"/rva":549936,"/size":0,"/vaddr":6443000880,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
-{"/rva":552392,"/size":0,"/vaddr":6443003336,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
-{"/rva":547232,"/size":0,"/vaddr":6442998176,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
-{"/rva":545184,"/size":0,"/vaddr":6442996128,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
+{"/rva":549952,"/size":0,"/vaddr":6443000896,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
+{"/rva":552408,"/size":0,"/vaddr":6443003352,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
+{"/rva":547248,"/size":0,"/vaddr":6442998192,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
+{"/rva":545200,"/size":0,"/vaddr":6442996144,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
 {"/rva":531464,"/size":0,"/vaddr":6442982408,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":506192,"/size":0,"/vaddr":6442957136,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":46572,"/size":556,"/vaddr":6442497516,"@id":"AslPathIsTemporaryDirectory"}
@@ -10,7 +10,7 @@
 {"/rva":220080,"/size":16,"/vaddr":6442671024,"@id":"ExpandEnvironmentStringsAStub"}
 {"/rva":506488,"/size":0,"/vaddr":6442957432,"@id":"GUID_DEFAULT_SORT_ID"}
 {"/rva":142400,"/size":16,"/vaddr":6442593344,"@id":"GetConsoleAliasesW"}
-{"/rva":613782,"/size":0,"/vaddr":6443064726,"@id":"GetConsoleInputExeNameW"}
+{"/rva":613798,"/size":0,"/vaddr":6443064742,"@id":"GetConsoleInputExeNameW"}
 {"/rva":11008,"/size":228,"/vaddr":6442461952,"@id":"GetGeoInfoW"}
 {"/rva":220480,"/size":0,"/vaddr":6442671424,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":297876,"/size":136,"/vaddr":6442748820,"@id":"GetUmAlQuraDayOfYear"}
@@ -23,5 +23,5 @@
 {"/rva":489032,"/size":0,"/vaddr":6442939976,"@id":"__imp_ReadConsoleOutputAttribute"}
 {"/rva":496232,"/size":0,"/vaddr":6442947176,"@id":"__imp_RtlCreateEnvironment"}
 {"/rva":498384,"/size":0,"/vaddr":6442949328,"@id":"__imp_RtlFreeHeap"}
-{"/rva":556392,"/size":0,"/vaddr":6443007336,"@id":"__real@4062433333333333"}
+{"/rva":556408,"/size":0,"/vaddr":6443007352,"@id":"__real@4062433333333333"}
 {"/rva":485248,"/size":0,"/vaddr":6442936192,"@id":"_load_config_used"}

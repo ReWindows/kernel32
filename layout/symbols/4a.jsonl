@@ -1,12 +1,12 @@
-{"/rva":540232,"/size":0,"/vaddr":6442991176,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
+{"/rva":540248,"/size":0,"/vaddr":6442991192,"@id":"??_C@_0CL@PCLGBFJ@Failed?5to?5convert?5dos?5path?5to?5n@"}
 {"/rva":510448,"/size":0,"/vaddr":6442961392,"@id":"??_C@_0DE@EGOAMOEI@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
 {"/rva":487144,"/size":0,"/vaddr":6442938088,"@id":"BaseDllIniDefaultUserKeyPath"}
 {"/rva":127296,"/size":16,"/vaddr":6442578240,"@id":"ChangeTimerQueueTimerStub"}
-{"/rva":611480,"/size":0,"/vaddr":6443062424,"@id":"FindPackagesByPackageFamily"}
+{"/rva":611496,"/size":0,"/vaddr":6443062440,"@id":"FindPackagesByPackageFamily"}
 {"/rva":50704,"/size":140,"/vaddr":6442501648,"@id":"GetComputerNameA"}
 {"/rva":208800,"/size":151,"/vaddr":6442659744,"@id":"GetFullPathNameTransactedA"}
 {"/rva":19276,"/size":40,"/vaddr":6442470220,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/rva":618769,"/size":0,"/vaddr":6443069713,"@id":"GetProcessDefaultCpuSets"}
+{"/rva":618785,"/size":0,"/vaddr":6443069729,"@id":"GetProcessDefaultCpuSets"}
 {"/procedure_size":60,"/rva":383877,"/size":60,"/vaddr":6442834821,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":139040,"/size":16,"/vaddr":6442589984,"@id":"InitializeCriticalSectionEx"}
 {"/rva":296640,"/size":164,"/vaddr":6442747584,"@id":"IsValidGregBasedDateTime"}
@@ -14,7 +14,7 @@
 {"/rva":222112,"/size":16,"/vaddr":6442673056,"@id":"QueryProcessCycleTimeStub"}
 {"/rva":398768,"/size":80,"/vaddr":6442849712,"@id":"SetConsoleNlsMode"}
 {"/rva":209216,"/size":112,"/vaddr":6442660160,"@id":"Wow64GetThreadSelectorEntry"}
-{"/rva":641856,"/size":0,"/vaddr":6443092800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":641872,"/size":0,"/vaddr":6443092816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":488224,"/size":0,"/vaddr":6442939168,"@id":"__imp_BaseDllFreeResourceId"}
 {"/rva":488032,"/size":0,"/vaddr":6442938976,"@id":"__imp_BasepNotifyTrackingService"}
 {"/rva":489496,"/size":0,"/vaddr":6442940440,"@id":"__imp_GetConsoleAliasesLengthW"}

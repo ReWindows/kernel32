@@ -1,5 +1,5 @@
 {"/rva":265844,"/size":468,"/vaddr":6442716788,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS@@K@Z"}
-{"/rva":549816,"/size":0,"/vaddr":6443000760,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
+{"/rva":549832,"/size":0,"/vaddr":6443000776,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
 {"/rva":528680,"/size":0,"/vaddr":6442979624,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
 {"/rva":315264,"/size":32,"/vaddr":6442766208,"@id":"?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":212672,"/size":48,"/vaddr":6442663616,"@id":"EnumResourceLanguagesA"}
@@ -13,9 +13,9 @@
 {"/procedure_size":30,"/rva":212593,"/size":30,"/vaddr":6442663537,"@id":"LocalHandle$fin$1"}
 {"/rva":518824,"/size":0,"/vaddr":6442969768,"@id":"ManifestDefaultName"}
 {"/rva":115296,"/size":304,"/vaddr":6442566240,"@id":"Module32FirstW"}
-{"/rva":642676,"/size":0,"/vaddr":6443093620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":642692,"/size":0,"/vaddr":6443093636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":488152,"/size":0,"/vaddr":6442939096,"@id":"__imp_Internal_EnumDateFormats"}
 {"/rva":493440,"/size":0,"/vaddr":6442944384,"@id":"__imp_K32GetWsChangesEx"}
 {"/rva":489368,"/size":0,"/vaddr":6442940312,"@id":"__imp_SetConsoleHistoryInfo"}
-{"/rva":556552,"/size":0,"/vaddr":6443007496,"@id":"__real@406e5ccccccccccd"}
-{"/rva":556816,"/size":0,"/vaddr":6443007760,"@id":"__real@40ae660000000000"}
+{"/rva":556568,"/size":0,"/vaddr":6443007512,"@id":"__real@406e5ccccccccccd"}
+{"/rva":556832,"/size":0,"/vaddr":6443007776,"@id":"__real@40ae660000000000"}

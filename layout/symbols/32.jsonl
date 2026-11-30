@@ -1,4 +1,4 @@
-{"/rva":554096,"/size":0,"/vaddr":6443005040,"@id":"??_C@_0BI@KHBGCKAO@SdbpCheckMatchingDevice@"}
+{"/rva":554112,"/size":0,"/vaddr":6443005056,"@id":"??_C@_0BI@KHBGCKAO@SdbpCheckMatchingDevice@"}
 {"/rva":517608,"/size":0,"/vaddr":6442968552,"@id":"??_C@_0BJ@LDCOPHMM@drvGetDefaultCommConfigW@"}
 {"/rva":513200,"/size":0,"/vaddr":6442964144,"@id":"??_C@_1EG@IKCNKPGH@?$AAT?$AAh?$AAr?$AAa?$AAe?$AAx?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?4@"}
 {"/rva":390116,"/size":220,"/vaddr":6442841060,"@id":"BasepDoTapeOperation"}
@@ -22,10 +22,10 @@
 {"/rva":223536,"/size":16,"/vaddr":6442674480,"@id":"SetCalendarInfoWStub"}
 {"/rva":140400,"/size":16,"/vaddr":6442591344,"@id":"SetFileAttributesA"}
 {"/rva":223808,"/size":16,"/vaddr":6442674752,"@id":"SetSystemFileCacheSizeStub"}
-{"/rva":639320,"/size":0,"/vaddr":6443090264,"@id":"WakeConditionVariable"}
+{"/rva":639336,"/size":0,"/vaddr":6443090280,"@id":"WakeConditionVariable"}
 {"/rva":488480,"/size":0,"/vaddr":6442939424,"@id":"__imp_AppXPostSuccessExtension"}
 {"/rva":487792,"/size":0,"/vaddr":6442938736,"@id":"__imp_AreFileApisANSI"}
 {"/rva":489248,"/size":0,"/vaddr":6442940192,"@id":"__imp_ExpungeConsoleCommandHistoryA"}
 {"/rva":489552,"/size":0,"/vaddr":6442940496,"@id":"__imp_GetDateFormatEx"}
 {"/rva":491696,"/size":0,"/vaddr":6442942640,"@id":"__imp_SetThreadPreferredUILanguages"}
-{"/rva":557128,"/size":0,"/vaddr":6443008072,"@id":"__real@40fd289000000000"}
+{"/rva":557144,"/size":0,"/vaddr":6443008088,"@id":"__real@40fd289000000000"}

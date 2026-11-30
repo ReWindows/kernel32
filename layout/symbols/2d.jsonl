@@ -10,13 +10,13 @@
 {"/rva":114672,"/size":16,"/vaddr":6442565616,"@id":"GetThreadPreferredUILanguagesStub"}
 {"/rva":26256,"/size":140,"/vaddr":6442477200,"@id":"QuirkIsEnabledForPackage4Worker"}
 {"/rva":222368,"/size":80,"/vaddr":6442673312,"@id":"RegEnumKeyExAStub"}
-{"/rva":631312,"/size":0,"/vaddr":6443082256,"@id":"RemoveDllDirectory"}
+{"/rva":631328,"/size":0,"/vaddr":6443082272,"@id":"RemoveDllDirectory"}
 {"/rva":223488,"/size":16,"/vaddr":6442674432,"@id":"RtlUnwindStub"}
 {"/rva":470236,"/size":244,"/vaddr":6442921180,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":489256,"/size":0,"/vaddr":6442940200,"@id":"__imp_AddConsoleAliasW"}
 {"/rva":495232,"/size":0,"/vaddr":6442946176,"@id":"__imp_GetSystemWow64DirectoryA"}
 {"/rva":490640,"/size":0,"/vaddr":6442941584,"@id":"__imp_MoveFileWithProgressW"}
 {"/rva":497912,"/size":0,"/vaddr":6442948856,"@id":"__imp_NtQueryAttributesFile"}
-{"/rva":556512,"/size":0,"/vaddr":6443007456,"@id":"__real@406cdccccccccccd"}
-{"/rva":557160,"/size":0,"/vaddr":6443008104,"@id":"__real@4126481100000000"}
+{"/rva":556528,"/size":0,"/vaddr":6443007472,"@id":"__real@406cdccccccccccd"}
+{"/rva":557176,"/size":0,"/vaddr":6443008120,"@id":"__real@4126481100000000"}
 {"/rva":492416,"/size":0,"/vaddr":6442943360,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}

@@ -5,7 +5,7 @@
 {"/rva":384064,"/size":388,"/vaddr":6442835008,"@id":"DosPathToSessionPathA"}
 {"/rva":280608,"/size":16,"/vaddr":6442731552,"@id":"EnumSystemCodePagesA"}
 {"/rva":139728,"/size":16,"/vaddr":6442590672,"@id":"FindNextVolumeW"}
-{"/rva":614449,"/size":0,"/vaddr":6443065393,"@id":"GetCurrentPackageFamilyName"}
+{"/rva":614465,"/size":0,"/vaddr":6443065409,"@id":"GetCurrentPackageFamilyName"}
 {"/rva":100096,"/size":192,"/vaddr":6442551040,"@id":"GetLogicalDriveStringsA"}
 {"/rva":117840,"/size":0,"/vaddr":6442568784,"@id":"GetModuleFileNameW"}
 {"/rva":242160,"/size":340,"/vaddr":6442693104,"@id":"GetVDMCurrentDirectories"}
@@ -14,7 +14,7 @@
 {"/rva":385808,"/size":1074,"/vaddr":6442836752,"@id":"LoadModule"}
 {"/rva":113872,"/size":16,"/vaddr":6442564816,"@id":"OpenThreadStub"}
 {"/rva":298972,"/size":216,"/vaddr":6442749916,"@id":"UmAlQuraToGregorian"}
-{"/rva":641576,"/size":0,"/vaddr":6443092520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":641592,"/size":0,"/vaddr":6443092536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":495528,"/size":0,"/vaddr":6442946472,"@id":"__imp_EtwEventEnabled"}
 {"/rva":488400,"/size":0,"/vaddr":6442939344,"@id":"__imp_LocalLock"}
 {"/rva":493824,"/size":0,"/vaddr":6442944768,"@id":"__imp_RegEnumValueW"}

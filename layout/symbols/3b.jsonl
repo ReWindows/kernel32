@@ -1,5 +1,5 @@
 {"/rva":511288,"/size":0,"/vaddr":6442962232,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":538240,"/size":0,"/vaddr":6442989184,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
+{"/rva":537184,"/size":0,"/vaddr":6442988128,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":302336,"/size":64,"/vaddr":6442753280,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
 {"/rva":341424,"/size":320,"/vaddr":6442792368,"@id":"BaseRemoveAltNetBiosName"}
 {"/rva":358236,"/size":164,"/vaddr":6442809180,"@id":"BaseRevertToSelf"}
@@ -9,12 +9,12 @@
 {"/rva":125456,"/size":16,"/vaddr":6442576400,"@id":"GetCurrentDirectoryWStub"}
 {"/rva":139936,"/size":16,"/vaddr":6442590880,"@id":"GetFileInformationByHandle"}
 {"/rva":113952,"/size":0,"/vaddr":6442564896,"@id":"HeapValidate"}
-{"/rva":623477,"/size":0,"/vaddr":6443074421,"@id":"InterlockedPushEntrySList"}
+{"/rva":623493,"/size":0,"/vaddr":6443074437,"@id":"InterlockedPushEntrySList"}
 {"/rva":385664,"/size":144,"/vaddr":6442836608,"@id":"IsBadWritePtr"}
-{"/rva":627452,"/size":0,"/vaddr":6443078396,"@id":"PackageFamilyNameFromId"}
+{"/rva":627468,"/size":0,"/vaddr":6443078412,"@id":"PackageFamilyNameFromId"}
 {"/rva":222000,"/size":16,"/vaddr":6442672944,"@id":"PssWalkSnapshotStub"}
 {"/rva":214752,"/size":32,"/vaddr":6442665696,"@id":"SetMessageWaitingIndicator"}
-{"/rva":635752,"/size":0,"/vaddr":6443086696,"@id":"SetThreadSelectedCpuSets"}
+{"/rva":635768,"/size":0,"/vaddr":6443086712,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":393152,"/size":32,"/vaddr":6442844096,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":495248,"/size":0,"/vaddr":6442946192,"@id":"__imp_CopyContext"}
 {"/rva":490296,"/size":0,"/vaddr":6442941240,"@id":"__imp_GetVolumeInformationW"}

@@ -1,5 +1,5 @@
 {"/rva":532272,"/size":0,"/vaddr":6442983216,"@id":"??_C@_0EH@CHDODLCJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Initiali@"}
-{"/rva":539232,"/size":0,"/vaddr":6442990176,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
+{"/rva":539248,"/size":0,"/vaddr":6442990192,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
 {"/rva":508624,"/size":0,"/vaddr":6442959568,"@id":"??_C@_1DE@OMAPCCGO@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAe?$AAd?$AAg?$AAe?$AAd?$AAe@"}
 {"/rva":407916,"/size":296,"/vaddr":6442858860,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
 {"/rva":435568,"/size":212,"/vaddr":6442886512,"@id":"AslRegWildcardFindFirst"}
@@ -12,11 +12,11 @@
 {"/rva":298772,"/size":64,"/vaddr":6442749716,"@id":"IsValidUmAlQuraMonth"}
 {"/rva":122352,"/size":144,"/vaddr":6442573296,"@id":"PowerSetRequest"}
 {"/rva":95164,"/size":148,"/vaddr":6442546108,"@id":"SbpIsTraceEnabled"}
-{"/rva":634455,"/size":0,"/vaddr":6443085399,"@id":"SetLastConsoleEventActive"}
+{"/rva":634471,"/size":0,"/vaddr":6443085415,"@id":"SetLastConsoleEventActive"}
 {"/rva":133132,"/size":144,"/vaddr":6442584076,"@id":"SkipUnsortable"}
 {"/rva":100784,"/size":2644,"/vaddr":6442551728,"@id":"TokenExtCreateEnvironment"}
 {"/rva":112796,"/size":156,"/vaddr":6442563740,"@id":"WerpSetFlags"}
 {"/rva":224608,"/size":48,"/vaddr":6442675552,"@id":"Wow64SuspendThread"}
-{"/rva":642556,"/size":0,"/vaddr":6443093500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":642572,"/size":0,"/vaddr":6443093516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":493448,"/size":0,"/vaddr":6442944392,"@id":"__imp_K32EnumProcessModulesEx"}
 {"/rva":489760,"/size":0,"/vaddr":6442940704,"@id":"__imp_SetThreadErrorMode"}

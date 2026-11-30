@@ -1,6 +1,6 @@
-{"/rva":547512,"/size":0,"/vaddr":6442998456,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
+{"/rva":547528,"/size":0,"/vaddr":6442998472,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":302608,"/size":116,"/vaddr":6442753552,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/rva":602368,"/size":0,"/vaddr":6443053312,"@id":"AppPolicyGetThreadInitializationType"}
+{"/rva":602384,"/size":0,"/vaddr":6443053328,"@id":"AppPolicyGetThreadInitializationType"}
 {"/rva":300028,"/size":92,"/vaddr":6442750972,"@id":"ConvertSystemTimeToHebrewDateTime"}
 {"/rva":141104,"/size":16,"/vaddr":6442592048,"@id":"ConvertThreadToFiberEx"}
 {"/rva":90480,"/size":108,"/vaddr":6442541424,"@id":"CptpGetEnvironmentVariable"}
@@ -13,10 +13,10 @@
 {"/rva":97168,"/size":16,"/vaddr":6442548112,"@id":"SetThreadLocaleStub"}
 {"/rva":483328,"/size":0,"/vaddr":6442934272,"@id":"StringTableInstallers"}
 {"/rva":517264,"/size":0,"/vaddr":6442968208,"@id":"UACUnhandledErrorElevationRequired"}
-{"/rva":641896,"/size":0,"/vaddr":6443092840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":641912,"/size":0,"/vaddr":6443092856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":493072,"/size":0,"/vaddr":6442944016,"@id":"__imp_GetProcessHandleCount"}
 {"/rva":490960,"/size":0,"/vaddr":6442941904,"@id":"__imp_GetQueuedCompletionStatus"}
 {"/rva":493912,"/size":0,"/vaddr":6442944856,"@id":"__imp_RegLoadKeyW"}
 {"/rva":498288,"/size":0,"/vaddr":6442949232,"@id":"__imp_RtlNtPathNameToDosPathName"}
-{"/rva":556480,"/size":0,"/vaddr":6443007424,"@id":"__real@4066de6666666666"}
+{"/rva":556496,"/size":0,"/vaddr":6443007440,"@id":"__real@4066de6666666666"}
 {"/rva":495480,"/size":0,"/vaddr":6442946424,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

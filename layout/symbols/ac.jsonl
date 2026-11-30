@@ -1,7 +1,7 @@
-{"/rva":541656,"/size":0,"/vaddr":6442992600,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
-{"/rva":550384,"/size":0,"/vaddr":6443001328,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
-{"/rva":552936,"/size":0,"/vaddr":6443003880,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
-{"/rva":546192,"/size":0,"/vaddr":6442997136,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
+{"/rva":541672,"/size":0,"/vaddr":6442992616,"@id":"??_C@_0BD@NJPGHOHJ@AslStringDuplicate@"}
+{"/rva":550400,"/size":0,"/vaddr":6443001344,"@id":"??_C@_0BJ@GELLJEDM@SdbpOpenDatabaseInMemory@"}
+{"/rva":552952,"/size":0,"/vaddr":6443003896,"@id":"??_C@_0CB@NOENIKHC@Unknown?5registry?5value?5data?5typ@"}
+{"/rva":546208,"/size":0,"/vaddr":6442997152,"@id":"??_C@_0CJ@NGKNMDF@AslFileMappingEnsureMappedAs?5fa@"}
 {"/rva":530112,"/size":0,"/vaddr":6442981056,"@id":"??_C@_0EK@KNDBLBPI@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryI@"}
 {"/rva":509992,"/size":0,"/vaddr":6442960936,"@id":"??_C@_1BC@OLEKLNFL@?$AAH?$AAe?$AAa?$AAd?$AAl?$AAe?$AAs?$AAs@"}
 {"/rva":511032,"/size":0,"/vaddr":6442961976,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
@@ -10,7 +10,7 @@
 {"/procedure_size":24,"/rva":371331,"/size":24,"/vaddr":6442822275,"@id":"CreateDirectoryTransactedW$fin$0"}
 {"/rva":212768,"/size":48,"/vaddr":6442663712,"@id":"EnumResourceNamesA"}
 {"/rva":209568,"/size":156,"/vaddr":6442660512,"@id":"FindFirstFileNameTransactedW"}
-{"/rva":611324,"/size":0,"/vaddr":6443062268,"@id":"FindNextStreamW"}
+{"/rva":611340,"/size":0,"/vaddr":6443062284,"@id":"FindNextStreamW"}
 {"/rva":142560,"/size":16,"/vaddr":6442593504,"@id":"GetConsoleWindow"}
 {"/rva":66256,"/size":336,"/vaddr":6442517200,"@id":"GetPrivateProfileStringW"}
 {"/rva":220976,"/size":16,"/vaddr":6442671920,"@id":"HeapSummaryStub"}
@@ -26,4 +26,4 @@
 {"/rva":493584,"/size":0,"/vaddr":6442944528,"@id":"__imp_RegLoadKeyA"}
 {"/rva":493704,"/size":0,"/vaddr":6442944648,"@id":"__imp_RegQueryInfoKeyA"}
 {"/rva":498008,"/size":0,"/vaddr":6442948952,"@id":"__imp_RtlGetAppContainerParent"}
-{"/rva":556520,"/size":0,"/vaddr":6443007464,"@id":"__real@406d100000000000"}
+{"/rva":556536,"/size":0,"/vaddr":6443007480,"@id":"__real@406d100000000000"}

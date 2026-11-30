@@ -1,8 +1,8 @@
 {"/rva":518320,"/size":0,"/vaddr":6442969264,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
 {"/rva":520016,"/size":0,"/vaddr":6442970960,"@id":"??_C@_0BP@HKMAHHHG@CryptCATCatalogInfoFromContext@"}
-{"/rva":548504,"/size":0,"/vaddr":6442999448,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
+{"/rva":548520,"/size":0,"/vaddr":6442999464,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
 {"/rva":530016,"/size":0,"/vaddr":6442980960,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
-{"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":544416,"/size":0,"/vaddr":6442995360,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":514624,"/size":0,"/vaddr":6442965568,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
 {"/rva":304348,"/size":96,"/vaddr":6442755292,"@id":"AdjustPersianDays"}
 {"/rva":218688,"/size":16,"/vaddr":6442669632,"@id":"AllocateUserPhysicalPagesStub"}
@@ -11,7 +11,7 @@
 {"/rva":141648,"/size":16,"/vaddr":6442592592,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":141024,"/size":16,"/vaddr":6442591968,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":245200,"/size":112,"/vaddr":6442696144,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":622296,"/size":0,"/vaddr":6443073240,"@id":"HeapReAlloc"}
+{"/rva":622312,"/size":0,"/vaddr":6443073256,"@id":"HeapReAlloc"}
 {"/rva":221136,"/size":0,"/vaddr":6442672080,"@id":"IsNormalizedString"}
 {"/rva":92880,"/size":16,"/vaddr":6442543824,"@id":"LCMapStringWStub"}
 {"/rva":226512,"/size":240,"/vaddr":6442677456,"@id":"LZOpenFileA"}
@@ -20,7 +20,7 @@
 {"/rva":221952,"/size":16,"/vaddr":6442672896,"@id":"PssWalkMarkerTell"}
 {"/rva":141840,"/size":16,"/vaddr":6442592784,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":139168,"/size":16,"/vaddr":6442590112,"@id":"ResetEvent"}
-{"/rva":631777,"/size":0,"/vaddr":6443082721,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":631793,"/size":0,"/vaddr":6443082737,"@id":"ResolveDelayLoadedAPI"}
 {"/rva":64784,"/size":64,"/vaddr":6442515728,"@id":"UnregisterWait"}
 {"/rva":224096,"/size":16,"/vaddr":6442675040,"@id":"VirtualFreeExStub"}
 {"/rva":224272,"/size":0,"/vaddr":6442675216,"@id":"WerUnregisterExcludedMemoryBlock"}
