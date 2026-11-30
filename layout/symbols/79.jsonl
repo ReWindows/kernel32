@@ -13,7 +13,7 @@
 {"/rva":429008,"/size":32,"/vaddr":6442879952,"@id":"SetFirmwareEnvironmentVariableA"}
 {"/rva":277584,"/size":64,"/vaddr":6442728528,"@id":"SetUmsThreadInformation"}
 {"/procedure_size":65,"/rva":434632,"/size":65,"/vaddr":6442885576,"@id":"StringLengthWorkerW"}
-{"/rva":571776,"/size":0,"/vaddr":6443022720,"@id":"WNF_NLS_GEOID_CHANGED"}
+{"/rva":571768,"/size":0,"/vaddr":6443022712,"@id":"WNF_NLS_GEOID_CHANGED"}
 {"/rva":543040,"/size":0,"/vaddr":6442993984,"@id":"__imp_EnumResourceLanguagesExA"}
 {"/rva":547912,"/size":0,"/vaddr":6442998856,"@id":"__imp_RtlReleaseActivationContext"}
 {"/rva":700494,"/size":0,"/vaddr":6443151438,"@id":"__misaligned_access"}

@@ -8,7 +8,7 @@
 {"/rva":66396,"/size":424,"/vaddr":6442517340,"@id":"AslFileMappingCreate"}
 {"/rva":150736,"/size":16,"/vaddr":6442601680,"@id":"CreateMutexExW"}
 {"/rva":536816,"/size":0,"/vaddr":6442987760,"@id":"Feature_Servicing_Dcr_24_03_NonSec__private_requiresFeatures"}
-{"/rva":571728,"/size":0,"/vaddr":6443022672,"@id":"Feature_Standalone_24_07_NonSec_logged_traits"}
+{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"Feature_Standalone_24_07_NonSec_logged_traits"}
 {"/rva":312784,"/size":128,"/vaddr":6442763728,"@id":"GetMinSupportedCalendarYear"}
 {"/rva":127984,"/size":0,"/vaddr":6442578928,"@id":"GetModuleHandleA"}
 {"/rva":127984,"/size":32,"/vaddr":6442578928,"@id":"GetModuleHandleAStub"}

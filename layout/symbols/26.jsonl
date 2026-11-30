@@ -1,4 +1,4 @@
-{"/rva":595248,"/size":0,"/vaddr":6443046192,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
+{"/rva":595280,"/size":0,"/vaddr":6443046224,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
 {"/rva":583056,"/size":0,"/vaddr":6443034000,"@id":"??_C@_0BG@BICCCHJP@StringCchPrintf?5?$FL?$CF?$CDx?$FN@"}
 {"/rva":583320,"/size":0,"/vaddr":6443034264,"@id":"??_C@_0BN@EEOFOFNM@RtlGetPersistedStateLocation@"}
 {"/rva":605320,"/size":0,"/vaddr":6443056264,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
@@ -14,8 +14,8 @@
 {"/rva":78560,"/size":128,"/vaddr":6442529504,"@id":"FindActCtxSectionStringWWorker"}
 {"/rva":150480,"/size":16,"/vaddr":6442601424,"@id":"GetCurrentProcessId"}
 {"/rva":151632,"/size":16,"/vaddr":6442602576,"@id":"GetDriveTypeA"}
-{"/rva":571856,"/size":0,"/vaddr":6443022800,"@id":"GregorianDaysToMonth365"}
-{"/rva":571800,"/size":0,"/vaddr":6443022744,"@id":"GregorianDaysToMonth366"}
+{"/rva":571848,"/size":0,"/vaddr":6443022792,"@id":"GregorianDaysToMonth365"}
+{"/rva":571792,"/size":0,"/vaddr":6443022736,"@id":"GregorianDaysToMonth366"}
 {"/rva":251024,"/size":0,"/vaddr":6442701968,"@id":"QueryMemoryResourceNotification"}
 {"/rva":72768,"/size":116,"/vaddr":6442523712,"@id":"SdbpInitializeMatchers"}
 {"/rva":519696,"/size":200,"/vaddr":6442970640,"@id":"SdbpMatchOne"}

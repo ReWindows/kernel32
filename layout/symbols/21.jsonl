@@ -4,8 +4,8 @@
 {"/rva":90416,"/size":32,"/vaddr":6442541360,"@id":"CompareStringOrdinalStub"}
 {"/rva":132960,"/size":32,"/vaddr":6442583904,"@id":"DeleteTimerQueueTimerStub"}
 {"/rva":753720,"/size":0,"/vaddr":6443204664,"@id":"Feature_Servicing_Dcr_23_03_NonSec__private_reporting"}
-{"/rva":571728,"/size":0,"/vaddr":6443022672,"@id":"Feature_Servicing_Dcr_23_12_NonSec_logged_traits"}
-{"/rva":571728,"/size":0,"/vaddr":6443022672,"@id":"Feature_TestUx32_logged_traits"}
+{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"Feature_Servicing_Dcr_23_12_NonSec_logged_traits"}
+{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"Feature_TestUx32_logged_traits"}
 {"/rva":235408,"/size":187,"/vaddr":6442686352,"@id":"FindFirstStreamTransactedW"}
 {"/procedure_size":55,"/rva":420030,"/size":55,"/vaddr":6442870974,"@id":"FindFirstVolumeA$fin$0"}
 {"/rva":247520,"/size":32,"/vaddr":6442698464,"@id":"GetApplicationRecoveryCallbackStub"}

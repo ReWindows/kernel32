@@ -7,7 +7,7 @@
 {"/procedure_size":40,"/rva":491713,"/size":40,"/vaddr":6442942657,"@id":"AslpFileGetChecksum$filt$0"}
 {"/rva":480868,"/size":556,"/vaddr":6442931812,"@id":"AslpPathWildcardAllocMatchNode"}
 {"/procedure_size":64,"/rva":126912,"/size":64,"/vaddr":6442577856,"@id":"CheckHeadlessConfig"}
-{"/rva":571728,"/size":0,"/vaddr":6443022672,"@id":"Feature_Servicing_Dcr_23_06_NonSec_logged_traits"}
+{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"Feature_Servicing_Dcr_23_06_NonSec_logged_traits"}
 {"/rva":77120,"/size":32,"/vaddr":6442528064,"@id":"FindAtomW"}
 {"/rva":428640,"/size":32,"/vaddr":6442879584,"@id":"GetFirmwareEnvironmentVariableA"}
 {"/rva":247952,"/size":32,"/vaddr":6442698896,"@id":"GetLargePageMinimumStub"}

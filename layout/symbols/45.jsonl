@@ -5,8 +5,8 @@
 {"/rva":88208,"/size":32,"/vaddr":6442539152,"@id":"GetCurrentThreadId"}
 {"/rva":136832,"/size":0,"/vaddr":6442587776,"@id":"GetSystemPreferredUILanguages"}
 {"/rva":251024,"/size":32,"/vaddr":6442701968,"@id":"QueryMemoryResourceNotificationStub"}
-{"/rva":753432,"/size":0,"/vaddr":6443204376,"@id":"QuirksEtwProvider"}
-{"/rva":753448,"/size":0,"/vaddr":6443204392,"@id":"QuirksTableCS"}
+{"/rva":753440,"/size":0,"/vaddr":6443204384,"@id":"QuirksEtwProvider"}
+{"/rva":753432,"/size":0,"/vaddr":6443204376,"@id":"QuirksTableCS"}
 {"/rva":691505,"/size":0,"/vaddr":6443142449,"@id":"RtlZeroMemory"}
 {"/rva":70352,"/size":224,"/vaddr":6442521296,"@id":"SdbGetTagDataSize"}
 {"/rva":253248,"/size":0,"/vaddr":6442704192,"@id":"SetComputerNameEx2W"}

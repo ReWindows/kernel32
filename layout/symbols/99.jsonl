@@ -11,7 +11,7 @@
 {"/rva":77380,"/size":380,"/vaddr":6442528324,"@id":"InternalFindAtom"}
 {"/procedure_size":32,"/rva":432182,"/size":32,"/vaddr":6442883126,"@id":"LocalFlags$filt$0"}
 {"/rva":686318,"/size":0,"/vaddr":6443137262,"@id":"OpenState"}
-{"/rva":753012,"/size":0,"/vaddr":6443203956,"@id":"QuirksEtwEventEnabledCache"}
+{"/rva":753008,"/size":0,"/vaddr":6443203952,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":523440,"/size":68,"/vaddr":6442974384,"@id":"SdbpCheckUptoVersion"}
 {"/rva":137008,"/size":32,"/vaddr":6442587952,"@id":"SetThreadPriorityBoostStub"}
 {"/rva":136144,"/size":48,"/vaddr":6442587088,"@id":"TerminateJobObject"}

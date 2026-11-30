@@ -7,7 +7,7 @@
 {"/rva":559288,"/size":0,"/vaddr":6443010232,"@id":"CompatUserModeQueryStop"}
 {"/rva":246784,"/size":0,"/vaddr":6442697728,"@id":"EnumLanguageGroupLocalesW"}
 {"/rva":247200,"/size":32,"/vaddr":6442698144,"@id":"EnumUILanguagesWStub"}
-{"/rva":571728,"/size":0,"/vaddr":6443022672,"@id":"Feature_Standalone_24_08_NonSec_logged_traits"}
+{"/rva":571720,"/size":0,"/vaddr":6443022664,"@id":"Feature_Standalone_24_08_NonSec_logged_traits"}
 {"/rva":247952,"/size":0,"/vaddr":6442698896,"@id":"GetLargePageMinimum"}
 {"/rva":118400,"/size":32,"/vaddr":6442569344,"@id":"GetLocaleInfoExStub"}
 {"/rva":130784,"/size":0,"/vaddr":6442581728,"@id":"GetUserDefaultLCID"}
@@ -15,7 +15,7 @@
 {"/rva":249280,"/size":32,"/vaddr":6442700224,"@id":"IsNormalizedStringStub"}
 {"/rva":249408,"/size":0,"/vaddr":6442700352,"@id":"K32EmptyWorkingSet"}
 {"/rva":121744,"/size":256,"/vaddr":6442572688,"@id":"QueryInformationJobObject"}
-{"/rva":753440,"/size":0,"/vaddr":6443204384,"@id":"QuirksTable"}
+{"/rva":753448,"/size":0,"/vaddr":6443204392,"@id":"QuirksTable"}
 {"/rva":251536,"/size":0,"/vaddr":6442702480,"@id":"RegEnumKeyExA"}
 {"/rva":251920,"/size":0,"/vaddr":6442702864,"@id":"RegGetValueA"}
 {"/rva":252272,"/size":128,"/vaddr":6442703216,"@id":"RegQueryInfoKeyWStub"}
