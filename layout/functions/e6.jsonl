@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4656,"/size":304,"@id":"GetCurrentPackageId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27637,"/size":18,"@id":"__imp_load_WerRegisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467072,"/size":280,"@id":"AslRegistryBuildMachinePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408496,"/size":192,"@id":"CreateSymbolicLinkTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408688,"/size":175,"@id":"CreateSymbolicLinkTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155440,"/size":16,"@id":"GetConsoleFontSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133024,"/size":96,"@id":"GetConsoleHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":96,"@id":"GetDevicePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252496,"/size":432,"@id":"LZInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250080,"/size":32,"@id":"VirtualAllocEx"}

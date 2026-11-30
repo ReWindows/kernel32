@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":301076,"/size":232,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456972,"/size":648,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482352,"/size":336,"@id":"AslEnvGetSystem32DirPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467352,"/size":188,"@id":"AslRegistryEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490368,"/size":205,"@id":"AslpFileGetImageNtHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78640,"/size":208,"@id":"BasepFindActCtxSectionString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369328,"/size":96,"@id":"BasepFreeActivationContextActivationBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152304,"/size":16,"@id":"CreateDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152864,"/size":16,"@id":"GetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424800,"/size":32,"@id":"GetFirmwareEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396464,"/size":48,"@id":"GetPrivateProfileSectionNamesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244288,"/size":32,"@id":"GetStringTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339500,"/size":72,"@id":"HijriToAbsolute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332452,"/size":104,"@id":"IsHebrewLeapMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253168,"/size":192,"@id":"LZOpenFileW"}
