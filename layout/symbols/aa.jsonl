@@ -1,14 +1,14 @@
 {"/rva":543872,"/size":0,"/vaddr":6442994816,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes?$AA@"}
 {"/rva":537464,"/size":0,"/vaddr":6442988408,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sam@"}
 {"/rva":500600,"/size":0,"/vaddr":6442951544,"@id":"??_C@_1CG@MEAEOOFP@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":313088,"/size":24,"/vaddr":6442764032,"@id":"?EphemerisCorrection1988to2019@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
+{"/rva":313056,"/size":24,"/vaddr":6442764000,"@id":"?EphemerisCorrection1988to2019@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
 {"/rva":675200,"/size":0,"/vaddr":6443126144,"@id":"BaseLZTableLock"}
-{"/rva":329920,"/size":392,"/vaddr":6442780864,"@id":"ConvertWeightsToHashCodes"}
+{"/rva":329888,"/size":392,"/vaddr":6442780832,"@id":"ConvertWeightsToHashCodes"}
 {"/rva":506848,"/size":0,"/vaddr":6442957792,"@id":"ENCRYPTEDFILEKEYINFO_NAME"}
-{"/rva":114896,"/size":32,"/vaddr":6442565840,"@id":"FatalExit"}
-{"/rva":107132,"/size":356,"/vaddr":6442558076,"@id":"GetNameFromValue"}
-{"/rva":225040,"/size":0,"/vaddr":6442675984,"@id":"GetNamedPipeAttribute"}
-{"/procedure_size":32,"/rva":245684,"/size":32,"/vaddr":6442696628,"@id":"GetNextVDMCommand$filt$0"}
+{"/rva":114912,"/size":32,"/vaddr":6442565856,"@id":"FatalExit"}
+{"/rva":107148,"/size":356,"/vaddr":6442558092,"@id":"GetNameFromValue"}
+{"/rva":225008,"/size":0,"/vaddr":6442675952,"@id":"GetNamedPipeAttribute"}
+{"/procedure_size":32,"/rva":245652,"/size":32,"/vaddr":6442696596,"@id":"GetNextVDMCommand$filt$0"}
 {"/rva":607741,"/size":0,"/vaddr":6443058685,"@id":"GetProcessorSystemCycleTime"}
 {"/rva":619412,"/size":0,"/vaddr":6443070356,"@id":"RemoveVectoredContinueHandler"}
 {"/rva":482776,"/size":0,"/vaddr":6442933720,"@id":"__imp_EnumDateFormatsW"}
@@ -18,5 +18,5 @@
 {"/rva":545312,"/size":0,"/vaddr":6442996256,"@id":"__real@4074e00000000000"}
 {"/rva":545440,"/size":0,"/vaddr":6442996384,"@id":"__real@40b15a09fbe76c8b"}
 {"/rva":143466,"/size":6,"/vaddr":6442594410,"@id":"memcpy"}
-{"/rva":213664,"/size":27,"/vaddr":6442664608,"@id":"uaw_lstrlenW"}
+{"/rva":213632,"/size":27,"/vaddr":6442664576,"@id":"uaw_lstrlenW"}
 {"/rva":486224,"/size":0,"/vaddr":6442937168,"@id":"api-ms-win-core-xstate-l2-1-0_NULL_THUNK_DATA"}

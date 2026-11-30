@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":271764,"/size":56,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436948,"/size":144,"@id":"AslStringSearchA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90108,"/size":644,"@id":"BasepIsServiceSidBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372032,"/size":128,"@id":"CreateDirectoryExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129232,"/size":16,"@id":"GetCurrentActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226224,"/size":16,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135648,"/size":16,"@id":"RegOpenKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271732,"/size":56,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436932,"/size":144,"@id":"AslStringSearchA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90124,"/size":644,"@id":"BasepIsServiceSidBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372000,"/size":128,"@id":"CreateDirectoryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129248,"/size":16,"@id":"GetCurrentActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226192,"/size":16,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135664,"/size":16,"@id":"RegOpenKeyExA"}

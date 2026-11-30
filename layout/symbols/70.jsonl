@@ -1,10 +1,10 @@
-{"/rva":394928,"/size":88,"/vaddr":6442845872,"@id":"AddConsoleAliasA"}
-{"/rva":60548,"/size":1260,"/vaddr":6442511492,"@id":"BaseDllOpenIniFileOnDisk"}
-{"/rva":121728,"/size":48,"/vaddr":6442572672,"@id":"BasepSxsActivationContextNotification"}
+{"/rva":394896,"/size":88,"/vaddr":6442845840,"@id":"AddConsoleAliasA"}
+{"/rva":60564,"/size":1260,"/vaddr":6442511508,"@id":"BaseDllOpenIniFileOnDisk"}
+{"/rva":121744,"/size":48,"/vaddr":6442572688,"@id":"BasepSxsActivationContextNotification"}
 {"/rva":512896,"/size":0,"/vaddr":6442963840,"@id":"HebrewTable"}
-{"/rva":112048,"/size":48,"/vaddr":6442562992,"@id":"InitializeFusionPolicy"}
-{"/rva":226560,"/size":16,"/vaddr":6442677504,"@id":"QueryIdleProcessorCycleTimeExStub"}
-{"/rva":227824,"/size":16,"/vaddr":6442678768,"@id":"RtlRestoreContextStub"}
+{"/rva":112064,"/size":48,"/vaddr":6442563008,"@id":"InitializeFusionPolicy"}
+{"/rva":226528,"/size":16,"/vaddr":6442677472,"@id":"QueryIdleProcessorCycleTimeExStub"}
+{"/rva":227792,"/size":16,"/vaddr":6442678736,"@id":"RtlRestoreContextStub"}
 {"/rva":141568,"/size":16,"/vaddr":6442592512,"@id":"WriteConsoleW"}
 {"/rva":486240,"/size":0,"/vaddr":6442937184,"@id":"__imp_EventRegister"}
 {"/rva":481352,"/size":0,"/vaddr":6442932296,"@id":"__imp_GetDiskFreeSpaceA"}

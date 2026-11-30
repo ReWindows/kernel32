@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302988,"/size":172,"@id":"AdjustHebrewYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97948,"/size":148,"@id":"ByteMatchGetEOFData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397712,"/size":96,"@id":"ConsoleMenuControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302956,"/size":172,"@id":"AdjustHebrewYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97964,"/size":148,"@id":"ByteMatchGetEOFData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397680,"/size":96,"@id":"ConsoleMenuControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141184,"/size":16,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140160,"/size":16,"@id":"GetFullPathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72848,"/size":224,"@id":"GetPrivateProfileIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72864,"/size":224,"@id":"GetPrivateProfileIntW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27896,"/size":104,"@id":"IsGregorianLeapYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138896,"/size":16,"@id":"LoadEnclaveData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59108,"/size":452,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78880,"/size":16,"@id":"SetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59124,"/size":452,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78896,"/size":16,"@id":"SetLastError"}
