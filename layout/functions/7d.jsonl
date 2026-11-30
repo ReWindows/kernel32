@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239552,"/size":32,"@id":"BaseUpdateAppcompatCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132800,"/size":32,"@id":"CopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270880,"/size":64,"@id":"DeleteUmsThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377616,"/size":16,"@id":"FreeMemoryJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151824,"/size":16,"@id":"GetCommTimeouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132768,"/size":32,"@id":"GetDateFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311280,"/size":208,"@id":"GetGeoInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132096,"/size":32,"@id":"GetVersionExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151248,"/size":16,"@id":"QueryDosDeviceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133408,"/size":160,"@id":"SXSManifest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":32,"@id":"SystemTimeToFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131264,"/size":48,"@id":"lstrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20304,"/size":368,"@id":"DeleteUmsThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26666,"/size":18,"@id":"__imp_load_AppPolicyGetProcessTerminationMethod"}

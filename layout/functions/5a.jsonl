@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":136272,"/size":16,"@id":"?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120372,"/size":204,"@id":"AllocateConglomeratedUnicodeStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464940,"/size":628,"@id":"AslFileOpen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380176,"/size":744,"@id":"BackupRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308096,"/size":160,"@id":"EnumCalendarInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420333,"/size":29,"@id":"FindFirstFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229691,"/size":29,"@id":"FindFirstStreamTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76072,"/size":360,"@id":"InternalAddAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436176,"/size":96,"@id":"InvalidateConsoleDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307488,"/size":240,"@id":"IsCalendarLeapMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123072,"/size":32,"@id":"ResumeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18080,"/size":244,"@id":"WerGetFlagsWorker"}
