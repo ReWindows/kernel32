@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17013,"/size":12,"@id":"__imp_load_VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447268,"/size":100,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129152,"/size":48,"@id":"AssignProcessToJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39392,"/size":180,"@id":"BasepCheckAppCompat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243380,"/size":380,"@id":"CheckUTCLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140192,"/size":16,"@id":"CreateMutexA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403512,"/size":204,"@id":"MakeCompressedNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139896,"/size":24,"@id":"RtlSizeHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228192,"/size":16,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134064,"/size":600,"@id":"SetVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132768,"/size":96,"@id":"timeGetDevCaps"}
