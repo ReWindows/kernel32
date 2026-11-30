@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":231176,"/size":240,"@id":"BackupWriteBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145040,"/size":48,"@id":"BaseConvertCharFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240736,"/size":159,"@id":"GetFullPathNameTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157136,"/size":16,"@id":"GetTempFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137248,"/size":16,"@id":"RegisterWaitForInputIdle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239488,"/size":784,"@id":"SetLocalPrimaryComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156320,"/size":16,"@id":"SetWaitableTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398700,"/size":80,"@id":"SurrogateCaseMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231160,"/size":240,"@id":"BackupWriteBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145024,"/size":48,"@id":"BaseConvertCharFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240720,"/size":159,"@id":"GetFullPathNameTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":16,"@id":"GetTempFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137232,"/size":16,"@id":"RegisterWaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239472,"/size":784,"@id":"SetLocalPrimaryComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156304,"/size":16,"@id":"SetWaitableTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398108,"/size":80,"@id":"SurrogateCaseMapping"}

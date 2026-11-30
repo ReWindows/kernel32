@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":248004,"/size":172,"@id":"BaseRevertToSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134416,"/size":16,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158576,"/size":16,"@id":"FreeConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156960,"/size":16,"@id":"GetFileInformationByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122208,"/size":16,"@id":"HeapValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266384,"/size":144,"@id":"IsBadWritePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77152,"/size":64,"@id":"TermsrvConvertSysRootToUserDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247988,"/size":172,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134400,"/size":16,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158560,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156944,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122192,"/size":16,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266368,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77136,"/size":64,"@id":"TermsrvConvertSysRootToUserDir"}

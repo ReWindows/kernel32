@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158528,"/size":16,"@id":"FillConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321856,"/size":160,"@id":"FindActCtxSectionStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420324,"/size":120,"@id":"LZIsCharLowerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66672,"/size":200,"@id":"NlsPadIntToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110096,"/size":144,"@id":"TestByteMatchEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126720,"/size":16,"@id":"TlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403392,"/size":112,"@id":"UpdateJamoState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148496,"/size":64,"@id":"lstrcatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158512,"/size":16,"@id":"FillConsoleOutputCharacterA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321264,"/size":160,"@id":"FindActCtxSectionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419732,"/size":120,"@id":"LZIsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66656,"/size":200,"@id":"NlsPadIntToUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110080,"/size":144,"@id":"TestByteMatchEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126704,"/size":16,"@id":"TlsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402800,"/size":112,"@id":"UpdateJamoState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148480,"/size":64,"@id":"lstrcatW"}
