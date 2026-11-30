@@ -1,7 +1,7 @@
-{"/rva":73159,"/size":0,"/vaddr":6442524103,"@id":"DeleteSynchronizationBarrier"}
-{"/rva":87295,"/size":0,"/vaddr":6442538239,"@id":"GetConsoleHistoryInfo"}
-{"/rva":88951,"/size":0,"/vaddr":6442539895,"@id":"GetCurrentProcess"}
-{"/rva":115693,"/size":0,"/vaddr":6442566637,"@id":"LoadEnclaveImageW"}
-{"/rva":121884,"/size":0,"/vaddr":6442572828,"@id":"PssWalkMarkerSetPosition"}
-{"/rva":132627,"/size":0,"/vaddr":6442583571,"@id":"SetEnvironmentVariableW"}
-{"/rva":132974,"/size":0,"/vaddr":6442583918,"@id":"SetFileApisToOEM"}
+{"/rva":73179,"/size":0,"/vaddr":6442524123,"@id":"DeleteSynchronizationBarrier"}
+{"/rva":87315,"/size":0,"/vaddr":6442538259,"@id":"GetConsoleHistoryInfo"}
+{"/rva":88971,"/size":0,"/vaddr":6442539915,"@id":"GetCurrentProcess"}
+{"/rva":115825,"/size":0,"/vaddr":6442566769,"@id":"LoadEnclaveImageW"}
+{"/rva":122016,"/size":0,"/vaddr":6442572960,"@id":"PssWalkMarkerSetPosition"}
+{"/rva":132759,"/size":0,"/vaddr":6442583703,"@id":"SetEnvironmentVariableW"}
+{"/rva":133106,"/size":0,"/vaddr":6442584050,"@id":"SetFileApisToOEM"}

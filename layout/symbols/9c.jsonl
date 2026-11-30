@@ -1,6 +1,6 @@
-{"/rva":78741,"/size":0,"/vaddr":6442529685,"@id":"FillConsoleOutputCharacterA"}
-{"/rva":78990,"/size":0,"/vaddr":6442529934,"@id":"FindActCtxSectionStringA"}
-{"/rva":140887,"/size":0,"/vaddr":6442591831,"@id":"TlsFree"}
-{"/rva":146109,"/size":0,"/vaddr":6442597053,"@id":"WerUnregisterAdditionalProcess"}
+{"/rva":78761,"/size":0,"/vaddr":6442529705,"@id":"FillConsoleOutputCharacterA"}
+{"/rva":79010,"/size":0,"/vaddr":6442529954,"@id":"FindActCtxSectionStringA"}
+{"/rva":141019,"/size":0,"/vaddr":6442591963,"@id":"TlsFree"}
+{"/rva":146241,"/size":0,"/vaddr":6442597185,"@id":"WerUnregisterAdditionalProcess"}
 {"/rva":33272,"/size":0,"/vaddr":6442484216,"@id":"__imp_DisableThreadLibraryCalls"}
-{"/rva":149500,"/size":0,"/vaddr":6442600444,"@id":"lstrcatW"}
+{"/rva":149632,"/size":0,"/vaddr":6442600576,"@id":"lstrcatW"}

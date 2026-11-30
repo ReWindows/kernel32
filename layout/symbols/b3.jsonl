@@ -1,9 +1,9 @@
 {"/rva":36040,"/size":0,"/vaddr":6442486984,"@id":"??_C@_1DA@PDPPBNJB@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAy?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAa?$AAm?$AAi?$AAl?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":67192,"/size":0,"/vaddr":6442518136,"@id":"CreateDirectoryExA"}
-{"/rva":88409,"/size":0,"/vaddr":6442539353,"@id":"GetCurrentActCtx"}
-{"/rva":110255,"/size":0,"/vaddr":6442561199,"@id":"InitializeContext2"}
-{"/rva":118204,"/size":0,"/vaddr":6442569148,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/rva":138719,"/size":0,"/vaddr":6442589663,"@id":"SetUserGeoName"}
+{"/rva":67212,"/size":0,"/vaddr":6442518156,"@id":"CreateDirectoryExA"}
+{"/rva":88429,"/size":0,"/vaddr":6442539373,"@id":"GetCurrentActCtx"}
+{"/rva":110387,"/size":0,"/vaddr":6442561331,"@id":"InitializeContext2"}
+{"/rva":118336,"/size":0,"/vaddr":6442569280,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/rva":138851,"/size":0,"/vaddr":6442589795,"@id":"SetUserGeoName"}
 {"/rva":19584,"/size":240,"/vaddr":6442470528,"@id":"WerRegisterRuntimeExceptionModuleWorker_Forwarder"}
 {"/rva":19824,"/size":240,"/vaddr":6442470768,"@id":"WerUnregisterRuntimeExceptionModuleWorker_Forwarder"}
 {"/rva":33240,"/size":0,"/vaddr":6442484184,"@id":"__imp_GetProcessHeap"}

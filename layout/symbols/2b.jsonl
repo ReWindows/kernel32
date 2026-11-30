@@ -1,5 +1,5 @@
 {"/rva":39160,"/size":0,"/vaddr":6442490104,"@id":"??_C@_0BH@NBGNADAH@CreateUmsThreadContext?$AA@"}
-{"/rva":90235,"/size":0,"/vaddr":6442541179,"@id":"GetDllDirectoryW"}
-{"/rva":91022,"/size":0,"/vaddr":6442541966,"@id":"GetEnvironmentVariableW"}
-{"/rva":142077,"/size":0,"/vaddr":6442593021,"@id":"UnregisterBadMemoryNotification"}
-{"/rva":143474,"/size":0,"/vaddr":6442594418,"@id":"VirtualProtectEx"}
+{"/rva":90255,"/size":0,"/vaddr":6442541199,"@id":"GetDllDirectoryW"}
+{"/rva":91042,"/size":0,"/vaddr":6442541986,"@id":"GetEnvironmentVariableW"}
+{"/rva":142209,"/size":0,"/vaddr":6442593153,"@id":"UnregisterBadMemoryNotification"}
+{"/rva":143606,"/size":0,"/vaddr":6442594550,"@id":"VirtualProtectEx"}

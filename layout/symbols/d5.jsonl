@@ -1,8 +1,8 @@
 {"/rva":36888,"/size":0,"/vaddr":6442487832,"@id":"??_C@_1DE@GNMKHEDD@?$AAO?$AAp?$AAe?$AAn?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAI?$AAn?$AAf?$AAo?$AAB?$AAy?$AAF?$AAu?$AAl?$AAl?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":63287,"/size":0,"/vaddr":6442514231,"@id":"CallEnclave"}
-{"/rva":101420,"/size":0,"/vaddr":6442552364,"@id":"GetStringTypeW"}
-{"/rva":105489,"/size":0,"/vaddr":6442556433,"@id":"GetTimeZoneInformationForYear"}
-{"/rva":134984,"/size":0,"/vaddr":6442585928,"@id":"SetPriorityClass"}
+{"/rva":63307,"/size":0,"/vaddr":6442514251,"@id":"CallEnclave"}
+{"/rva":101440,"/size":0,"/vaddr":6442552384,"@id":"GetStringTypeW"}
+{"/rva":105621,"/size":0,"/vaddr":6442556565,"@id":"GetTimeZoneInformationForYear"}
+{"/rva":135116,"/size":0,"/vaddr":6442586060,"@id":"SetPriorityClass"}
 {"/rva":9200,"/size":0,"/vaddr":6442460144,"@id":"VerifyPackageFamilyName"}
 {"/rva":26356,"/size":316,"/vaddr":6442477300,"@id":"__DllMainCRTStartup"}
 {"/rva":28131,"/size":139,"/vaddr":6442479075,"@id":"__imp_load_AppPolicyGetClrCompat"}
