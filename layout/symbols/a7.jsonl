@@ -1,0 +1,10 @@
+{"/rva":51101,"/size":0,"/vaddr":6442502045,"@id":"CreateActCtxW"}
+{"/rva":51552,"/size":0,"/vaddr":6442502496,"@id":"CreateDirectoryA"}
+{"/rva":54323,"/size":0,"/vaddr":6442505267,"@id":"CreateProcessA"}
+{"/rva":9168,"/size":128,"/vaddr":6442460112,"@id":"GetCurrentPackageFullName_Forwarder"}
+{"/rva":77032,"/size":0,"/vaddr":6442527976,"@id":"GetFinalPathNameByHandleA"}
+{"/rva":96628,"/size":0,"/vaddr":6442547572,"@id":"IsNLSDefinedString"}
+{"/rva":122995,"/size":0,"/vaddr":6442573939,"@id":"SetThreadIdealProcessor"}
+{"/rva":130588,"/size":0,"/vaddr":6442581532,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":25424,"/size":0,"/vaddr":6442476368,"@id":"__guard_eh_cont_table"}
+{"/rva":25104,"/size":0,"/vaddr":6442476048,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

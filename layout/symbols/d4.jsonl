@@ -1,0 +1,10 @@
+{"/rva":55912,"/size":0,"/vaddr":6442506856,"@id":"CreateToolhelp32Snapshot"}
+{"/rva":89292,"/size":0,"/vaddr":6442540236,"@id":"GetThreadLocale"}
+{"/rva":102138,"/size":0,"/vaddr":6442553082,"@id":"MapViewOfFileFromApp"}
+{"/rva":103569,"/size":0,"/vaddr":6442554513,"@id":"OpenFile"}
+{"/rva":106228,"/size":0,"/vaddr":6442557172,"@id":"PssQuerySnapshot"}
+{"/rva":122007,"/size":0,"/vaddr":6442572951,"@id":"SetStdHandleEx"}
+{"/rva":122087,"/size":0,"/vaddr":6442573031,"@id":"SetSystemFileCacheSize"}
+{"/rva":125586,"/size":0,"/vaddr":6442576530,"@id":"Sleep"}
+{"/rva":25264,"/size":0,"/vaddr":6442476208,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":147760,"/size":0,"/vaddr":6442598704,"@id":"ext-ms-win-kernel32-localization-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,10 @@
+{"/rva":65764,"/size":0,"/vaddr":6442516708,"@id":"FindResourceA"}
+{"/rva":83534,"/size":0,"/vaddr":6442534478,"@id":"GetProcessHandleCount"}
+{"/rva":92206,"/size":0,"/vaddr":6442543150,"@id":"GetWindowsDirectoryW"}
+{"/rva":92646,"/size":0,"/vaddr":6442543590,"@id":"GlobalAlloc"}
+{"/rva":98462,"/size":0,"/vaddr":6442549406,"@id":"K32GetDeviceDriverBaseNameW"}
+{"/rva":112136,"/size":0,"/vaddr":6442563080,"@id":"RemoveDirectoryTransactedW"}
+{"/rva":115070,"/size":0,"/vaddr":6442566014,"@id":"SetCachedSigningLevel"}
+{"/rva":115562,"/size":0,"/vaddr":6442566506,"@id":"SetComputerNameA"}
+{"/rva":130948,"/size":0,"/vaddr":6442581892,"@id":"WerGetFlags"}
+{"/rva":136320,"/size":0,"/vaddr":6442587264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}

@@ -1,0 +1,5 @@
+{"/rva":51903,"/size":0,"/vaddr":6442502847,"@id":"CreateEnclave"}
+{"/rva":85087,"/size":0,"/vaddr":6442536031,"@id":"GetProfileSectionW"}
+{"/rva":109995,"/size":0,"/vaddr":6442560939,"@id":"ReclaimVirtualMemory"}
+{"/rva":125406,"/size":0,"/vaddr":6442576350,"@id":"SetupComm"}
+{"/rva":5728,"/size":18,"/vaddr":6442456672,"@id":"__imp_load_FindPackagesByPackageFamily"}

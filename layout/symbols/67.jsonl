@@ -1,0 +1,11 @@
+{"/rva":45595,"/size":0,"/vaddr":6442496539,"@id":"AddConsoleAliasW"}
+{"/rva":52463,"/size":0,"/vaddr":6442503407,"@id":"CreateFileMappingA"}
+{"/rva":63471,"/size":0,"/vaddr":6442514415,"@id":"FillConsoleOutputCharacterW"}
+{"/rva":8768,"/size":144,"/vaddr":6442459712,"@id":"GetApplicationUserModelId_Forwarder"}
+{"/rva":87162,"/size":0,"/vaddr":6442538106,"@id":"GetSystemLeapSecondInformation"}
+{"/rva":104496,"/size":0,"/vaddr":6442555440,"@id":"OpenThread"}
+{"/rva":113270,"/size":0,"/vaddr":6442564214,"@id":"RestoreLastError"}
+{"/rva":114402,"/size":0,"/vaddr":6442565346,"@id":"RtlUnwind"}
+{"/rva":115337,"/size":0,"/vaddr":6442566281,"@id":"SetCommConfig"}
+{"/rva":127372,"/size":0,"/vaddr":6442578316,"@id":"TryEnterCriticalSection"}
+{"/rva":13616,"/size":0,"/vaddr":6442464560,"@id":"WerUnregisterMemoryBlockWorker"}

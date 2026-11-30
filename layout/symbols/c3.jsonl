@@ -1,0 +1,10 @@
+{"/rva":60667,"/size":0,"/vaddr":6442511611,"@id":"EnumResourceNamesExA"}
+{"/rva":66752,"/size":0,"/vaddr":6442517696,"@id":"FlushProcessWriteBuffers"}
+{"/rva":87806,"/size":0,"/vaddr":6442538750,"@id":"GetSystemWindowsDirectoryA"}
+{"/rva":88406,"/size":0,"/vaddr":6442539350,"@id":"GetTempPath2W"}
+{"/rva":118318,"/size":0,"/vaddr":6442569262,"@id":"SetEvent"}
+{"/rva":128627,"/size":0,"/vaddr":6442579571,"@id":"VerLanguageNameA"}
+{"/rva":25360,"/size":0,"/vaddr":6442476304,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":4680,"/size":16,"/vaddr":6442455624,"@id":"_decode_pointer"}
+{"/rva":135097,"/size":0,"/vaddr":6442586041,"@id":"_lwrite"}
+{"/rva":29280,"/size":0,"/vaddr":6442480224,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLN"}

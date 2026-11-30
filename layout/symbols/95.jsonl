@@ -1,0 +1,10 @@
+{"/rva":8016,"/size":128,"/vaddr":6442458960,"@id":"AppPolicyGetThreadInitializationType_Forwarder"}
+{"/rva":54097,"/size":0,"/vaddr":6442505041,"@id":"CreatePipe"}
+{"/rva":70315,"/size":0,"/vaddr":6442521259,"@id":"GetComputerNameExA"}
+{"/rva":81588,"/size":0,"/vaddr":6442532532,"@id":"GetNumberFormatA"}
+{"/rva":87649,"/size":0,"/vaddr":6442538593,"@id":"GetSystemTimePreciseAsFileTime"}
+{"/rva":94929,"/size":0,"/vaddr":6442545873,"@id":"InitializeConditionVariable"}
+{"/rva":107045,"/size":0,"/vaddr":6442557989,"@id":"QueryDepthSList"}
+{"/rva":14352,"/size":32,"/vaddr":6442465296,"@id":"WriteProfileStringA"}
+{"/rva":13984,"/size":16,"/vaddr":6442464928,"@id":"WriteTapemark"}
+{"/rva":147904,"/size":0,"/vaddr":6442598848,"@id":"__imp_GetApplicationRestartSettingsWorker"}
