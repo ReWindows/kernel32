@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78048,"/size":52,"@id":"BaseSetLastNTError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133216,"/size":32,"@id":"CompareSortIdInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304080,"/size":160,"@id":"EnumCalendarInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228800,"/size":64,"@id":"EnumResourceLanguagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516800,"/size":316,"@id":"IsVolumeOnCluster"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60760,"/size":92,"@id":"RtlStringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149992,"/size":24,"@id":"RtlVirtualUnwind#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18864,"/size":64,"@id":"EnumResourceLanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24468,"/size":236,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28085,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
