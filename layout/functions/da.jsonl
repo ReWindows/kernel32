@@ -1,1 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13408,"/size":80,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450640,"/size":32,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506972,"/size":260,"@id":"AslpFileGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305376,"/size":80,"@id":"CheckElevationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421552,"/size":32,"@id":"EnumResourceTypesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":240,"@id":"GetCalendarMonthsInYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254656,"/size":240,"@id":"GetProcessorGroupInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159332,"/size":140,"@id":"LUAShouldElevate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130268,"/size":184,"@id":"QuirksLookupByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403712,"/size":20,"@id":"RegisterWaitForSingleObjectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528448,"/size":704,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538208,"/size":364,"@id":"SdbpGetNextIndexedRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409728,"/size":16,"@id":"SetCommBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435216,"/size":16,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546531,"/size":24,"@id":"WerpReportExceptionInProcessContext$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406008,"/size":32,"@id":"_DllMainCRTStartupForGS2"}

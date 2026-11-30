@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11392,"/size":144,"@id":"PackageFamilyNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472672,"/size":176,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304496,"/size":32,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374176,"/size":52,"@id":"Feature_FixBug32772516__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410176,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408672,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295408,"/size":32,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255120,"/size":112,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275216,"/size":48,"@id":"RtlULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160536,"/size":764,"@id":"SdbpGetFileTimestamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77056,"/size":32,"@id":"TermsrvConvertSysRootToUserDir"}
