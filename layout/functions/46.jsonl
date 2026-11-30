@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311856,"/size":16,"@id":"BaseCheckAppcompatCacheExWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399600,"/size":256,"@id":"DuplicateEncryptionInfoFileExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359296,"/size":32,"@id":"EnumSystemFirmwareTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399408,"/size":192,"@id":"GetConsoleNlsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304256,"/size":432,"@id":"GetNamedPipeHandleStateA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":204,"@id":"GetPrivateProfileSectionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409088,"/size":16,"@id":"GetVolumeInformationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423424,"/size":32,"@id":"LocalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":192,"@id":"SkipPathTypeIndicator_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307424,"/size":32,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549427,"/size":57,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172800,"/size":368,"@id":"timeEndPeriod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":128,"@id":"AppPolicyGetProcessTerminationMethod"}

@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":345604,"/size":1032,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501984,"/size":200,"@id":"AslRegistryOpenSubKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220176,"/size":84,"@id":"BaseThreadInitThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295232,"/size":64,"@id":"BasepAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479360,"/size":96,"@id":"DeleteFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404336,"/size":124,"@id":"EnumTimeFormatsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544686,"/size":72,"@id":"GetVolumePathNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305456,"/size":256,"@id":"Heap32ListNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316160,"/size":32,"@id":"ReadDirectoryChangesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248992,"/size":32,"@id":"TermsrvDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326160,"/size":16,"@id":"WerSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406216,"/size":40,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":144,"@id":"PackageFullNameFromId"}
