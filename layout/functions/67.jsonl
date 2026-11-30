@@ -1,1 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":240,"@id":"WerUnregisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343428,"/size":136,"@id":"?Pack@GregorianCalendar@Calendars@Globalization@Windows@@SA?AUFixedDate@234@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155152,"/size":16,"@id":"AddConsoleAliasW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489828,"/size":524,"@id":"AslpFileGetHeaderAttributesPE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115824,"/size":208,"@id":"CreateFileMappingA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154560,"/size":16,"@id":"FillConsoleOutputCharacterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239344,"/size":64,"@id":"GetSystemDEPPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47368,"/size":132,"@id":"GetSystemWindowsDirectoryW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118800,"/size":32,"@id":"OpenThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248912,"/size":32,"@id":"RtlUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511424,"/size":80,"@id":"SdbpCheckOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153856,"/size":16,"@id":"SetCommConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280144,"/size":16,"@id":"WerUnregisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444753,"/size":27,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160056,"/size":440,"@id":"wil_details_StagingConfig_QueryFeatureState"}
