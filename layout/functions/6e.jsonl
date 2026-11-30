@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":464132,"/size":840,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498856,"/size":448,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90880,"/size":105,"@id":"CheckWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154256,"/size":32,"@id":"CreateHardLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410319,"/size":29,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100176,"/size":32,"@id":"DisableThreadLibraryCalls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103808,"/size":32,"@id":"GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414352,"/size":256,"@id":"Heap32ListFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130368,"/size":12,"@id":"NtClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134784,"/size":16,"@id":"SetConsoleNumberOfCommandsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86800,"/size":48,"@id":"TermsrvCreateRegEntry"}

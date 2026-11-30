@@ -1,0 +1,10 @@
+{"@id":"BaseRemoveAltNetBiosName","symbol_ids":["BaseRemoveAltNetBiosName"]}
+{"@id":"BaseRevertToSelf","symbol_ids":["BaseRevertToSelf"]}
+{"@id":"CreateBoundaryDescriptorW","symbol_ids":["CreateBoundaryDescriptorW","CreateBoundaryDescriptorWStub"]}
+{"@id":"FreeConsole","symbol_ids":["FreeConsole"]}
+{"@id":"GetFileInformationByHandle","symbol_ids":["GetFileInformationByHandle"]}
+{"@id":"HeapValidate","symbol_ids":["HeapValidate","HeapValidateStub"]}
+{"@id":"IsBadWritePtr","symbol_ids":["IsBadWritePtr"]}
+{"@id":"SdbpGetFileTimestamp","symbol_ids":["SdbpGetFileTimestamp"]}
+{"@id":"SetMessageWaitingIndicator","symbol_ids":["SetMessageWaitingIndicator"]}
+{"@id":"TermsrvConvertSysRootToUserDir","symbol_ids":["TermsrvConvertSysRootToUserDir"]}

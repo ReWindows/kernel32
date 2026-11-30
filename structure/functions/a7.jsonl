@@ -1,0 +1,14 @@
+{"@id":"BackupTestRestartStream","symbol_ids":["BackupTestRestartStream"]}
+{"@id":"BasepRegGetValue","symbol_ids":["BasepRegGetValue"]}
+{"@id":"BasepSetFileEncryptionCompression","symbol_ids":["BasepSetFileEncryptionCompression"]}
+{"@id":"CreateActCtxW","symbol_ids":["CreateActCtxW","CreateActCtxWStub"]}
+{"@id":"CreateDirectoryA","symbol_ids":["CreateDirectoryA"]}
+{"@id":"CreateProcessA","symbol_ids":["CreateProcessA","CreateProcessAStub"]}
+{"@id":"GetFinalPathNameByHandleA","symbol_ids":["GetFinalPathNameByHandleA"]}
+{"@id":"IsNLSDefinedString","symbol_ids":["IsNLSDefinedString","IsNLSDefinedStringStub"]}
+{"@id":"IsThisARootDirectory","symbol_ids":["IsThisARootDirectory"]}
+{"@id":"RegisterApplicationRecoveryCallback","symbol_ids":["RegisterApplicationRecoveryCallback"]}
+{"@id":"SdbpGetMatchingTextAttributes","symbol_ids":["SdbpGetMatchingTextAttributes"]}
+{"@id":"SetFileShortNameW","symbol_ids":["SetFileShortNameW"]}
+{"@id":"SetThreadIdealProcessor","symbol_ids":["SetThreadIdealProcessor","SetThreadIdealProcessorStub"]}
+{"@id":"__imp_load_CreatePackageVirtualizationContext","symbol_ids":["__imp_load_CreatePackageVirtualizationContext"]}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":335312,"/size":104,"@id":"AdjustPersianDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390232,"/size":152,"@id":"BackupWriteTxFsData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133776,"/size":16,"@id":"GenerateConsoleCtrlEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133136,"/size":16,"@id":"GetSystemWow64DirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269280,"/size":48,"@id":"GetUmsSystemThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155040,"/size":32,"@id":"IsNormalizedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249200,"/size":240,"@id":"LZOpenFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110480,"/size":6688,"@id":"LongCompareString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243184,"/size":16,"@id":"OpenConsoleWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133968,"/size":16,"@id":"ReadConsoleOutputCharacterW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131216,"/size":16,"@id":"ResetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147044,"/size":22,"@id":"SdbInitDatabaseEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14080,"/size":64,"@id":"UnregisterWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246768,"/size":32,"@id":"WerUnregisterExcludedMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139732,"/size":344,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

@@ -1,0 +1,16 @@
+{"/rva":601776,"/size":0,"/vaddr":6443052720,"@id":"??_C@_0BL@IPDIPDIN@AslPathCombine?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":574968,"/size":0,"/vaddr":6443025912,"@id":"??_C@_1BG@NNGDEEBG@?$AAE?$AAX?$AAT?$AAR?$AAA?$AAC?$AAT?$AAO?$AAP?$AAT@"}
+{"/rva":579096,"/size":0,"/vaddr":6443030040,"@id":"??_C@_1BI@LLMJEMCC@?$AAt?$AAs?$AAf?$AA3?$AAg?$AAi?$AAp?$AA?4?$AAd?$AAl?$AAl@"}
+{"/procedure_size":40,"/rva":501946,"/size":40,"/vaddr":6442952890,"@id":"AslpFileLargeGetChecksum$filt$0"}
+{"/rva":236612,"/size":476,"/vaddr":6442687556,"@id":"BasepSaveAppCertRegistryValue"}
+{"/rva":33100,"/size":336,"/vaddr":6442484044,"@id":"FindSortId"}
+{"/rva":43068,"/size":232,"/vaddr":6442494012,"@id":"GetDefaultSortFileMapping"}
+{"/rva":103584,"/size":0,"/vaddr":6442554528,"@id":"GetDynamicTimeZoneInformation"}
+{"/rva":228576,"/size":32,"/vaddr":6442679520,"@id":"GlobalCompact"}
+{"/rva":21104,"/size":364,"/vaddr":6442472048,"@id":"QuirkIsEnabledWorker"}
+{"/rva":243776,"/size":32,"/vaddr":6442694720,"@id":"ReadDirectoryChangesExWStub"}
+{"/rva":243872,"/size":32,"/vaddr":6442694816,"@id":"RegDeleteKeyExAStub"}
+{"/rva":131312,"/size":16,"/vaddr":6442582256,"@id":"WaitForSingleObject"}
+{"/rva":705672,"/size":0,"/vaddr":6443156616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":537592,"/size":0,"/vaddr":6442988536,"@id":"__imp_FileTimeToLocalFileTime"}
+{"/rva":544888,"/size":0,"/vaddr":6442995832,"@id":"__imp_NtQueryEaFile"}
