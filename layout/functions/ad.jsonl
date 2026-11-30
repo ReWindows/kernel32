@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452696,"/size":320,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451672,"/size":320,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19248,"/size":208,"@id":"FileTimeToDosDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159040,"/size":32,"@id":"FindNLSString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158016,"/size":32,"@id":"FindNLSString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135824,"/size":16,"@id":"GetConsoleSelectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269789,"/size":32,"@id":"GetVDMCurrentDirectories$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268765,"/size":32,"@id":"GetVDMCurrentDirectories$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80676,"/size":60,"@id":"RtlStringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":80,"@id":"SdbpCheckBackupApplicationAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144192,"/size":80,"@id":"SdbpCheckBackupApplicationAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76632,"/size":64,"@id":"StringCbPrintfW"}
