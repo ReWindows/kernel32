@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":440820,"/size":304,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354916,"/size":396,"@id":"BackupWriteGhostedFileExtents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69724,"/size":136,"@id":"BaseDllIniFileNameLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126416,"/size":16,"@id":"ConvertDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217456,"/size":16,"@id":"GetDateFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291996,"/size":84,"@id":"GetGregBasedDifferenceInDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296992,"/size":152,"@id":"GetLunarMonthDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241696,"/size":48,"@id":"GetNextUmsListItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125024,"/size":16,"@id":"GetUserDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134188,"/size":20,"@id":"LeaveCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218592,"/size":32,"@id":"LoadStringBaseExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141895,"/size":32,"@id":"LocalSize$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110816,"/size":16,"@id":"TlsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220912,"/size":16,"@id":"UnhandledExceptionFilter"}
