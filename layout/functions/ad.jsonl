@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31756,"/size":175,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70212,"/size":108,"@id":"BasepInitializeTermsrvFpns"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85728,"/size":192,"@id":"FileTimeToDosDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272368,"/size":16,"@id":"FindNLSString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416000,"/size":96,"@id":"GetConsoleSelectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303573,"/size":32,"@id":"GetVDMCurrentDirectories$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113244,"/size":68,"@id":"RtlStringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72796,"/size":124,"@id":"StringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132776,"/size":280,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69956,"/size":108,"@id":"BasepInitializeTermsrvFpns"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320808,"/size":44,"@id":"EvaluateCurrentState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85456,"/size":192,"@id":"FileTimeToDosDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271472,"/size":16,"@id":"FindNLSString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416096,"/size":96,"@id":"GetConsoleSelectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302677,"/size":32,"@id":"GetVDMCurrentDirectories$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112972,"/size":68,"@id":"RtlStringCbCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72528,"/size":124,"@id":"StringCbPrintfW"}

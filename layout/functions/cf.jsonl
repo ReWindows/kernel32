@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92544,"/size":48,"@id":"AssignProcessToJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108736,"/size":224,"@id":"BasepCheckAppCompat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154528,"/size":16,"@id":"CreateMutexA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418612,"/size":212,"@id":"MakeCompressedNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154136,"/size":12,"@id":"RtlSizeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275232,"/size":16,"@id":"SetComputerNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310144,"/size":1348,"@id":"SetVolumeMountPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146704,"/size":96,"@id":"timeGetDevCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92272,"/size":48,"@id":"AssignProcessToJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108464,"/size":224,"@id":"BasepCheckAppCompat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156032,"/size":16,"@id":"CreateMutexA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418708,"/size":212,"@id":"MakeCompressedNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155640,"/size":12,"@id":"RtlSizeHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274336,"/size":16,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309248,"/size":1348,"@id":"SetVolumeMountPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":96,"@id":"timeGetDevCaps"}
