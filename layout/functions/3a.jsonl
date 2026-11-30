@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467458,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119200,"/size":208,"@id":"BasepIsProcessAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467602,"/size":40,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120032,"/size":208,"@id":"BasepIsProcessAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346176,"/size":528,"@id":"BeginUpdateResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410864,"/size":16,"@id":"ExpungeConsoleCommandHistoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131904,"/size":16,"@id":"FindResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412240,"/size":144,"@id":"GetConsoleCommandHistoryLengthInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411008,"/size":16,"@id":"ExpungeConsoleCommandHistoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132736,"/size":16,"@id":"FindResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412384,"/size":144,"@id":"GetConsoleCommandHistoryLengthInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267392,"/size":16,"@id":"IsBadHugeReadPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290366,"/size":27,"@id":"SetDefaultCommConfigA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152176,"/size":160,"@id":"__security_init_cookie_ex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153008,"/size":160,"@id":"__security_init_cookie_ex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225488,"/size":32,"@id":"uaw_wcschr"}

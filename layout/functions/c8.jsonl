@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":16,"@id":"?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103584,"/size":288,"@id":"CompatCachepSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410880,"/size":112,"@id":"ExpungeConsoleCommandHistoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160544,"/size":16,"@id":"?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104416,"/size":288,"@id":"CompatCachepSetFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411024,"/size":112,"@id":"ExpungeConsoleCommandHistoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":96,"@id":"OpenMutexA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":16,"@id":"OpenMutexW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154000,"/size":16,"@id":"OpenMutexW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253424,"/size":1013,"@id":"PrivMoveFileIdentityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147648,"/size":16,"@id":"RegDeleteValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155920,"/size":16,"@id":"SetConsoleWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157172,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148480,"/size":16,"@id":"RegDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156752,"/size":16,"@id":"SetConsoleWindowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158004,"/size":36,"@id":"__GSHandlerCheck"}

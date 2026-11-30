@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312512,"/size":80,"@id":"DequeueUmsCompletionListItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309408,"/size":410,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273872,"/size":16,"@id":"K32GetModuleFileNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126128,"/size":16,"@id":"RegQueryValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155760,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457020,"/size":132,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126960,"/size":16,"@id":"RegQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156592,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457164,"/size":132,"@id":"ShimExceptionHandler"}
