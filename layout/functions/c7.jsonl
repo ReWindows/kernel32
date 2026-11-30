@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":56892,"/size":144,"@id":"AslEnvGetProcessWowInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79176,"/size":152,"@id":"BaseDllGetApplicationName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134288,"/size":16,"@id":"CloseHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216784,"/size":16,"@id":"EnumDateFormatsExEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119840,"/size":176,"@id":"RegisterWaitUntilOOBECompleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":16,"@id":"RegisterWowBaseHandlers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54040,"/size":60,"@id":"SdbReadWORDTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89668,"/size":156,"@id":"StringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221024,"/size":16,"@id":"WerRegisterAdditionalProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127864,"/size":440,"@id":"WerpRegisterRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418203,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
