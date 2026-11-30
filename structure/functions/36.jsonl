@@ -1,5 +1,1 @@
-{"@id":"?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","symbol_ids":["?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","?get_FirstMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","?get_FirstYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","BaseCleanupAppcompatCacheSupportWorker","BaseInitAppcompatCacheSupportWorker","CloseProfileUserMapping","Feature_FixBug32772476__private_IsEnabledPreCheck","Feature_FixBug32772516__private_IsEnabledPreCheck","Feature_FixBug32793759__private_IsEnabledPreCheck","LZStart","OpenProfileUserMapping","SetConsoleMaximumWindowSize"]}
-{"@id":"BasepSxsCreateResourceStreamFromFileHandle","symbol_ids":["BasepSxsCreateResourceStreamFromFileHandle"]}
-{"@id":"GlobalFix","symbol_ids":["GlobalFix"]}
-{"@id":"SdbGetDatabaseID","symbol_ids":["SdbGetDatabaseID"]}
-{"@id":"TermsrvGetSyncTime","symbol_ids":["TermsrvGetSyncTime"]}
+{"@id":"AppPolicyGetWindowingModel","symbol_ids":["AppPolicyGetWindowingModel","AppPolicyGetWindowingModel_Forwarder"]}
