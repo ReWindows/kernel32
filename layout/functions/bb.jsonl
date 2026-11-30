@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125712,"/size":16,"@id":"CancelIoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":908,"@id":"CompatCacheLookupPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255872,"/size":16,"@id":"GetApplicationRestartSettingsWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142112,"/size":16,"@id":"GetEnvironmentStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120112,"/size":16,"@id":"GetLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380048,"/size":624,"@id":"Heap32First"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91792,"/size":64,"@id":"VerifyVersionInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124080,"/size":16,"@id":"CancelIoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":892,"@id":"CompatCacheLookupPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251824,"/size":16,"@id":"GetApplicationRestartSettingsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140064,"/size":16,"@id":"GetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116528,"/size":16,"@id":"GetLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376528,"/size":624,"@id":"Heap32First"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107792,"/size":64,"@id":"VerifyVersionInfoW"}

@@ -4,6 +4,7 @@
 {"@id":"DeleteAtom","symbol_ids":["DeleteAtom"]}
 {"@id":"GetGregorianFromAbsoluteDate","symbol_ids":["GetGregorianFromAbsoluteDate"]}
 {"@id":"GetNumaAvailableMemoryNodeEx","symbol_ids":["GetNumaAvailableMemoryNodeEx"]}
+{"@id":"IsOOBESupported","symbol_ids":["IsOOBESupported"]}
 {"@id":"IsValidCalId","symbol_ids":["IsValidCalId"]}
 {"@id":"NtQueryValueKey","symbol_ids":["NtQueryValueKey"]}
 {"@id":"SdbGuestHostArchsToRuntimePlatformFlag","symbol_ids":["SdbGuestHostArchsToRuntimePlatformFlag"]}
