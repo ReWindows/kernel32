@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472464,"/size":692,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378700,"/size":80,"@id":"BaseSetAltNetBiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104480,"/size":300,"@id":"BasepGetExeArchType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153360,"/size":16,"@id":"CreateConsoleScreenBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134208,"/size":32,"@id":"GetTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344120,"/size":80,"@id":"IsValidHijriDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100320,"/size":32,"@id":"LCMapStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167340,"/size":308,"@id":"SdbpCheckUptoStringVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148864,"/size":32,"@id":"VirtualAllocExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462432,"/size":692,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368748,"/size":80,"@id":"BaseSetAltNetBiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103648,"/size":300,"@id":"BasepGetExeArchType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":16,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133376,"/size":32,"@id":"GetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334168,"/size":80,"@id":"IsValidHijriDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99488,"/size":32,"@id":"LCMapStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148032,"/size":32,"@id":"VirtualAllocExNuma"}
