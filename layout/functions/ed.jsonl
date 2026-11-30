@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":481836,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437728,"/size":32,"@id":"CloseConsoleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404720,"/size":192,"@id":"CreateFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":48,"@id":"CreateUmsCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370368,"/size":32,"@id":"GlobalAddAtomExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238544,"/size":544,"@id":"NtVdm64CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482880,"/size":83,"@id":"RtlStringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483820,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439712,"/size":32,"@id":"CloseConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406704,"/size":192,"@id":"CreateFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":48,"@id":"CreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372352,"/size":32,"@id":"GlobalAddAtomExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240528,"/size":544,"@id":"NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484864,"/size":83,"@id":"RtlStringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9552,"/size":32,"@id":"SetCurrentDirectoryW"}

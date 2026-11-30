@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369504,"/size":217,"@id":"BaseCreateThreadPoolThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393344,"/size":544,"@id":"BaseDllReadApplicationVariables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156960,"/size":32,"@id":"GetCompressedFileSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371488,"/size":217,"@id":"BaseCreateThreadPoolThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395328,"/size":544,"@id":"BaseDllReadApplicationVariables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158944,"/size":32,"@id":"GetCompressedFileSizeW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87056,"/size":64,"@id":"GetCurrentActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156384,"/size":64,"@id":"GetNamedPipeServerSessionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158368,"/size":64,"@id":"GetNamedPipeServerSessionId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69184,"/size":32,"@id":"HeapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227664,"/size":80,"@id":"SetFileShortNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229648,"/size":80,"@id":"SetFileShortNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101584,"/size":32,"@id":"WerRegisterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137348,"/size":12,"@id":"_tlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}

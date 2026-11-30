@@ -10,6 +10,7 @@
 {"@id":"MoveFileExA","symbol_ids":["MoveFileExA"]}
 {"@id":"NlsAnsiToUnicode","symbol_ids":["NlsAnsiToUnicode"]}
 {"@id":"NtQueryInformationProcess","symbol_ids":["NtQueryInformationProcess"]}
+{"@id":"SdbpCheckFromStringVersion","symbol_ids":["SdbpCheckFromStringVersion"]}
 {"@id":"SdbpInitializeSearchDBContext","symbol_ids":["SdbpInitializeSearchDBContext"]}
 {"@id":"SetProcessShutdownParameters","symbol_ids":["SetProcessShutdownParameters","SetProcessShutdownParametersStub"]}
 {"@id":"SetTapePosition","symbol_ids":["SetTapePosition"]}
