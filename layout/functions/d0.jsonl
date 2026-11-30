@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":364924,"/size":124,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229584,"/size":64,"@id":"AddSecureMemoryCacheCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480164,"/size":192,"@id":"AslRegWildcardFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366908,"/size":124,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231568,"/size":64,"@id":"AddSecureMemoryCacheCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482148,"/size":192,"@id":"AslRegWildcardFindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47868,"/size":1292,"@id":"BaseDllCaptureIniFileParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270192,"/size":48,"@id":"ExecuteUmsThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140088,"/size":148,"@id":"IsSystemDrivePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272176,"/size":48,"@id":"ExecuteUmsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140140,"/size":148,"@id":"IsSystemDrivePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":16,"@id":"OpenSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413976,"/size":94,"@id":"PrivMoveFileIdentityW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415960,"/size":94,"@id":"PrivMoveFileIdentityW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88096,"/size":32,"@id":"QueryUnbiasedInterruptTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137135,"/size":18,"@id":"__imp_load_RpcBindingSetAuthInfoExW"}

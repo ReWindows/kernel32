@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":188,"@id":"AdjustHebrewYears"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230548,"/size":156,"@id":"ByteMatchGetEOFData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438064,"/size":96,"@id":"ConsoleMenuControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333536,"/size":188,"@id":"AdjustHebrewYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232532,"/size":156,"@id":"ByteMatchGetEOFData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440048,"/size":96,"@id":"ConsoleMenuControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134704,"/size":16,"@id":"ConvertFiberToThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":16,"@id":"GetFullPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57360,"/size":256,"@id":"GetPrivateProfileIntW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11508,"/size":72,"@id":"IsGregorianLeapYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62844,"/size":784,"@id":"SdbInitDatabaseEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506484,"/size":12,"@id":"SdbOpenDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509312,"/size":256,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508468,"/size":12,"@id":"SdbOpenDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511296,"/size":256,"@id":"SdbpGetPathCustomSdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70128,"/size":32,"@id":"SetLastError"}
