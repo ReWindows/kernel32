@@ -7,4 +7,5 @@
 {"@id":"IsValidPersianDateTime","symbol_ids":["IsValidPersianDateTime"]}
 {"@id":"LocalHandle$filt$0","symbol_ids":["LocalHandle$filt$0"]}
 {"@id":"RtlDestroyEnvironment","symbol_ids":["RtlDestroyEnvironment"]}
+{"@id":"RtlULongAdd","symbol_ids":["RtlULongAdd"]}
 {"@id":"TzSpecificLocalTimeToSystemTime","symbol_ids":["TzSpecificLocalTimeToSystemTime","TzSpecificLocalTimeToSystemTimeStub"]}

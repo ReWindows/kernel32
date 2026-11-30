@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":307504,"/size":176,"@id":"CompareCalendarDates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227885,"/size":29,"@id":"FindFirstFileTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308736,"/size":176,"@id":"CompareCalendarDates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229117,"/size":29,"@id":"FindFirstFileTransactedA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13376,"/size":272,"@id":"GetPrivateProfileStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100784,"/size":32,"@id":"IsValidCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100944,"/size":32,"@id":"LocalReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354720,"/size":824,"@id":"MapTitleCase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":32,"@id":"Wow64GetThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148016,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101200,"/size":32,"@id":"IsValidCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101360,"/size":32,"@id":"LocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355952,"/size":824,"@id":"MapTitleCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250176,"/size":32,"@id":"Wow64GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149248,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
