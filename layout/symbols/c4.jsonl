@@ -1,8 +1,8 @@
-{"/rva":606384,"/size":0,"/vaddr":6443057328,"@id":"??_C@_0BA@LODJODGH@SdbGetNextChild@"}
-{"/rva":604584,"/size":0,"/vaddr":6443055528,"@id":"??_C@_0BF@FOBBDLEK@SdbpGetMappedTagData@"}
-{"/rva":567000,"/size":0,"/vaddr":6443017944,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
-{"/rva":568624,"/size":0,"/vaddr":6443019568,"@id":"??_C@_1BK@LCHAKNFP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAb?$AAl?$AAu?$AAe@"}
-{"/rva":575664,"/size":0,"/vaddr":6443026608,"@id":"??_C@_1M@NHOPBEPN@?$AAm?$AAo?$AAd?$AAe?$AAm@"}
+{"/rva":606352,"/size":0,"/vaddr":6443057296,"@id":"??_C@_0BA@LODJODGH@SdbGetNextChild@"}
+{"/rva":604664,"/size":0,"/vaddr":6443055608,"@id":"??_C@_0BF@FOBBDLEK@SdbpGetMappedTagData@"}
+{"/rva":566952,"/size":0,"/vaddr":6443017896,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
+{"/rva":568656,"/size":0,"/vaddr":6443019600,"@id":"??_C@_1BK@LCHAKNFP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAb?$AAl?$AAu?$AAe@"}
+{"/rva":575712,"/size":0,"/vaddr":6443026656,"@id":"??_C@_1M@NHOPBEPN@?$AAm?$AAo?$AAd?$AAe?$AAm@"}
 {"/rva":329400,"/size":180,"/vaddr":6442780344,"@id":"AdjustGregBasedDateTime"}
 {"/rva":96432,"/size":88,"/vaddr":6442547376,"@id":"BaseDllInitializeMemoryManager2"}
 {"/rva":410784,"/size":208,"/vaddr":6442861728,"@id":"CreateFileMappingNumaA"}
@@ -18,7 +18,7 @@
 {"/rva":89712,"/size":0,"/vaddr":6442540656,"@id":"WideCharToMultiByte"}
 {"/rva":254800,"/size":32,"/vaddr":6442705744,"@id":"Wow64SetThreadContextStub"}
 {"/rva":153936,"/size":16,"/vaddr":6442604880,"@id":"WriteConsoleOutputCharacterA"}
-{"/rva":543048,"/size":0,"/vaddr":6442993992,"@id":"__imp_FindNLSStringEx"}
-{"/rva":540040,"/size":0,"/vaddr":6442990984,"@id":"__imp_GetCommMask"}
-{"/rva":544160,"/size":0,"/vaddr":6442995104,"@id":"__imp_ResumeThread"}
-{"/rva":612352,"/size":0,"/vaddr":6443063296,"@id":"__real@4071ac6f57dc5fe8"}
+{"/rva":543064,"/size":0,"/vaddr":6442994008,"@id":"__imp_FindNLSStringEx"}
+{"/rva":540056,"/size":0,"/vaddr":6442991000,"@id":"__imp_GetCommMask"}
+{"/rva":544176,"/size":0,"/vaddr":6442995120,"@id":"__imp_ResumeThread"}
+{"/rva":612400,"/size":0,"/vaddr":6443063344,"@id":"__real@4071ac6f57dc5fe8"}

@@ -1,6 +1,6 @@
-{"/rva":608080,"/size":0,"/vaddr":6443059024,"@id":"??_C@_0BO@POGEIBOE@SdbpInitializeSearchDBContext@"}
-{"/rva":567240,"/size":0,"/vaddr":6443018184,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
-{"/rva":558072,"/size":0,"/vaddr":6443009016,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
+{"/rva":608048,"/size":0,"/vaddr":6443058992,"@id":"??_C@_0BO@POGEIBOE@SdbpInitializeSearchDBContext@"}
+{"/rva":567200,"/size":0,"/vaddr":6443018144,"@id":"??_C@_0DM@DNPNPCFE@ZwMapViewOfSection?5failed?5to?5ma@"}
+{"/rva":558088,"/size":0,"/vaddr":6443009032,"@id":"??_C@_19LFDMGLCC@?$AAT?$AAE?$AAM?$AAP@"}
 {"/rva":473924,"/size":648,"/vaddr":6442924868,"@id":"AslPathClean"}
 {"/rva":525028,"/size":188,"/vaddr":6442975972,"@id":"BaseValidateFQDnsName"}
 {"/procedure_size":43,"/rva":171597,"/size":43,"/vaddr":6442622541,"@id":"BasepSetFileEncryptionCompression$fin$0"}
@@ -13,7 +13,7 @@
 {"/rva":252720,"/size":0,"/vaddr":6442703664,"@id":"RegUnLoadKeyW"}
 {"/rva":153776,"/size":16,"/vaddr":6442604720,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/rva":140000,"/size":224,"/vaddr":6442590944,"@id":"Thread32First"}
-{"/rva":699208,"/size":0,"/vaddr":6443150152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-3"}
-{"/rva":546696,"/size":0,"/vaddr":6442997640,"@id":"__imp_EventSetInformation"}
-{"/rva":546624,"/size":0,"/vaddr":6442997568,"@id":"__imp_GetXStateFeaturesMask"}
-{"/rva":547016,"/size":0,"/vaddr":6442997960,"@id":"__imp_RtlQueryThreadProfiling"}
+{"/rva":699304,"/size":0,"/vaddr":6443150248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-3"}
+{"/rva":546712,"/size":0,"/vaddr":6442997656,"@id":"__imp_EventSetInformation"}
+{"/rva":546640,"/size":0,"/vaddr":6442997584,"@id":"__imp_GetXStateFeaturesMask"}
+{"/rva":547032,"/size":0,"/vaddr":6442997976,"@id":"__imp_RtlQueryThreadProfiling"}

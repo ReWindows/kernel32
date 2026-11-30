@@ -1,6 +1,6 @@
-{"/rva":604864,"/size":0,"/vaddr":6443055808,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
+{"/rva":605016,"/size":0,"/vaddr":6443055960,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
 {"/rva":603824,"/size":0,"/vaddr":6443054768,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
-{"/rva":560048,"/size":0,"/vaddr":6443010992,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":560064,"/size":0,"/vaddr":6443011008,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":332124,"/size":88,"/vaddr":6442783068,"@id":"AbsoluteToUmAlQura"}
 {"/rva":124416,"/size":32,"/vaddr":6442575360,"@id":"AddRefActCtxWorker"}
 {"/rva":245552,"/size":0,"/vaddr":6442696496,"@id":"CancelSynchronousIo"}
@@ -19,9 +19,9 @@
 {"/rva":329192,"/size":208,"/vaddr":6442780136,"@id":"IsGregorianLeapDay"}
 {"/rva":233536,"/size":288,"/vaddr":6442684480,"@id":"IsNativeVhdBoot"}
 {"/rva":106432,"/size":96,"/vaddr":6442557376,"@id":"LoadImageFile"}
-{"/rva":575400,"/size":0,"/vaddr":6443026344,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
+{"/rva":575448,"/size":0,"/vaddr":6443026392,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
 {"/rva":116784,"/size":32,"/vaddr":6442567728,"@id":"ReadProcessMemoryStub"}
 {"/rva":252992,"/size":32,"/vaddr":6442703936,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":433920,"/size":300,"/vaddr":6442884864,"@id":"SetTermsrvAppInstallMode"}
-{"/rva":694692,"/size":0,"/vaddr":6443145636,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
-{"/rva":539424,"/size":0,"/vaddr":6442990368,"@id":"__imp_GetPtrCalDataArray"}
+{"/rva":694788,"/size":0,"/vaddr":6443145732,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
+{"/rva":539440,"/size":0,"/vaddr":6442990384,"@id":"__imp_GetPtrCalDataArray"}

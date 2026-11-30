@@ -12,5 +12,5 @@
 {"/rva":445136,"/size":160,"/vaddr":6442896080,"@id":"ReadInBuf"}
 {"/rva":132432,"/size":0,"/vaddr":6442583376,"@id":"SetStdHandle"}
 {"/rva":254896,"/size":0,"/vaddr":6442705840,"@id":"ZombifyActCtx"}
-{"/rva":546288,"/size":0,"/vaddr":6442997232,"@id":"__imp_GetTimeZoneInformationForYear"}
-{"/rva":540152,"/size":0,"/vaddr":6442991096,"@id":"__imp_WriteConsoleW"}
+{"/rva":546304,"/size":0,"/vaddr":6442997248,"@id":"__imp_GetTimeZoneInformationForYear"}
+{"/rva":540168,"/size":0,"/vaddr":6442991112,"@id":"__imp_WriteConsoleW"}

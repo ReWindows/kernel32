@@ -1,6 +1,6 @@
 {"/rva":298788,"/size":468,"/vaddr":6442749732,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS@@K@Z"}
 {"/rva":605656,"/size":0,"/vaddr":6443056600,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
-{"/rva":586680,"/size":0,"/vaddr":6443037624,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
+{"/rva":586728,"/size":0,"/vaddr":6443037672,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
 {"/rva":350624,"/size":32,"/vaddr":6442801568,"@id":"?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":238496,"/size":64,"/vaddr":6442689440,"@id":"EnumResourceLanguagesA"}
 {"/procedure_size":55,"/rva":421597,"/size":55,"/vaddr":6442872541,"@id":"FindNextVolumeA$fin$0"}
@@ -11,11 +11,11 @@
 {"/rva":250112,"/size":0,"/vaddr":6442701056,"@id":"K32QueryWorkingSet"}
 {"/rva":250144,"/size":0,"/vaddr":6442701088,"@id":"LCMapStringA"}
 {"/procedure_size":36,"/rva":238394,"/size":36,"/vaddr":6442689338,"@id":"LocalHandle$fin$1"}
-{"/rva":577016,"/size":0,"/vaddr":6443027960,"@id":"ManifestDefaultName"}
+{"/rva":577064,"/size":0,"/vaddr":6443028008,"@id":"ManifestDefaultName"}
 {"/rva":122640,"/size":304,"/vaddr":6442573584,"@id":"Module32FirstW"}
-{"/rva":700348,"/size":0,"/vaddr":6443151292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
-{"/rva":539472,"/size":0,"/vaddr":6442990416,"@id":"__imp_Internal_EnumDateFormats"}
-{"/rva":544752,"/size":0,"/vaddr":6442995696,"@id":"__imp_K32GetWsChangesEx"}
-{"/rva":540736,"/size":0,"/vaddr":6442991680,"@id":"__imp_SetConsoleHistoryInfo"}
-{"/rva":612272,"/size":0,"/vaddr":6443063216,"@id":"__real@406e5ccccccccccd"}
-{"/rva":612536,"/size":0,"/vaddr":6443063480,"@id":"__real@40ae660000000000"}
+{"/rva":700444,"/size":0,"/vaddr":6443151388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":539488,"/size":0,"/vaddr":6442990432,"@id":"__imp_Internal_EnumDateFormats"}
+{"/rva":544768,"/size":0,"/vaddr":6442995712,"@id":"__imp_K32GetWsChangesEx"}
+{"/rva":540752,"/size":0,"/vaddr":6442991696,"@id":"__imp_SetConsoleHistoryInfo"}
+{"/rva":612320,"/size":0,"/vaddr":6443063264,"@id":"__real@406e5ccccccccccd"}
+{"/rva":612584,"/size":0,"/vaddr":6443063528,"@id":"__real@40ae660000000000"}

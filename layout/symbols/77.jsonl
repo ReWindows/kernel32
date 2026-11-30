@@ -7,7 +7,7 @@
 {"/rva":89840,"/size":32,"/vaddr":6442540784,"@id":"GetProcessHeapStub"}
 {"/rva":122608,"/size":0,"/vaddr":6442573552,"@id":"GetSystemInfo"}
 {"/rva":47368,"/size":132,"/vaddr":6442498312,"@id":"GetSystemWindowsDirectoryW"}
-{"/rva":680005,"/size":0,"/vaddr":6443130949,"@id":"InitOnceInitialize"}
+{"/rva":680101,"/size":0,"/vaddr":6443131045,"@id":"InitOnceInitialize"}
 {"/rva":446880,"/size":40,"/vaddr":6442897824,"@id":"Initialize16BitCriticalSection"}
 {"/rva":129456,"/size":0,"/vaddr":6442580400,"@id":"IsWow64Process"}
 {"/rva":251616,"/size":80,"/vaddr":6442702560,"@id":"RegEnumKeyExWStub"}
@@ -19,7 +19,7 @@
 {"/rva":253824,"/size":32,"/vaddr":6442704768,"@id":"SetThreadIdealProcessorExStub"}
 {"/rva":124624,"/size":0,"/vaddr":6442575568,"@id":"SetThreadStackGuarantee"}
 {"/rva":117072,"/size":0,"/vaddr":6442568016,"@id":"SetThreadUILanguage"}
-{"/rva":546640,"/size":0,"/vaddr":6442997584,"@id":"__imp_GetEnabledXStateFeatures"}
-{"/rva":544464,"/size":0,"/vaddr":6442995408,"@id":"__imp_GetThreadInformation"}
-{"/rva":549568,"/size":0,"/vaddr":6443000512,"@id":"__imp_ZwEnumerateKey"}
-{"/rva":612728,"/size":0,"/vaddr":6443063672,"@id":"__real@40e1d5a000000000"}
+{"/rva":546656,"/size":0,"/vaddr":6442997600,"@id":"__imp_GetEnabledXStateFeatures"}
+{"/rva":544480,"/size":0,"/vaddr":6442995424,"@id":"__imp_GetThreadInformation"}
+{"/rva":549584,"/size":0,"/vaddr":6443000528,"@id":"__imp_ZwEnumerateKey"}
+{"/rva":612776,"/size":0,"/vaddr":6443063720,"@id":"__real@40e1d5a000000000"}
