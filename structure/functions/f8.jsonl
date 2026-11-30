@@ -1,1 +1,15 @@
-{"@id":"GetNextUmsListItem","symbol_ids":["GetNextUmsListItem","GetNextUmsListItem_Forwarder"]}
+{"@id":"AslEnvGetSysNativeDirPathForGuestBuf","symbol_ids":["AslEnvGetSysNativeDirPathForGuestBuf"]}
+{"@id":"BackupWriteGhostedFileExtents","symbol_ids":["BackupWriteGhostedFileExtents"]}
+{"@id":"BaseDllIniFileNameLength","symbol_ids":["BaseDllIniFileNameLength"]}
+{"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale","ConvertDefaultLocaleStub"]}
+{"@id":"GetDateFormatEx","symbol_ids":["GetDateFormatEx","GetDateFormatExStub"]}
+{"@id":"GetGregBasedDifferenceInDays","symbol_ids":["GetGregBasedDifferenceInDays"]}
+{"@id":"GetLunarMonthDay","symbol_ids":["GetLunarMonthDay"]}
+{"@id":"GetNextUmsListItem","symbol_ids":["GetNextUmsListItem"]}
+{"@id":"GetUserDefaultUILanguage","symbol_ids":["GetUserDefaultUILanguage","GetUserDefaultUILanguageStub"]}
+{"@id":"IsQueryOOBESupportPresent","symbol_ids":["IsQueryOOBESupportPresent"]}
+{"@id":"LeaveCriticalSection","symbol_ids":["LeaveCriticalSection"]}
+{"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW","LoadStringBaseExWStub"]}
+{"@id":"LocalSize$filt$0","symbol_ids":["LocalSize$filt$0"]}
+{"@id":"TlsAlloc","symbol_ids":["TlsAlloc","TlsAllocStub"]}
+{"@id":"UnhandledExceptionFilter","symbol_ids":["UnhandledExceptionFilter","UnhandledExceptionFilterStub"]}
