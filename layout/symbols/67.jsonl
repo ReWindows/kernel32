@@ -3,7 +3,7 @@
 {"/rva":562624,"/size":0,"/vaddr":6443013568,"@id":"??_C@_1GI@EMBKIOJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":329388,"/size":136,"/vaddr":6442780332,"@id":"?Pack@GregorianCalendar@Calendars@Globalization@Windows@@SA?AUFixedDate@234@HHH@Z"}
 {"/rva":145936,"/size":16,"/vaddr":6442596880,"@id":"AddConsoleAliasW"}
-{"/rva":481240,"/size":624,"/vaddr":6442932184,"@id":"AslpFileGetHeaderAttributesPE"}
+{"/rva":481672,"/size":624,"/vaddr":6442932616,"@id":"AslpFileGetHeaderAttributesPE"}
 {"/rva":107440,"/size":160,"/vaddr":6442558384,"@id":"CreateFileMappingA"}
 {"/rva":145344,"/size":16,"/vaddr":6442596288,"@id":"FillConsoleOutputCharacterW"}
 {"/rva":90816,"/size":32,"/vaddr":6442541760,"@id":"FindNLSStringExStub"}
@@ -14,11 +14,11 @@
 {"/rva":112704,"/size":0,"/vaddr":6442563648,"@id":"OpenThread"}
 {"/rva":110352,"/size":32,"/vaddr":6442561296,"@id":"OutputDebugStringWStub"}
 {"/rva":235392,"/size":32,"/vaddr":6442686336,"@id":"RegCopyTreeWStub"}
-{"/rva":671171,"/size":0,"/vaddr":6443122115,"@id":"RestoreLastError"}
+{"/rva":671187,"/size":0,"/vaddr":6443122131,"@id":"RestoreLastError"}
 {"/rva":237264,"/size":0,"/vaddr":6442688208,"@id":"RtlUnwind"}
-{"/rva":503040,"/size":80,"/vaddr":6442953984,"@id":"SdbpCheckOSKind"}
+{"/rva":503472,"/size":80,"/vaddr":6442954416,"@id":"SdbpCheckOSKind"}
 {"/rva":144624,"/size":16,"/vaddr":6442595568,"@id":"SetCommConfig"}
-{"/rva":677514,"/size":0,"/vaddr":6443128458,"@id":"TryEnterCriticalSection"}
+{"/rva":677530,"/size":0,"/vaddr":6443128474,"@id":"TryEnterCriticalSection"}
 {"/rva":268160,"/size":16,"/vaddr":6442719104,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/rva":526952,"/size":0,"/vaddr":6442977896,"@id":"__imp_GetLargePageMinimum"}
 {"/rva":529592,"/size":0,"/vaddr":6442980536,"@id":"__imp_GetSystemFirmwareTable"}
@@ -26,6 +26,6 @@
 {"/rva":527760,"/size":0,"/vaddr":6442978704,"@id":"__imp_ProcessIdToSessionId"}
 {"/rva":529680,"/size":0,"/vaddr":6442980624,"@id":"__imp_SetComputerNameW"}
 {"/rva":595072,"/size":0,"/vaddr":6443046016,"@id":"__real@4070a66666666666"}
-{"/procedure_size":27,"/rva":433229,"/size":27,"/vaddr":6442884173,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
+{"/procedure_size":27,"/rva":433661,"/size":27,"/vaddr":6442884605,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
 {"/rva":732776,"/size":0,"/vaddr":6443183720,"@id":"pfnDuplicateEncryptionInfoFile"}
 {"/rva":523416,"/size":0,"/vaddr":6442974360,"@id":"api-ms-win-core-appcompat-l1-1-1_NULL_THUNK_DATA"}

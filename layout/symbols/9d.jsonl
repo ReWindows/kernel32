@@ -3,7 +3,7 @@
 {"/rva":542384,"/size":0,"/vaddr":6442993328,"@id":"??_C@_1GM@LEOCNEBI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":246256,"/size":480,"/vaddr":6442697200,"@id":"BaseCheckVDM"}
 {"/rva":64232,"/size":432,"/vaddr":6442515176,"@id":"BaseDllFindIniFileNameMapping"}
-{"/rva":455952,"/size":12,"/vaddr":6442906896,"@id":"BaseQueryModuleData"}
+{"/rva":456384,"/size":12,"/vaddr":6442907328,"@id":"BaseQueryModuleData"}
 {"/rva":153536,"/size":0,"/vaddr":6442604480,"@id":"CopyFile2"}
 {"/rva":144512,"/size":16,"/vaddr":6442595456,"@id":"GetCommMask"}
 {"/rva":232480,"/size":32,"/vaddr":6442683424,"@id":"GetNamedPipeHandleStateWStub"}
@@ -11,10 +11,10 @@
 {"/procedure_size":32,"/rva":150898,"/size":32,"/vaddr":6442601842,"@id":"GlobalSize$filt$0"}
 {"/rva":318828,"/size":64,"/vaddr":6442769772,"@id":"IsValidHebrewYear"}
 {"/rva":234224,"/size":0,"/vaddr":6442685168,"@id":"K32GetWsChanges"}
-{"/procedure_size":52,"/rva":416928,"/size":52,"/vaddr":6442867872,"@id":"OOBECompleteWnfWaitCallback"}
+{"/procedure_size":52,"/rva":417360,"/size":52,"/vaddr":6442868304,"@id":"OOBECompleteWnfWaitCallback"}
 {"/rva":235584,"/size":32,"/vaddr":6442686528,"@id":"RegDeleteTreeWStub"}
 {"/rva":142160,"/size":12,"/vaddr":6442593104,"@id":"RtlDoesFileExists_U"}
-{"/rva":409072,"/size":128,"/vaddr":6442860016,"@id":"SetVolumeMountPointA"}
+{"/rva":409504,"/size":128,"/vaddr":6442860448,"@id":"SetVolumeMountPointA"}
 {"/rva":527408,"/size":0,"/vaddr":6442978352,"@id":"__imp_GetCurrentDirectoryA"}
 {"/rva":525688,"/size":0,"/vaddr":6442976632,"@id":"__imp_HeapDestroy"}
 {"/rva":532312,"/size":0,"/vaddr":6442983256,"@id":"__imp_RtlDosPathNameToNtPathName_U"}

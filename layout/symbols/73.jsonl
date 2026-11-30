@@ -1,13 +1,13 @@
 {"/rva":580832,"/size":0,"/vaddr":6443031776,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
 {"/rva":549840,"/size":0,"/vaddr":6443000784,"@id":"??_C@_0N@LBNCJJHP@NullsoftInst@"}
 {"/rva":146672,"/size":133,"/vaddr":6442597616,"@id":"ActivatePackageVirtualizationContext"}
-{"/rva":488360,"/size":180,"/vaddr":6442939304,"@id":"AslpFileVerStringBlockGetValue"}
+{"/rva":488792,"/size":180,"/vaddr":6442939736,"@id":"AslpFileVerStringBlockGetValue"}
 {"/procedure_size":33,"/rva":242769,"/size":33,"/vaddr":6442693713,"@id":"CommConfigDialogA$fin$0"}
 {"/rva":142608,"/size":16,"/vaddr":6442593552,"@id":"CreateMutexW"}
 {"/rva":260912,"/size":0,"/vaddr":6442711856,"@id":"DeleteUmsCompletionList"}
 {"/rva":114528,"/size":32,"/vaddr":6442565472,"@id":"GetSystemInfoStub"}
 {"/rva":89792,"/size":0,"/vaddr":6442540736,"@id":"GetTickCount64"}
-{"/rva":682740,"/size":0,"/vaddr":6443133684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
+{"/rva":682756,"/size":0,"/vaddr":6443133700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
 {"/rva":530296,"/size":0,"/vaddr":6442981240,"@id":"__imp_EnableProcessOptionalXStateFeatures"}
 {"/rva":530856,"/size":0,"/vaddr":6442981800,"@id":"__imp_RtlFindActivationContextSectionGuid"}
 {"/rva":527944,"/size":0,"/vaddr":6442978888,"@id":"__imp_SetThreadIdealProcessorEx"}

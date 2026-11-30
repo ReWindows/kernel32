@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143856,"/size":16,"@id":"GetVolumeInformationByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126416,"/size":32,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125056,"/size":32,"@id":"LoadLibraryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398608,"/size":195,"@id":"MoveFileTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399040,"/size":195,"@id":"MoveFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":80,"@id":"QuirkIsEnabledForPackage3Worker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229472,"/size":128,"@id":"ReplacePartitionUnit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146416,"/size":12,"@id":"SetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106128,"/size":32,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125088,"/size":32,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444934,"/size":27,"@id":"WerpUnregisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445366,"/size":27,"@id":"WerpUnregisterFile$fin$0"}

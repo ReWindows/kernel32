@@ -14,11 +14,11 @@
 {"/rva":231472,"/size":0,"/vaddr":6442682416,"@id":"EnumResourceTypesExA"}
 {"/rva":153696,"/size":0,"/vaddr":6442604640,"@id":"FoldStringW"}
 {"/rva":295128,"/size":360,"/vaddr":6442746072,"@id":"GetCalendarDaysInYear"}
-{"/rva":426256,"/size":20,"/vaddr":6442877200,"@id":"GetConsoleKeyboardLayoutNameW"}
-{"/rva":513664,"/size":320,"/vaddr":6442964608,"@id":"IsCSVDisk"}
+{"/rva":426688,"/size":20,"/vaddr":6442877632,"@id":"GetConsoleKeyboardLayoutNameW"}
+{"/rva":514096,"/size":320,"/vaddr":6442965040,"@id":"IsCSVDisk"}
 {"/rva":103408,"/size":0,"/vaddr":6442554352,"@id":"LoadLibraryExW"}
 {"/rva":49808,"/size":76,"/vaddr":6442500752,"@id":"NlsInsertBidiMark"}
-{"/rva":681360,"/size":0,"/vaddr":6443132304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":681376,"/size":0,"/vaddr":6443132320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":523072,"/size":0,"/vaddr":6442974016,"@id":"__imp_GetStringTypeA"}
 {"/rva":529024,"/size":0,"/vaddr":6442979968,"@id":"__imp_QueryActCtxSettingsW"}
 {"/rva":524568,"/size":0,"/vaddr":6442975512,"@id":"__imp_SetLastError"}

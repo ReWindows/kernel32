@@ -7,8 +7,8 @@
 {"/rva":569904,"/size":0,"/vaddr":6443020848,"@id":"??_C@_1BO@MDMBDJMH@?$AA?$CF?$AAs?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AA?$CF?$AAs@"}
 {"/rva":550328,"/size":0,"/vaddr":6443001272,"@id":"??_C@_1CG@KIHJPCIJ@?$AAT?$AAr?$AAa?$AAn?$AAs?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt?$AAE?$AAn?$AAa?$AAb@"}
 {"/rva":557944,"/size":0,"/vaddr":6443008888,"@id":"??_C@_1DA@LCJOAHCD@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAy@"}
-{"/rva":450020,"/size":444,"/vaddr":6442900964,"@id":"?GetCrashVerticalPaths@@YAJPEAX00PEAGK1K1K@Z"}
-{"/rva":381836,"/size":92,"/vaddr":6442832780,"@id":"BaseDllReadSectionNames"}
+{"/rva":450452,"/size":444,"/vaddr":6442901396,"@id":"?GetCrashVerticalPaths@@YAJPEAX00PEAGK1K1K@Z"}
+{"/rva":382268,"/size":92,"/vaddr":6442833212,"@id":"BaseDllReadSectionNames"}
 {"/rva":729632,"/size":0,"/vaddr":6443180576,"@id":"BasepBlockedServiceSids"}
 {"/rva":230144,"/size":32,"/vaddr":6442681088,"@id":"CheckAllowDecryptedRemoteDestinationPolicyStub"}
 {"/rva":127296,"/size":32,"/vaddr":6442578240,"@id":"CreatePipeStub"}
@@ -16,11 +16,11 @@
 {"/rva":103376,"/size":0,"/vaddr":6442554320,"@id":"GetProcessTimes"}
 {"/rva":232832,"/size":32,"/vaddr":6442683776,"@id":"GetStringTypeExA"}
 {"/rva":117244,"/size":164,"/vaddr":6442568188,"@id":"GetSystemDirectoryA"}
-{"/rva":666883,"/size":0,"/vaddr":6443117827,"@id":"ParseApplicationUserModelId"}
+{"/rva":666899,"/size":0,"/vaddr":6443117843,"@id":"ParseApplicationUserModelId"}
 {"/rva":129744,"/size":0,"/vaddr":6442580688,"@id":"ResolveLocaleName"}
 {"/rva":301696,"/size":240,"/vaddr":6442752640,"@id":"SetCalendarInfoA"}
 {"/rva":105744,"/size":48,"/vaddr":6442556688,"@id":"TermsrvSetValueKey"}
-{"/rva":439332,"/size":540,"/vaddr":6442890276,"@id":"WerpIsProcessInAeDebugExclusionList"}
+{"/rva":439764,"/size":540,"/vaddr":6442890708,"@id":"WerpIsProcessInAeDebugExclusionList"}
 {"/rva":530696,"/size":0,"/vaddr":6442981640,"@id":"__imp_EtwEventUnregister"}
 {"/rva":522624,"/size":0,"/vaddr":6442973568,"@id":"__imp_KernelBaseGetGlobalData"}
 {"/rva":532232,"/size":0,"/vaddr":6442983176,"@id":"__imp_NtSetInformationProcess"}

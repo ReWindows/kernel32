@@ -1,8 +1,8 @@
 {"/rva":583672,"/size":0,"/vaddr":6443034616,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
 {"/rva":562464,"/size":0,"/vaddr":6443013408,"@id":"??_C@_1O@ONAHBNDH@?$AAF?$AAi?$AAl?$AAe?$AAI?$AAd@"}
-{"/rva":434832,"/size":262,"/vaddr":6442885776,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
-{"/rva":467516,"/size":124,"/vaddr":6442918460,"@id":"AslRegWildcardFindNext"}
-{"/procedure_size":40,"/rva":482459,"/size":40,"/vaddr":6442933403,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/rva":435264,"/size":262,"/vaddr":6442886208,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
+{"/rva":467948,"/size":124,"/vaddr":6442918892,"@id":"AslRegWildcardFindNext"}
+{"/procedure_size":40,"/rva":482891,"/size":40,"/vaddr":6442933835,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
 {"/rva":107600,"/size":224,"/vaddr":6442558544,"@id":"BasepIsProcessAllowed"}
 {"/rva":291760,"/size":592,"/vaddr":6442742704,"@id":"BeginUpdateResourceW"}
 {"/rva":145952,"/size":16,"/vaddr":6442596896,"@id":"ExpungeConsoleCommandHistoryA"}
@@ -14,7 +14,7 @@
 {"/rva":237120,"/size":48,"/vaddr":6442688064,"@id":"RtlFillMemoryStub"}
 {"/procedure_size":33,"/rva":245585,"/size":33,"/vaddr":6442696529,"@id":"SetDefaultCommConfigA$fin$0"}
 {"/rva":114800,"/size":32,"/vaddr":6442565744,"@id":"UnmapViewOfFileStub"}
-{"/rva":682660,"/size":0,"/vaddr":6443133604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":682676,"/size":0,"/vaddr":6443133620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":525768,"/size":0,"/vaddr":6442976712,"@id":"__imp_HeapWalk"}
 {"/rva":529192,"/size":0,"/vaddr":6442980136,"@id":"__imp_ResetEvent"}
 {"/rva":531048,"/size":0,"/vaddr":6442981992,"@id":"__imp_RtlGetFullPathName_U"}

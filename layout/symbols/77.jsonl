@@ -1,6 +1,6 @@
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"??_C@_0O@NNMIPI@GetTempPath2W@"}
 {"/rva":319632,"/size":64,"/vaddr":6442770576,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"}
-{"/rva":447032,"/size":322,"/vaddr":6442897976,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
+{"/rva":447464,"/size":322,"/vaddr":6442898408,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
 {"/procedure_size":22,"/rva":261380,"/size":22,"/vaddr":6442712324,"@id":"Advance"}
 {"/rva":230528,"/size":128,"/vaddr":6442681472,"@id":"CreateProcessInternalAStub"}
 {"/rva":231952,"/size":0,"/vaddr":6442682896,"@id":"GetCPInfoExW"}
@@ -8,8 +8,8 @@
 {"/rva":90944,"/size":32,"/vaddr":6442541888,"@id":"GetProcessHeapStub"}
 {"/rva":114528,"/size":0,"/vaddr":6442565472,"@id":"GetSystemInfo"}
 {"/rva":51944,"/size":136,"/vaddr":6442502888,"@id":"GetSystemWindowsDirectoryW"}
-{"/rva":661810,"/size":0,"/vaddr":6443112754,"@id":"InitOnceInitialize"}
-{"/rva":431456,"/size":40,"/vaddr":6442882400,"@id":"Initialize16BitCriticalSection"}
+{"/rva":661826,"/size":0,"/vaddr":6443112770,"@id":"InitOnceInitialize"}
+{"/rva":431888,"/size":40,"/vaddr":6442882832,"@id":"Initialize16BitCriticalSection"}
 {"/rva":120512,"/size":0,"/vaddr":6442571456,"@id":"IsWow64Process"}
 {"/rva":235792,"/size":80,"/vaddr":6442686736,"@id":"RegEnumKeyExWStub"}
 {"/rva":236160,"/size":0,"/vaddr":6442687104,"@id":"RegLoadKeyA"}

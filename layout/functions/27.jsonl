@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131568,"/size":32,"@id":"GetWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103280,"/size":32,"@id":"GlobalAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233904,"/size":32,"@id":"K32GetDeviceDriverBaseNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394976,"/size":156,"@id":"RemoveDirectoryTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395408,"/size":156,"@id":"RemoveDirectoryTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72692,"/size":456,"@id":"RtlFileMapMapView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237504,"/size":32,"@id":"SetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237568,"/size":32,"@id":"SetComputerNameA"}

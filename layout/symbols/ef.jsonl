@@ -10,11 +10,11 @@
 {"/rva":518448,"/size":0,"/vaddr":6442969392,"@id":"ModernFakeExePathSuffix"}
 {"/rva":145136,"/size":16,"/vaddr":6442596080,"@id":"PeekConsoleInputW"}
 {"/rva":235200,"/size":32,"/vaddr":6442686144,"@id":"QueryProcessAffinityUpdateModeStub"}
-{"/rva":456544,"/size":320,"/vaddr":6442907488,"@id":"QuirkIsEnabled2Worker"}
-{"/rva":497000,"/size":168,"/vaddr":6442947944,"@id":"SdbpGetProcessHostGuestArchitectures"}
-{"/rva":412528,"/size":80,"/vaddr":6442863472,"@id":"SetProcessAffinityMask"}
+{"/rva":456976,"/size":320,"/vaddr":6442907920,"@id":"QuirkIsEnabled2Worker"}
+{"/rva":497432,"/size":168,"/vaddr":6442948376,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":412960,"/size":80,"/vaddr":6442863904,"@id":"SetProcessAffinityMask"}
 {"/rva":237984,"/size":32,"/vaddr":6442688928,"@id":"SetProcessPreferredUILanguagesStub"}
-{"/rva":681900,"/size":0,"/vaddr":6443132844,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":681916,"/size":0,"/vaddr":6443132860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":533448,"/size":0,"/vaddr":6442984392,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":524920,"/size":0,"/vaddr":6442975864,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":532320,"/size":0,"/vaddr":6442983264,"@id":"__imp_NtReadFile"}

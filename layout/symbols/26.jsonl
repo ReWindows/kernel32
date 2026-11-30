@@ -7,7 +7,7 @@
 {"/rva":586224,"/size":0,"/vaddr":6443037168,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
 {"/rva":285128,"/size":472,"/vaddr":6442736072,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
 {"/rva":286388,"/size":308,"/vaddr":6442737332,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/rva":475632,"/size":452,"/vaddr":6442926576,"@id":"AslFileMappingGetFileKindDetail"}
+{"/rva":476064,"/size":452,"/vaddr":6442927008,"@id":"AslFileMappingGetFileKindDetail"}
 {"/rva":229824,"/size":32,"/vaddr":6442680768,"@id":"BaseCheckAppcompatCacheStub"}
 {"/rva":142480,"/size":16,"/vaddr":6442593424,"@id":"CancelWaitableTimer"}
 {"/rva":131040,"/size":0,"/vaddr":6442581984,"@id":"FindActCtxSectionStringW"}
@@ -18,10 +18,10 @@
 {"/rva":550728,"/size":0,"/vaddr":6443001672,"@id":"GregorianDaysToMonth366"}
 {"/rva":235168,"/size":0,"/vaddr":6442686112,"@id":"QueryMemoryResourceNotification"}
 {"/rva":79592,"/size":116,"/vaddr":6442530536,"@id":"SdbpInitializeMatchers"}
-{"/rva":506656,"/size":152,"/vaddr":6442957600,"@id":"SdbpMatchOne"}
+{"/rva":507088,"/size":152,"/vaddr":6442958032,"@id":"SdbpMatchOne"}
 {"/rva":144112,"/size":16,"/vaddr":6442595056,"@id":"SetFileInformationByHandle"}
 {"/rva":144176,"/size":16,"/vaddr":6442595120,"@id":"SetFileValidData"}
-{"/rva":678302,"/size":0,"/vaddr":6443129246,"@id":"VerSetConditionMask"}
+{"/rva":678318,"/size":0,"/vaddr":6443129262,"@id":"VerSetConditionMask"}
 {"/rva":533432,"/size":0,"/vaddr":6442984376,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"__imp_GetVolumeInformationA"}
 {"/rva":532792,"/size":0,"/vaddr":6442983736,"@id":"__imp_NtQueryFullAttributesFile"}

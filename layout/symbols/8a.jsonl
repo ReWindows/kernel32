@@ -9,11 +9,11 @@
 {"/rva":124720,"/size":0,"/vaddr":6442575664,"@id":"IsDebuggerPresent"}
 {"/rva":318644,"/size":80,"/vaddr":6442769588,"@id":"IsValidHebrewDay"}
 {"/rva":234880,"/size":0,"/vaddr":6442685824,"@id":"PssWalkMarkerFree"}
-{"/rva":379556,"/size":60,"/vaddr":6442830500,"@id":"ResetAccessDate"}
+{"/rva":380000,"/size":60,"/vaddr":6442830944,"@id":"ResetAccessDate"}
 {"/rva":77832,"/size":80,"/vaddr":6442528776,"@id":"SdbTagIDToTagRef"}
-{"/rva":422880,"/size":48,"/vaddr":6442873824,"@id":"TermsrvRestoreKey"}
+{"/rva":423312,"/size":48,"/vaddr":6442874256,"@id":"TermsrvRestoreKey"}
 {"/rva":558640,"/size":0,"/vaddr":6443009584,"@id":"YearsInfo"}
-{"/rva":681460,"/size":0,"/vaddr":6443132404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":681476,"/size":0,"/vaddr":6443132420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":529880,"/size":0,"/vaddr":6442980824,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":523256,"/size":0,"/vaddr":6442974200,"@id":"__imp_GetEraNameCountedString"}
 {"/rva":527016,"/size":0,"/vaddr":6442977960,"@id":"__imp_GetProcessWorkingSetSizeEx"}

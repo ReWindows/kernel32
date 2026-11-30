@@ -12,11 +12,11 @@
 {"/rva":89664,"/size":128,"/vaddr":6442540608,"@id":"IsTSAppCompatEnabled"}
 {"/rva":234192,"/size":32,"/vaddr":6442685136,"@id":"K32GetWsChangesExStub"}
 {"/rva":146992,"/size":16,"/vaddr":6442597936,"@id":"ReleasePackageVirtualizationContext"}
-{"/rva":493192,"/size":172,"/vaddr":6442944136,"@id":"SdbpReadStringRef"}
+{"/rva":493624,"/size":172,"/vaddr":6442944568,"@id":"SdbpReadStringRef"}
 {"/procedure_size":34,"/rva":110208,"/size":34,"/vaddr":6442561152,"@id":"StringCchCopyW"}
 {"/rva":260560,"/size":24,"/vaddr":6442711504,"@id":"VDMOperationStarted"}
 {"/rva":144240,"/size":16,"/vaddr":6442595184,"@id":"WriteFileEx"}
-{"/rva":681400,"/size":0,"/vaddr":6443132344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":681416,"/size":0,"/vaddr":6443132360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":529016,"/size":0,"/vaddr":6442979960,"@id":"__imp_FindActCtxSectionStringW"}
 {"/rva":524136,"/size":0,"/vaddr":6442975080,"@id":"__imp_GetConsoleAliasExesW"}
 {"/rva":529448,"/size":0,"/vaddr":6442980392,"@id":"__imp_GetLocalTime"}

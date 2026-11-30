@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":430416,"/size":364,"@id":"ConsoleCallServerGeneric"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430848,"/size":364,"@id":"ConsoleCallServerGeneric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106720,"/size":32,"@id":"ExpandEnvironmentStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322404,"/size":176,"@id":"GetPersianDaysInYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113056,"/size":32,"@id":"GetSystemTime"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77576,"/size":96,"@id":"SdbGetFirstChild"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224048,"/size":512,"@id":"SetNamedPipeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108752,"/size":48,"@id":"TermsrvOpenUserClasses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390400,"/size":80,"@id":"WaitNamedPipeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445340,"/size":388,"@id":"WerpUnregisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390832,"/size":80,"@id":"WaitNamedPipeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445772,"/size":388,"@id":"WerpUnregisterRuntimeExceptionModule"}

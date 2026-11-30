@@ -1,12 +1,12 @@
 {"/rva":564968,"/size":0,"/vaddr":6443015912,"@id":"??_C@_0BD@GMMOBCNE@TermsrvDeleteValue@"}
 {"/rva":109524,"/size":0,"/vaddr":6442560468,"@id":"?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
-{"/rva":470692,"/size":220,"/vaddr":6442921636,"@id":"AslGuidToString"}
+{"/rva":471124,"/size":220,"/vaddr":6442922068,"@id":"AslGuidToString"}
 {"/procedure_size":33,"/rva":357945,"/size":33,"/vaddr":6442808889,"@id":"BaseCreateThreadPoolThread$fin$0"}
 {"/rva":140448,"/size":0,"/vaddr":6442591392,"@id":"CreateThreadpoolIo#1"}
 {"/rva":89872,"/size":176,"/vaddr":6442540816,"@id":"DeviceIoControlImplementation"}
 {"/rva":144384,"/size":16,"/vaddr":6442595328,"@id":"FileTimeToSystemTime"}
 {"/rva":143296,"/size":16,"/vaddr":6442594240,"@id":"FindFirstVolumeW"}
-{"/rva":379208,"/size":64,"/vaddr":6442830152,"@id":"FreeBuffer"}
+{"/rva":379652,"/size":64,"/vaddr":6442830596,"@id":"FreeBuffer"}
 {"/rva":130112,"/size":0,"/vaddr":6442581056,"@id":"FreeResource"}
 {"/rva":228096,"/size":144,"/vaddr":6442679040,"@id":"GetSystemRegistryQuota"}
 {"/rva":232896,"/size":32,"/vaddr":6442683840,"@id":"GetSystemTimeAdjustmentStub"}

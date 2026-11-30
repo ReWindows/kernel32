@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":356960,"/size":48,"@id":"BaseFormatTimeOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5952,"/size":112,"@id":"CreateMailslotA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142384,"/size":16,"@id":"GetProcessWorkingSetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398884,"/size":236,"@id":"MoveFileWithProgressTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493364,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399316,"/size":236,"@id":"MoveFileWithProgressTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493796,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259840,"/size":298,"@id":"SetVDMCurrentDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223728,"/size":144,"@id":"UTRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151242,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446956,"/size":70,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447388,"/size":70,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147627,"/size":12,"@id":"cos"}

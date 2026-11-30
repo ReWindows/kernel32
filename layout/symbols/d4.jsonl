@@ -1,15 +1,15 @@
 {"/rva":549712,"/size":0,"/vaddr":6443000656,"@id":"??_C@_07LFGBPCBK@CRC1?00x@"}
 {"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"??_C@_0FH@NCENGCNB@WER?1CrashAPI?3?$CFu?3?5ERROR?5ReadProc@"}
 {"/rva":332704,"/size":96,"/vaddr":6442783648,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/rva":469316,"/size":428,"/vaddr":6442920260,"@id":"AslpProcessMatchRegNode"}
+{"/rva":469748,"/size":428,"/vaddr":6442920692,"@id":"AslpProcessMatchRegNode"}
 {"/procedure_size":123,"/rva":71108,"/size":123,"/vaddr":6442522052,"@id":"COMPAT_CACHE_AUTO_EXE::Init"}
 {"/rva":242816,"/size":334,"/vaddr":6442693760,"@id":"CommConfigDialogW"}
 {"/rva":147936,"/size":1696,"/vaddr":6442598880,"@id":"CreateToolhelp32Snapshot"}
 {"/rva":124928,"/size":32,"/vaddr":6442575872,"@id":"FreeEnvironmentStringsAStub"}
 {"/rva":103088,"/size":0,"/vaddr":6442554032,"@id":"GetThreadLocale"}
 {"/rva":233808,"/size":32,"/vaddr":6442684752,"@id":"K32EnumPageFilesWStub"}
-{"/rva":665318,"/size":0,"/vaddr":6443116262,"@id":"MapViewOfFileFromApp"}
-{"/rva":392832,"/size":1362,"/vaddr":6442843776,"@id":"OpenFile"}
+{"/rva":665334,"/size":0,"/vaddr":6443116278,"@id":"MapViewOfFileFromApp"}
+{"/rva":393264,"/size":1362,"/vaddr":6442844208,"@id":"OpenFile"}
 {"/rva":234816,"/size":0,"/vaddr":6442685760,"@id":"PssQuerySnapshot"}
 {"/rva":95124,"/size":136,"/vaddr":6442546068,"@id":"SbGetContextDetailsByVersion"}
 {"/rva":238048,"/size":0,"/vaddr":6442688992,"@id":"SetStdHandleEx"}
@@ -17,7 +17,7 @@
 {"/rva":106288,"/size":0,"/vaddr":6442557232,"@id":"Sleep"}
 {"/rva":137520,"/size":496,"/vaddr":6442588464,"@id":"ThpCreateRawSnap"}
 {"/rva":128672,"/size":256,"/vaddr":6442579616,"@id":"TimeInit"}
-{"/procedure_size":32,"/rva":438568,"/size":32,"/vaddr":6442889512,"@id":"WerpGetFlags$filt$0"}
+{"/procedure_size":32,"/rva":439000,"/size":32,"/vaddr":6442889944,"@id":"WerpGetFlags$filt$0"}
 {"/rva":526896,"/size":0,"/vaddr":6442977840,"@id":"__imp_CreateFileMappingW"}
 {"/rva":529400,"/size":0,"/vaddr":6442980344,"@id":"__imp_EnterSynchronizationBarrier"}
 {"/rva":529976,"/size":0,"/vaddr":6442980920,"@id":"__imp_GetApplicationRestartSettings"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":289104,"/size":536,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512148,"/size":200,"@id":"BasepGetComputerNameExWRtlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391344,"/size":176,"@id":"CopyFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512580,"/size":200,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391776,"/size":176,"@id":"CopyFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143312,"/size":16,"@id":"FindNextChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145984,"/size":16,"@id":"GetConsoleAliasA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111952,"/size":432,"@id":"GetVolumePathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469744,"/size":120,"@id":"RtlStringCbCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470176,"/size":120,"@id":"RtlStringCbCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151615,"/size":32,"@id":"ThpCreateRawSnap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147675,"/size":12,"@id":"memset"}

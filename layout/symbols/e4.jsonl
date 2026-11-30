@@ -1,10 +1,10 @@
 {"/rva":593000,"/size":0,"/vaddr":6443043944,"@id":"??_C@_0BG@FJABMDMA@SDB?5is?5not?5compressed@"}
 {"/rva":554416,"/size":0,"/vaddr":6443005360,"@id":"??_C@_0BJ@NOAPPAP@SaferRecordEventLogEntry@"}
 {"/rva":564160,"/size":0,"/vaddr":6443015104,"@id":"??_C@_0BK@MICBKADK@TermsrvAdjustPhyMemLimits@"}
-{"/rva":432848,"/size":36,"/vaddr":6442883792,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
-{"/rva":371344,"/size":132,"/vaddr":6442822288,"@id":"BackupReadBuffer"}
+{"/rva":433280,"/size":36,"/vaddr":6442884224,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/rva":371404,"/size":132,"/vaddr":6442822348,"@id":"BackupReadBuffer"}
 {"/rva":225472,"/size":32,"/vaddr":6442676416,"@id":"BasepGetPackagedAppInfoForFile"}
-{"/rva":454924,"/size":180,"/vaddr":6442905868,"@id":"BasepGetPeb32FromProcess"}
+{"/rva":455356,"/size":180,"/vaddr":6442906300,"@id":"BasepGetPeb32FromProcess"}
 {"/rva":555240,"/size":0,"/vaddr":6443006184,"@id":"CfgmgrDllString"}
 {"/rva":120416,"/size":0,"/vaddr":6442571360,"@id":"GetCommandLineW"}
 {"/rva":145088,"/size":16,"/vaddr":6442596032,"@id":"GetConsoleOutputCP"}
@@ -14,9 +14,9 @@
 {"/rva":143936,"/size":16,"/vaddr":6442594880,"@id":"LockFile"}
 {"/rva":154128,"/size":0,"/vaddr":6442605072,"@id":"PeekNamedPipe"}
 {"/procedure_size":172,"/rva":111160,"/size":172,"/vaddr":6442562104,"@id":"RegQueryDWordW"}
-{"/rva":394256,"/size":320,"/vaddr":6442845200,"@id":"ReplaceFileA"}
+{"/rva":394688,"/size":320,"/vaddr":6442845632,"@id":"ReplaceFileA"}
 {"/rva":101900,"/size":120,"/vaddr":6442552844,"@id":"RtlStringCbCatW"}
-{"/procedure_size":29,"/rva":400590,"/size":29,"/vaddr":6442851534,"@id":"SetFileAttributesTransactedW$fin$0"}
+{"/procedure_size":29,"/rva":401022,"/size":29,"/vaddr":6442851966,"@id":"SetFileAttributesTransactedW$fin$0"}
 {"/rva":147808,"/size":128,"/vaddr":6442598752,"@id":"TlsGetValue"}
 {"/rva":526680,"/size":0,"/vaddr":6442977624,"@id":"__imp_EnumSystemCodePagesW"}
 {"/rva":532456,"/size":0,"/vaddr":6442983400,"@id":"__imp_RtlCreateBoundaryDescriptor"}

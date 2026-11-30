@@ -1,9 +1,9 @@
 {"/rva":590432,"/size":0,"/vaddr":6443041376,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
 {"/rva":592528,"/size":0,"/vaddr":6443043472,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
-{"/rva":640744,"/size":0,"/vaddr":6443091688,"@id":"AppXGetOSMaxVersionTested"}
+{"/rva":640760,"/size":0,"/vaddr":6443091704,"@id":"AppXGetOSMaxVersionTested"}
 {"/procedure_size":97,"/rva":110840,"/size":97,"/vaddr":6442561784,"@id":"CheckSetupOrOobeSupport"}
 {"/rva":311304,"/size":76,"/vaddr":6442762248,"@id":"ConvertGregBasedToGregDateTime"}
-{"/procedure_size":59,"/rva":392752,"/size":59,"/vaddr":6442843696,"@id":"CreateFileTransactedW$fin$0"}
+{"/procedure_size":59,"/rva":393184,"/size":59,"/vaddr":6442844128,"@id":"CreateFileTransactedW$fin$0"}
 {"/rva":230400,"/size":0,"/vaddr":6442681344,"@id":"CreateProcessAsUserA"}
 {"/rva":231312,"/size":32,"/vaddr":6442682256,"@id":"EnumLanguageGroupLocalesWStub"}
 {"/rva":106720,"/size":32,"/vaddr":6442557664,"@id":"ExpandEnvironmentStringsWStub"}

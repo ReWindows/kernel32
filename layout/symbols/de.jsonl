@@ -1,7 +1,7 @@
 {"/rva":585192,"/size":0,"/vaddr":6443036136,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":319408,"/size":128,"/vaddr":6442770352,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/rva":449140,"/size":399,"/vaddr":6442900084,"@id":"AicGetPackageActivationTokenForFilePath"}
-{"/rva":640605,"/size":0,"/vaddr":6443091549,"@id":"AppPolicyGetThreadInitializationType"}
+{"/rva":449572,"/size":399,"/vaddr":6442900516,"@id":"AicGetPackageActivationTokenForFilePath"}
+{"/rva":640621,"/size":0,"/vaddr":6443091565,"@id":"AppPolicyGetThreadInitializationType"}
 {"/rva":316712,"/size":92,"/vaddr":6442767656,"@id":"ConvertSystemTimeToHebrewDateTime"}
 {"/rva":144832,"/size":16,"/vaddr":6442595776,"@id":"ConvertThreadToFiberEx"}
 {"/rva":37936,"/size":120,"/vaddr":6442488880,"@id":"CptpGetEnvironmentVariable"}
@@ -14,8 +14,8 @@
 {"/rva":103120,"/size":32,"/vaddr":6442554064,"@id":"SetThreadLocaleStub"}
 {"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"StringTableInstallers"}
 {"/rva":554688,"/size":0,"/vaddr":6443005632,"@id":"UACUnhandledErrorElevationRequired"}
-{"/rva":681720,"/size":0,"/vaddr":6443132664,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
-{"/rva":682760,"/size":0,"/vaddr":6443133704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-2"}
+{"/rva":681736,"/size":0,"/vaddr":6443132680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":682776,"/size":0,"/vaddr":6443133720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-2"}
 {"/rva":527960,"/size":0,"/vaddr":6442978904,"@id":"__imp_GetProcessHandleCount"}
 {"/rva":525840,"/size":0,"/vaddr":6442976784,"@id":"__imp_GetQueuedCompletionStatus"}
 {"/rva":528672,"/size":0,"/vaddr":6442979616,"@id":"__imp_RegLoadKeyW"}
@@ -24,4 +24,4 @@
 {"/rva":533128,"/size":0,"/vaddr":6442984072,"@id":"__imp_RtlNtPathNameToDosPathName"}
 {"/rva":594944,"/size":0,"/vaddr":6443045888,"@id":"__real@4066de6666666666"}
 {"/rva":530496,"/size":0,"/vaddr":6442981440,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}
-{"/rva":622584,"/size":0,"/vaddr":6443073528,"@id":"ext-ms-win-packagevirtualizationcontext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":622600,"/size":0,"/vaddr":6443073544,"@id":"ext-ms-win-packagevirtualizationcontext-l1-1-0_NULL_THUNK_DATA_DLB"}

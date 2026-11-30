@@ -8,11 +8,11 @@
 {"/rva":98928,"/size":0,"/vaddr":6442549872,"@id":"GetOverlappedResult"}
 {"/rva":235456,"/size":0,"/vaddr":6442686400,"@id":"RegCreateKeyExW"}
 {"/rva":142136,"/size":12,"/vaddr":6442593080,"@id":"RtlpEnsureBufferSize"}
-{"/rva":413712,"/size":32,"/vaddr":6442864656,"@id":"SetFirmwareEnvironmentVariableA"}
+{"/rva":414144,"/size":32,"/vaddr":6442865088,"@id":"SetFirmwareEnvironmentVariableA"}
 {"/rva":261344,"/size":36,"/vaddr":6442712288,"@id":"SetUmsThreadInformation"}
-{"/procedure_size":65,"/rva":419464,"/size":65,"/vaddr":6442870408,"@id":"StringLengthWorkerW"}
+{"/procedure_size":65,"/rva":419896,"/size":65,"/vaddr":6442870840,"@id":"StringLengthWorkerW"}
 {"/rva":554224,"/size":0,"/vaddr":6443005168,"@id":"WNF_NLS_GEOID_CHANGED"}
 {"/rva":525920,"/size":0,"/vaddr":6442976864,"@id":"__imp_EnumResourceLanguagesExA"}
 {"/rva":530896,"/size":0,"/vaddr":6442981840,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":680782,"/size":0,"/vaddr":6443131726,"@id":"__misaligned_access"}
+{"/rva":680798,"/size":0,"/vaddr":6443131742,"@id":"__misaligned_access"}
 {"/rva":595136,"/size":0,"/vaddr":6443046080,"@id":"__real@4073a00000000000"}

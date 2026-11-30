@@ -16,7 +16,7 @@
 {"/rva":235072,"/size":32,"/vaddr":6442686016,"@id":"QueryFullProcessImageNameAStub"}
 {"/rva":235680,"/size":32,"/vaddr":6442686624,"@id":"RegDisablePredefinedCacheExStub"}
 {"/rva":6432,"/size":20,"/vaddr":6442457376,"@id":"RegOpenUserClassesRootStub"}
-{"/rva":394976,"/size":156,"/vaddr":6442845920,"@id":"RemoveDirectoryTransactedW"}
+{"/rva":395408,"/size":156,"/vaddr":6442846352,"@id":"RemoveDirectoryTransactedW"}
 {"/rva":72692,"/size":456,"/vaddr":6442523636,"@id":"RtlFileMapMapView"}
 {"/rva":237504,"/size":0,"/vaddr":6442688448,"@id":"SetCachedSigningLevel"}
 {"/rva":237568,"/size":0,"/vaddr":6442688512,"@id":"SetComputerNameA"}

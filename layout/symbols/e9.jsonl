@@ -8,7 +8,7 @@
 {"/rva":130912,"/size":32,"/vaddr":6442581856,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":142512,"/size":16,"/vaddr":6442593456,"@id":"CreateEventExA"}
 {"/rva":143184,"/size":16,"/vaddr":6442594128,"@id":"FindFirstChangeNotificationA"}
-{"/rva":653232,"/size":0,"/vaddr":6443104176,"@id":"GetCurrentPackageInfo"}
+{"/rva":653248,"/size":0,"/vaddr":6443104192,"@id":"GetCurrentPackageInfo"}
 {"/rva":90912,"/size":0,"/vaddr":6442541856,"@id":"GetQueuedCompletionStatus"}
 {"/rva":96912,"/size":0,"/vaddr":6442547856,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":143872,"/size":16,"/vaddr":6442594816,"@id":"GetVolumeInformationW"}
@@ -23,7 +23,7 @@
 {"/rva":130016,"/size":64,"/vaddr":6442580960,"@id":"SortCloseHandle"}
 {"/rva":557424,"/size":0,"/vaddr":6443008368,"@id":"StorageServerDisallowedHashes"}
 {"/rva":144896,"/size":16,"/vaddr":6442595840,"@id":"SwitchToFiber"}
-{"/rva":419536,"/size":176,"/vaddr":6442870480,"@id":"TermsrvCheckIniSync"}
+{"/rva":419968,"/size":176,"/vaddr":6442870912,"@id":"TermsrvCheckIniSync"}
 {"/rva":142896,"/size":16,"/vaddr":6442593840,"@id":"WaitForMultipleObjectsEx"}
 {"/rva":238736,"/size":32,"/vaddr":6442689680,"@id":"WerRegisterAdditionalProcessStub"}
 {"/rva":526288,"/size":0,"/vaddr":6442977232,"@id":"__imp_GetFileMUIInfo"}

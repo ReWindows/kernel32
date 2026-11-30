@@ -1,9 +1,9 @@
 {"/rva":570384,"/size":0,"/vaddr":6443021328,"@id":"??_C@_0EH@CHDODLCJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Initiali@"}
 {"/rva":577344,"/size":0,"/vaddr":6443028288,"@id":"??_C@_1CC@OPDICBBG@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAM?$AAE?$AAD?$AAI?$AAA?$AA?$DN?$AA?$CF?$AAX?$AA?5?$AA?$CF@"}
 {"/rva":544896,"/size":0,"/vaddr":6442995840,"@id":"??_C@_1DE@OMAPCCGO@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAe?$AAd?$AAg?$AAe?$AAd?$AAe@"}
-{"/rva":435356,"/size":344,"/vaddr":6442886300,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
-{"/rva":467300,"/size":216,"/vaddr":6442918244,"@id":"AslRegWildcardFindFirst"}
-{"/rva":478556,"/size":420,"/vaddr":6442929500,"@id":"AslpFileGetChecksumAttributes"}
+{"/rva":435788,"/size":344,"/vaddr":6442886732,"@id":"?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z"}
+{"/rva":467732,"/size":216,"/vaddr":6442918676,"@id":"AslRegWildcardFindFirst"}
+{"/rva":478988,"/size":420,"/vaddr":6442929932,"@id":"AslpFileGetChecksumAttributes"}
 {"/rva":52728,"/size":172,"/vaddr":6442503672,"@id":"CptpQuirkSendEtwEvent"}
 {"/rva":107824,"/size":32,"/vaddr":6442558768,"@id":"FindStringOrdinalStub"}
 {"/rva":124688,"/size":0,"/vaddr":6442575632,"@id":"GetCommandLineA"}
@@ -12,11 +12,11 @@
 {"/rva":315424,"/size":72,"/vaddr":6442766368,"@id":"IsValidUmAlQuraMonth"}
 {"/rva":123056,"/size":144,"/vaddr":6442574000,"@id":"PowerSetRequest"}
 {"/rva":95352,"/size":152,"/vaddr":6442546296,"@id":"SbpIsTraceEnabled"}
-{"/rva":673803,"/size":0,"/vaddr":6443124747,"@id":"SetLastConsoleEventActive"}
+{"/rva":673819,"/size":0,"/vaddr":6443124763,"@id":"SetLastConsoleEventActive"}
 {"/rva":338976,"/size":3540,"/vaddr":6442789920,"@id":"SkipUnsortable"}
 {"/rva":99176,"/size":2724,"/vaddr":6442550120,"@id":"TokenExtCreateEnvironment"}
 {"/rva":109356,"/size":168,"/vaddr":6442560300,"@id":"WerpSetFlags"}
 {"/rva":239120,"/size":0,"/vaddr":6442690064,"@id":"Wow64SuspendThread"}
-{"/rva":682400,"/size":0,"/vaddr":6443133344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":682416,"/size":0,"/vaddr":6443133360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":528408,"/size":0,"/vaddr":6442979352,"@id":"__imp_K32EnumProcessModulesEx"}
 {"/rva":524616,"/size":0,"/vaddr":6442975560,"@id":"__imp_SetThreadErrorMode"}

@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75960,"/size":68,"@id":"SdbReadWORDTagRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29940,"/size":108,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238736,"/size":32,"@id":"WerRegisterAdditionalProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443416,"/size":559,"@id":"WerpRegisterRecovery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447780,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443848,"/size":559,"@id":"WerpRegisterRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448212,"/size":32,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}

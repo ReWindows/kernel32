@@ -11,7 +11,7 @@
 {"/rva":108800,"/size":144,"/vaddr":6442559744,"@id":"GetProcessAffinityMask"}
 {"/rva":232640,"/size":0,"/vaddr":6442683584,"@id":"GetProcessHeaps"}
 {"/rva":129936,"/size":64,"/vaddr":6442580880,"@id":"SetThreadExecutionState"}
-{"/rva":676415,"/size":0,"/vaddr":6443127359,"@id":"SleepConditionVariableCS"}
+{"/rva":676431,"/size":0,"/vaddr":6443127375,"@id":"SleepConditionVariableCS"}
 {"/rva":129024,"/size":0,"/vaddr":6442579968,"@id":"TerminateProcess"}
 {"/rva":533456,"/size":0,"/vaddr":6442984400,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":526136,"/size":0,"/vaddr":6442977080,"@id":"__imp_LoadLibraryW"}

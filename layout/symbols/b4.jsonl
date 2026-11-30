@@ -7,7 +7,7 @@
 {"/rva":369096,"/size":148,"/vaddr":6442820040,"@id":"AllocContext"}
 {"/rva":130656,"/size":64,"/vaddr":6442581600,"@id":"BaseFreeAppCompatDataForProcessWorker"}
 {"/rva":217136,"/size":0,"/vaddr":6442668080,"@id":"BasepJobObjectHeapAlloc"}
-{"/rva":643992,"/size":0,"/vaddr":6443094936,"@id":"CloseThreadpoolWait"}
+{"/rva":644008,"/size":0,"/vaddr":6443094952,"@id":"CloseThreadpoolWait"}
 {"/rva":142496,"/size":16,"/vaddr":6442593440,"@id":"CreateEventA"}
 {"/rva":230992,"/size":0,"/vaddr":6442681936,"@id":"DelayLoadFailureHook"}
 {"/rva":231248,"/size":0,"/vaddr":6442682192,"@id":"EnumDateFormatsExW"}
@@ -16,9 +16,9 @@
 {"/rva":115508,"/size":188,"/vaddr":6442566452,"@id":"QueryRegValue"}
 {"/rva":235264,"/size":64,"/vaddr":6442686208,"@id":"QueryThreadpoolStackInformationStub"}
 {"/rva":145520,"/size":16,"/vaddr":6442596464,"@id":"ReadConsoleOutputA"}
-{"/rva":425408,"/size":96,"/vaddr":6442876352,"@id":"RegisterConsoleOS2"}
+{"/rva":425840,"/size":96,"/vaddr":6442876784,"@id":"RegisterConsoleOS2"}
 {"/rva":133520,"/size":64,"/vaddr":6442584464,"@id":"SetProcessDEPPolicy"}
-{"/rva":682140,"/size":0,"/vaddr":6443133084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":682156,"/size":0,"/vaddr":6443133100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":522792,"/size":0,"/vaddr":6442973736,"@id":"__imp_GetPackageFullName"}
 {"/rva":528088,"/size":0,"/vaddr":6442979032,"@id":"__imp_GetProcessShutdownParameters"}
 {"/rva":532872,"/size":0,"/vaddr":6442983816,"@id":"__imp_RtlQueryEnvironmentVariable"}

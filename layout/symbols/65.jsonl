@@ -1,8 +1,8 @@
 {"/rva":583184,"/size":0,"/vaddr":6443034128,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
 {"/rva":591256,"/size":0,"/vaddr":6443042200,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
 {"/rva":570648,"/size":0,"/vaddr":6443021592,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":432944,"/size":285,"/vaddr":6442883888,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
-{"/rva":447660,"/size":120,"/vaddr":6442898604,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/rva":433376,"/size":285,"/vaddr":6442884320,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
+{"/rva":448092,"/size":120,"/vaddr":6442899036,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/rva":217984,"/size":0,"/vaddr":6442668928,"@id":"BaseDumpAppcompatCacheWorker"}
 {"/rva":145008,"/size":16,"/vaddr":6442595952,"@id":"ClosePseudoConsole"}
 {"/rva":294416,"/size":256,"/vaddr":6442745360,"@id":"ConvertCalDateTimeToSystemTime"}
@@ -10,10 +10,10 @@
 {"/rva":138972,"/size":492,"/vaddr":6442589916,"@id":"IsThisAVolumeName"}
 {"/rva":234944,"/size":0,"/vaddr":6442685888,"@id":"PssWalkMarkerSeekToBeginning"}
 {"/rva":237792,"/size":32,"/vaddr":6442688736,"@id":"SetEnvironmentStringsWStub"}
-{"/rva":421616,"/size":1264,"/vaddr":6442872560,"@id":"TermsrvPutSyncTime"}
-{"/rva":422928,"/size":48,"/vaddr":6442873872,"@id":"TermsrvSyncUserIniFileExt"}
+{"/rva":422048,"/size":1264,"/vaddr":6442872992,"@id":"TermsrvPutSyncTime"}
+{"/rva":423360,"/size":48,"/vaddr":6442874304,"@id":"TermsrvSyncUserIniFileExt"}
 {"/rva":144192,"/size":16,"/vaddr":6442595136,"@id":"UnlockFile"}
-{"/rva":682980,"/size":0,"/vaddr":6443133924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
+{"/rva":682996,"/size":0,"/vaddr":6443133940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
 {"/rva":529144,"/size":0,"/vaddr":6442980088,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":530952,"/size":0,"/vaddr":6442981896,"@id":"__imp_RtlQueryPackageClaims"}
 {"/rva":525160,"/size":0,"/vaddr":6442976104,"@id":"__imp_SetFileTime"}

@@ -1,5 +1,5 @@
 {"/rva":542936,"/size":0,"/vaddr":6442993880,"@id":"??_C@_1BE@PCIFMCPP@?$AA?4?$AAM?$AAa?$AAn?$AAi?$AAf?$AAe?$AAs?$AAt@"}
-{"/rva":482800,"/size":180,"/vaddr":6442933744,"@id":"AslpFileGetVersionAttributes"}
+{"/rva":483232,"/size":180,"/vaddr":6442934176,"@id":"AslpFileGetVersionAttributes"}
 {"/rva":130000,"/size":0,"/vaddr":6442580944,"@id":"BaseIsAppcompatInfrastructureDisabledStub"}
 {"/rva":225408,"/size":32,"/vaddr":6442676352,"@id":"BasepConfigureAppCertDlls"}
 {"/rva":26100,"/size":52,"/vaddr":6442477044,"@id":"CopyCalDateTime"}
@@ -9,7 +9,7 @@
 {"/rva":142172,"/size":12,"/vaddr":6442593116,"@id":"NtMapViewOfSection"}
 {"/rva":229040,"/size":296,"/vaddr":6442679984,"@id":"RaiseInvalid16BitExeError"}
 {"/rva":733740,"/size":0,"/vaddr":6443184684,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUuzfogivkUoryUlyquivUznwGEUkivxlnkOlyq@FaultRepLib"}
-{"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
+{"/rva":682816,"/size":0,"/vaddr":6443133760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
 {"/rva":522632,"/size":0,"/vaddr":6442973576,"@id":"__imp_GlobalFree"}
 {"/rva":525704,"/size":0,"/vaddr":6442976648,"@id":"__imp_HeapSetInformation"}
 {"/rva":524008,"/size":0,"/vaddr":6442974952,"@id":"__imp_SetConsoleScreenBufferInfoEx"}
