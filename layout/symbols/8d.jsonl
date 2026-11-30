@@ -3,7 +3,7 @@
 {"/rva":587604,"/size":0,"/vaddr":6443038548,"@id":"??_C@_13IMODFHAA@?$AA?9@"}
 {"/rva":590856,"/size":0,"/vaddr":6443041800,"@id":"??_C@_1BM@CDOBDDEN@?$AAP?$AAa?$AAr?$AAe?$AAn?$AAt?$AAM?$AAo?$AAn?$AAi?$AAk?$AAe?$AAr@"}
 {"/rva":588616,"/size":0,"/vaddr":6443039560,"@id":"??_C@_1M@OAIKJHEO@?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
-{"/rva":493940,"/size":204,"/vaddr":6442944884,"@id":"AslpFileGetExportName"}
+{"/rva":493956,"/size":204,"/vaddr":6442944900,"@id":"AslpFileGetExportName"}
 {"/rva":756768,"/size":0,"/vaddr":6443207712,"@id":"BasepAppCertDllsList"}
 {"/rva":600096,"/size":0,"/vaddr":6443051040,"@id":"GUID_MSIMAIN_SDB"}
 {"/rva":370480,"/size":48,"/vaddr":6442821424,"@id":"GetAtomNameA"}
@@ -15,7 +15,7 @@
 {"/rva":578296,"/size":0,"/vaddr":6443029240,"@id":"QUERYFILEPROTECTORS_NAME"}
 {"/rva":269024,"/size":112,"/vaddr":6442719968,"@id":"RegisterWowExec"}
 {"/rva":88144,"/size":32,"/vaddr":6442539088,"@id":"RtlLookupFunctionEntryStub"}
-{"/rva":521804,"/size":468,"/vaddr":6442972748,"@id":"SdbpOpenCompressedDatabase"}
+{"/rva":521820,"/size":468,"/vaddr":6442972764,"@id":"SdbpOpenCompressedDatabase"}
 {"/rva":704433,"/size":0,"/vaddr":6443155377,"@id":"TryAcquireSRWLockExclusive"}
 {"/rva":459272,"/size":527,"/vaddr":6442910216,"@id":"WerpRegisterRuntimeExceptionModule"}
 {"/rva":398960,"/size":112,"/vaddr":6442849904,"@id":"WritePrivateProfileStringA"}

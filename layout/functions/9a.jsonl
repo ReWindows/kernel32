@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104624,"/size":32,"@id":"K32GetModuleFileNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158448,"/size":32,"@id":"RegQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135536,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521008,"/size":136,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521024,"/size":136,"@id":"ShimExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448000,"/size":438,"@id":"WerpAddRuntimeDllToPEB"}

@@ -2,7 +2,7 @@
 {"/rva":603856,"/size":0,"/vaddr":6443054800,"@id":"??_C@_0BB@KLMGJDCP@AslPathCleanUstr@"}
 {"/rva":616608,"/size":0,"/vaddr":6443067552,"@id":"??_C@_0CE@KBJLHDOO@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
 {"/rva":561680,"/size":0,"/vaddr":6443012624,"@id":"??_C@_1BK@HGNHJGKH@?$AAL?$AAO?$AAC?$AAA?$AAL?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA@"}
-{"/rva":482136,"/size":100,"/vaddr":6442933080,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/rva":482152,"/size":100,"/vaddr":6442933096,"@id":"AslpPathWildcardFreeMatchNode"}
 {"/rva":437888,"/size":32,"/vaddr":6442888832,"@id":"CloseConsoleHandle"}
 {"/rva":404880,"/size":192,"/vaddr":6442855824,"@id":"CreateFileTransactedA"}
 {"/rva":270160,"/size":0,"/vaddr":6442721104,"@id":"CreateUmsCompletionList"}
@@ -11,7 +11,7 @@
 {"/rva":141308,"/size":104,"/vaddr":6442592252,"@id":"Feature_Servicing_MergeStubPathLeak__private_IsEnabled"}
 {"/rva":370528,"/size":32,"/vaddr":6442821472,"@id":"GlobalAddAtomExA"}
 {"/rva":238704,"/size":544,"/vaddr":6442689648,"@id":"NtVdm64CreateProcessInternalW"}
-{"/procedure_size":83,"/rva":483180,"/size":83,"/vaddr":6442934124,"@id":"RtlStringCopyWorkerW#1"}
+{"/procedure_size":83,"/rva":483196,"/size":83,"/vaddr":6442934140,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"SetCurrentDirectoryW"}
 {"/rva":571144,"/size":0,"/vaddr":6443022088,"@id":"WNF_DEP_OOBE_COMPLETE"}
 {"/rva":709716,"/size":0,"/vaddr":6443160660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}

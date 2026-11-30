@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":137248,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387640,"/size":544,"@id":"BackupWriteAlternateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388428,"/size":300,"@id":"BackupWriteEaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468304,"/size":16,"@id":"BaseCheckAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468320,"/size":16,"@id":"BaseCheckAppcompatCacheWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392128,"/size":96,"@id":"BaseWriteErrorElevationRequiredEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307120,"/size":64,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83904,"/size":80,"@id":"CreateThread"}

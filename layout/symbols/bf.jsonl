@@ -18,9 +18,9 @@
 {"/rva":33548,"/size":92,"/vaddr":6442484492,"@id":"LookupSortIdInfo"}
 {"/rva":695631,"/size":0,"/vaddr":6443146575,"@id":"ReadConsoleInputExA"}
 {"/rva":133904,"/size":16,"/vaddr":6442584848,"@id":"ReadFile"}
-{"/rva":515904,"/size":300,"/vaddr":6442966848,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/rva":515920,"/size":300,"/vaddr":6442966864,"@id":"SdbpCheckMatchingWildcardRegistry"}
 {"/rva":146516,"/size":400,"/vaddr":6442597460,"@id":"SdbpMergeAreTagValuesEqual"}
-{"/rva":507144,"/size":248,"/vaddr":6442958088,"@id":"SdbpOpenDatabaseInMemory"}
+{"/rva":507160,"/size":248,"/vaddr":6442958104,"@id":"SdbpOpenDatabaseInMemory"}
 {"/rva":699175,"/size":0,"/vaddr":6443150119,"@id":"SetConsoleInputExeNameW"}
 {"/rva":130528,"/size":176,"/vaddr":6442581472,"@id":"SetThreadAffinityMask"}
 {"/rva":247904,"/size":32,"/vaddr":6442698848,"@id":"WerRegisterExcludedMemoryBlockStub"}

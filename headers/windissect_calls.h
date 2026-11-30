@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3356156469U || rva >= image_size) return nullptr;
+if (live_timestamp != 3371794536U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "e2fcef663e865697a6d7fac07d1465ef0c02208df257a5bd0e8f42d94e39efc4"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "52ccd0d91bda42c21a250a988c4189315acb37da6b037d0972b51add56ec6615"; }
 
 // RVA 0x1B80; ?AicpImpersonatingCrossSession@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_AicpImpersonatingCrossSession() {
@@ -722,10 +722,10 @@ inline void ProcessInformation_Clear(void* self) {
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x71894; ?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2@Z; PDB internal.
+// RVA 0x718A8; ?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpBuildCreateProcessAttributeList(void* p0, void* p1, void* p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71894U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x718A8U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 

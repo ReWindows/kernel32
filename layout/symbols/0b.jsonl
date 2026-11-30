@@ -1,6 +1,6 @@
 {"/rva":613112,"/size":0,"/vaddr":6443064056,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
 {"/rva":300304,"/size":544,"/vaddr":6442751248,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
-{"/rva":525448,"/size":200,"/vaddr":6442976392,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/rva":525464,"/size":200,"/vaddr":6442976408,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/rva":224992,"/size":160,"/vaddr":6442675936,"@id":"BeepImplementation"}
 {"/rva":404016,"/size":176,"/vaddr":6442854960,"@id":"CopyFileA"}
 {"/rva":242000,"/size":32,"/vaddr":6442692944,"@id":"FatalAppExitAStub"}
@@ -8,7 +8,7 @@
 {"/rva":135904,"/size":16,"/vaddr":6442586848,"@id":"GetConsoleAliasA"}
 {"/rva":93408,"/size":432,"/vaddr":6442544352,"@id":"GetVolumePathNameA"}
 {"/rva":245904,"/size":144,"/vaddr":6442696848,"@id":"RegQueryInfoKeyAStub"}
-{"/rva":483104,"/size":76,"/vaddr":6442934048,"@id":"RtlStringCbCopyNW"}
+{"/rva":483120,"/size":76,"/vaddr":6442934064,"@id":"RtlStringCbCopyNW"}
 {"/procedure_size":32,"/rva":150609,"/size":32,"/vaddr":6442601553,"@id":"ThpCreateRawSnap$filt$0"}
 {"/rva":709396,"/size":0,"/vaddr":6443160340,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":540344,"/size":0,"/vaddr":6442991288,"@id":"__imp_GetNumberOfConsoleInputEvents"}

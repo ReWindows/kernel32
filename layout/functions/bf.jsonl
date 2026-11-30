@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355348,"/size":348,"@id":"InitializeSortInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33548,"/size":92,"@id":"LookupSortIdInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133904,"/size":16,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515904,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515920,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146516,"/size":400,"@id":"SdbpMergeAreTagValuesEqual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507144,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507160,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130528,"/size":176,"@id":"SetThreadAffinityMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277376,"/size":16,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}

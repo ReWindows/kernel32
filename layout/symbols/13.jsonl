@@ -4,7 +4,7 @@
 {"/rva":620112,"/size":0,"/vaddr":6443071056,"@id":"DnsApiDllString"}
 {"/rva":242352,"/size":32,"/vaddr":6442693296,"@id":"GetCurrencyFormatExStub"}
 {"/procedure_size":32,"/rva":149695,"/size":32,"/vaddr":6442600639,"@id":"InternalFindAtom$filt$0"}
-{"/rva":527612,"/size":300,"/vaddr":6442978556,"@id":"IsVolumeOnCSV"}
+{"/rva":527628,"/size":300,"/vaddr":6442978572,"@id":"IsVolumeOnCSV"}
 {"/rva":244912,"/size":0,"/vaddr":6442695856,"@id":"QueryProcessAffinityUpdateMode"}
 {"/rva":647720,"/size":0,"/vaddr":6443098664,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":546184,"/size":0,"/vaddr":6442997128,"@id":"__imp_InitializeSynchronizationBarrier"}

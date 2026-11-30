@@ -5,9 +5,9 @@
 {"/rva":570496,"/size":0,"/vaddr":6443021440,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":344232,"/size":56,"/vaddr":6442795176,"@id":"?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z"}
 {"/rva":666029,"/size":0,"/vaddr":6443116973,"@id":"AddVectoredExceptionHandler"}
-{"/rva":488820,"/size":208,"/vaddr":6442939764,"@id":"AslFileMappingEnsure"}
-{"/rva":481000,"/size":156,"/vaddr":6442931944,"@id":"AslpAllocMatchNode"}
-{"/rva":501312,"/size":512,"/vaddr":6442952256,"@id":"AslpFileVerQueryBlock"}
+{"/rva":488836,"/size":208,"/vaddr":6442939780,"@id":"AslFileMappingEnsure"}
+{"/rva":481016,"/size":156,"/vaddr":6442931960,"@id":"AslpAllocMatchNode"}
+{"/rva":501328,"/size":512,"/vaddr":6442952272,"@id":"AslpFileVerQueryBlock"}
 {"/rva":241136,"/size":32,"/vaddr":6442692080,"@id":"DebugActiveProcessStopStub"}
 {"/rva":101856,"/size":32,"/vaddr":6442552800,"@id":"GetCommandLineAStub"}
 {"/rva":77984,"/size":32,"/vaddr":6442528928,"@id":"GetOverlappedResultStub"}
@@ -17,7 +17,7 @@
 {"/rva":559520,"/size":0,"/vaddr":6443010464,"@id":"MS_Windows_Kernel_AppCompat_Provider"}
 {"/rva":699116,"/size":0,"/vaddr":6443150060,"@id":"SetConsoleInputExeNameA"}
 {"/rva":428704,"/size":948,"/vaddr":6442879648,"@id":"SetVolumeLabelW"}
-{"/procedure_size":170,"/rva":468101,"/size":170,"/vaddr":6442919045,"@id":"WerpReportFaultInternal$fin$0"}
+{"/procedure_size":170,"/rva":468121,"/size":170,"/vaddr":6442919065,"@id":"WerpReportFaultInternal$fin$0"}
 {"/rva":707783,"/size":0,"/vaddr":6443158727,"@id":"__chkstk#1"}
 {"/rva":543920,"/size":0,"/vaddr":6442994864,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":786464,"/size":0,"/vaddr":6443237408,"@id":"__imp_I_RpcExceptionFilter"}

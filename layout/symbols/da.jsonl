@@ -1,7 +1,7 @@
 {"/rva":610184,"/size":0,"/vaddr":6443061128,"@id":"??_C@_0BE@CENIDAKN@AslpFileGetChecksum@"}
 {"/rva":614400,"/size":0,"/vaddr":6443065344,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":336544,"/size":32,"/vaddr":6442787488,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":493328,"/size":130,"/vaddr":6442944272,"@id":"AslpFileGetCrcChecksum"}
+{"/rva":493344,"/size":130,"/vaddr":6442944288,"@id":"AslpFileGetCrcChecksum"}
 {"/rva":103360,"/size":80,"/vaddr":6442554304,"@id":"CheckElevationEnabled"}
 {"/rva":241744,"/size":0,"/vaddr":6442692688,"@id":"EnumResourceTypesExW"}
 {"/rva":125504,"/size":32,"/vaddr":6442576448,"@id":"EnumTimeFormatsExStub"}
@@ -13,11 +13,11 @@
 {"/rva":83352,"/size":88,"/vaddr":6442534296,"@id":"LUAShouldElevate"}
 {"/rva":161996,"/size":61684,"/vaddr":6442612940,"@id":"QuirksLookupByName"}
 {"/rva":106512,"/size":0,"/vaddr":6442557456,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":511280,"/size":752,"/vaddr":6442962224,"@id":"SdbpCheckMatchingFiles"}
+{"/rva":511296,"/size":752,"/vaddr":6442962240,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":145168,"/size":348,"/vaddr":6442596112,"@id":"SdbpGetNextIndexedRecord"}
 {"/rva":134528,"/size":16,"/vaddr":6442585472,"@id":"SetCommBreak"}
 {"/rva":277328,"/size":16,"/vaddr":6442728272,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
-{"/procedure_size":24,"/rva":465972,"/size":24,"/vaddr":6442916916,"@id":"WerpReportExceptionInProcessContext$filt$0"}
+{"/procedure_size":24,"/rva":465992,"/size":24,"/vaddr":6442916936,"@id":"WerpReportExceptionInProcessContext$filt$0"}
 {"/rva":130932,"/size":32,"/vaddr":6442581876,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":708316,"/size":0,"/vaddr":6443159260,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":710296,"/size":0,"/vaddr":6443161240,"@id":"__NULL_IMPORT_DESCRIPTOR"}

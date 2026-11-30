@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389148,"/size":200,"@id":"BackupWriteHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392272,"/size":212,"@id":"BaseDllCheckKeyNotEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468736,"/size":160,"@id":"BasepInitAppCompatData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468752,"/size":160,"@id":"BasepInitAppCompatData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105904,"/size":32,"@id":"BasepReleaseAppXContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405072,"/size":352,"@id":"CreateFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95072,"/size":176,"@id":"CreateJobObjectW"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127328,"/size":32,"@id":"MoveFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131864,"/size":12,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67660,"/size":356,"@id":"SdbReleaseDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507600,"/size":988,"@id":"SdbResolveDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507616,"/size":988,"@id":"SdbResolveDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63688,"/size":72,"@id":"SdbpGetBinaryRuntimePlatform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92768,"/size":40,"@id":"TermsrvDeleteKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269512,"/size":344,"@id":"Upload16BitUTCData"}

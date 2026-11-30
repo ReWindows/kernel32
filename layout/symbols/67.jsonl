@@ -3,7 +3,7 @@
 {"/rva":588352,"/size":0,"/vaddr":6443039296,"@id":"??_C@_1GI@EMBKIOJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":344700,"/size":136,"/vaddr":6442795644,"@id":"?Pack@GregorianCalendar@Calendars@Globalization@Windows@@SA?AUFixedDate@234@HHH@Z"}
 {"/rva":135856,"/size":16,"/vaddr":6442586800,"@id":"AddConsoleAliasW"}
-{"/rva":494692,"/size":632,"/vaddr":6442945636,"@id":"AslpFileGetHeaderAttributesPE"}
+{"/rva":494708,"/size":632,"/vaddr":6442945652,"@id":"AslpFileGetHeaderAttributesPE"}
 {"/rva":86848,"/size":160,"/vaddr":6442537792,"@id":"CreateFileMappingA"}
 {"/rva":135264,"/size":16,"/vaddr":6442586208,"@id":"FillConsoleOutputCharacterW"}
 {"/rva":127392,"/size":32,"/vaddr":6442578336,"@id":"FindNLSStringExStub"}
@@ -16,7 +16,7 @@
 {"/rva":245072,"/size":32,"/vaddr":6442696016,"@id":"RegCopyTreeWStub"}
 {"/rva":698071,"/size":0,"/vaddr":6443149015,"@id":"RestoreLastError"}
 {"/rva":158576,"/size":0,"/vaddr":6442609520,"@id":"RtlUnwind"}
-{"/rva":516448,"/size":80,"/vaddr":6442967392,"@id":"SdbpCheckOSKind"}
+{"/rva":516464,"/size":80,"/vaddr":6442967408,"@id":"SdbpCheckOSKind"}
 {"/rva":134544,"/size":16,"/vaddr":6442585488,"@id":"SetCommConfig"}
 {"/rva":704550,"/size":0,"/vaddr":6443155494,"@id":"TryEnterCriticalSection"}
 {"/rva":277360,"/size":16,"/vaddr":6442728304,"@id":"WerUnregisterMemoryBlockWorker"}

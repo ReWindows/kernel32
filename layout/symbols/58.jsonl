@@ -1,13 +1,13 @@
 {"/rva":580864,"/size":0,"/vaddr":6443031808,"@id":"??_C@_0BM@HJINJKJK@CM_Get_Device_ID_List_SizeW@"}
 {"/rva":607000,"/size":0,"/vaddr":6443057944,"@id":"??_C@_0CJ@PBGCEEG@AslFileMappingGetImageTypeEx?5fa@"}
 {"/rva":560536,"/size":0,"/vaddr":6443011480,"@id":"??_C@_1CG@MEAEOOFP@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN@"}
-{"/rva":503060,"/size":244,"/vaddr":6442954004,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/rva":503076,"/size":244,"/vaddr":6442954020,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/rva":5184,"/size":476,"/vaddr":6442456128,"@id":"BaseReadAppCompatDataForProcessWorker"}
 {"/rva":670600,"/size":0,"/vaddr":6443121544,"@id":"CloseThreadpoolWork"}
 {"/rva":103024,"/size":32,"/vaddr":6442553968,"@id":"HeapSetInformationStub"}
 {"/rva":104272,"/size":0,"/vaddr":6442555216,"@id":"K32GetMappedFileNameW"}
 {"/rva":245872,"/size":0,"/vaddr":6442696816,"@id":"RegNotifyChangeKeyValue"}
-{"/rva":508588,"/size":292,"/vaddr":6442959532,"@id":"SdbpGetCustomSdbFileName"}
+{"/rva":508604,"/size":292,"/vaddr":6442959548,"@id":"SdbpGetCustomSdbFileName"}
 {"/rva":98352,"/size":96,"/vaddr":6442549296,"@id":"SetFileCompletionNotificationModes"}
 {"/rva":34040,"/size":152,"/vaddr":6442484984,"@id":"StringCchCopyExW"}
 {"/procedure_size":96,"/rva":77448,"/size":96,"/vaddr":6442528392,"@id":"StringVPrintfWorkerW"}

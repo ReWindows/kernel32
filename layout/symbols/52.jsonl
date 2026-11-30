@@ -3,7 +3,7 @@
 {"/rva":614232,"/size":0,"/vaddr":6443065176,"@id":"??_C@_0CC@DNOBBHPD@SdbpCreateSearchPathPartsFromPa@"}
 {"/rva":619360,"/size":0,"/vaddr":6443070304,"@id":"??_C@_1KG@EOFJGAPB@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":240128,"/size":0,"/vaddr":6442691072,"@id":"BaseCheckAppcompatCache"}
-{"/rva":525816,"/size":536,"/vaddr":6442976760,"@id":"BasepGetNameNonVolatile"}
+{"/rva":525832,"/size":536,"/vaddr":6442976776,"@id":"BasepGetNameNonVolatile"}
 {"/rva":248288,"/size":96,"/vaddr":6442699232,"@id":"CheckForReadOnlyResourceFilter"}
 {"/rva":133008,"/size":16,"/vaddr":6442583952,"@id":"DeleteFileA"}
 {"/rva":133184,"/size":16,"/vaddr":6442584128,"@id":"FindFirstFileNameW"}
@@ -28,5 +28,5 @@
 {"/rva":547960,"/size":0,"/vaddr":6442998904,"@id":"__imp_RtlCreateEnvironmentEx"}
 {"/rva":545992,"/size":0,"/vaddr":6442996936,"@id":"__imp_SetEvent"}
 {"/rva":620952,"/size":0,"/vaddr":6443071896,"@id":"__real@4071d4cccccccccd"}
-{"/procedure_size":24,"/rva":465919,"/size":24,"/vaddr":6442916863,"@id":"`WerpGetLastError'::`1'::filt$0"}
+{"/procedure_size":24,"/rva":465939,"/size":24,"/vaddr":6442916883,"@id":"`WerpGetLastError'::`1'::filt$0"}
 {"/procedure_size":32,"/rva":461398,"/size":32,"/vaddr":6442912342,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}

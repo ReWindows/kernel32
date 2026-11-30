@@ -2,7 +2,7 @@
 {"/rva":615536,"/size":0,"/vaddr":6443066480,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
 {"/rva":600280,"/size":0,"/vaddr":6443051224,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":604944,"/size":0,"/vaddr":6443055888,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
-{"/rva":502136,"/size":116,"/vaddr":6442953080,"@id":"AslpImageRvaToVa"}
+{"/rva":502152,"/size":116,"/vaddr":6442953096,"@id":"AslpImageRvaToVa"}
 {"/rva":578344,"/size":0,"/vaddr":6443029288,"@id":"ENCRYPTFILEEX_NAME"}
 {"/rva":374928,"/size":304,"/vaddr":6442825872,"@id":"EnumerateLocalComputerNamesA"}
 {"/rva":757288,"/size":0,"/vaddr":6443208232,"@id":"Feature_Servicing_MergeStubPathLeak__private_featureState"}
@@ -11,7 +11,7 @@
 {"/rva":136928,"/size":12,"/vaddr":6442587872,"@id":"NtApphelpCacheControl"}
 {"/rva":90960,"/size":32,"/vaddr":6442541904,"@id":"QueryFullProcessImageNameWStub"}
 {"/rva":537552,"/size":0,"/vaddr":6442988496,"@id":"ResourceDataMatchInstallers"}
-{"/rva":517104,"/size":88,"/vaddr":6442968048,"@id":"SdbpCheckRuntimePlatform"}
+{"/rva":517120,"/size":88,"/vaddr":6442968064,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":705958,"/size":0,"/vaddr":6443156902,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":710096,"/size":0,"/vaddr":6443161040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
 {"/rva":545216,"/size":0,"/vaddr":6442996160,"@id":"__imp_K32GetPerformanceInfo"}

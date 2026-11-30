@@ -9,7 +9,7 @@
 {"/rva":157280,"/size":0,"/vaddr":6442608224,"@id":"GetDateFormatA"}
 {"/rva":244224,"/size":0,"/vaddr":6442695168,"@id":"LocateXStateFeature"}
 {"/rva":131756,"/size":12,"/vaddr":6442582700,"@id":"RtlVirtualUnwind"}
-{"/rva":507392,"/size":208,"/vaddr":6442958336,"@id":"SdbGetPathCustomSdb"}
+{"/rva":507408,"/size":208,"/vaddr":6442958352,"@id":"SdbGetPathCustomSdb"}
 {"/rva":77280,"/size":104,"/vaddr":6442528224,"@id":"StringCbCopyW"}
 {"/rva":247968,"/size":0,"/vaddr":6442698912,"@id":"WerUnregisterAppLocalDump"}
 {"/rva":710156,"/size":0,"/vaddr":6443161100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}

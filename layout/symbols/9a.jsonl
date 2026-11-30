@@ -17,7 +17,7 @@
 {"/rva":158448,"/size":0,"/vaddr":6442609392,"@id":"RegQueryValueExW"}
 {"/rva":697737,"/size":0,"/vaddr":6443148681,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":135536,"/size":16,"/vaddr":6442586480,"@id":"ScrollConsoleScreenBufferW"}
-{"/rva":521008,"/size":136,"/vaddr":6442971952,"@id":"ShimExceptionHandler"}
+{"/rva":521024,"/size":136,"/vaddr":6442971968,"@id":"ShimExceptionHandler"}
 {"/procedure_size":438,"/rva":448000,"/size":438,"/vaddr":6442898944,"@id":"WerpAddRuntimeDllToPEB"}
 {"/rva":541224,"/size":0,"/vaddr":6442992168,"@id":"__imp_ContinueDebugEvent"}
 {"/rva":540368,"/size":0,"/vaddr":6442991312,"@id":"__imp_ReadConsoleInputW"}

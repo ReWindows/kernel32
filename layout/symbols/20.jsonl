@@ -13,7 +13,7 @@
 {"/rva":104176,"/size":0,"/vaddr":6442555120,"@id":"LCIDToLocaleName"}
 {"/rva":158256,"/size":0,"/vaddr":6442609200,"@id":"QueryFullProcessImageNameA"}
 {"/rva":246192,"/size":32,"/vaddr":6442697136,"@id":"RegQueryValueExAStub"}
-{"/rva":483592,"/size":180,"/vaddr":6442934536,"@id":"RtlUnicodeStringCopy"}
+{"/rva":483608,"/size":180,"/vaddr":6442934552,"@id":"RtlUnicodeStringCopy"}
 {"/procedure_size":22,"/rva":149950,"/size":22,"/vaddr":6442600894,"@id":"SdbReleaseDatabase$filt$0"}
 {"/procedure_size":314,"/rva":88532,"/size":314,"/vaddr":6442539476,"@id":"WerpInitPEBStore"}
 {"/rva":541664,"/size":0,"/vaddr":6442992608,"@id":"__imp_FindFirstFileExW"}

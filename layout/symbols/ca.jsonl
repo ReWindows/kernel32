@@ -3,7 +3,7 @@
 {"/rva":607128,"/size":0,"/vaddr":6443058072,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":567800,"/size":0,"/vaddr":6443018744,"@id":"??_C@_0DG@JEGPACJ@Encountered?5a?5merge?5entry?5key?5n@"}
 {"/rva":561392,"/size":0,"/vaddr":6443012336,"@id":"??_C@_1IG@MGFLCOHJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":490092,"/size":1060,"/vaddr":6442941036,"@id":"AslFileAllocAndGetAttributes"}
+{"/rva":490108,"/size":1060,"/vaddr":6442941052,"@id":"AslFileAllocAndGetAttributes"}
 {"/rva":106128,"/size":0,"/vaddr":6442557072,"@id":"DeleteTimerQueueEx"}
 {"/rva":105648,"/size":0,"/vaddr":6442556592,"@id":"FreeLibraryAndExitThread"}
 {"/rva":11700,"/size":140,"/vaddr":6442462644,"@id":"GetAbsoluteDateFromGregorian"}
@@ -15,7 +15,7 @@
 {"/rva":94800,"/size":32,"/vaddr":6442545744,"@id":"IsProcessorFeaturePresentStub"}
 {"/rva":244288,"/size":32,"/vaddr":6442695232,"@id":"MapViewOfFileExNumaStub"}
 {"/rva":121872,"/size":16,"/vaddr":6442572816,"@id":"ReturnMem16Data"}
-{"/rva":509280,"/size":336,"/vaddr":6442960224,"@id":"SdbpGetPathAppraiser"}
+{"/rva":509296,"/size":336,"/vaddr":6442960240,"@id":"SdbpGetPathAppraiser"}
 {"/rva":158928,"/size":32,"/vaddr":6442609872,"@id":"Wow64DisableWow64FsRedirectionStub"}
 {"/rva":541416,"/size":0,"/vaddr":6442992360,"@id":"__imp_ConvertThreadToFiber"}
 {"/rva":540008,"/size":0,"/vaddr":6442990952,"@id":"__imp_EnumUILanguagesW"}

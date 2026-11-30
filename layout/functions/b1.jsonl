@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302540,"/size":452,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339076,"/size":360,"@id":"AbsoluteToHijri"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471164,"/size":320,"@id":"AslDoesDirectoryExistNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472428,"/size":40,"@id":"AslFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495529,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471180,"/size":320,"@id":"AslDoesDirectoryExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472444,"/size":40,"@id":"AslFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495545,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397536,"/size":192,"@id":"GetPrivateProfileSectionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157552,"/size":32,"@id":"GetThreadPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309432,"/size":248,"@id":"GetWeekOfYearFullDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158128,"/size":32,"@id":"LocalUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124936,"/size":536,"@id":"SetVolumeNameForRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441360,"/size":204,"@id":"VDMConsoleOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465884,"/size":35,"@id":"WerpGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465904,"/size":35,"@id":"WerpGetLastError"}

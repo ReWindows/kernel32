@@ -9,7 +9,7 @@
 {"/rva":340928,"/size":92,"/vaddr":6442791872,"@id":"IsHijriLeapYear"}
 {"/rva":334032,"/size":104,"/vaddr":6442784976,"@id":"IsValidHebrewMonth"}
 {"/rva":98512,"/size":32,"/vaddr":6442549456,"@id":"SetEnvironmentVariableWStub"}
-{"/procedure_size":920,"/rva":464116,"/size":920,"/vaddr":6442915060,"@id":"StartCrashVertical"}
+{"/procedure_size":920,"/rva":464136,"/size":920,"/vaddr":6442915080,"@id":"StartCrashVertical"}
 {"/rva":69456,"/size":32,"/vaddr":6442520400,"@id":"WideCharToMultiByteStub"}
 {"/rva":543880,"/size":0,"/vaddr":6442994824,"@id":"__imp_AllocateUserPhysicalPages"}
 {"/rva":542128,"/size":0,"/vaddr":6442993072,"@id":"__imp_FindNextFileNameW"}
