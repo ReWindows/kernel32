@@ -1,5 +1,5 @@
 {"/rva":560016,"/size":0,"/vaddr":6443010960,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":593040,"/size":0,"/vaddr":6443043984,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
+{"/rva":593248,"/size":0,"/vaddr":6443044192,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
 {"/rva":563920,"/size":0,"/vaddr":6443014864,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa@"}
 {"/rva":303204,"/size":120,"/vaddr":6442754148,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
 {"/rva":539344,"/size":0,"/vaddr":6442990288,"@id":"BaseDotExeSuffixName"}
@@ -8,7 +8,7 @@
 {"/rva":134896,"/size":32,"/vaddr":6442585840,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":150656,"/size":16,"/vaddr":6442601600,"@id":"CreateEventExA"}
 {"/rva":151328,"/size":16,"/vaddr":6442602272,"@id":"FindFirstChangeNotificationA"}
-{"/rva":673755,"/size":0,"/vaddr":6443124699,"@id":"GetCurrentPackageInfo"}
+{"/rva":673807,"/size":0,"/vaddr":6443124751,"@id":"GetCurrentPackageInfo"}
 {"/rva":90384,"/size":0,"/vaddr":6442541328,"@id":"GetQueuedCompletionStatus"}
 {"/rva":97984,"/size":0,"/vaddr":6442548928,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":151984,"/size":16,"/vaddr":6442602928,"@id":"GetVolumeInformationW"}
@@ -21,7 +21,7 @@
 {"/rva":140560,"/size":32,"/vaddr":6442591504,"@id":"SearchPathWStub"}
 {"/rva":253664,"/size":32,"/vaddr":6442704608,"@id":"SetProcessWorkingSetSizeExStub"}
 {"/rva":131488,"/size":64,"/vaddr":6442582432,"@id":"SortCloseHandle"}
-{"/rva":577920,"/size":0,"/vaddr":6443028864,"@id":"StorageServerDisallowedHashes"}
+{"/rva":577952,"/size":0,"/vaddr":6443028896,"@id":"StorageServerDisallowedHashes"}
 {"/rva":152960,"/size":16,"/vaddr":6442603904,"@id":"SwitchToFiber"}
 {"/rva":434704,"/size":176,"/vaddr":6442885648,"@id":"TermsrvCheckIniSync"}
 {"/rva":151040,"/size":16,"/vaddr":6442601984,"@id":"WaitForMultipleObjectsEx"}

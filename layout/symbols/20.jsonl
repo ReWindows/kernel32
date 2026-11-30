@@ -1,9 +1,9 @@
-{"/rva":576896,"/size":0,"/vaddr":6443027840,"@id":"??_C@_01FJMABOPO@x@"}
-{"/rva":607432,"/size":0,"/vaddr":6443058376,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
-{"/rva":585400,"/size":0,"/vaddr":6443036344,"@id":"??_C@_0BG@HHJLNODP@TermsrvCreateRegEntry@"}
-{"/rva":583128,"/size":0,"/vaddr":6443034072,"@id":"??_C@_0BN@ECCPHNKE@Failed?5to?5open?5file?5key?5?$FL?$CFd?$FN@"}
-{"/rva":578632,"/size":0,"/vaddr":6443029576,"@id":"??_C@_0CB@COAIKGLK@CertVerifyCertificateChainPolic@"}
-{"/rva":600888,"/size":0,"/vaddr":6443051832,"@id":"??_C@_1BG@LEIPKKKH@?$AA?2?$AAS?$AAy?$AAs?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
+{"/rva":576928,"/size":0,"/vaddr":6443027872,"@id":"??_C@_01FJMABOPO@x@"}
+{"/rva":607496,"/size":0,"/vaddr":6443058440,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
+{"/rva":585432,"/size":0,"/vaddr":6443036376,"@id":"??_C@_0BG@HHJLNODP@TermsrvCreateRegEntry@"}
+{"/rva":583160,"/size":0,"/vaddr":6443034104,"@id":"??_C@_0BN@ECCPHNKE@Failed?5to?5open?5file?5key?5?$FL?$CFd?$FN@"}
+{"/rva":578664,"/size":0,"/vaddr":6443029608,"@id":"??_C@_0CB@COAIKGLK@CertVerifyCertificateChainPolic@"}
+{"/rva":600960,"/size":0,"/vaddr":6443051904,"@id":"??_C@_1BG@LEIPKKKH@?$AA?2?$AAS?$AAy?$AAs?$AAN?$AAa?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":4528,"/size":160,"/vaddr":6442455472,"@id":"ByteMatchGetAppendedData"}
 {"/rva":240560,"/size":320,"/vaddr":6442691504,"@id":"CheckNameLegalDOS8Dot3W"}
 {"/rva":246816,"/size":32,"/vaddr":6442697760,"@id":"EnumResourceLanguagesExAStub"}
@@ -27,6 +27,6 @@
 {"/rva":547696,"/size":0,"/vaddr":6442998640,"@id":"__imp_RtlpConvertCultureNamesToLCIDs"}
 {"/rva":545096,"/size":0,"/vaddr":6442996040,"@id":"__imp_SetThreadGroupAffinity"}
 {"/rva":550112,"/size":0,"/vaddr":6443001056,"@id":"__imp_ZwCreateFile"}
-{"/rva":612968,"/size":0,"/vaddr":6443063912,"@id":"__real@4075430f7b9e0610"}
+{"/rva":613000,"/size":0,"/vaddr":6443063944,"@id":"__real@4075430f7b9e0610"}
 {"/rva":98016,"/size":0,"/vaddr":6442548960,"@id":"lstrcmpiWStub"}
 {"/rva":442744,"/size":232,"/vaddr":6442893688,"@id":"lz_CopyFile"}

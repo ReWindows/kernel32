@@ -1,11 +1,11 @@
-{"/rva":578488,"/size":0,"/vaddr":6443029432,"@id":"??_C@_06EIHDEOEJ@?4rsrc1@"}
-{"/rva":609336,"/size":0,"/vaddr":6443060280,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
-{"/rva":595368,"/size":0,"/vaddr":6443046312,"@id":"??_C@_0M@PBAKELIA@AslFileOpen@"}
-{"/rva":579496,"/size":0,"/vaddr":6443030440,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe@"}
-{"/rva":568992,"/size":0,"/vaddr":6443019936,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":578520,"/size":0,"/vaddr":6443029464,"@id":"??_C@_06EIHDEOEJ@?4rsrc1@"}
+{"/rva":609304,"/size":0,"/vaddr":6443060248,"@id":"??_C@_0BF@JLNLEIIN@Failed?5to?5read?5value@"}
+{"/rva":595352,"/size":0,"/vaddr":6443046296,"@id":"??_C@_0M@PBAKELIA@AslFileOpen@"}
+{"/rva":579528,"/size":0,"/vaddr":6443030472,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":569008,"/size":0,"/vaddr":6443019952,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":142356,"/size":568,"/vaddr":6442593300,"@id":"BaseDllWriteSection"}
 {"/rva":245680,"/size":0,"/vaddr":6442696624,"@id":"ContinueDebugEvent"}
-{"/rva":667908,"/size":0,"/vaddr":6443118852,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":667960,"/size":0,"/vaddr":6443118904,"@id":"DisassociateCurrentThreadFromCallback"}
 {"/rva":247296,"/size":32,"/vaddr":6442698240,"@id":"FindNLSStringStub"}
 {"/rva":403008,"/size":80,"/vaddr":6442853952,"@id":"GetBinaryTypeA"}
 {"/rva":152512,"/size":16,"/vaddr":6442603456,"@id":"GetEnvironmentStringsA"}
@@ -18,5 +18,5 @@
 {"/rva":542008,"/size":0,"/vaddr":6442992952,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":548376,"/size":0,"/vaddr":6442999320,"@id":"__imp_RtlWow64LogMessageInEventLogger"}
 {"/rva":546512,"/size":0,"/vaddr":6442997456,"@id":"__imp_SetLocalTime"}
-{"/rva":613192,"/size":0,"/vaddr":6443064136,"@id":"__real@40ded11f8d4fdf3b"}
+{"/rva":613224,"/size":0,"/vaddr":6443064168,"@id":"__real@40ded11f8d4fdf3b"}
 {"/rva":545128,"/size":0,"/vaddr":6442996072,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

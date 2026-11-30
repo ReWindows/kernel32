@@ -1,9 +1,9 @@
-{"/rva":571192,"/size":0,"/vaddr":6443022136,"@id":"??_C@_0BD@OJMNPICA@?$DL?$CB?$EAInstall?$EA?$CBUTF?98?$CB@"}
-{"/rva":607992,"/size":0,"/vaddr":6443058936,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
-{"/rva":594800,"/size":0,"/vaddr":6443045744,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":599464,"/size":0,"/vaddr":6443050408,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
+{"/rva":571208,"/size":0,"/vaddr":6443022152,"@id":"??_C@_0BD@OJMNPICA@?$DL?$CB?$EAInstall?$EA?$CBUTF?98?$CB@"}
+{"/rva":607944,"/size":0,"/vaddr":6443058888,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
+{"/rva":594824,"/size":0,"/vaddr":6443045768,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":599568,"/size":0,"/vaddr":6443050512,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
 {"/rva":501968,"/size":164,"/vaddr":6442952912,"@id":"AslpImageRvaToVa"}
-{"/rva":575192,"/size":0,"/vaddr":6443026136,"@id":"ENCRYPTFILEEX_NAME"}
+{"/rva":575224,"/size":0,"/vaddr":6443026168,"@id":"ENCRYPTFILEEX_NAME"}
 {"/rva":379408,"/size":304,"/vaddr":6442830352,"@id":"EnumerateLocalComputerNamesA"}
 {"/rva":753280,"/size":0,"/vaddr":6443204224,"@id":"Feature_Servicing_Dcr_22_12_NonSec__private_featureState"}
 {"/rva":133760,"/size":0,"/vaddr":6442584704,"@id":"GetSystemTimeAdjustment"}
@@ -12,7 +12,7 @@
 {"/rva":117680,"/size":32,"/vaddr":6442568624,"@id":"QueryFullProcessImageNameWStub"}
 {"/rva":533632,"/size":0,"/vaddr":6442984576,"@id":"ResourceDataMatchInstallers"}
 {"/rva":517056,"/size":88,"/vaddr":6442968000,"@id":"SdbpCheckRuntimePlatform"}
-{"/rva":698634,"/size":0,"/vaddr":6443149578,"@id":"WaitForThreadpoolWaitCallbacks"}
-{"/rva":702672,"/size":0,"/vaddr":6443153616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
+{"/rva":698764,"/size":0,"/vaddr":6443149708,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":702800,"/size":0,"/vaddr":6443153744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
 {"/rva":545344,"/size":0,"/vaddr":6442996288,"@id":"__imp_K32GetPerformanceInfo"}
 {"/rva":546992,"/size":0,"/vaddr":6442997936,"@id":"api-ms-win-core-windowserrorreporting-l1-1-1_NULL_THUNK_DATA"}

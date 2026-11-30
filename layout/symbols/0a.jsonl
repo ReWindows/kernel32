@@ -1,6 +1,6 @@
-{"/rva":584720,"/size":0,"/vaddr":6443035664,"@id":"??_C@_0BM@KBJFEIEG@TermsrvGetWindowsDirectoryA@"}
-{"/rva":566736,"/size":0,"/vaddr":6443017680,"@id":"??_C@_0CB@CMIBIGNK@AslpFileGetPeExportNameAttribut@"}
-{"/rva":566944,"/size":0,"/vaddr":6443017888,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5re@"}
+{"/rva":584752,"/size":0,"/vaddr":6443035696,"@id":"??_C@_0BM@KBJFEIEG@TermsrvGetWindowsDirectoryA@"}
+{"/rva":566688,"/size":0,"/vaddr":6443017632,"@id":"??_C@_0CB@CMIBIGNK@AslpFileGetPeExportNameAttribut@"}
+{"/rva":566832,"/size":0,"/vaddr":6443017776,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5re@"}
 {"/rva":450712,"/size":88,"/vaddr":6442901656,"@id":"?WerpPathTail@@YAPEBGPEBG@Z"}
 {"/rva":119632,"/size":80,"/vaddr":6442570576,"@id":"BasepCheckWebBladeHashes"}
 {"/procedure_size":1949,"/rva":278164,"/size":1949,"/vaddr":6442729108,"@id":"BuildDcb"}
@@ -16,6 +16,6 @@
 {"/rva":540112,"/size":0,"/vaddr":6442991056,"@id":"__imp_LCIDToLocaleName"}
 {"/rva":549592,"/size":0,"/vaddr":6443000536,"@id":"__imp_NtPowerInformation"}
 {"/rva":549512,"/size":0,"/vaddr":6443000456,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
-{"/rva":612536,"/size":0,"/vaddr":6443063480,"@id":"__real@405461eb851eb852"}
+{"/rva":612568,"/size":0,"/vaddr":6443063512,"@id":"__real@405461eb851eb852"}
 {"/rva":254928,"/size":0,"/vaddr":6442705872,"@id":"lstrcpynA"}
 {"/rva":543696,"/size":0,"/vaddr":6442994640,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}
