@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":433408,"/size":96,"@id":"AddLocalAlternateComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441424,"/size":512,"@id":"BackupGetSparseMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67936,"/size":480,"@id":"BaseDllFindKeyword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354800,"/size":112,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":3696,"@id":"CreateActCtxWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244208,"/size":996,"@id":"GetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360128,"/size":16,"@id":"GetConsoleScreenBufferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270928,"/size":20,"@id":"GetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282640,"/size":32,"@id":"GetWindowsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":40,"@id":"MoveFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234264,"/size":360,"@id":"NlsAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356604,"/size":12,"@id":"NtQueryInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533712,"/size":296,"@id":"SdbpCheckFromStringVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531560,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275456,"/size":32,"@id":"SetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398544,"/size":128,"@id":"SetTapePosition"}
