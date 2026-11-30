@@ -1,10 +1,10 @@
-{"/rva":223392,"/size":16,"/vaddr":6442674336,"@id":"AddScopedPolicyIDAceStub"}
-{"/procedure_size":69,"/rva":289292,"/size":69,"/vaddr":6442740236,"@id":"CopyLangDataFromReg"}
-{"/procedure_size":24,"/rva":374447,"/size":24,"/vaddr":6442825391,"@id":"DeleteFileTransactedW$fin$0"}
-{"/rva":225056,"/size":0,"/vaddr":6442676000,"@id":"GetDateFormatA"}
-{"/rva":128000,"/size":0,"/vaddr":6442578944,"@id":"LocateXStateFeature"}
-{"/rva":139340,"/size":20,"/vaddr":6442590284,"@id":"RtlVirtualUnwind"}
-{"/rva":78344,"/size":124,"/vaddr":6442529288,"@id":"StringCbCopyW"}
+{"/rva":223024,"/size":16,"/vaddr":6442673968,"@id":"AddScopedPolicyIDAceStub"}
+{"/procedure_size":69,"/rva":289020,"/size":69,"/vaddr":6442739964,"@id":"CopyLangDataFromReg"}
+{"/procedure_size":24,"/rva":374175,"/size":24,"/vaddr":6442825119,"@id":"DeleteFileTransactedW$fin$0"}
+{"/rva":224688,"/size":0,"/vaddr":6442675632,"@id":"GetDateFormatA"}
+{"/rva":128624,"/size":0,"/vaddr":6442579568,"@id":"LocateXStateFeature"}
+{"/rva":139964,"/size":20,"/vaddr":6442590908,"@id":"RtlVirtualUnwind"}
+{"/rva":78968,"/size":124,"/vaddr":6442529912,"@id":"StringCbCopyW"}
 {"/rva":483576,"/size":0,"/vaddr":6442934520,"@id":"__imp_ExpandEnvironmentStringsA"}
 {"/rva":481576,"/size":0,"/vaddr":6442932520,"@id":"__imp_ReadFileScatter"}
 {"/rva":485728,"/size":0,"/vaddr":6442936672,"@id":"__imp_SetComputerNameA"}
