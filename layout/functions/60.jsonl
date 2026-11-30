@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":335416,"/size":104,"@id":"AdjustPersianMonths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65656,"/size":216,"@id":"AslRegistryGetKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409760,"/size":192,"@id":"CreateSymbolicLinkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335528,"/size":104,"@id":"AdjustPersianMonths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65700,"/size":216,"@id":"AslRegistryGetKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409872,"/size":192,"@id":"CreateSymbolicLinkA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"GlobalAddAtomExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9936,"/size":32,"@id":"GlobalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101152,"/size":32,"@id":"K32GetModuleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101200,"/size":32,"@id":"K32GetModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61836,"/size":68,"@id":"SdbpReadMappedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105216,"/size":32,"@id":"SetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105264,"/size":32,"@id":"SetThreadPriorityBoost"}

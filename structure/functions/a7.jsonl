@@ -7,6 +7,7 @@
 {"@id":"GetFinalPathNameByHandleA","symbol_ids":["GetFinalPathNameByHandleA"]}
 {"@id":"IsNLSDefinedString","symbol_ids":["IsNLSDefinedString","IsNLSDefinedStringStub"]}
 {"@id":"IsThisARootDirectory","symbol_ids":["IsThisARootDirectory"]}
+{"@id":"QuirksGetNameHash","symbol_ids":["QuirksGetNameHash"]}
 {"@id":"RegisterApplicationRecoveryCallback","symbol_ids":["RegisterApplicationRecoveryCallback"]}
 {"@id":"SdbpGetMatchingTextAttributes","symbol_ids":["SdbpGetMatchingTextAttributes"]}
 {"@id":"SetFileShortNameW","symbol_ids":["SetFileShortNameW"]}
