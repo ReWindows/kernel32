@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208108,"/size":292,"@id":"AppModelPolicy_GetPolicy_Internal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364032,"/size":48,"@id":"GlobalUnfix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376816,"/size":336,"@id":"LZCreateFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356576,"/size":16,"@id":"LocalFileTimeToFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280000,"/size":16,"@id":"SetHandleCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248880,"/size":32,"@id":"SetThreadErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246496,"/size":32,"@id":"SizeofResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246376,"/size":56,"@id":"ULongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78200,"/size":84,"@id":"UmAlQuraToAbsolute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":384,"@id":"EnterUmsSchedulingMode"}
