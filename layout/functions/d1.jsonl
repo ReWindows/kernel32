@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140336,"/size":16,"@id":"CreateFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224736,"/size":16,"@id":"EnumSystemLocalesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":820,"@id":"GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304548,"/size":212,"@id":"HebrewToGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311468,"/size":112,"@id":"IsHijriLeapDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112944,"/size":16,"@id":"LockResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140960,"/size":16,"@id":"CreateFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224368,"/size":16,"@id":"EnumSystemLocalesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38304,"/size":820,"@id":"GetDateFormatWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304276,"/size":212,"@id":"HebrewToGregorian"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311196,"/size":112,"@id":"IsHijriLeapDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113568,"/size":16,"@id":"LockResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":48,"@id":"QuirkIsEnabledForPackage2Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227968,"/size":16,"@id":"RtlRaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108352,"/size":16,"@id":"UnregisterApplicationRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227600,"/size":16,"@id":"RtlRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108976,"/size":16,"@id":"UnregisterApplicationRestart"}
