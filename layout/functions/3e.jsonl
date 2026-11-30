@@ -1,3 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":160,"@id":"FormatApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10624,"/size":160,"@id":"GetPackagePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":16,"@id":"LZClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84316,"/size":564,"@id":"AdjustMonthsInTwelveMonthCalendars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390488,"/size":232,"@id":"AslpFileGet16BitDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189616,"/size":128,"@id":"CmdBatNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405376,"/size":16,"@id":"GetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405520,"/size":16,"@id":"GetCommState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232704,"/size":192,"@id":"GetMaximumProcessorCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362240,"/size":20,"@id":"GetProcessVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266368,"/size":32,"@id":"GetSystemDefaultLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284320,"/size":20,"@id":"HeapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204408,"/size":72,"@id":"InstallDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400112,"/size":208,"@id":"LZClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402752,"/size":12,"@id":"RtlMoveMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405168,"/size":16,"@id":"UnlockFileEx"}

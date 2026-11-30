@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":234540,"/size":36,"@id":"?MuWrite@@YAKHPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501988,"/size":448,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506596,"/size":664,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181424,"/size":136,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472352,"/size":192,"@id":"CopyFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109764,"/size":88,"@id":"CptpQuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520328,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922054__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407040,"/size":16,"@id":"GetConsoleAliasExesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479504,"/size":288,"@id":"GetSystemPowerStatus2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246672,"/size":32,"@id":"GlobalMemoryStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403616,"/size":16,"@id":"OpenWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406768,"/size":16,"@id":"SetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400640,"/size":32,"@id":"WerRegisterExcludedMemoryBlock"}

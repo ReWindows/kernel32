@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5854,"/size":18,"@id":"__imp_load_GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163628,"/size":5536,"@id":"BaseCheckVDMp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542971,"/size":90,"@id":"BaseDllWriteApplicationVariables$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253120,"/size":112,"@id":"CreateProcessW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418608,"/size":32,"@id":"GetFileInformationByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253424,"/size":32,"@id":"QueryFullProcessImageNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422208,"/size":32,"@id":"SetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79552,"/size":188,"@id":"UpdateGregBasedYearAndEra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408241,"/size":18,"@id":"__imp_load_RpcStringFreeW"}

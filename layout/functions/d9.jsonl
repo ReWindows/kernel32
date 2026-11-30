@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17762,"/size":18,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339652,"/size":160,"@id":"?WerpGetProcessArchitecture@@YAJPEAXPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201996,"/size":80,"@id":"ComputeRequestSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260032,"/size":912,"@id":"GetBinaryTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100784,"/size":276,"@id":"GetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262352,"/size":32,"@id":"GetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153392,"/size":912,"@id":"LZDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262480,"/size":32,"@id":"NormalizeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160912,"/size":128,"@id":"OpenSemaphoreA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290784,"/size":96,"@id":"SortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422608,"/size":32,"@id":"WerUnregisterCustomMetadata"}
