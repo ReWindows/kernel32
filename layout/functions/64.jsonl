@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309108,"/size":96,"@id":"??$PolynomialSum@PEBNN@CalendricalCalculations@Calendars@Globalization@Windows@@YANPEBN0N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238000,"/size":56,"@id":"BaseDestroyVDMEnvironment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146118,"/size":32,"@id":"BaseDllMapResourceIdA$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17772,"/size":568,"@id":"BaseDllReadVariableValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53888,"/size":1288,"@id":"BasepCheckWinSaferRestrictions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239408,"/size":144,"@id":"ExitVDM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139936,"/size":16,"@id":"GetDriveTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109312,"/size":16,"@id":"GetThreadPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146389,"/size":32,"@id":"GlobalLock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285576,"/size":72,"@id":"Internal_AllowTestSign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138388,"/size":12,"@id":"RtlAllocateHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141040,"/size":16,"@id":"SetCommTimeouts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388320,"/size":32,"@id":"SetFirmwareEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26597,"/size":139,"@id":"__imp_load_RegisterApplicationRestart"}
