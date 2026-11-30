@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":71300,"/size":123,"@id":"?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517964,"/size":324,"@id":"GetExtents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159936,"/size":16,"@id":"GetNumberFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152136,"/size":248,"@id":"HasDriveDeviceMapImpersonated"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436104,"/size":156,"@id":"NTVDMProviderUnderCriticalSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112304,"/size":32,"@id":"OutputDebugStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242800,"/size":32,"@id":"SetTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421600,"/size":112,"@id":"UnregisterWaitUntilOOBECompleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70852,"/size":123,"@id":"?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514012,"/size":324,"@id":"GetExtents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155536,"/size":16,"@id":"GetNumberFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432152,"/size":156,"@id":"NTVDMProviderUnderCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111392,"/size":32,"@id":"OutputDebugStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238496,"/size":32,"@id":"SetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417648,"/size":112,"@id":"UnregisterWaitUntilOOBECompleted"}
