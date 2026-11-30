@@ -1,6 +1,6 @@
-{"/rva":57758,"/size":0,"/vaddr":6442508702,"@id":"DeleteTimerQueueEx"}
-{"/rva":67468,"/size":0,"/vaddr":6442518412,"@id":"FreeLibraryAndExitThread"}
-{"/rva":79070,"/size":0,"/vaddr":6442530014,"@id":"GetLongPathNameTransactedW"}
-{"/rva":79960,"/size":0,"/vaddr":6442530904,"@id":"GetModuleHandleExW"}
-{"/rva":80167,"/size":0,"/vaddr":6442531111,"@id":"GetNLSVersionEx"}
+{"/rva":57748,"/size":0,"/vaddr":6442508692,"@id":"DeleteTimerQueueEx"}
+{"/rva":67458,"/size":0,"/vaddr":6442518402,"@id":"FreeLibraryAndExitThread"}
+{"/rva":79060,"/size":0,"/vaddr":6442530004,"@id":"GetLongPathNameTransactedW"}
+{"/rva":79950,"/size":0,"/vaddr":6442530894,"@id":"GetModuleHandleExW"}
+{"/rva":80157,"/size":0,"/vaddr":6442531101,"@id":"GetNLSVersionEx"}
 {"/procedure_size":18,"/rva":17780,"/size":18,"/vaddr":6442468724,"@id":"__DllMainCRTStartup$filt$4"}

@@ -1,7 +1,7 @@
 {"/rva":26992,"/size":0,"/vaddr":6442477936,"@id":"??_C@_0BI@OFOMFECC@CreateUmsCompletionList@"}
-{"/rva":54381,"/size":0,"/vaddr":6442505325,"@id":"CreateProcessW"}
-{"/rva":76599,"/size":0,"/vaddr":6442527543,"@id":"GetFileInformationByName"}
-{"/rva":107326,"/size":0,"/vaddr":6442558270,"@id":"QueryFullProcessImageNameW"}
-{"/rva":122153,"/size":0,"/vaddr":6442573097,"@id":"SetSystemTime"}
+{"/rva":54371,"/size":0,"/vaddr":6442505315,"@id":"CreateProcessW"}
+{"/rva":76589,"/size":0,"/vaddr":6442527533,"@id":"GetFileInformationByName"}
+{"/rva":107229,"/size":0,"/vaddr":6442558173,"@id":"QueryFullProcessImageNameW"}
+{"/rva":122056,"/size":0,"/vaddr":6442573000,"@id":"SetSystemTime"}
 {"/rva":139368,"/size":0,"/vaddr":6442590312,"@id":"__dllonexit_data"}
 {"/rva":5854,"/size":18,"/vaddr":6442456798,"@id":"__imp_load_GetApplicationUserModelId"}

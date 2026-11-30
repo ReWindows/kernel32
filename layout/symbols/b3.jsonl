@@ -1,8 +1,8 @@
-{"/rva":51606,"/size":0,"/vaddr":6442502550,"@id":"CreateDirectoryExA"}
-{"/rva":73009,"/size":0,"/vaddr":6442523953,"@id":"GetCurrentActCtx"}
-{"/rva":95061,"/size":0,"/vaddr":6442546005,"@id":"InitializeContext2"}
-{"/rva":103046,"/size":0,"/vaddr":6442553990,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/rva":124747,"/size":0,"/vaddr":6442575691,"@id":"SetUserGeoName"}
+{"/rva":51596,"/size":0,"/vaddr":6442502540,"@id":"CreateDirectoryExA"}
+{"/rva":72999,"/size":0,"/vaddr":6442523943,"@id":"GetCurrentActCtx"}
+{"/rva":94964,"/size":0,"/vaddr":6442545908,"@id":"InitializeContext2"}
+{"/rva":102949,"/size":0,"/vaddr":6442553893,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/rva":124650,"/size":0,"/vaddr":6442575594,"@id":"SetUserGeoName"}
 {"/rva":13408,"/size":80,"/vaddr":6442464352,"@id":"WerRegisterRuntimeExceptionModuleWorker_Forwarder"}
 {"/rva":13680,"/size":80,"/vaddr":6442464624,"@id":"WerUnregisterRuntimeExceptionModuleWorker_Forwarder"}
 {"/rva":25088,"/size":0,"/vaddr":6442476032,"@id":"__imp_GetProcessHeap"}

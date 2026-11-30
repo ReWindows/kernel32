@@ -1,8 +1,8 @@
 {"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"CopyLZFile"}
-{"/rva":56105,"/size":0,"/vaddr":6442507049,"@id":"CreateWaitableTimerExA"}
-{"/rva":62078,"/size":0,"/vaddr":6442513022,"@id":"EnumUILanguagesA"}
-{"/rva":65894,"/size":0,"/vaddr":6442516838,"@id":"FindResourceExW"}
-{"/rva":80446,"/size":0,"/vaddr":6442531390,"@id":"GetNamedPipeClientProcessId"}
-{"/rva":93861,"/size":0,"/vaddr":6442544805,"@id":"HeapCompact"}
-{"/rva":110859,"/size":0,"/vaddr":6442561803,"@id":"RegisterBadMemoryNotification"}
+{"/rva":56095,"/size":0,"/vaddr":6442507039,"@id":"CreateWaitableTimerExA"}
+{"/rva":62068,"/size":0,"/vaddr":6442513012,"@id":"EnumUILanguagesA"}
+{"/rva":65884,"/size":0,"/vaddr":6442516828,"@id":"FindResourceExW"}
+{"/rva":80436,"/size":0,"/vaddr":6442531380,"@id":"GetNamedPipeClientProcessId"}
+{"/rva":93764,"/size":0,"/vaddr":6442544708,"@id":"HeapCompact"}
+{"/rva":110762,"/size":0,"/vaddr":6442561706,"@id":"RegisterBadMemoryNotification"}
 {"/rva":25336,"/size":0,"/vaddr":6442476280,"@id":"ntdll_NULL_THUNK_DATA"}

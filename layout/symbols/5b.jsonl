@@ -1,7 +1,7 @@
-{"/rva":53134,"/size":0,"/vaddr":6442504078,"@id":"CreateHardLinkTransactedW"}
-{"/rva":98288,"/size":0,"/vaddr":6442549232,"@id":"K32EnumProcesses"}
-{"/rva":111318,"/size":0,"/vaddr":6442562262,"@id":"ReleaseActCtx"}
-{"/rva":116903,"/size":0,"/vaddr":6442567847,"@id":"SetConsoleTitleA"}
-{"/rva":126995,"/size":0,"/vaddr":6442577939,"@id":"TransactNamedPipe"}
+{"/rva":53124,"/size":0,"/vaddr":6442504068,"@id":"CreateHardLinkTransactedW"}
+{"/rva":98191,"/size":0,"/vaddr":6442549135,"@id":"K32EnumProcesses"}
+{"/rva":111221,"/size":0,"/vaddr":6442562165,"@id":"ReleaseActCtx"}
+{"/rva":116806,"/size":0,"/vaddr":6442567750,"@id":"SetConsoleTitleA"}
+{"/rva":126898,"/size":0,"/vaddr":6442577842,"@id":"TransactNamedPipe"}
 {"/rva":12784,"/size":144,"/vaddr":6442463728,"@id":"UpdateResourceW_Forwarder"}
-{"/rva":133910,"/size":0,"/vaddr":6442584854,"@id":"WriteFile"}
+{"/rva":133813,"/size":0,"/vaddr":6442584757,"@id":"WriteFile"}

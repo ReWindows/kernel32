@@ -1,7 +1,7 @@
-{"/rva":63830,"/size":0,"/vaddr":6442514774,"@id":"FindAtomW"}
-{"/rva":77188,"/size":0,"/vaddr":6442528132,"@id":"GetFirmwareEnvironmentVariableA"}
-{"/rva":93515,"/size":0,"/vaddr":6442544459,"@id":"GlobalUnlock"}
-{"/rva":102696,"/size":0,"/vaddr":6442553640,"@id":"MoveFileW"}
-{"/rva":114081,"/size":0,"/vaddr":6442565025,"@id":"RtlLookupFunctionEntry"}
-{"/rva":115136,"/size":0,"/vaddr":6442566080,"@id":"SetCalendarInfoW"}
-{"/rva":132485,"/size":0,"/vaddr":6442583429,"@id":"WerUnregisterRuntimeExceptionModule"}
+{"/rva":63820,"/size":0,"/vaddr":6442514764,"@id":"FindAtomW"}
+{"/rva":77178,"/size":0,"/vaddr":6442528122,"@id":"GetFirmwareEnvironmentVariableA"}
+{"/rva":93418,"/size":0,"/vaddr":6442544362,"@id":"GlobalUnlock"}
+{"/rva":102599,"/size":0,"/vaddr":6442553543,"@id":"MoveFileW"}
+{"/rva":113984,"/size":0,"/vaddr":6442564928,"@id":"RtlLookupFunctionEntry"}
+{"/rva":115039,"/size":0,"/vaddr":6442565983,"@id":"SetCalendarInfoW"}
+{"/rva":132388,"/size":0,"/vaddr":6442583332,"@id":"WerUnregisterRuntimeExceptionModule"}

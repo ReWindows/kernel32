@@ -1,6 +1,6 @@
-{"/rva":52234,"/size":0,"/vaddr":6442503178,"@id":"CreateFiberEx"}
-{"/rva":63288,"/size":0,"/vaddr":6442514232,"@id":"FillConsoleOutputAttribute"}
-{"/rva":67778,"/size":0,"/vaddr":6442518722,"@id":"FreeUserPhysicalPages"}
-{"/rva":112273,"/size":0,"/vaddr":6442563217,"@id":"RemoveDllDirectory"}
+{"/rva":52224,"/size":0,"/vaddr":6442503168,"@id":"CreateFiberEx"}
+{"/rva":63278,"/size":0,"/vaddr":6442514222,"@id":"FillConsoleOutputAttribute"}
+{"/rva":67768,"/size":0,"/vaddr":6442518712,"@id":"FreeUserPhysicalPages"}
+{"/rva":112176,"/size":0,"/vaddr":6442563120,"@id":"RemoveDllDirectory"}
 {"/rva":13760,"/size":112,"/vaddr":6442464704,"@id":"WerpNotifyLoadStringResourceWorker_Forwarder"}
 {"/rva":5764,"/size":18,"/vaddr":6442456708,"@id":"__imp_load_PackageNameAndPublisherIdFromFamilyName"}

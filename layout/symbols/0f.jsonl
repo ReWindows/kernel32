@@ -1,8 +1,8 @@
 {"/rva":4966,"/size":14,"/vaddr":6442455910,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"AppPolicyGetCreateFileAccess"}
-{"/rva":55204,"/size":0,"/vaddr":6442506148,"@id":"CreateThread"}
+{"/rva":55194,"/size":0,"/vaddr":6442506138,"@id":"CreateThread"}
 {"/rva":12560,"/size":0,"/vaddr":6442463504,"@id":"EndUpdateResourceW"}
-{"/rva":95978,"/size":0,"/vaddr":6442546922,"@id":"InterlockedPopEntrySList"}
-{"/rva":101203,"/size":0,"/vaddr":6442552147,"@id":"LocalFlags"}
-{"/rva":124034,"/size":0,"/vaddr":6442574978,"@id":"SetThreadpoolThreadMaximum"}
+{"/rva":95881,"/size":0,"/vaddr":6442546825,"@id":"InterlockedPopEntrySList"}
+{"/rva":101106,"/size":0,"/vaddr":6442552050,"@id":"LocalFlags"}
+{"/rva":123937,"/size":0,"/vaddr":6442574881,"@id":"SetThreadpoolThreadMaximum"}
 {"/rva":25144,"/size":0,"/vaddr":6442476088,"@id":"__imp_EnumResourceTypesExW"}
