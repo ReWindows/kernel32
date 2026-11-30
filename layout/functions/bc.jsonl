@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":556,"@id":"AslPathIsTemporaryDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134576,"/size":16,"@id":"CreatePseudoConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135680,"/size":16,"@id":"GetConsoleAliasesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134608,"/size":16,"@id":"CreatePseudoConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135712,"/size":16,"@id":"GetConsoleAliasesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":264,"@id":"GetGeoInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243472,"/size":32,"@id":"GetMemoryErrorHandlingCapabilities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330600,"/size":140,"@id":"GetUmAlQuraDayOfYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250288,"/size":224,"@id":"LZCloseFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":32,"@id":"MultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245664,"/size":32,"@id":"QueryActCtxSettingsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243632,"/size":32,"@id":"GetMemoryErrorHandlingCapabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330760,"/size":140,"@id":"GetUmAlQuraDayOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250448,"/size":224,"@id":"LZCloseFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68992,"/size":32,"@id":"MultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245824,"/size":32,"@id":"QueryActCtxSettingsW"}
