@@ -1,10 +1,10 @@
 {"/rva":7632,"/size":128,"/vaddr":6442458576,"@id":"AppPolicyGetMediaFoundationCodecLoading_Forwarder"}
-{"/rva":84313,"/size":0,"/vaddr":6442535257,"@id":"GetProcessShutdownParameters"}
+{"/rva":84323,"/size":0,"/vaddr":6442535267,"@id":"GetProcessShutdownParameters"}
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"GetStagedPackagePathByFullName"}
-{"/rva":88632,"/size":0,"/vaddr":6442539576,"@id":"GetThreadEnabledXStateFeatures"}
-{"/rva":89848,"/size":0,"/vaddr":6442540792,"@id":"GetThreadUILanguage"}
+{"/rva":88725,"/size":0,"/vaddr":6442539669,"@id":"GetThreadEnabledXStateFeatures"}
+{"/rva":89941,"/size":0,"/vaddr":6442540885,"@id":"GetThreadUILanguage"}
 {"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsWerpNotifyLoadStringResourceWorkerPresent"}
-{"/rva":106875,"/size":0,"/vaddr":6442557819,"@id":"QueryActCtxW"}
-{"/rva":108523,"/size":0,"/vaddr":6442559467,"@id":"QueueUserAPC2"}
-{"/rva":117428,"/size":0,"/vaddr":6442568372,"@id":"SetDllDirectoryA"}
+{"/rva":106968,"/size":0,"/vaddr":6442557912,"@id":"QueryActCtxW"}
+{"/rva":108616,"/size":0,"/vaddr":6442559560,"@id":"QueueUserAPC2"}
+{"/rva":117521,"/size":0,"/vaddr":6442568465,"@id":"SetDllDirectoryA"}
 {"/rva":27360,"/size":0,"/vaddr":6442478304,"@id":"__pfnDefaultDliFailureHook2"}

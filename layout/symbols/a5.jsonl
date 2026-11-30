@@ -1,7 +1,7 @@
-{"/rva":59303,"/size":0,"/vaddr":6442510247,"@id":"EnterSynchronizationBarrier"}
-{"/rva":66020,"/size":0,"/vaddr":6442516964,"@id":"FindStringOrdinal"}
-{"/rva":88408,"/size":0,"/vaddr":6442539352,"@id":"GetTempPathW"}
-{"/rva":93961,"/size":0,"/vaddr":6442544905,"@id":"HeapLock"}
+{"/rva":59313,"/size":0,"/vaddr":6442510257,"@id":"EnterSynchronizationBarrier"}
+{"/rva":66030,"/size":0,"/vaddr":6442516974,"@id":"FindStringOrdinal"}
+{"/rva":88501,"/size":0,"/vaddr":6442539445,"@id":"GetTempPathW"}
+{"/rva":94054,"/size":0,"/vaddr":6442544998,"@id":"HeapLock"}
 {"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"IsEndUpdateResourceWPresent"}
 {"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"IsUpdateResourceAPresent"}
-{"/rva":112797,"/size":0,"/vaddr":6442563741,"@id":"ResetWriteWatch"}
+{"/rva":112890,"/size":0,"/vaddr":6442563834,"@id":"ResetWriteWatch"}
