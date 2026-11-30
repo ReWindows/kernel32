@@ -1,10 +1,2 @@
-{"@id":"BasepGetPreferExternalManifestConfig","symbol_ids":["BasepGetPreferExternalManifestConfig"]}
-{"@id":"FindFirstVolumeA","symbol_ids":["FindFirstVolumeA"]}
-{"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
-{"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx","GetNumberFormatExStub"]}
-{"@id":"MapViewOfFileExNuma","symbol_ids":["MapViewOfFileExNuma","MapViewOfFileExNumaStub"]}
-{"@id":"QueryThreadpoolStackInformation","symbol_ids":["QueryThreadpoolStackInformation","QueryThreadpoolStackInformationStub"]}
-{"@id":"RegDeleteTreeA","symbol_ids":["RegDeleteTreeA","RegDeleteTreeAStub"]}
-{"@id":"SXSEnumProc","symbol_ids":["SXSEnumProc"]}
-{"@id":"UmsThreadYield","symbol_ids":["UmsThreadYield"]}
-{"@id":"WerpGetRestartCommandLine","symbol_ids":["WerpGetRestartCommandLine"]}
+{"@id":"UmsThreadYield","symbol_ids":["UmsThreadYield","UmsThreadYield_Forwarder"]}
+{"@id":"__imp_load_PackageFamilyNameFromId","symbol_ids":["__imp_load_PackageFamilyNameFromId"]}
