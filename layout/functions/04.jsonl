@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6538,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429416,"/size":384,"@id":"?GetPrintfFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140580,"/size":73,"@id":"?NotifyUseStringResource@CMessageMapper@FSPErrorMessages@@QEAAJPEAUtagWerStringResourceData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417488,"/size":128,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150496,"/size":16,"@id":"GetFinalPathNameByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353184,"/size":96,"@id":"RemoveLocalAlternateComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95616,"/size":48,"@id":"_llseek"}
