@@ -6,11 +6,11 @@
 {"/rva":590070,"/size":0,"/vaddr":6443041014,"@id":"CloseThreadpoolTimer"}
 {"/rva":305104,"/size":64,"/vaddr":6442756048,"@id":"DeleteVolumeMountPointA"}
 {"/rva":122768,"/size":0,"/vaddr":6442573712,"@id":"GetCPInfo"}
-{"/rva":372960,"/size":76,"/vaddr":6442823904,"@id":"GetGregBasedDayOfYear"}
+{"/rva":372936,"/size":76,"/vaddr":6442823880,"@id":"GetGregBasedDayOfYear"}
 {"/rva":136128,"/size":0,"/vaddr":6442587072,"@id":"GetModuleHandleExA"}
 {"/rva":115120,"/size":16,"/vaddr":6442566064,"@id":"GlobalAllocStub"}
-{"/procedure_size":154,"/rva":389740,"/size":154,"/vaddr":6442840684,"@id":"IsGeoIDExcluded"}
-{"/rva":380748,"/size":152,"/vaddr":6442831692,"@id":"IsValidHebrewDateTime"}
+{"/procedure_size":154,"/rva":389708,"/size":154,"/vaddr":6442840652,"@id":"IsGeoIDExcluded"}
+{"/rva":380724,"/size":152,"/vaddr":6442831668,"@id":"IsValidHebrewDateTime"}
 {"/rva":105648,"/size":0,"/vaddr":6442556592,"@id":"LocalAlloc"}
 {"/rva":506016,"/size":0,"/vaddr":6442956960,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
 {"/rva":274800,"/size":16,"/vaddr":6442725744,"@id":"RegSaveKeyExAStub"}

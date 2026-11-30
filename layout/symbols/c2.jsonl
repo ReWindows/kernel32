@@ -10,12 +10,12 @@
 {"/rva":282416,"/size":224,"/vaddr":6442733360,"@id":"Heap32ListNext"}
 {"/rva":608068,"/size":0,"/vaddr":6443059012,"@id":"IsProcessCritical"}
 {"/rva":611157,"/size":0,"/vaddr":6443062101,"@id":"PackageFullNameFromId"}
-{"/rva":447856,"/size":176,"/vaddr":6442898800,"@id":"SdbGetAppPatchDirEx"}
+{"/rva":447824,"/size":176,"/vaddr":6442898768,"@id":"SdbGetAppPatchDirEx"}
 {"/rva":129440,"/size":64,"/vaddr":6442580384,"@id":"TermsrvDeleteValue"}
 {"/rva":670016,"/size":0,"/vaddr":6443120960,"@id":"TimerData"}
 {"/rva":122880,"/size":16,"/vaddr":6442573824,"@id":"VirtualProtectStub"}
 {"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"WerSetFlags"}
-{"/procedure_size":22,"/rva":427779,"/size":22,"/vaddr":6442878723,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
+{"/procedure_size":22,"/rva":427747,"/size":22,"/vaddr":6442878691,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
 {"/rva":480976,"/size":0,"/vaddr":6442931920,"@id":"__imp_CompareStringEx"}
 {"/rva":475144,"/size":0,"/vaddr":6442926088,"@id":"__imp_GetPackageId"}
 {"/rva":480264,"/size":0,"/vaddr":6442931208,"@id":"__imp_K32GetMappedFileNameW"}

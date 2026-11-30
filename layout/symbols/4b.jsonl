@@ -5,7 +5,7 @@
 {"/rva":235424,"/size":96,"/vaddr":6442686368,"@id":"AddLocalAlternateComputerNameA"}
 {"/rva":225948,"/size":516,"/vaddr":6442676892,"@id":"BackupGetSparseMap"}
 {"/rva":78440,"/size":328,"/vaddr":6442529384,"@id":"BaseDllFindKeyword"}
-{"/rva":376728,"/size":92,"/vaddr":6442827672,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
+{"/rva":376704,"/size":92,"/vaddr":6442827648,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
 {"/rva":37696,"/size":1524,"/vaddr":6442488640,"@id":"CreateActCtxWWorker"}
 {"/rva":592611,"/size":0,"/vaddr":6443043555,"@id":"DecodeSystemPointer"}
 {"/rva":272000,"/size":16,"/vaddr":6442722944,"@id":"EnumDateFormatsExExStub"}
@@ -18,7 +18,7 @@
 {"/rva":252592,"/size":48,"/vaddr":6442703536,"@id":"MoveFileExA"}
 {"/rva":116844,"/size":288,"/vaddr":6442567788,"@id":"NlsAnsiToUnicode"}
 {"/rva":274592,"/size":16,"/vaddr":6442725536,"@id":"RegOpenKeyExAStub"}
-{"/rva":455596,"/size":344,"/vaddr":6442906540,"@id":"SdbpInitializeSearchDBContext"}
+{"/rva":455564,"/size":344,"/vaddr":6442906508,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":141968,"/size":16,"/vaddr":6442592912,"@id":"SetPriorityClassStub"}
 {"/rva":143744,"/size":0,"/vaddr":6442594688,"@id":"SetProcessShutdownParameters"}
 {"/rva":317328,"/size":112,"/vaddr":6442768272,"@id":"SetTapePosition"}

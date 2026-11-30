@@ -4,7 +4,7 @@
 {"/rva":530344,"/size":0,"/vaddr":6442981288,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?$AA@"}
 {"/rva":499888,"/size":0,"/vaddr":6442950832,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd?$AA?$AA@"}
 {"/rva":499624,"/size":0,"/vaddr":6442950568,"@id":"??_C@_1M@HPNHIDJI@?$AAj?$AAa?$AA?9?$AAJ?$AAP?$AA?$AA@"}
-{"/rva":428156,"/size":472,"/vaddr":6442879100,"@id":"?GetCrashVerticalPaths@@YAJPEAX0PEAGK1K1K@Z"}
+{"/rva":428124,"/size":472,"/vaddr":6442879068,"@id":"?GetCrashVerticalPaths@@YAJPEAX0PEAGK1K1K@Z"}
 {"/rva":72328,"/size":0,"/vaddr":6442523272,"@id":"?Reset@CMessageMapper@FSPErrorMessages@@QEAAXXZ"}
 {"/rva":134148,"/size":284,"/vaddr":6442585092,"@id":"ConsoleCallServerGeneric"}
 {"/rva":126256,"/size":0,"/vaddr":6442577200,"@id":"ExpandEnvironmentStringsW"}
@@ -20,7 +20,7 @@
 {"/rva":140160,"/size":16,"/vaddr":6442591104,"@id":"TerminateThreadStub"}
 {"/rva":123584,"/size":64,"/vaddr":6442574528,"@id":"TermsrvOpenUserClasses"}
 {"/rva":263472,"/size":80,"/vaddr":6442714416,"@id":"WaitNamedPipeA"}
-{"/rva":427408,"/size":371,"/vaddr":6442878352,"@id":"WerpUnregisterRuntimeExceptionModule"}
+{"/rva":427376,"/size":371,"/vaddr":6442878320,"@id":"WerpUnregisterRuntimeExceptionModule"}
 {"/rva":485216,"/size":0,"/vaddr":6442936160,"@id":"__guard_check_icall_fptr"}
 {"/rva":477352,"/size":0,"/vaddr":6442928296,"@id":"__imp_SetFilePointer"}
 {"/rva":478800,"/size":0,"/vaddr":6442929744,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/rva":538144,"/size":0,"/vaddr":6442989088,"@id":"??_C@_0BN@OIJGCAOH@VersionBlock?5not?5long?5enough?$AA@"}
-{"/rva":382048,"/size":128,"/vaddr":6442832992,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/rva":382016,"/size":128,"/vaddr":6442832960,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":58672,"/size":376,"/vaddr":6442509616,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
 {"/procedure_size":121,"/rva":107712,"/size":121,"/vaddr":6442558656,"@id":"COMPAT_CACHE_AUTO_EXE::Init"}
 {"/rva":287616,"/size":315,"/vaddr":6442738560,"@id":"CommConfigDialogW"}
@@ -10,7 +10,7 @@
 {"/rva":609759,"/size":0,"/vaddr":6443060703,"@id":"MapViewOfFileFromApp"}
 {"/rva":256800,"/size":1230,"/vaddr":6442707744,"@id":"OpenFile"}
 {"/rva":273952,"/size":0,"/vaddr":6442724896,"@id":"PssQuerySnapshot"}
-{"/rva":453840,"/size":248,"/vaddr":6442904784,"@id":"SdbpCheckRuntimePlatformV2"}
+{"/rva":453808,"/size":248,"/vaddr":6442904752,"@id":"SdbpCheckRuntimePlatformV2"}
 {"/rva":29860,"/size":172,"/vaddr":6442480804,"@id":"SdbpGetCurrentSKU"}
 {"/rva":275440,"/size":0,"/vaddr":6442726384,"@id":"SetStdHandleEx"}
 {"/rva":275456,"/size":0,"/vaddr":6442726400,"@id":"SetSystemFileCacheSize"}

@@ -12,7 +12,7 @@
 {"/rva":141048,"/size":200,"/vaddr":6442591992,"@id":"QueryRegValue"}
 {"/rva":274128,"/size":48,"/vaddr":6442725072,"@id":"QueryThreadpoolStackInformationStub"}
 {"/rva":157200,"/size":16,"/vaddr":6442608144,"@id":"ReadConsoleOutputA"}
-{"/rva":414736,"/size":96,"/vaddr":6442865680,"@id":"RegisterConsoleOS2"}
+{"/rva":414704,"/size":96,"/vaddr":6442865648,"@id":"RegisterConsoleOS2"}
 {"/rva":146864,"/size":64,"/vaddr":6442597808,"@id":"SetProcessDEPPolicy"}
 {"/rva":625448,"/size":0,"/vaddr":6443076392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":475296,"/size":0,"/vaddr":6442926240,"@id":"__imp_GetPackageFullName"}

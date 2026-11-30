@@ -8,11 +8,11 @@
 {"/rva":589267,"/size":0,"/vaddr":6443040211,"@id":"CancelThreadpoolIo"}
 {"/rva":123520,"/size":0,"/vaddr":6442574464,"@id":"CompareStringW"}
 {"/rva":123520,"/size":16,"/vaddr":6442574464,"@id":"CompareStringWStub"}
-{"/rva":415888,"/size":144,"/vaddr":6442866832,"@id":"GetConsoleProcessList"}
+{"/rva":415856,"/size":144,"/vaddr":6442866800,"@id":"GetConsoleProcessList"}
 {"/rva":272544,"/size":0,"/vaddr":6442723488,"@id":"GetCurrencyFormatEx"}
 {"/rva":122448,"/size":16,"/vaddr":6442573392,"@id":"GetEnvironmentVariableWStub"}
 {"/rva":155600,"/size":16,"/vaddr":6442606544,"@id":"GetLogicalDriveStringsW"}
-{"/rva":407936,"/size":497,"/vaddr":6442858880,"@id":"GetLongPathNameA"}
+{"/rva":407904,"/size":497,"/vaddr":6442858848,"@id":"GetLongPathNameA"}
 {"/rva":242048,"/size":32,"/vaddr":6442692992,"@id":"GetThreadSelectorEntry"}
 {"/rva":273600,"/size":0,"/vaddr":6442724544,"@id":"K32GetProcessMemoryInfo"}
 {"/rva":154672,"/size":16,"/vaddr":6442605616,"@id":"OpenEventA"}

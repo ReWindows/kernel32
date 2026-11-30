@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343012,"/size":36,"@id":"?MuWrite@@YAKHPEBXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464972,"/size":353,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464940,"/size":353,"@id":"AslpFileGetExeWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43344,"/size":104,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365780,"/size":104,"@id":"ConvertHijriDateTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254832,"/size":176,"@id":"CopyFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33340,"/size":84,"@id":"CptpQuirkIsEnabledForPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411264,"/size":16,"@id":"GetConsoleAliasExesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411232,"/size":16,"@id":"GetConsoleAliasExesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163892,"/size":30,"@id":"GlobalFlags$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140336,"/size":16,"@id":"GlobalMemoryStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154736,"/size":16,"@id":"OpenWaitableTimerW"}

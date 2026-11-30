@@ -7,7 +7,7 @@
 {"/rva":263568,"/size":80,"/vaddr":6442714512,"@id":"GetNumaNodeNumberFromHandle"}
 {"/rva":145328,"/size":16,"/vaddr":6442596272,"@id":"IsDBCSLeadByteStub"}
 {"/rva":273840,"/size":16,"/vaddr":6442724784,"@id":"NormalizeStringStub"}
-{"/rva":413072,"/size":80,"/vaddr":6442864016,"@id":"OpenConsoleW"}
+{"/rva":413040,"/size":80,"/vaddr":6442863984,"@id":"OpenConsoleW"}
 {"/procedure_size":33,"/rva":258030,"/size":33,"/vaddr":6442708974,"@id":"OpenFile$fin$0"}
 {"/rva":84960,"/size":384,"/vaddr":6442535904,"@id":"QueryActCtxSettingsWWorker"}
 {"/rva":670168,"/size":0,"/vaddr":6443121112,"@id":"SystemRangeStart"}

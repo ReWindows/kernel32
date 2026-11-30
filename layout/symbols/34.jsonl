@@ -9,7 +9,7 @@
 {"/rva":158504,"/size":48,"/vaddr":6442609448,"@id":"NlsCompareRgWChar"}
 {"/rva":71552,"/size":116,"/vaddr":6442522496,"@id":"RealWerpNotifyLoadStringResource"}
 {"/rva":129424,"/size":0,"/vaddr":6442580368,"@id":"RegOpenKeyExW"}
-{"/rva":458968,"/size":28,"/vaddr":6442909912,"@id":"SbGetProcessTargetPlatform"}
+{"/rva":458936,"/size":28,"/vaddr":6442909880,"@id":"SbGetProcessTargetPlatform"}
 {"/rva":275232,"/size":16,"/vaddr":6442726176,"@id":"SetComputerNameExAStub"}
 {"/rva":152784,"/size":0,"/vaddr":6442603728,"@id":"SetProcessAffinityUpdateMode"}
 {"/rva":248208,"/size":16,"/vaddr":6442699152,"@id":"WriteProfileSectionA"}

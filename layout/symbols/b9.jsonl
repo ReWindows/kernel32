@@ -1,7 +1,7 @@
 {"/rva":522504,"/size":0,"/vaddr":6442973448,"@id":"??_C@_0DE@NJBFLCL@WER?1Recovery?3?$CFu?3?5ERROR?5WerpIniti@"}
 {"/rva":526448,"/size":0,"/vaddr":6442977392,"@id":"??_C@_0DL@NEFCFCEC@AslEnvExpandStrings2?5failed?5to?5e@"}
 {"/rva":495688,"/size":0,"/vaddr":6442946632,"@id":"??_C@_1CC@EICOCLMM@?$AA?$FL?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?5?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$FN?$AA?$AA@"}
-{"/rva":381952,"/size":96,"/vaddr":6442832896,"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/rva":381920,"/size":96,"/vaddr":6442832864,"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":91504,"/size":48,"/vaddr":6442542448,"@id":"BasepMapModuleHandle"}
 {"/rva":61336,"/size":32,"/vaddr":6442512280,"@id":"CompatCachepLookupFlagsToHintFlags"}
 {"/rva":142944,"/size":0,"/vaddr":6442593888,"@id":"CreateThreadpoolWait"}
@@ -13,7 +13,7 @@
 {"/rva":607485,"/size":0,"/vaddr":6443058429,"@id":"InterlockedFlushSList"}
 {"/rva":153980,"/size":12,"/vaddr":6442604924,"@id":"NtOpenFile"}
 {"/rva":131600,"/size":0,"/vaddr":6442582544,"@id":"QueueUserAPC"}
-{"/rva":450480,"/size":300,"/vaddr":6442901424,"@id":"SdbpCheckMatchingRegistry"}
+{"/rva":450448,"/size":300,"/vaddr":6442901392,"@id":"SdbpCheckMatchingRegistry"}
 {"/rva":124864,"/size":16,"/vaddr":6442575808,"@id":"VirtualQueryStub"}
 {"/rva":478704,"/size":0,"/vaddr":6442929648,"@id":"__imp_EnumDateFormatsExEx"}
 {"/rva":481408,"/size":0,"/vaddr":6442932352,"@id":"__imp_GlobalMemoryStatusEx"}

@@ -13,8 +13,8 @@
 {"/rva":259296,"/size":16,"/vaddr":6442710240,"@id":"GlobalWire"}
 {"/rva":273088,"/size":16,"/vaddr":6442724032,"@id":"HeapQueryInformationStub"}
 {"/rva":121264,"/size":16,"/vaddr":6442572208,"@id":"RtlCaptureStackBackTraceStub"}
-{"/rva":413600,"/size":80,"/vaddr":6442864544,"@id":"SetConsoleCursor"}
-{"/rva":414928,"/size":176,"/vaddr":6442865872,"@id":"SetConsoleLocalEUDC"}
+{"/rva":413568,"/size":80,"/vaddr":6442864512,"@id":"SetConsoleCursor"}
+{"/rva":414896,"/size":176,"/vaddr":6442865840,"@id":"SetConsoleLocalEUDC"}
 {"/rva":141968,"/size":0,"/vaddr":6442592912,"@id":"SetPriorityClass"}
 {"/rva":126976,"/size":16,"/vaddr":6442577920,"@id":"SizeofResourceStub"}
 {"/procedure_size":79,"/rva":47028,"/size":79,"/vaddr":6442497972,"@id":"WerpValidateHeapSignature"}

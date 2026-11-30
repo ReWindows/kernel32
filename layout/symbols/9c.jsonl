@@ -5,11 +5,11 @@
 {"/rva":670376,"/size":0,"/vaddr":6443121320,"@id":"BaseHeapHandleTablePtr"}
 {"/rva":157024,"/size":16,"/vaddr":6442607968,"@id":"FillConsoleOutputCharacterA"}
 {"/rva":321760,"/size":160,"/vaddr":6442772704,"@id":"FindActCtxSectionStringA"}
-{"/rva":420260,"/size":120,"/vaddr":6442871204,"@id":"LZIsCharLowerA"}
+{"/rva":420228,"/size":120,"/vaddr":6442871172,"@id":"LZIsCharLowerA"}
 {"/rva":66928,"/size":200,"/vaddr":6442517872,"@id":"NlsPadIntToUnicodeString"}
 {"/rva":110368,"/size":144,"/vaddr":6442561312,"@id":"TestByteMatchEntry"}
 {"/rva":126992,"/size":0,"/vaddr":6442577936,"@id":"TlsFree"}
-{"/rva":403328,"/size":112,"/vaddr":6442854272,"@id":"UpdateJamoState"}
+{"/rva":403296,"/size":112,"/vaddr":6442854240,"@id":"UpdateJamoState"}
 {"/rva":478064,"/size":0,"/vaddr":6442929008,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":483048,"/size":0,"/vaddr":6442933992,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":480720,"/size":0,"/vaddr":6442931664,"@id":"__imp_RegDeleteKeyExA"}

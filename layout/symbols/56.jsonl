@@ -2,13 +2,13 @@
 {"/rva":521704,"/size":0,"/vaddr":6442972648,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":524736,"/size":0,"/vaddr":6442975680,"@id":"??_C@_0EL@FECDPONA@WER?1ReportFault?3?$CFu?3?5WARNING?5Dupl@"}
 {"/rva":531984,"/size":0,"/vaddr":6442982928,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of?5@"}
-{"/rva":431600,"/size":92,"/vaddr":6442882544,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
+{"/rva":431568,"/size":92,"/vaddr":6442882512,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":132976,"/size":16,"/vaddr":6442583920,"@id":"AddSIDToBoundaryDescriptorStub"}
 {"/rva":39220,"/size":4124,"/vaddr":6442490164,"@id":"BasepCreateActCtx"}
 {"/rva":271344,"/size":0,"/vaddr":6442722288,"@id":"CreateDirectoryExW"}
 {"/rva":154512,"/size":16,"/vaddr":6442605456,"@id":"CreateEventW"}
 {"/rva":592753,"/size":0,"/vaddr":6443043697,"@id":"DeleteCriticalSection"}
-{"/rva":411776,"/size":16,"/vaddr":6442862720,"@id":"GetConsoleAliasesLengthA"}
+{"/rva":411744,"/size":16,"/vaddr":6442862688,"@id":"GetConsoleAliasesLengthA"}
 {"/rva":100504,"/size":68,"/vaddr":6442551448,"@id":"IsValidGregorianTime"}
 {"/rva":156352,"/size":16,"/vaddr":6442607296,"@id":"PurgeComm"}
 {"/rva":322000,"/size":80,"/vaddr":6442772944,"@id":"SetComPlusPackageInstallStatus"}

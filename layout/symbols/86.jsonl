@@ -10,7 +10,7 @@
 {"/rva":151728,"/size":160,"/vaddr":6442602672,"@id":"MoveFileTransactedW"}
 {"/rva":34496,"/size":64,"/vaddr":6442485440,"@id":"QuirkIsEnabledForPackage3Worker"}
 {"/rva":270032,"/size":112,"/vaddr":6442720976,"@id":"ReplacePartitionUnit"}
-{"/rva":416688,"/size":160,"/vaddr":6442867632,"@id":"SetCurrentConsoleFontEx"}
+{"/rva":416656,"/size":160,"/vaddr":6442867600,"@id":"SetCurrentConsoleFontEx"}
 {"/rva":127712,"/size":0,"/vaddr":6442578656,"@id":"SetThreadPriority"}
 {"/rva":141840,"/size":0,"/vaddr":6442592784,"@id":"WerUnregisterFile"}
 {"/procedure_size":22,"/rva":161719,"/size":22,"/vaddr":6442612663,"@id":"WerpUnregisterFile$fin$0"}

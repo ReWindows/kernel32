@@ -15,7 +15,7 @@
 {"/rva":127600,"/size":0,"/vaddr":6442578544,"@id":"IsWow64Process"}
 {"/rva":128208,"/size":80,"/vaddr":6442579152,"@id":"RegEnumKeyExWStub"}
 {"/rva":274528,"/size":0,"/vaddr":6442725472,"@id":"RegLoadKeyA"}
-{"/rva":412784,"/size":16,"/vaddr":6442863728,"@id":"SetConsoleNumberOfCommandsW"}
+{"/rva":412752,"/size":16,"/vaddr":6442863696,"@id":"SetConsoleNumberOfCommandsW"}
 {"/procedure_size":79,"/rva":290395,"/size":79,"/vaddr":6442741339,"@id":"SetDefaultCommConfigW$fin$0"}
 {"/rva":122464,"/size":0,"/vaddr":6442573408,"@id":"SetErrorMode"}
 {"/rva":275504,"/size":16,"/vaddr":6442726448,"@id":"SetThreadIdealProcessorExStub"}

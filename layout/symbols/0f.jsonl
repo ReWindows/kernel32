@@ -8,10 +8,10 @@
 {"/rva":348496,"/size":48,"/vaddr":6442799440,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
 {"/rva":116160,"/size":0,"/vaddr":6442567104,"@id":"CreateThread"}
 {"/rva":346400,"/size":572,"/vaddr":6442797344,"@id":"EndUpdateResourceW"}
-{"/rva":377052,"/size":80,"/vaddr":6442827996,"@id":"GetUmAlQuraDaysInMonth"}
+{"/rva":377028,"/size":80,"/vaddr":6442827972,"@id":"GetUmAlQuraDaysInMonth"}
 {"/rva":607541,"/size":0,"/vaddr":6443058485,"@id":"InterlockedPopEntrySList"}
 {"/rva":151072,"/size":16,"/vaddr":6442602016,"@id":"IsDBCSLeadByteExStub"}
-{"/rva":259648,"/size":247,"/vaddr":6442710592,"@id":"LocalFlags"}
+{"/rva":259680,"/size":247,"/vaddr":6442710624,"@id":"LocalFlags"}
 {"/procedure_size":24,"/rva":252803,"/size":24,"/vaddr":6442703747,"@id":"MoveFileTransactedA$fin$0"}
 {"/rva":506176,"/size":0,"/vaddr":6442957120,"@id":"NLS_ETW_EVENT_SET_USER_GEO_ID"}
 {"/rva":274000,"/size":0,"/vaddr":6442724944,"@id":"PssWalkMarkerGetPositionStub"}

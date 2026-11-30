@@ -12,7 +12,7 @@
 {"/rva":110608,"/size":76,"/vaddr":6442561552,"@id":"Load32BitPEHeaders"}
 {"/rva":363176,"/size":360,"/vaddr":6442814120,"@id":"MuiEtwGetStringFromMultiString"}
 {"/rva":154124,"/size":12,"/vaddr":6442605068,"@id":"NtCreateSection"}
-{"/rva":422140,"/size":148,"/vaddr":6442873084,"@id":"ReadFileSync"}
+{"/rva":422108,"/size":148,"/vaddr":6442873052,"@id":"ReadFileSync"}
 {"/rva":28656,"/size":232,"/vaddr":6442479600,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":25424,"/size":120,"/vaddr":6442476368,"@id":"SdbReadWORDTag"}
 {"/rva":77360,"/size":64,"/vaddr":6442528304,"@id":"TermsrvGetWindowsDirectoryW"}

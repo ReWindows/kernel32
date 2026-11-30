@@ -7,7 +7,7 @@
 {"/rva":251568,"/size":176,"/vaddr":6442702512,"@id":"CreateSymbolicLinkTransactedA"}
 {"/rva":251744,"/size":144,"/vaddr":6442702688,"@id":"CreateSymbolicLinkTransactedW"}
 {"/rva":123552,"/size":16,"/vaddr":6442574496,"@id":"FlsSetValueStub"}
-{"/rva":415472,"/size":80,"/vaddr":6442866416,"@id":"GetConsoleFontSize"}
+{"/rva":415440,"/size":80,"/vaddr":6442866384,"@id":"GetConsoleFontSize"}
 {"/rva":138600,"/size":88,"/vaddr":6442589544,"@id":"GetConsoleHost"}
 {"/rva":599052,"/size":0,"/vaddr":6443049996,"@id":"GetCurrentPackageId"}
 {"/rva":265920,"/size":80,"/vaddr":6442716864,"@id":"GetDevicePowerState"}

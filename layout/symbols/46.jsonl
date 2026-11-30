@@ -3,7 +3,7 @@
 {"/rva":144304,"/size":0,"/vaddr":6442595248,"@id":"BaseCheckAppcompatCacheExWorker"}
 {"/rva":256336,"/size":224,"/vaddr":6442707280,"@id":"DuplicateEncryptionInfoFileExt"}
 {"/rva":259200,"/size":0,"/vaddr":6442710144,"@id":"EnumSystemFirmwareTables"}
-{"/rva":414640,"/size":96,"/vaddr":6442865584,"@id":"GetConsoleNlsMode"}
+{"/rva":414608,"/size":96,"/vaddr":6442865552,"@id":"GetConsoleNlsMode"}
 {"/rva":262528,"/size":352,"/vaddr":6442713472,"@id":"GetNamedPipeHandleStateA"}
 {"/rva":90304,"/size":172,"/vaddr":6442541248,"@id":"GetPrivateProfileSectionW"}
 {"/rva":155680,"/size":16,"/vaddr":6442606624,"@id":"GetVolumeInformationA"}

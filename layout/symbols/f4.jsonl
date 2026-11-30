@@ -1,12 +1,12 @@
 {"/rva":537456,"/size":0,"/vaddr":6442988400,"@id":"??_C@_0BJ@JNELBMJJ@AslpFileGetSizeAttribute?$AA@"}
 {"/rva":529136,"/size":0,"/vaddr":6442980080,"@id":"??_C@_0DJ@NIGIPIFN@AslPathBuildSignatureForInternet@"}
 {"/procedure_size":111,"/rva":297665,"/size":111,"/vaddr":6442748609,"@id":"BaseCreateVDMEnvironment$fin$0"}
-{"/rva":421108,"/size":356,"/vaddr":6442872052,"@id":"BasepCheckDotLocalExists"}
+{"/rva":421076,"/size":356,"/vaddr":6442872020,"@id":"BasepCheckDotLocalExists"}
 {"/rva":123568,"/size":0,"/vaddr":6442574512,"@id":"CreateFileMappingW"}
 {"/rva":272304,"/size":0,"/vaddr":6442723248,"@id":"EnumSystemLocalesW"}
 {"/rva":144752,"/size":16,"/vaddr":6442595696,"@id":"FlushViewOfFileStub"}
 {"/rva":126304,"/size":0,"/vaddr":6442577248,"@id":"GetExitCodeProcess"}
-{"/procedure_size":96,"/rva":408433,"/size":96,"/vaddr":6442859377,"@id":"GetLongPathNameA$fin$0"}
+{"/procedure_size":96,"/rva":408401,"/size":96,"/vaddr":6442859345,"@id":"GetLongPathNameA$fin$0"}
 {"/rva":316896,"/size":96,"/vaddr":6442767840,"@id":"GetTapeParameters"}
 {"/procedure_size":62,"/rva":144060,"/size":62,"/vaddr":6442595004,"@id":"OOBECompleteWnfCallback"}
 {"/rva":274784,"/size":0,"/vaddr":6442725728,"@id":"RegRestoreKeyW"}

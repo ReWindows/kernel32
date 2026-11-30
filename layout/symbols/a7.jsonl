@@ -13,9 +13,9 @@
 {"/rva":155536,"/size":16,"/vaddr":6442606480,"@id":"GetFinalPathNameByHandleA"}
 {"/rva":140192,"/size":16,"/vaddr":6442591136,"@id":"GetVersionStub"}
 {"/rva":273200,"/size":0,"/vaddr":6442724144,"@id":"IsNLSDefinedString"}
-{"/rva":410212,"/size":124,"/vaddr":6442861156,"@id":"IsThisARootDirectory"}
+{"/rva":410180,"/size":124,"/vaddr":6442861124,"@id":"IsThisARootDirectory"}
 {"/rva":145424,"/size":44,"/vaddr":6442596368,"@id":"RegisterApplicationRecoveryCallback"}
-{"/rva":454216,"/size":580,"/vaddr":6442905160,"@id":"SdbpGetMatchingTextAttributes"}
+{"/rva":454184,"/size":580,"/vaddr":6442905128,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":250480,"/size":288,"/vaddr":6442701424,"@id":"SetFileShortNameW"}
 {"/rva":111536,"/size":0,"/vaddr":6442562480,"@id":"SetThreadIdealProcessor"}
 {"/rva":622698,"/size":0,"/vaddr":6443073642,"@id":"WaitForThreadpoolWorkCallbacks"}

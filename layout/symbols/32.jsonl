@@ -6,7 +6,7 @@
 {"/rva":493776,"/size":0,"/vaddr":6442944720,"@id":"CompatUserModeQueryStop"}
 {"/rva":272048,"/size":0,"/vaddr":6442722992,"@id":"EnumLanguageGroupLocalesW"}
 {"/rva":149392,"/size":16,"/vaddr":6442600336,"@id":"EnumUILanguagesWStub"}
-{"/rva":411280,"/size":240,"/vaddr":6442862224,"@id":"GetConsoleAliasInternal"}
+{"/rva":411248,"/size":240,"/vaddr":6442862192,"@id":"GetConsoleAliasInternal"}
 {"/rva":272640,"/size":0,"/vaddr":6442723584,"@id":"GetLargePageMinimum"}
 {"/rva":132880,"/size":16,"/vaddr":6442583824,"@id":"GetLocaleInfoExStub"}
 {"/rva":127888,"/size":0,"/vaddr":6442578832,"@id":"GetUserDefaultLCID"}

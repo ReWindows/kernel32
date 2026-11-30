@@ -1,8 +1,8 @@
 {"/rva":538784,"/size":0,"/vaddr":6442989728,"@id":"??_C@_08EFCIKEPK@?4securom?$AA@"}
 {"/rva":515736,"/size":0,"/vaddr":6442966680,"@id":"??_C@_1BI@GACBFFJL@?$AA?2?$AAN?$AAl?$AAs?$AA?2?$AAG?$AAe?$AAo?$AAI?$AAD?$AAs?$AA?$AA@"}
 {"/rva":507568,"/size":0,"/vaddr":6442958512,"@id":"??_C@_1CK@FDPADBBO@?$AA?$CF?$AAw?$AAs?$AA?$CF?$AAu?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
-{"/rva":435552,"/size":248,"/vaddr":6442886496,"@id":"?GetFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z"}
-{"/rva":385164,"/size":56,"/vaddr":6442836108,"@id":"?GetGregorianYear@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CAHN@Z"}
+{"/rva":435520,"/size":248,"/vaddr":6442886464,"@id":"?GetFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z"}
+{"/rva":385132,"/size":56,"/vaddr":6442836076,"@id":"?GetGregorianYear@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CAHN@Z"}
 {"/rva":270992,"/size":16,"/vaddr":6442721936,"@id":"AddResourceAttributeAceStub"}
 {"/rva":271056,"/size":0,"/vaddr":6442722000,"@id":"BaseCheckAppcompatCacheEx"}
 {"/rva":237884,"/size":300,"/vaddr":6442688828,"@id":"BaseRemoveMultiNameFromReg"}
@@ -14,7 +14,7 @@
 {"/rva":141776,"/size":16,"/vaddr":6442592720,"@id":"LocalLockStub"}
 {"/rva":515264,"/size":0,"/vaddr":6442966208,"@id":"LunarMonthLen"}
 {"/rva":144192,"/size":96,"/vaddr":6442595136,"@id":"OOBEComplete"}
-{"/rva":458840,"/size":60,"/vaddr":6442909784,"@id":"SdbpCheckVersion"}
+{"/rva":458808,"/size":60,"/vaddr":6442909752,"@id":"SdbpCheckVersion"}
 {"/rva":135696,"/size":16,"/vaddr":6442586640,"@id":"SetThreadStackGuaranteeStub"}
 {"/rva":116064,"/size":80,"/vaddr":6442567008,"@id":"TermsrvSetKeySecurity"}
 {"/rva":100256,"/size":116,"/vaddr":6442551200,"@id":"UpdateCalendarDayOfWeek"}

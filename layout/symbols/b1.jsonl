@@ -1,8 +1,8 @@
 {"/rva":345288,"/size":472,"/vaddr":6442796232,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
 {"/rva":365140,"/size":284,"/vaddr":6442816084,"@id":"AbsoluteToHijri"}
 {"/rva":56508,"/size":32,"/vaddr":6442507452,"@id":"AslFree"}
-{"/rva":442292,"/size":208,"/vaddr":6442893236,"@id":"AslStringPatternMatchW"}
-{"/procedure_size":40,"/rva":467025,"/size":40,"/vaddr":6442917969,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/rva":442260,"/size":208,"/vaddr":6442893204,"@id":"AslStringPatternMatchW"}
+{"/procedure_size":40,"/rva":466993,"/size":40,"/vaddr":6442917937,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/rva":124912,"/size":96,"/vaddr":6442575856,"@id":"CreateProcessWStub"}
 {"/rva":149488,"/size":144,"/vaddr":6442600432,"@id":"GetPrivateProfileSectionA"}
 {"/rva":127696,"/size":16,"/vaddr":6442578640,"@id":"GetProcessIdStub"}
@@ -12,10 +12,10 @@
 {"/rva":273488,"/size":16,"/vaddr":6442724432,"@id":"K32GetMappedFileNameWStub"}
 {"/rva":141760,"/size":0,"/vaddr":6442592704,"@id":"LocalUnlock"}
 {"/rva":669996,"/size":0,"/vaddr":6443120940,"@id":"MinimumTime"}
-{"/procedure_size":126,"/rva":447724,"/size":126,"/vaddr":6442898668,"@id":"RtlStringVPrintfWorkerW"}
+{"/procedure_size":126,"/rva":447692,"/size":126,"/vaddr":6442898636,"@id":"RtlStringVPrintfWorkerW"}
 {"/rva":136144,"/size":16,"/vaddr":6442587088,"@id":"SetStdHandleStub"}
 {"/rva":311492,"/size":508,"/vaddr":6442762436,"@id":"SetVolumeNameForRoot"}
-{"/rva":416928,"/size":188,"/vaddr":6442867872,"@id":"VDMConsoleOperation"}
+{"/rva":416896,"/size":188,"/vaddr":6442867840,"@id":"VDMConsoleOperation"}
 {"/rva":476808,"/size":0,"/vaddr":6442927752,"@id":"__imp_FlsAlloc"}
 {"/rva":476560,"/size":0,"/vaddr":6442927504,"@id":"__imp_GetTimeFormatW"}
 {"/rva":485016,"/size":0,"/vaddr":6442935960,"@id":"__imp_RtlSetOwnerSecurityDescriptor"}

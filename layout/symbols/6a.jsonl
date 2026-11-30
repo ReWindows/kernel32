@@ -7,7 +7,7 @@
 {"/rva":64612,"/size":360,"/vaddr":6442515556,"@id":"FindSortId"}
 {"/rva":68576,"/size":200,"/vaddr":6442519520,"@id":"GetDefaultSortFileMapping"}
 {"/rva":144816,"/size":0,"/vaddr":6442595760,"@id":"GetDynamicTimeZoneInformation"}
-{"/rva":260192,"/size":0,"/vaddr":6442711136,"@id":"GlobalCompact"}
+{"/rva":259648,"/size":0,"/vaddr":6442710592,"@id":"GlobalCompact"}
 {"/rva":117232,"/size":112,"/vaddr":6442568176,"@id":"NlsGetACPFromLocale"}
 {"/rva":31968,"/size":332,"/vaddr":6442482912,"@id":"QuirkIsEnabledWorker"}
 {"/rva":274224,"/size":16,"/vaddr":6442725168,"@id":"RegDeleteKeyExAStub"}

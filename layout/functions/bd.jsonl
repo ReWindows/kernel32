@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110608,"/size":76,"@id":"Load32BitPEHeaders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363176,"/size":360,"@id":"MuiEtwGetStringFromMultiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154124,"/size":12,"@id":"NtCreateSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422140,"/size":148,"@id":"ReadFileSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422108,"/size":148,"@id":"ReadFileSync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":232,"@id":"RtlFileMapInitializeByNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":120,"@id":"SdbReadWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77360,"/size":64,"@id":"TermsrvGetWindowsDirectoryW"}

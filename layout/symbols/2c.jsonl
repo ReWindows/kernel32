@@ -4,8 +4,8 @@
 {"/rva":528976,"/size":0,"/vaddr":6442979920,"@id":"??_C@_0CO@LGFEAHBJ@AslPathIsOnRemovableMedia?5failed@"}
 {"/rva":509544,"/size":0,"/vaddr":6442960488,"@id":"??_C@_0O@IGJNKHBG@CreateActCtxA?$AA@"}
 {"/rva":532896,"/size":0,"/vaddr":6442983840,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
-{"/rva":430076,"/size":320,"/vaddr":6442881020,"@id":"?GetModuleVersionFromFileNameNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEBGPEAK1@Z"}
-{"/rva":441592,"/size":360,"/vaddr":6442892536,"@id":"AslGuidToString_UStr"}
+{"/rva":430044,"/size":320,"/vaddr":6442880988,"@id":"?GetModuleVersionFromFileNameNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEBGPEAK1@Z"}
+{"/rva":441560,"/size":360,"/vaddr":6442892504,"@id":"AslGuidToString_UStr"}
 {"/rva":670248,"/size":0,"/vaddr":6443121192,"@id":"BaseCSDNumber"}
 {"/rva":264368,"/size":160,"/vaddr":6442715312,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/rva":284424,"/size":32,"/vaddr":6442735368,"@id":"ConvertDosFHToWin32"}
@@ -17,7 +17,7 @@
 {"/rva":126288,"/size":16,"/vaddr":6442577232,"@id":"GetStdHandleStub"}
 {"/rva":273040,"/size":0,"/vaddr":6442723984,"@id":"GetUILanguageInfo"}
 {"/rva":273312,"/size":0,"/vaddr":6442724256,"@id":"IsValidNLSVersion"}
-{"/rva":377744,"/size":72,"/vaddr":6442828688,"@id":"IsValidUmAlQuraDay"}
+{"/rva":377720,"/size":72,"/vaddr":6442828664,"@id":"IsValidUmAlQuraDay"}
 {"/rva":273968,"/size":0,"/vaddr":6442724912,"@id":"PssWalkMarkerCreate"}
 {"/rva":155840,"/size":16,"/vaddr":6442606784,"@id":"RemoveDirectoryA"}
 {"/rva":26488,"/size":76,"/vaddr":6442477432,"@id":"SdbpGetTagHeadSize"}

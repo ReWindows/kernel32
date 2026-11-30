@@ -12,11 +12,11 @@
 {"/rva":132960,"/size":16,"/vaddr":6442583904,"@id":"CreateBoundaryDescriptorWStub"}
 {"/rva":116032,"/size":16,"/vaddr":6442566976,"@id":"FlushInstructionCacheStub"}
 {"/rva":141824,"/size":16,"/vaddr":6442592768,"@id":"GetAppContainerNamedObjectPathStub"}
-{"/rva":379296,"/size":128,"/vaddr":6442830240,"@id":"GetHebrewDayOfYear"}
+{"/rva":379272,"/size":128,"/vaddr":6442830216,"@id":"GetHebrewDayOfYear"}
 {"/rva":155648,"/size":16,"/vaddr":6442606592,"@id":"GetTempPathA"}
-{"/rva":418128,"/size":84,"/vaddr":6442869072,"@id":"IsCompressed"}
+{"/rva":418096,"/size":84,"/vaddr":6442869040,"@id":"IsCompressed"}
 {"/rva":154052,"/size":12,"/vaddr":6442604996,"@id":"RtlInitUnicodeStringEx"}
-{"/rva":413680,"/size":96,"/vaddr":6442864624,"@id":"SetConsoleHardwareState"}
+{"/rva":413648,"/size":96,"/vaddr":6442864592,"@id":"SetConsoleHardwareState"}
 {"/rva":275712,"/size":16,"/vaddr":6442726656,"@id":"WaitForDebugEventStub"}
 {"/rva":275744,"/size":16,"/vaddr":6442726688,"@id":"WerUnregisterRuntimeExceptionModuleStub"}
 {"/rva":476856,"/size":0,"/vaddr":6442927800,"@id":"__imp_CreateFiberEx"}

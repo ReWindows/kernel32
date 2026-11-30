@@ -4,7 +4,7 @@
 {"/rva":493144,"/size":0,"/vaddr":6442944088,"@id":"??_C@_15MNCACJLI@?$AA?2?$AA?1?$AA?$AA@"}
 {"/rva":494928,"/size":0,"/vaddr":6442945872,"@id":"??_C@_1BG@JEHLEJDO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":271152,"/size":0,"/vaddr":6442722096,"@id":"BaseCheckAppcompatCache"}
-{"/rva":409364,"/size":440,"/vaddr":6442860308,"@id":"BasepGetNameNonVolatile"}
+{"/rva":409332,"/size":440,"/vaddr":6442860276,"@id":"BasepGetNameNonVolatile"}
 {"/rva":145088,"/size":32,"/vaddr":6442596032,"@id":"CheckForReadOnlyResourceFilter"}
 {"/rva":155024,"/size":16,"/vaddr":6442605968,"@id":"DeleteFileA"}
 {"/rva":155184,"/size":16,"/vaddr":6442606128,"@id":"FindFirstFileNameW"}
@@ -28,5 +28,5 @@
 {"/rva":482328,"/size":0,"/vaddr":6442933272,"@id":"__imp_RtlDequeueUmsCompletionListItems"}
 {"/rva":481056,"/size":0,"/vaddr":6442932000,"@id":"__imp_SetEvent"}
 {"/rva":540928,"/size":0,"/vaddr":6442991872,"@id":"__real@4071d4cccccccccd"}
-{"/procedure_size":24,"/rva":430046,"/size":24,"/vaddr":6442880990,"@id":"`WerpGetLastError'::`1'::filt$0"}
-{"/procedure_size":32,"/rva":428117,"/size":32,"/vaddr":6442879061,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}
+{"/procedure_size":24,"/rva":430014,"/size":24,"/vaddr":6442880958,"@id":"`WerpGetLastError'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":428085,"/size":32,"/vaddr":6442879029,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}

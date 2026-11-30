@@ -8,7 +8,7 @@
 {"/rva":129056,"/size":0,"/vaddr":6442580000,"@id":"ExitProcessImplementation"}
 {"/rva":85728,"/size":192,"/vaddr":6442536672,"@id":"FileTimeToDosDateTime"}
 {"/rva":272368,"/size":0,"/vaddr":6442723312,"@id":"FindNLSString"}
-{"/rva":416032,"/size":96,"/vaddr":6442866976,"@id":"GetConsoleSelectionInfo"}
+{"/rva":416000,"/size":96,"/vaddr":6442866944,"@id":"GetConsoleSelectionInfo"}
 {"/procedure_size":32,"/rva":303573,"/size":32,"/vaddr":6442754517,"@id":"GetVDMCurrentDirectories$filt$0"}
 {"/rva":113244,"/size":68,"/vaddr":6442564188,"@id":"RtlStringCbCopyW"}
 {"/rva":72796,"/size":124,"/vaddr":6442523740,"@id":"StringCbPrintfW"}

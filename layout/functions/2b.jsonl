@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146480,"/size":112,"@id":"GetDllDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122448,"/size":16,"@id":"GetEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263568,"/size":80,"@id":"GetNumaNodeNumberFromHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413072,"/size":80,"@id":"OpenConsoleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413040,"/size":80,"@id":"OpenConsoleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258030,"/size":33,"@id":"OpenFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84960,"/size":384,"@id":"QueryActCtxSettingsWWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275648,"/size":16,"@id":"UnregisterBadMemoryNotification"}

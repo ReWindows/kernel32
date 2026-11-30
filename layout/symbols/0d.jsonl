@@ -9,7 +9,7 @@
 {"/rva":290080,"/size":315,"/vaddr":6442741024,"@id":"SetDefaultCommConfigW"}
 {"/rva":619580,"/size":0,"/vaddr":6443070524,"@id":"SetThreadpoolTimer"}
 {"/rva":63504,"/size":156,"/vaddr":6442514448,"@id":"SortGetHandle"}
-{"/rva":374696,"/size":96,"/vaddr":6442825640,"@id":"UpdateGregBasedDayOfWeek"}
+{"/rva":374672,"/size":96,"/vaddr":6442825616,"@id":"UpdateGregBasedDayOfWeek"}
 {"/rva":484160,"/size":0,"/vaddr":6442935104,"@id":"__imp_NtFindAtom"}
 {"/rva":483192,"/size":0,"/vaddr":6442934136,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":480464,"/size":0,"/vaddr":6442931408,"@id":"__imp_RegOpenKeyExA"}

@@ -16,7 +16,7 @@
 {"/rva":135792,"/size":16,"/vaddr":6442586736,"@id":"RegisterWaitForInputIdle"}
 {"/rva":240384,"/size":784,"/vaddr":6442691328,"@id":"SetLocalPrimaryComputerNameW"}
 {"/rva":154816,"/size":16,"/vaddr":6442605760,"@id":"SetWaitableTimer"}
-{"/rva":398636,"/size":80,"/vaddr":6442849580,"@id":"SurrogateCaseMapping"}
+{"/rva":398604,"/size":80,"/vaddr":6442849548,"@id":"SurrogateCaseMapping"}
 {"/rva":624908,"/size":0,"/vaddr":6443075852,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
 {"/rva":625428,"/size":0,"/vaddr":6443076372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-3"}
 {"/rva":479376,"/size":0,"/vaddr":6442930320,"@id":"__imp_GetEnvironmentStringsW"}

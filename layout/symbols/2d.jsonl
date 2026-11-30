@@ -1,11 +1,11 @@
 {"/rva":521816,"/size":0,"/vaddr":6442972760,"@id":"??_C@_0DK@COLMECK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5re@"}
 {"/rva":524208,"/size":0,"/vaddr":6442975152,"@id":"??_C@_0EE@LKBOMPDM@WER?1ReportFault?3?$CFu?3?5WARNING?5Crea@"}
 {"/rva":51540,"/size":0,"/vaddr":6442502484,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/rva":467440,"/size":204,"/vaddr":6442918384,"@id":"AslpFileGetSizeAttribute"}
+{"/rva":467408,"/size":204,"/vaddr":6442918352,"@id":"AslpFileGetSizeAttribute"}
 {"/rva":233040,"/size":164,"/vaddr":6442683984,"@id":"BackupWriteObjectId"}
 {"/rva":156624,"/size":16,"/vaddr":6442607568,"@id":"CreateFiberEx"}
 {"/rva":104064,"/size":64,"/vaddr":6442555008,"@id":"DeactivateActCtxWorker"}
-{"/rva":418296,"/size":152,"/vaddr":6442869240,"@id":"ExtractExtension"}
+{"/rva":418264,"/size":152,"/vaddr":6442869208,"@id":"ExtractExtension"}
 {"/rva":157008,"/size":16,"/vaddr":6442607952,"@id":"FillConsoleOutputAttribute"}
 {"/rva":272416,"/size":0,"/vaddr":6442723360,"@id":"FreeUserPhysicalPages"}
 {"/rva":116016,"/size":16,"/vaddr":6442566960,"@id":"GetThreadLocaleStub"}

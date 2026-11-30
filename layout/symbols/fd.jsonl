@@ -13,7 +13,7 @@
 {"/rva":273248,"/size":32,"/vaddr":6442724192,"@id":"IsThreadAFiber"}
 {"/rva":273888,"/size":0,"/vaddr":6442724832,"@id":"OpenFileById"}
 {"/rva":157360,"/size":16,"/vaddr":6442608304,"@id":"SetConsoleCursorPosition"}
-{"/rva":416496,"/size":112,"/vaddr":6442867440,"@id":"SetConsoleHistoryInfo"}
+{"/rva":416464,"/size":112,"/vaddr":6442867408,"@id":"SetConsoleHistoryInfo"}
 {"/rva":157408,"/size":16,"/vaddr":6442608352,"@id":"SetConsoleScreenBufferSize"}
 {"/rva":141856,"/size":16,"/vaddr":6442592800,"@id":"WerRegisterFileStub"}
 {"/rva":669836,"/size":0,"/vaddr":6443120780,"@id":"__@@_PchSym_@00@yzhvUzkkxlnkzgUdrmDCUoryUlyquivUznwGEUkivxlnkOlyq@Win32AppCompat"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348496,"/size":48,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116160,"/size":80,"@id":"CreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346400,"/size":572,"@id":"EndUpdateResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377052,"/size":80,"@id":"GetUmAlQuraDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259648,"/size":247,"@id":"LocalFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377028,"/size":80,"@id":"GetUmAlQuraDaysInMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259680,"/size":247,"@id":"LocalFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252803,"/size":24,"@id":"MoveFileTransactedA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55848,"/size":128,"@id":"RtlStringCchCopyW"}

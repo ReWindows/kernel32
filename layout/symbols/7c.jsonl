@@ -4,12 +4,12 @@
 {"/rva":532784,"/size":0,"/vaddr":6442983728,"@id":"??_C@_1EA@FFHJAFEO@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA6?$AA4?$AA?$AA@"}
 {"/rva":271168,"/size":0,"/vaddr":6442722112,"@id":"BaseCleanupAppcompatCacheSupport"}
 {"/rva":318048,"/size":232,"/vaddr":6442768992,"@id":"BasepQueryIoRateControlInformationCallback"}
-{"/rva":375708,"/size":388,"/vaddr":6442826652,"@id":"GetGregorianWeekOfYearFullDays"}
+{"/rva":375684,"/size":388,"/vaddr":6442826628,"@id":"GetGregorianWeekOfYearFullDays"}
 {"/rva":272832,"/size":0,"/vaddr":6442723776,"@id":"GetProcessShutdownParameters"}
 {"/rva":603887,"/size":0,"/vaddr":6443054831,"@id":"GetStagedPackagePathByFullName"}
 {"/rva":5168,"/size":0,"/vaddr":6442456112,"@id":"GetThreadUILanguage"}
 {"/rva":128288,"/size":0,"/vaddr":6442579232,"@id":"QueryActCtxW"}
-{"/rva":416416,"/size":80,"/vaddr":6442867360,"@id":"SetConsoleFont"}
+{"/rva":416384,"/size":80,"/vaddr":6442867328,"@id":"SetConsoleFont"}
 {"/rva":261024,"/size":176,"/vaddr":6442711968,"@id":"SetDllDirectoryA"}
 {"/rva":477152,"/size":0,"/vaddr":6442928096,"@id":"__imp_GetFileTime"}
 {"/rva":477880,"/size":0,"/vaddr":6442928824,"@id":"__imp_GetOverlappedResult"}

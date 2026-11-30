@@ -9,10 +9,10 @@
 {"/rva":603081,"/size":0,"/vaddr":6443054025,"@id":"GetProcessDefaultCpuSets"}
 {"/procedure_size":60,"/rva":309498,"/size":60,"/vaddr":6442760442,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":154656,"/size":16,"/vaddr":6442605600,"@id":"InitializeCriticalSectionEx"}
-{"/rva":374368,"/size":168,"/vaddr":6442825312,"@id":"IsValidGregBasedDateTime"}
+{"/rva":374344,"/size":168,"/vaddr":6442825288,"@id":"IsValidGregBasedDateTime"}
 {"/rva":273920,"/size":16,"/vaddr":6442724864,"@id":"PssDuplicateSnapshotStub"}
 {"/rva":130752,"/size":16,"/vaddr":6442581696,"@id":"QueryProcessCycleTimeStub"}
-{"/rva":415104,"/size":80,"/vaddr":6442866048,"@id":"SetConsoleNlsMode"}
+{"/rva":415072,"/size":80,"/vaddr":6442866016,"@id":"SetConsoleNlsMode"}
 {"/rva":242080,"/size":112,"/vaddr":6442693024,"@id":"Wow64GetThreadSelectorEntry"}
 {"/rva":625108,"/size":0,"/vaddr":6443076052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":475136,"/size":0,"/vaddr":6442926080,"@id":"__imp_BaseDllFreeResourceId"}

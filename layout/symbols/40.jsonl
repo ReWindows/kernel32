@@ -12,7 +12,7 @@
 {"/rva":150592,"/size":176,"/vaddr":6442601536,"@id":"GetNumaProcessorNodeEx"}
 {"/rva":272816,"/size":0,"/vaddr":6442723760,"@id":"GetProcessPriorityBoost"}
 {"/rva":366908,"/size":84,"/vaddr":6442817852,"@id":"IsHijriLeapYear"}
-{"/rva":380972,"/size":96,"/vaddr":6442831916,"@id":"IsValidHebrewMonth"}
+{"/rva":380948,"/size":96,"/vaddr":6442831892,"@id":"IsValidHebrewMonth"}
 {"/rva":141952,"/size":16,"/vaddr":6442592896,"@id":"SetEnvironmentVariableWStub"}
 {"/rva":93760,"/size":16,"/vaddr":6442544704,"@id":"WideCharToMultiByteStub"}
 {"/rva":479040,"/size":0,"/vaddr":6442929984,"@id":"__imp_AllocateUserPhysicalPages"}

@@ -5,7 +5,7 @@
 {"/rva":92544,"/size":48,"/vaddr":6442543488,"@id":"AssignProcessToJobObject"}
 {"/rva":108736,"/size":224,"/vaddr":6442559680,"@id":"BasepCheckAppCompat"}
 {"/rva":154528,"/size":16,"/vaddr":6442605472,"@id":"CreateMutexA"}
-{"/rva":418644,"/size":212,"/vaddr":6442869588,"@id":"MakeCompressedNameW"}
+{"/rva":418612,"/size":212,"/vaddr":6442869556,"@id":"MakeCompressedNameW"}
 {"/rva":151088,"/size":16,"/vaddr":6442602032,"@id":"PrivCopyFileExWStub"}
 {"/rva":274480,"/size":16,"/vaddr":6442725424,"@id":"RegFlushKeyStub"}
 {"/rva":154136,"/size":12,"/vaddr":6442605080,"@id":"RtlSizeHeap"}

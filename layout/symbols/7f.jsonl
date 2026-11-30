@@ -2,7 +2,7 @@
 {"/rva":522160,"/size":0,"/vaddr":6442973104,"@id":"??_C@_0CM@MDBCDBLJ@WER?1Recovery?3?$CFu?3?5ERROR?5Already?5i@"}
 {"/rva":521296,"/size":0,"/vaddr":6442972240,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
 {"/rva":497080,"/size":0,"/vaddr":6442948024,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$AA@"}
-{"/procedure_size":40,"/rva":470670,"/size":40,"/vaddr":6442921614,"@id":"AslpFileQuery16BitDescription$filt$0"}
+{"/procedure_size":40,"/rva":470638,"/size":40,"/vaddr":6442921582,"@id":"AslpFileQuery16BitDescription$filt$0"}
 {"/procedure_size":356,"/rva":295928,"/size":356,"/vaddr":6442746872,"@id":"BaseCheckVDMp$fin$0"}
 {"/rva":352672,"/size":560,"/vaddr":6442803616,"@id":"GetCalendarInfoA"}
 {"/rva":601025,"/size":0,"/vaddr":6443051969,"@id":"GetLogicalProcessorInformationEx"}
@@ -10,7 +10,7 @@
 {"/rva":273152,"/size":0,"/vaddr":6442724096,"@id":"IdnToNameprepUnicode"}
 {"/rva":71236,"/size":108,"/vaddr":6442522180,"@id":"InitializeRegTermsrvFpns"}
 {"/rva":350528,"/size":224,"/vaddr":6442801472,"@id":"IsCalendarLeapDay"}
-{"/rva":420200,"/size":60,"/vaddr":6442871144,"@id":"LZCharNextA"}
+{"/rva":420168,"/size":60,"/vaddr":6442871112,"@id":"LZCharNextA"}
 {"/rva":241824,"/size":64,"/vaddr":6442692768,"@id":"SetSystemTimeAdjustment"}
 {"/rva":480328,"/size":0,"/vaddr":6442931272,"@id":"__imp_K32GetModuleFileNameExW"}
 {"/rva":483712,"/size":0,"/vaddr":6442934656,"@id":"__imp_RtlNtStatusToDosErrorNoTeb"}

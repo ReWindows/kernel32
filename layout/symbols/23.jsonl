@@ -4,11 +4,11 @@
 {"/rva":81376,"/size":144,"/vaddr":6442532320,"@id":"BaseDllGetVariableName"}
 {"/procedure_size":34,"/rva":162776,"/size":34,"/vaddr":6442613720,"@id":"BaseDllMapResourceIdA$fin$0"}
 {"/rva":271968,"/size":16,"/vaddr":6442722912,"@id":"EnumCalendarInfoExWStub"}
-{"/rva":414432,"/size":96,"/vaddr":6442865376,"@id":"GetConsoleCharType"}
+{"/rva":414400,"/size":96,"/vaddr":6442865344,"@id":"GetConsoleCharType"}
 {"/rva":273808,"/size":16,"/vaddr":6442724752,"@id":"NlsEventDataDescCreateStub"}
-{"/rva":449600,"/size":224,"/vaddr":6442900544,"@id":"SdbpCheckMatchingDevice"}
+{"/rva":449568,"/size":224,"/vaddr":6442900512,"@id":"SdbpCheckMatchingDevice"}
 {"/rva":157344,"/size":16,"/vaddr":6442608288,"@id":"SetConsoleCursorInfo"}
-{"/rva":414832,"/size":96,"/vaddr":6442865776,"@id":"SetConsoleCursorMode"}
+{"/rva":414800,"/size":96,"/vaddr":6442865744,"@id":"SetConsoleCursorMode"}
 {"/rva":157504,"/size":16,"/vaddr":6442608448,"@id":"WriteConsoleOutputA"}
 {"/rva":321712,"/size":48,"/vaddr":6442772656,"@id":"ZombifyActCtxWorker"}
 {"/rva":479744,"/size":0,"/vaddr":6442930688,"@id":"__imp_GetExitCodeThread"}

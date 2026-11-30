@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35968,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369824,"/size":32,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464772,"/size":152,"@id":"AslpFileGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464740,"/size":152,"@id":"AslpFileGetCrcChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50944,"/size":56,"@id":"CheckElevationEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272224,"/size":32,"@id":"EnumResourceTypesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349552,"/size":208,"@id":"GetCalendarMonthsInYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129252,"/size":172,"@id":"GetProcessorGroupInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107968,"/size":108,"@id":"LUAShouldElevate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439216,"/size":236,"@id":"QuirksLookupByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439184,"/size":236,"@id":"QuirksLookupByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274912,"/size":16,"@id":"RegisterWaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449824,"/size":656,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449792,"/size":656,"@id":"SdbpCheckMatchingFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156368,"/size":16,"@id":"SetCommBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":12,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163787,"/size":24,"@id":"WerpReportExceptionInProcessContext$filt$0"}

@@ -9,8 +9,8 @@
 {"/rva":149632,"/size":320,"/vaddr":6442600576,"@id":"GetTimeFormatAWorker"}
 {"/rva":273056,"/size":16,"/vaddr":6442724000,"@id":"HeapCompactStub"}
 {"/rva":273344,"/size":16,"/vaddr":6442724288,"@id":"K32EnumDeviceDriversStub"}
-{"/rva":259968,"/size":145,"/vaddr":6442710912,"@id":"LocalHandle"}
-{"/rva":419912,"/size":164,"/vaddr":6442870856,"@id":"ReadInBuf"}
+{"/rva":260000,"/size":145,"/vaddr":6442710944,"@id":"LocalHandle"}
+{"/rva":419880,"/size":164,"/vaddr":6442870824,"@id":"ReadInBuf"}
 {"/rva":136144,"/size":0,"/vaddr":6442587088,"@id":"SetStdHandle"}
 {"/rva":275824,"/size":0,"/vaddr":6442726768,"@id":"ZombifyActCtx"}
 {"/rva":481744,"/size":0,"/vaddr":6442932688,"@id":"__imp_GetTimeZoneInformationForYear"}

@@ -1,11 +1,11 @@
 {"/rva":538552,"/size":0,"/vaddr":6442989496,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes?$AA@"}
 {"/rva":528688,"/size":0,"/vaddr":6442979632,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLGL@"}
 {"/rva":508664,"/size":0,"/vaddr":6442959608,"@id":"??_C@_1M@NHOPBEPN@?$AAm?$AAo?$AAd?$AAe?$AAm?$AA?$AA@"}
-{"/rva":461976,"/size":776,"/vaddr":6442912920,"@id":"AslFileAllocAndGetAttributes"}
+{"/rva":461944,"/size":776,"/vaddr":6442912888,"@id":"AslFileAllocAndGetAttributes"}
 {"/rva":144992,"/size":0,"/vaddr":6442595936,"@id":"DeleteTimerQueueEx"}
 {"/rva":136080,"/size":0,"/vaddr":6442587024,"@id":"FreeLibraryAndExitThread"}
 {"/rva":100912,"/size":240,"/vaddr":6442551856,"@id":"GetAbsoluteDateFromGregorian"}
-{"/rva":413040,"/size":32,"/vaddr":6442863984,"@id":"GetConsoleInputWaitHandle"}
+{"/rva":413008,"/size":32,"/vaddr":6442863952,"@id":"GetConsoleInputWaitHandle"}
 {"/rva":299872,"/size":143,"/vaddr":6442750816,"@id":"GetLongPathNameTransactedA"}
 {"/rva":300048,"/size":143,"/vaddr":6442750992,"@id":"GetLongPathNameTransactedW"}
 {"/rva":130608,"/size":0,"/vaddr":6442581552,"@id":"GetModuleHandleExW"}

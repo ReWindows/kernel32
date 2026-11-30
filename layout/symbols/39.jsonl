@@ -2,7 +2,7 @@
 {"/rva":501680,"/size":0,"/vaddr":6442952624,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":72080,"/size":0,"/vaddr":6442523024,"@id":"?LazyInitialize@CMessageMapper@FSPErrorMessages@@AEAAJXZ"}
 {"/rva":298292,"/size":208,"/vaddr":6442749236,"@id":"BaseGetVdmLuid"}
-{"/rva":437664,"/size":48,"/vaddr":6442888608,"@id":"BaseUpdateAppcompatCacheWorker"}
+{"/rva":437632,"/size":48,"/vaddr":6442888576,"@id":"BaseUpdateAppcompatCacheWorker"}
 {"/rva":117360,"/size":384,"/vaddr":6442568304,"@id":"BasepGetComputerNameFromNtPath"}
 {"/rva":144320,"/size":0,"/vaddr":6442595264,"@id":"CreateThreadpool"}
 {"/rva":272096,"/size":0,"/vaddr":6442723040,"@id":"EnumResourceLanguagesExW"}
@@ -11,9 +11,9 @@
 {"/rva":146688,"/size":16,"/vaddr":6442597632,"@id":"GetCurrentActCtxStub"}
 {"/rva":598995,"/size":0,"/vaddr":6443049939,"@id":"GetCurrentPackageFullName"}
 {"/rva":355216,"/size":92,"/vaddr":6442806160,"@id":"GetHebrewDate"}
-{"/rva":377880,"/size":56,"/vaddr":6442828824,"@id":"IsValidUmAlQuraYear"}
+{"/rva":377856,"/size":56,"/vaddr":6442828800,"@id":"IsValidUmAlQuraYear"}
 {"/rva":506192,"/size":0,"/vaddr":6442957136,"@id":"NLS_ETW_EVENT_POLICY_NO_GEO_ID_CHANGE"}
-{"/rva":413440,"/size":160,"/vaddr":6442864384,"@id":"RegisterConsoleVDM"}
+{"/rva":413408,"/size":160,"/vaddr":6442864352,"@id":"RegisterConsoleVDM"}
 {"/rva":275664,"/size":0,"/vaddr":6442726608,"@id":"VerifyScripts"}
 {"/rva":115856,"/size":16,"/vaddr":6442566800,"@id":"VirtualAllocStub"}
 {"/rva":157568,"/size":16,"/vaddr":6442608512,"@id":"WriteConsoleOutputW"}

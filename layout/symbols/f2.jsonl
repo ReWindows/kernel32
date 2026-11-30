@@ -12,7 +12,7 @@
 {"/rva":262384,"/size":64,"/vaddr":6442713328,"@id":"GetNamedPipeClientProcessId"}
 {"/rva":273056,"/size":0,"/vaddr":6442724000,"@id":"HeapCompact"}
 {"/rva":274896,"/size":0,"/vaddr":6442725840,"@id":"RegisterBadMemoryNotification"}
-{"/rva":458240,"/size":472,"/vaddr":6442909184,"@id":"SdbpCheckAttribute"}
+{"/rva":458208,"/size":472,"/vaddr":6442909152,"@id":"SdbpCheckAttribute"}
 {"/rva":669820,"/size":0,"/vaddr":6443120764,"@id":"__@@_PchSym_@00@nrmpvimvoUzkkxlnkzgUhwyzkrUoryfUlyquivUznwGEUhwyzkrkOlyq@sdbapi"}
 {"/rva":480208,"/size":0,"/vaddr":6442931152,"@id":"__imp_K32GetProcessImageFileNameW"}
 {"/rva":482536,"/size":0,"/vaddr":6442933480,"@id":"__imp_RtlUnicodeStringToOemString"}
