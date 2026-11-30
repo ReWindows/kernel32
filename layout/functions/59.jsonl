@@ -1,14 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":333296,"/size":76,"@id":"??$DivideAndFloor@H@Calendars@Globalization@Windows@@YAHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499212,"/size":44,"@id":"AslStringHasWildcard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459296,"/size":496,"@id":"DosPathToSessionPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412240,"/size":32,"@id":"EnumSystemCodePagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444904,"/size":20,"@id":"Feature_5449_2502__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356944,"/size":16,"@id":"FindNextVolumeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260288,"/size":208,"@id":"GetLogicalDriveStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247168,"/size":32,"@id":"GetModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390720,"/size":392,"@id":"GetVDMCurrentDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93564,"/size":156,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373440,"/size":32,"@id":"K32EnumDeviceDrivers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262848,"/size":1264,"@id":"LoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78284,"/size":216,"@id":"UmAlQuraToGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360421,"/size":27,"@id":"__imp_load_ActivatePackageVirtualizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":128,"@id":"GetCurrentPackageFamilyName"}
