@@ -5,7 +5,7 @@
 {"/rva":114155,"/size":0,"/vaddr":6442565099,"@id":"GetTempPath2W"}
 {"/rva":143997,"/size":0,"/vaddr":6442594941,"@id":"SetEvent"}
 {"/rva":154306,"/size":0,"/vaddr":6442605250,"@id":"VerLanguageNameA"}
-{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":37784,"/size":0,"/vaddr":6442488728,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":4984,"/size":16,"/vaddr":6442455928,"@id":"_decode_pointer"}
 {"/rva":160776,"/size":0,"/vaddr":6442611720,"@id":"_lwrite"}
 {"/rva":55144,"/size":0,"/vaddr":6442506088,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLN"}
