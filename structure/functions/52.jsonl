@@ -1,6 +1,2 @@
-{"@id":"BaseCheckAppcompatCache","symbol_ids":["BaseCheckAppcompatCache"]}
-{"@id":"CheckForReadOnlyResourceFilter","symbol_ids":["CheckForReadOnlyResourceFilter"]}
-{"@id":"DeleteFileA","symbol_ids":["DeleteFileA"]}
-{"@id":"FindFirstFileNameW","symbol_ids":["FindFirstFileNameW"]}
-{"@id":"IsProcessInJob","symbol_ids":["IsProcessInJob"]}
-{"@id":"SetThreadLocale","symbol_ids":["SetThreadLocale"]}
+{"@id":"GetCurrentApplicationUserModelId","symbol_ids":["GetCurrentApplicationUserModelId","GetCurrentApplicationUserModelId_Forwarder"]}
+{"@id":"__imp_load_GetPackageFullName","symbol_ids":["__imp_load_GetPackageFullName"]}

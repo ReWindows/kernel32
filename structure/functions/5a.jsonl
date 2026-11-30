@@ -1,9 +1,1 @@
-{"@id":"BackupRead","symbol_ids":["BackupRead"]}
-{"@id":"EnumCalendarInfoExA","symbol_ids":["EnumCalendarInfoExA"]}
-{"@id":"InvalidateConsoleDIBits","symbol_ids":["InvalidateConsoleDIBits"]}
-{"@id":"IsCalendarLeapMonth","symbol_ids":["IsCalendarLeapMonth"]}
-{"@id":"ResumeThread","symbol_ids":["ResumeThread"]}
-{"@id":"sub_000636A8","symbol_ids":["sub_000636A8"]}
-{"@id":"sub_0006E67C","symbol_ids":["sub_0006E67C"]}
-{"@id":"sub_0007DE18","symbol_ids":["sub_0007DE18"]}
-{"@id":"sub_0008413C","symbol_ids":["sub_0008413C"]}
+{"@id":"WerGetFlagsWorker","symbol_ids":["WerGetFlagsWorker","WerGetFlagsWorker_Forwarder"]}

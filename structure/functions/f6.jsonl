@@ -1,12 +1,1 @@
-{"@id":"CreateMutexExW","symbol_ids":["CreateMutexExW"]}
-{"@id":"GetModuleHandleA","symbol_ids":["GetModuleHandleA"]}
-{"@id":"K32EnumPageFilesW","symbol_ids":["K32EnumPageFilesW"]}
-{"@id":"Module32First","symbol_ids":["Module32First"]}
-{"@id":"SetFirmwareEnvironmentVariableExA","symbol_ids":["SetFirmwareEnvironmentVariableExA"]}
-{"@id":"sub_00054BAC","symbol_ids":["sub_00054BAC"]}
-{"@id":"sub_000805B4","symbol_ids":["sub_000805B4"]}
-{"@id":"sub_000831A0","symbol_ids":["sub_000831A0"]}
-{"@id":"sub_00085422","symbol_ids":["sub_00085422"]}
-{"@id":"sub_00085D74","symbol_ids":["sub_00085D74"]}
-{"@id":"timeBeginPeriod","symbol_ids":["timeBeginPeriod"]}
-{"@id":"timeGetTime","symbol_ids":["timeGetTime"]}
+{"@id":"WerpNotifyLoadStringResourceWorker","symbol_ids":["WerpNotifyLoadStringResourceWorker","WerpNotifyLoadStringResourceWorker_Forwarder"]}

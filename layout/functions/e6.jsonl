@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":479056,"/size":198,"@id":"CreateSymbolicLinkTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396544,"/size":175,"@id":"CreateSymbolicLinkTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411536,"/size":6,"@id":"GetConsoleFontSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309552,"/size":77,"@id":"GetDevicePowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427456,"/size":429,"@id":"LZInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306384,"/size":7,"@id":"VirtualAllocEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96184,"/size":8,"@id":"sub_000177B8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276340,"/size":498,"@id":"sub_00043774"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370928,"/size":385,"@id":"sub_0005A8F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492968,"/size":51,"@id":"sub_000785A8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522476,"/size":930,"@id":"sub_0007F8EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":128,"@id":"GetCurrentPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7033,"/size":18,"@id":"__imp_load_WerRegisterFileWorker"}

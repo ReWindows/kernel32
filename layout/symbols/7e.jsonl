@@ -1,11 +1,2 @@
-{"/rva":312160,"/size":3,"/vaddr":6442763104,"@id":"BaseIsAppcompatInfrastructureDisabled"}
-{"/procedure_size":231,"/rva":398976,"/size":231,"/vaddr":6442849920,"@id":"BasepCopyEncryption"}
-{"/procedure_size":118,"/rva":476528,"/size":118,"/vaddr":6442927472,"@id":"CreatePrivateNamespaceA"}
-{"/procedure_size":249,"/rva":464672,"/size":249,"/vaddr":6442915616,"@id":"DnsHostnameToComputerNameA"}
-{"/rva":424976,"/size":7,"/vaddr":6442875920,"@id":"RegSaveKeyExW"}
-{"/procedure_size":108,"/rva":488080,"/size":108,"/vaddr":6442939024,"@id":"SetConsoleMenuClose"}
-{"/procedure_size":233,"/rva":485152,"/size":233,"/vaddr":6442936096,"@id":"SetFirmwareEnvironmentVariableExW"}
-{"/procedure_size":443,"/rva":71308,"/size":443,"/vaddr":6442522252,"@id":"sub_0001168C"}
-{"/procedure_size":24,"/rva":406184,"/size":24,"/vaddr":6442857128,"@id":"sub_000632A8"}
-{"/procedure_size":519,"/rva":504364,"/size":519,"/vaddr":6442955308,"@id":"sub_0007B22C"}
-{"/procedure_size":336,"/rva":520812,"/size":336,"/vaddr":6442971756,"@id":"sub_0007F26C"}
+{"/rva":54165,"/size":0,"/vaddr":6442505109,"@id":"CreatePrivateNamespaceA"}
+{"/rva":119534,"/size":0,"/vaddr":6442570478,"@id":"SetFirmwareEnvironmentVariableExW"}

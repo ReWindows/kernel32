@@ -1,9 +1,5 @@
-{"/procedure_size":440,"/rva":49456,"/size":440,"/vaddr":6442500400,"@id":"CreateMailslotW"}
-{"/rva":407744,"/size":6,"/vaddr":6442858688,"@id":"CreateMutexExA"}
-{"/rva":715046,"/size":0,"/vaddr":6443165990,"@id":"GetPackageInfo"}
-{"/rva":303264,"/size":7,"/vaddr":6442754208,"@id":"K32QueryWorkingSetEx"}
-{"/procedure_size":247,"/rva":155888,"/size":247,"/vaddr":6442606832,"@id":"sub_000260F0"}
-{"/procedure_size":153,"/rva":174496,"/size":153,"/vaddr":6442625440,"@id":"sub_0002A9A0"}
-{"/procedure_size":203,"/rva":450496,"/size":203,"/vaddr":6442901440,"@id":"sub_0006DFC0"}
-{"/procedure_size":182,"/rva":508160,"/size":182,"/vaddr":6442959104,"@id":"sub_0007C100"}
-{"/rva":525172,"/size":72,"/vaddr":6442976116,"@id":"sub_00080374"}
+{"/rva":53567,"/size":0,"/vaddr":6442504511,"@id":"CreateMailslotW"}
+{"/rva":53788,"/size":0,"/vaddr":6442504732,"@id":"CreateMutexExA"}
+{"/rva":10304,"/size":0,"/vaddr":6442461248,"@id":"GetPackageInfo"}
+{"/rva":99862,"/size":0,"/vaddr":6442550806,"@id":"K32QueryWorkingSetEx"}
+{"/rva":140840,"/size":0,"/vaddr":6442591784,"@id":"__hmod__api_ms_win_appmodel_runtime_l1_1_1_dll"}

@@ -1,11 +1,5 @@
-{"/rva":697516,"/size":0,"/vaddr":6443148460,"@id":"AppPolicyGetWindowingModel"}
-{"/rva":717929,"/size":0,"/vaddr":6443168873,"@id":"GetThreadSelectedCpuSetMasks"}
-{"/procedure_size":28,"/rva":415248,"/size":28,"/vaddr":6442866192,"@id":"GlobalFix"}
-{"/procedure_size":208,"/rva":92244,"/size":208,"/vaddr":6442543188,"@id":"sub_00016854"}
-{"/procedure_size":136,"/rva":156948,"/size":136,"/vaddr":6442607892,"@id":"sub_00026514"}
-{"/procedure_size":165,"/rva":286412,"/size":165,"/vaddr":6442737356,"@id":"sub_00045ECC"}
-{"/procedure_size":152,"/rva":290468,"/size":152,"/vaddr":6442741412,"@id":"sub_00046EA4"}
-{"/procedure_size":152,"/rva":347136,"/size":152,"/vaddr":6442798080,"@id":"sub_00054C00"}
-{"/procedure_size":231,"/rva":490212,"/size":231,"/vaddr":6442941156,"@id":"sub_00077AE4"}
-{"/procedure_size":618,"/rva":509112,"/size":618,"/vaddr":6442960056,"@id":"sub_0007C4B8"}
-{"/procedure_size":78,"/rva":545906,"/size":78,"/vaddr":6442996850,"@id":"sub_00085472"}
+{"/rva":8144,"/size":0,"/vaddr":6442459088,"@id":"AppPolicyGetWindowingModel"}
+{"/rva":8144,"/size":128,"/vaddr":6442459088,"@id":"AppPolicyGetWindowingModel_Forwarder"}
+{"/rva":15040,"/size":208,"/vaddr":6442465984,"@id":"DeleteUmsThreadContext_Forwarder"}
+{"/rva":12928,"/size":112,"/vaddr":6442463872,"@id":"GetApplicationRecoveryCallbackWorker_Forwarder"}
+{"/rva":89627,"/size":0,"/vaddr":6442540571,"@id":"GetThreadSelectedCpuSetMasks"}

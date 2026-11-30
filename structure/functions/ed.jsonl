@@ -1,9 +1,2 @@
-{"@id":"CloseConsoleHandle","symbol_ids":["CloseConsoleHandle"]}
-{"@id":"CreateFileTransactedA","symbol_ids":["CreateFileTransactedA"]}
-{"@id":"CreateUmsCompletionList","symbol_ids":["CreateUmsCompletionList","CreateUmsThreadContext","DeleteUmsCompletionList","DeleteUmsThreadContext","DequeueUmsCompletionListItems","EnterUmsSchedulingMode","GetCurrentUmsThread","GetNextUmsListItem","GetUmsCompletionListEvent","GetUmsSystemThreadInformation","QueryUmsThreadInformation","SetUmsThreadInformation"]}
-{"@id":"GlobalAddAtomExA","symbol_ids":["GlobalAddAtomExA"]}
-{"@id":"NtVdm64CreateProcessInternalW","symbol_ids":["NtVdm64CreateProcessInternalW"]}
-{"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW"]}
-{"@id":"sub_0001E2BC","symbol_ids":["sub_0001E2BC"]}
-{"@id":"sub_000320E4","symbol_ids":["sub_000320E4"]}
-{"@id":"sub_0007F158","symbol_ids":["sub_0007F158"]}
+{"@id":"CreateUmsCompletionList","symbol_ids":["CreateUmsCompletionList","CreateUmsCompletionList_Forwarder"]}
+{"@id":"__imp_load_GetStagedPackagePathByFullName","symbol_ids":["__imp_load_GetStagedPackagePathByFullName"]}

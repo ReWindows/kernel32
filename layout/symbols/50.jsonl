@@ -1,8 +1,7 @@
-{"/rva":408240,"/size":6,"/vaddr":6442859184,"@id":"CreateFile3"}
-{"/rva":309472,"/size":7,"/vaddr":6442760416,"@id":"EnumCalendarInfoExEx"}
-{"/rva":254016,"/size":7,"/vaddr":6442704960,"@id":"GetExitCodeThread"}
-{"/rva":734084,"/size":0,"/vaddr":6443185028,"@id":"SetThreadToken"}
-{"/rva":317232,"/size":7,"/vaddr":6442768176,"@id":"Wow64RevertWow64FsRedirection"}
-{"/rva":252304,"/size":7,"/vaddr":6442703248,"@id":"lstrlenA"}
-{"/procedure_size":474,"/rva":75296,"/size":474,"/vaddr":6442526240,"@id":"sub_00012620"}
-{"/procedure_size":189,"/rva":325540,"/size":189,"/vaddr":6442776484,"@id":"sub_0004F7A4"}
+{"/rva":52352,"/size":0,"/vaddr":6442503296,"@id":"CreateFile3"}
+{"/rva":59582,"/size":0,"/vaddr":6442510526,"@id":"EnumCalendarInfoExEx"}
+{"/rva":75855,"/size":0,"/vaddr":6442526799,"@id":"GetExitCodeThread"}
+{"/rva":133118,"/size":0,"/vaddr":6442584062,"@id":"Wow64RevertWow64FsRedirection"}
+{"/rva":6997,"/size":18,"/vaddr":6442457941,"@id":"__imp_load_WerSetFlagsWorker"}
+{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"__xc_a"}
+{"/rva":136072,"/size":0,"/vaddr":6442587016,"@id":"lstrlenA"}

@@ -1,10 +1,1 @@
-{"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale"]}
-{"@id":"GetDateFormatEx","symbol_ids":["GetDateFormatEx"]}
-{"@id":"GetUserDefaultUILanguage","symbol_ids":["GetUserDefaultUILanguage"]}
-{"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW"]}
-{"@id":"TlsAlloc","symbol_ids":["TlsAlloc"]}
-{"@id":"UnhandledExceptionFilter","symbol_ids":["UnhandledExceptionFilter"]}
-{"@id":"sub_0003AFEC","symbol_ids":["sub_0003AFEC"]}
-{"@id":"sub_00044E34","symbol_ids":["sub_00044E34"]}
-{"@id":"sub_00078724","symbol_ids":["sub_00078724"]}
-{"@id":"sub_0007D6C4","symbol_ids":["sub_0007D6C4"]}
+{"@id":"GetNextUmsListItem","symbol_ids":["GetNextUmsListItem","GetNextUmsListItem_Forwarder"]}

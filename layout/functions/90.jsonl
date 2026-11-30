@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407456,"/size":6,"@id":"BaseFormatObjectAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249232,"/size":66,"@id":"BasepFreeAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408720,"/size":6,"@id":"GetDiskFreeSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112288,"/size":235,"@id":"GetUserDefaultGeoName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480528,"/size":158,"@id":"SetFileAttributesTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484368,"/size":74,"@id":"SetSystemPowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313888,"/size":7,"@id":"SetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138552,"/size":547,"@id":"sub_00021D38"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149272,"/size":116,"@id":"sub_00024718"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6320,"/size":205,"@id":"IsNotifyUILanguageChangePresent"}

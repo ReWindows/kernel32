@@ -1,9 +1,6 @@
-{"/procedure_size":108,"/rva":413584,"/size":108,"/vaddr":6442864528,"@id":"DebugSetProcessKillOnExit"}
-{"/rva":264240,"/size":8,"/vaddr":6442715184,"@id":"GetProfileIntW"}
-{"/procedure_size":135,"/rva":433120,"/size":135,"/vaddr":6442884064,"@id":"GetTapePosition"}
-{"/rva":409328,"/size":6,"/vaddr":6442860272,"@id":"RemoveDirectoryW"}
-{"/procedure_size":161,"/rva":485632,"/size":161,"/vaddr":6442936576,"@id":"SetVolumeLabelA"}
-{"/procedure_size":497,"/rva":187320,"/size":497,"/vaddr":6442638264,"@id":"sub_0002DBB8"}
-{"/procedure_size":94,"/rva":301312,"/size":94,"/vaddr":6442752256,"@id":"sub_00049900"}
-{"/procedure_size":397,"/rva":507048,"/size":397,"/vaddr":6442957992,"@id":"sub_0007BCA8"}
-{"/procedure_size":34,"/rva":545786,"/size":34,"/vaddr":6442996730,"@id":"sub_000853FA"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"DebugSetProcessKillOnExit"}
+{"/rva":84939,"/size":0,"/vaddr":6442535883,"@id":"GetProfileIntW"}
+{"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"GetTapePosition"}
+{"/rva":112219,"/size":0,"/vaddr":6442563163,"@id":"RemoveDirectoryW"}
+{"/rva":124894,"/size":0,"/vaddr":6442575838,"@id":"SetVolumeLabelA"}
+{"/rva":136440,"/size":0,"/vaddr":6442587384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}

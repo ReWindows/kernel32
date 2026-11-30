@@ -1,13 +1,1 @@
-{"@id":"CompareStringOrdinal","symbol_ids":["CompareStringOrdinal"]}
-{"@id":"GetEnabledXStateFeatures","symbol_ids":["GetEnabledXStateFeatures"]}
-{"@id":"NotifyMountMgr","symbol_ids":["NotifyMountMgr"]}
-{"@id":"PrepareTape","symbol_ids":["PrepareTape"]}
-{"@id":"RegDeleteKeyExA","symbol_ids":["RegDeleteKeyExA"]}
-{"@id":"SetConsolePalette","symbol_ids":["SetConsolePalette"]}
-{"@id":"SetDynamicTimeZoneInformation","symbol_ids":["SetDynamicTimeZoneInformation"]}
-{"@id":"sub_000188A8","symbol_ids":["sub_000188A8"]}
-{"@id":"sub_0001C8EC","symbol_ids":["sub_0001C8EC"]}
-{"@id":"sub_00020128","symbol_ids":["sub_00020128"]}
-{"@id":"sub_0002F2B0","symbol_ids":["sub_0002F2B0"]}
-{"@id":"sub_0005F17C","symbol_ids":["sub_0005F17C"]}
-{"@id":"sub_00087010","symbol_ids":["sub_00087010"]}
+{"@id":"GetCurrentUmsThread","symbol_ids":["GetCurrentUmsThread","GetCurrentUmsThread_Forwarder"]}

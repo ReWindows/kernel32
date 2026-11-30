@@ -1,12 +1,5 @@
-{"/rva":407824,"/size":6,"/vaddr":6442858768,"@id":"CreateWaitableTimerExW"}
-{"/procedure_size":237,"/rva":329024,"/size":237,"/vaddr":6442779968,"@id":"GetEncryptedFileVersionExt"}
-{"/rva":305520,"/size":7,"/vaddr":6442756464,"@id":"TzSpecificLocalTimeToSystemTime"}
-{"/procedure_size":2270,"/rva":105892,"/size":2270,"/vaddr":6442556836,"@id":"sub_00019DA4"}
-{"/rva":108704,"/size":29,"/vaddr":6442559648,"@id":"sub_0001A8A0"}
-{"/procedure_size":211,"/rva":196092,"/size":211,"/vaddr":6442647036,"@id":"sub_0002FDFC"}
-{"/procedure_size":520,"/rva":328356,"/size":520,"/vaddr":6442779300,"@id":"sub_000502A4"}
-{"/procedure_size":262,"/rva":336300,"/size":262,"/vaddr":6442787244,"@id":"sub_000521AC"}
-{"/procedure_size":115,"/rva":337800,"/size":115,"/vaddr":6442788744,"@id":"sub_00052788"}
-{"/procedure_size":324,"/rva":349968,"/size":324,"/vaddr":6442800912,"@id":"sub_00055710"}
-{"/procedure_size":244,"/rva":354200,"/size":244,"/vaddr":6442805144,"@id":"sub_00056798"}
-{"/procedure_size":167,"/rva":548573,"/size":167,"/vaddr":6442999517,"@id":"sub_00085EDD"}
+{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"??_C@_0BK@MGNBLFMB@GetUmsCompletionListEvent@"}
+{"/rva":56195,"/size":0,"/vaddr":6442507139,"@id":"CreateWaitableTimerExW"}
+{"/rva":9712,"/size":160,"/vaddr":6442460656,"@id":"GetPackageApplicationIds_Forwarder"}
+{"/rva":127547,"/size":0,"/vaddr":6442578491,"@id":"TzSpecificLocalTimeToSystemTime"}
+{"/rva":25216,"/size":0,"/vaddr":6442476160,"@id":"api-ms-win-core-privateprofile-l1-1-0_NULL_THUNK_DATA"}

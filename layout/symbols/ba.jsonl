@@ -1,10 +1,4 @@
-{"/rva":422464,"/size":7,"/vaddr":6442873408,"@id":"GetNamedPipeClientComputerNameW"}
-{"/rva":286592,"/size":7,"/vaddr":6442737536,"@id":"GetProcessIdOfThread"}
-{"/rva":305488,"/size":7,"/vaddr":6442756432,"@id":"QueryProcessCycleTime"}
-{"/rva":411664,"/size":6,"/vaddr":6442862608,"@id":"SetConsoleDisplayMode"}
-{"/procedure_size":462,"/rva":130592,"/size":462,"/vaddr":6442581536,"@id":"sub_0001FE20"}
-{"/procedure_size":614,"/rva":145656,"/size":614,"/vaddr":6442596600,"@id":"sub_000238F8"}
-{"/procedure_size":460,"/rva":152964,"/size":460,"/vaddr":6442603908,"@id":"sub_00025584"}
-{"/rva":455140,"/size":30,"/vaddr":6442906084,"@id":"sub_0006F1E4"}
-{"/rva":526540,"/size":72,"/vaddr":6442977484,"@id":"sub_000808CC"}
-{"/procedure_size":70,"/rva":546459,"/size":70,"/vaddr":6442997403,"@id":"sub_0008569B"}
+{"/rva":80363,"/size":0,"/vaddr":6442531307,"@id":"GetNamedPipeClientComputerNameW"}
+{"/rva":83797,"/size":0,"/vaddr":6442534741,"@id":"GetProcessIdOfThread"}
+{"/rva":108134,"/size":0,"/vaddr":6442559078,"@id":"QueryProcessCycleTime"}
+{"/rva":116281,"/size":0,"/vaddr":6442567225,"@id":"SetConsoleDisplayMode"}

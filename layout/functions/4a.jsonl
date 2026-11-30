@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266288,"/size":299,"@id":"GetComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413344,"/size":182,"@id":"GetFullPathNameTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407856,"/size":6,"@id":"InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489648,"/size":122,"@id":"SetConsoleNlsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413712,"/size":109,"@id":"Wow64GetThreadSelectorEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89840,"/size":379,"@id":"sub_00015EF0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303348,"/size":366,"@id":"sub_0004A0F4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500712,"/size":193,"@id":"sub_0007A3E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545011,"/size":49,"@id":"sub_000850F3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546129,"/size":90,"@id":"sub_00085551"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":208,"@id":"FindPackagesByPackageFamily"}

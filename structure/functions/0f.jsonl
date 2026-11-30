@@ -1,10 +1,3 @@
-{"@id":"BaseWriteErrorElevationRequiredEvent","symbol_ids":["BaseWriteErrorElevationRequiredEvent"]}
-{"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek","symbol_ids":["ConvertNLSDayOfWeekToWin32DayOfWeek"]}
-{"@id":"CreateThread","symbol_ids":["CreateThread"]}
-{"@id":"EndUpdateResourceW","symbol_ids":["EndUpdateResourceW"]}
-{"@id":"LocalFlags","symbol_ids":["LocalFlags"]}
-{"@id":"sub_000202F8","symbol_ids":["sub_000202F8"]}
-{"@id":"sub_00054CF0","symbol_ids":["sub_00054CF0"]}
-{"@id":"sub_0005B60C","symbol_ids":["sub_0005B60C"]}
-{"@id":"sub_000632C8","symbol_ids":["sub_000632C8"]}
-{"@id":"sub_0006D7DC","symbol_ids":["sub_0006D7DC"]}
+{"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
+{"@id":"AppPolicyGetCreateFileAccess","symbol_ids":["AppPolicyGetCreateFileAccess","AppPolicyGetCreateFileAccess_Forwarder"]}
+{"@id":"EndUpdateResourceW","symbol_ids":["EndUpdateResourceW","EndUpdateResourceW_Forwarder"]}

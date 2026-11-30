@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":101,"@id":"BeginUpdateResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219536,"/size":26,"@id":"CreateWaitableTimerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306800,"/size":7,"@id":"DisconnectNamedPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277632,"/size":7,"@id":"GetSystemTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409232,"/size":6,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60464,"/size":186,"@id":"SetThreadAffinityMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435424,"/size":5,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129372,"/size":115,"@id":"sub_0001F95C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194704,"/size":118,"@id":"sub_0002F890"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407124,"/size":6,"@id":"sub_00063654"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455712,"/size":79,"@id":"sub_0006F420"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12320,"/size":80,"@id":"BeginUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":80,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}

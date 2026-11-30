@@ -1,9 +1,6 @@
-{"/procedure_size":191,"/rva":63056,"/size":191,"/vaddr":6442514000,"@id":"DosDateTimeToFileTime"}
-{"/rva":421680,"/size":17,"/vaddr":6442872624,"@id":"EnumResourceTypesExA"}
-{"/rva":312240,"/size":7,"/vaddr":6442763184,"@id":"FoldStringW"}
-{"/rva":490192,"/size":12,"/vaddr":6442941136,"@id":"GetConsoleKeyboardLayoutNameW"}
-{"/rva":274752,"/size":7,"/vaddr":6442725696,"@id":"LoadLibraryExW"}
-{"/procedure_size":237,"/rva":348256,"/size":237,"/vaddr":6442799200,"@id":"sub_00055060"}
-{"/rva":412976,"/size":25,"/vaddr":6442863920,"@id":"sub_00064D30"}
-{"/procedure_size":80,"/rva":453052,"/size":80,"/vaddr":6442903996,"@id":"sub_0006E9BC"}
-{"/procedure_size":33,"/rva":548534,"/size":33,"/vaddr":6442999478,"@id":"sub_00085EB6"}
+{"/rva":58753,"/size":0,"/vaddr":6442509697,"@id":"DosDateTimeToFileTime"}
+{"/rva":60900,"/size":0,"/vaddr":6442511844,"@id":"EnumResourceTypesExA"}
+{"/rva":66954,"/size":0,"/vaddr":6442517898,"@id":"FoldStringW"}
+{"/rva":100727,"/size":0,"/vaddr":6442551671,"@id":"LoadLibraryExW"}
+{"/rva":7168,"/size":80,"/vaddr":6442458112,"@id":"WinExec_Forwarder"}
+{"/rva":25072,"/size":0,"/vaddr":6442476016,"@id":"__imp_SetLastError"}

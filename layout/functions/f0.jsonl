@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":420816,"/size":7,"@id":"CreateHardLinkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82880,"/size":101,"@id":"FlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408768,"/size":6,"@id":"GetFileAttributesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423920,"/size":7,"@id":"PssWalkMarkerRewind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289056,"/size":7,"@id":"ReadDirectoryChangesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92108,"/size":40,"@id":"sub_000167CC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321716,"/size":214,"@id":"sub_0004E8B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362192,"/size":165,"@id":"sub_000586D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525892,"/size":72,"@id":"sub_00080644"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11248,"/size":144,"@id":"PackageFamilyNameFromFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5342,"/size":139,"@id":"__imp_load_ClosePackageInfo"}

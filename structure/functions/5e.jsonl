@@ -1,13 +1,1 @@
-{"@id":"AdjustCalendarDate","symbol_ids":["AdjustCalendarDate"]}
-{"@id":"CreateWaitableTimerW","symbol_ids":["CreateWaitableTimerW"]}
-{"@id":"DefineDosDeviceW","symbol_ids":["DefineDosDeviceW"]}
-{"@id":"EnumTimeFormatsEx","symbol_ids":["EnumTimeFormatsEx"]}
-{"@id":"GetActiveProcessorGroupCount","symbol_ids":["GetActiveProcessorGroupCount"]}
-{"@id":"GetCalendarInfoEx","symbol_ids":["GetCalendarInfoEx"]}
-{"@id":"GetCalendarWeekNumber","symbol_ids":["GetCalendarWeekNumber"]}
-{"@id":"RegQueryValueExA","symbol_ids":["RegQueryValueExA"]}
-{"@id":"SetDefaultCommConfigA","symbol_ids":["SetDefaultCommConfigA"]}
-{"@id":"sub_0004CB04","symbol_ids":["sub_0004CB04"]}
-{"@id":"sub_000591E8","symbol_ids":["sub_000591E8"]}
-{"@id":"sub_0006DF50","symbol_ids":["sub_0006DF50"]}
-{"@id":"sub_000860F3","symbol_ids":["sub_000860F3"]}
+{"@id":"OpenPackageInfoByFullName","symbol_ids":["OpenPackageInfoByFullName","OpenPackageInfoByFullName_Forwarder"]}

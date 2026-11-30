@@ -1,11 +1,1 @@
-{"@id":"BaseCleanupAppcompatCacheSupport","symbol_ids":["BaseCleanupAppcompatCacheSupport"]}
-{"@id":"GetProcessShutdownParameters","symbol_ids":["GetProcessShutdownParameters"]}
-{"@id":"GetThreadEnabledXStateFeatures","symbol_ids":["GetThreadEnabledXStateFeatures"]}
-{"@id":"GetThreadUILanguage","symbol_ids":["GetThreadUILanguage"]}
-{"@id":"QueryActCtxW","symbol_ids":["QueryActCtxW"]}
-{"@id":"SetConsoleFont","symbol_ids":["SetConsoleFont"]}
-{"@id":"SetDllDirectoryA","symbol_ids":["SetDllDirectoryA"]}
-{"@id":"sub_0001FD98","symbol_ids":["sub_0001FD98"]}
-{"@id":"sub_00034508","symbol_ids":["sub_00034508"]}
-{"@id":"sub_000420A4","symbol_ids":["sub_000420A4"]}
-{"@id":"sub_0006363C","symbol_ids":["sub_0006363C"]}
+{"@id":"GetStagedPackagePathByFullName","symbol_ids":["GetStagedPackagePathByFullName","GetStagedPackagePathByFullName_Forwarder"]}

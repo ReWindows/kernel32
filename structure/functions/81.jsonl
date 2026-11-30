@@ -1,11 +1,2 @@
-{"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
-{"@id":"BuildCommDCBA","symbol_ids":["BuildCommDCBA"]}
-{"@id":"GetTempFileNameA","symbol_ids":["GetTempFileNameA"]}
-{"@id":"GetUserPreferredUILanguages","symbol_ids":["GetUserPreferredUILanguages"]}
-{"@id":"SearchPathW","symbol_ids":["SearchPathW"]}
-{"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock"]}
-{"@id":"sub_00017110","symbol_ids":["sub_00017110"]}
-{"@id":"sub_00022468","symbol_ids":["sub_00022468"]}
-{"@id":"sub_000254A0","symbol_ids":["sub_000254A0"]}
-{"@id":"sub_00043FE0","symbol_ids":["sub_00043FE0"]}
-{"@id":"sub_00057F78","symbol_ids":["sub_00057F78"]}
+{"@id":"BuildCommDCBA","symbol_ids":["BuildCommDCBA","BuildCommDCBW","DebugSetProcessKillOnExit","GetPrivateProfileStructW","IsBadCodePtr","IsBadHugeReadPtr","IsBadHugeWritePtr","IsBadReadPtr","IsBadStringPtrA","IsBadStringPtrW","IsBadWritePtr","SetProcessDEPPolicy","WritePrivateProfileStructW"]}
+{"@id":"_initterm","symbol_ids":["_initterm"]}

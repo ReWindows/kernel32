@@ -1,11 +1,5 @@
-{"/rva":409632,"/size":6,"/vaddr":6442860576,"@id":"CallNamedPipeW"}
-{"/rva":314032,"/size":7,"/vaddr":6442764976,"@id":"CheckRemoteDebuggerPresent"}
-{"/rva":715201,"/size":0,"/vaddr":6443166145,"@id":"GetPackagesByPackageFamily"}
-{"/rva":410960,"/size":6,"/vaddr":6442861904,"@id":"SetConsoleCP"}
-{"/rva":255296,"/size":7,"/vaddr":6442706240,"@id":"VirtualProtect"}
-{"/procedure_size":67,"/rva":74196,"/size":67,"/vaddr":6442525140,"@id":"sub_000121D4"}
-{"/procedure_size":238,"/rva":123988,"/size":238,"/vaddr":6442574932,"@id":"sub_0001E454"}
-{"/procedure_size":111,"/rva":396420,"/size":111,"/vaddr":6442847364,"@id":"sub_00060C84"}
-{"/procedure_size":90,"/rva":520440,"/size":90,"/vaddr":6442971384,"@id":"sub_0007F0F8"}
-{"/rva":526468,"/size":72,"/vaddr":6442977412,"@id":"sub_00080884"}
-{"/procedure_size":173,"/rva":547283,"/size":173,"/vaddr":6442998227,"@id":"sub_000859D3"}
+{"/rva":47781,"/size":0,"/vaddr":6442498725,"@id":"CallNamedPipeW"}
+{"/rva":48619,"/size":0,"/vaddr":6442499563,"@id":"CheckRemoteDebuggerPresent"}
+{"/rva":10784,"/size":0,"/vaddr":6442461728,"@id":"GetPackagesByPackageFamily"}
+{"/rva":115986,"/size":0,"/vaddr":6442566930,"@id":"SetConsoleCP"}
+{"/rva":129405,"/size":0,"/vaddr":6442580349,"@id":"VirtualProtect"}

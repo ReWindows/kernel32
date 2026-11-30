@@ -1,10 +1,7 @@
-{"/rva":697185,"/size":0,"/vaddr":6443148129,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
-{"/procedure_size":100,"/rva":444144,"/size":100,"/vaddr":6442895088,"@id":"EnumDateFormatsExA"}
-{"/procedure_size":145,"/rva":488896,"/size":145,"/vaddr":6442939840,"@id":"GetConsoleCursorMode"}
-{"/rva":295824,"/size":7,"/vaddr":6442746768,"@id":"GetEnvironmentStringsW"}
-{"/rva":422688,"/size":7,"/vaddr":6442873632,"@id":"GetStringScripts"}
-{"/procedure_size":85,"/rva":465680,"/size":85,"/vaddr":6442916624,"@id":"SetLocalPrimaryComputerNameA"}
-{"/rva":411168,"/size":6,"/vaddr":6442862112,"@id":"WriteConsoleOutputAttribute"}
-{"/procedure_size":207,"/rva":248324,"/size":207,"/vaddr":6442699268,"@id":"sub_0003CA04"}
-{"/procedure_size":748,"/rva":256388,"/size":748,"/vaddr":6442707332,"@id":"sub_0003E984"}
-{"/procedure_size":82,"/rva":449816,"/size":82,"/vaddr":6442900760,"@id":"sub_0006DD18"}
+{"/rva":7632,"/size":0,"/vaddr":6442458576,"@id":"AppPolicyGetMediaFoundationCodecLoading"}
+{"/rva":59881,"/size":0,"/vaddr":6442510825,"@id":"EnumDateFormatsExA"}
+{"/rva":75453,"/size":0,"/vaddr":6442526397,"@id":"GetEnvironmentStringsW"}
+{"/rva":85935,"/size":0,"/vaddr":6442536879,"@id":"GetStringScripts"}
+{"/rva":133613,"/size":0,"/vaddr":6442584557,"@id":"WriteConsoleOutputAttribute"}
+{"/rva":29000,"/size":0,"/vaddr":6442479944,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}
+{"/rva":25240,"/size":0,"/vaddr":6442476184,"@id":"__imp_GetCurrentThreadId"}

@@ -1,9 +1,5 @@
-{"/procedure_size":170,"/rva":476768,"/size":170,"/vaddr":6442927712,"@id":"CopyFileA"}
-{"/rva":408560,"/size":6,"/vaddr":6442859504,"@id":"FindNextChangeNotification"}
-{"/rva":411296,"/size":6,"/vaddr":6442862240,"@id":"GetConsoleAliasA"}
-{"/procedure_size":379,"/rva":49056,"/size":379,"/vaddr":6442500000,"@id":"GetVolumePathNameA"}
-{"/procedure_size":565,"/rva":74272,"/size":565,"/vaddr":6442525216,"@id":"sub_00012220"}
-{"/procedure_size":64,"/rva":142356,"/size":64,"/vaddr":6442593300,"@id":"sub_00022C14"}
-{"/procedure_size":216,"/rva":354452,"/size":216,"/vaddr":6442805396,"@id":"sub_00056894"}
-{"/procedure_size":254,"/rva":396136,"/size":254,"/vaddr":6442847080,"@id":"sub_00060B68"}
-{"/procedure_size":52,"/rva":464052,"/size":52,"/vaddr":6442914996,"@id":"sub_000714B4"}
+{"/rva":50724,"/size":0,"/vaddr":6442501668,"@id":"CopyFileA"}
+{"/rva":65119,"/size":0,"/vaddr":6442516063,"@id":"FindNextChangeNotification"}
+{"/rva":70524,"/size":0,"/vaddr":6442521468,"@id":"GetConsoleAliasA"}
+{"/rva":91801,"/size":0,"/vaddr":6442542745,"@id":"GetVolumePathNameA"}
+{"/rva":136360,"/size":0,"/vaddr":6442587304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}

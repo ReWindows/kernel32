@@ -1,9 +1,6 @@
-{"/rva":307328,"/size":7,"/vaddr":6442758272,"@id":"AddSIDToBoundaryDescriptor"}
-{"/rva":411344,"/size":6,"/vaddr":6442862288,"@id":"GetConsoleAliasExesLengthW"}
-{"/rva":261920,"/size":7,"/vaddr":6442712864,"@id":"GetQueuedCompletionStatusEx"}
-{"/rva":409024,"/size":6,"/vaddr":6442859968,"@id":"GetTempPath2A"}
-{"/rva":410528,"/size":6,"/vaddr":6442861472,"@id":"ResizePseudoConsole"}
-{"/procedure_size":222,"/rva":113396,"/size":222,"/vaddr":6442564340,"@id":"sub_0001BAF4"}
-{"/procedure_size":256,"/rva":142556,"/size":256,"/vaddr":6442593500,"@id":"sub_00022CDC"}
-{"/procedure_size":768,"/rva":235864,"/size":768,"/vaddr":6442686808,"@id":"sub_00039958"}
-{"/procedure_size":57,"/rva":340508,"/size":57,"/vaddr":6442791452,"@id":"sub_0005321C"}
+{"/rva":46086,"/size":0,"/vaddr":6442497030,"@id":"AddSIDToBoundaryDescriptor"}
+{"/rva":70757,"/size":0,"/vaddr":6442521701,"@id":"GetConsoleAliasExesLengthW"}
+{"/rva":85398,"/size":0,"/vaddr":6442536342,"@id":"GetQueuedCompletionStatusEx"}
+{"/rva":88350,"/size":0,"/vaddr":6442539294,"@id":"GetTempPath2A"}
+{"/rva":112970,"/size":0,"/vaddr":6442563914,"@id":"ResizePseudoConsole"}
+{"/rva":26144,"/size":0,"/vaddr":6442477088,"@id":"__sz_ext_ms_win_kernel32_localization_l1_1_0_dll"}

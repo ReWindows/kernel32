@@ -1,11 +1,2 @@
-{"@id":"BeginUpdateResourceA","symbol_ids":["BeginUpdateResourceA"]}
-{"@id":"CreateWaitableTimerA","symbol_ids":["CreateWaitableTimerA"]}
-{"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe"]}
-{"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes"]}
-{"@id":"ReadFile","symbol_ids":["ReadFile"]}
-{"@id":"SetThreadAffinityMask","symbol_ids":["SetThreadAffinityMask"]}
-{"@id":"WerUnregisterRuntimeExceptionModuleWorker","symbol_ids":["WerUnregisterRuntimeExceptionModuleWorker"]}
-{"@id":"sub_0001F95C","symbol_ids":["sub_0001F95C"]}
-{"@id":"sub_0002F890","symbol_ids":["sub_0002F890"]}
-{"@id":"sub_00063654","symbol_ids":["sub_00063654"]}
-{"@id":"sub_0006F420","symbol_ids":["sub_0006F420"]}
+{"@id":"BeginUpdateResourceA","symbol_ids":["BeginUpdateResourceA","BeginUpdateResourceA_Forwarder"]}
+{"@id":"WerUnregisterRuntimeExceptionModuleWorker","symbol_ids":["WerUnregisterRuntimeExceptionModuleWorker","WerUnregisterRuntimeExceptionModuleWorker_Forwarder"]}

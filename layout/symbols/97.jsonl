@@ -1,7 +1,6 @@
-{"/rva":270480,"/size":7,"/vaddr":6442721424,"@id":"FlushInstructionCache"}
-{"/rva":311392,"/size":7,"/vaddr":6442762336,"@id":"GetTimeFormatEx"}
-{"/procedure_size":294,"/rva":241344,"/size":294,"/vaddr":6442692288,"@id":"LoadAppInitDlls"}
-{"/rva":410448,"/size":6,"/vaddr":6442861392,"@id":"ReadConsoleA"}
-{"/rva":313856,"/size":7,"/vaddr":6442764800,"@id":"RegOpenCurrentUser"}
-{"/procedure_size":34,"/rva":157092,"/size":34,"/vaddr":6442608036,"@id":"sub_000265A4"}
-{"/procedure_size":30,"/rva":543680,"/size":30,"/vaddr":6442994624,"@id":"sub_00084BC0"}
+{"/rva":66667,"/size":0,"/vaddr":6442517611,"@id":"FlushInstructionCache"}
+{"/rva":90207,"/size":0,"/vaddr":6442541151,"@id":"GetTimeFormatEx"}
+{"/rva":100472,"/size":0,"/vaddr":6442551416,"@id":"LoadAppInitDlls"}
+{"/rva":108972,"/size":0,"/vaddr":6442559916,"@id":"ReadConsoleA"}
+{"/rva":5324,"/size":18,"/vaddr":6442456268,"@id":"__imp_load_GetCurrentPackageId"}
+{"/rva":6798,"/size":0,"/vaddr":6442457742,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}

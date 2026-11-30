@@ -1,8 +1,6 @@
-{"/rva":697441,"/size":0,"/vaddr":6443148385,"@id":"AppPolicyGetThreadInitializationType"}
-{"/rva":410112,"/size":6,"/vaddr":6442861056,"@id":"ConvertThreadToFiberEx"}
-{"/rva":411472,"/size":6,"/vaddr":6442862416,"@id":"GetConsoleCommandHistoryLengthA"}
-{"/procedure_size":46,"/rva":405808,"/size":46,"/vaddr":6442856752,"@id":"QueryThreadProfiling"}
-{"/procedure_size":67,"/rva":424480,"/size":67,"/vaddr":6442875424,"@id":"RegEnumValueW"}
-{"/rva":347016,"/size":26,"/vaddr":6442797960,"@id":"sub_00054B88"}
-{"/procedure_size":67,"/rva":450020,"/size":67,"/vaddr":6442900964,"@id":"sub_0006DDE4"}
-{"/procedure_size":24,"/rva":545604,"/size":24,"/vaddr":6442996548,"@id":"sub_00085344"}
+{"/rva":8016,"/size":0,"/vaddr":6442458960,"@id":"AppPolicyGetThreadInitializationType"}
+{"/rva":50559,"/size":0,"/vaddr":6442501503,"@id":"ConvertThreadToFiberEx"}
+{"/rva":71425,"/size":0,"/vaddr":6442522369,"@id":"GetConsoleCommandHistoryLengthA"}
+{"/rva":15904,"/size":208,"/vaddr":6442466848,"@id":"GetCurrentUmsThread_Forwarder"}
+{"/rva":110304,"/size":0,"/vaddr":6442561248,"@id":"RegEnumValueW"}
+{"/rva":13552,"/size":64,"/vaddr":6442464496,"@id":"WerUnregisterFileWorker_Forwarder"}

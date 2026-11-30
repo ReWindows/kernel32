@@ -1,8 +1,5 @@
-{"/rva":410432,"/size":6,"/vaddr":6442861376,"@id":"PeekConsoleInputW"}
-{"/procedure_size":271,"/rva":500432,"/size":271,"/vaddr":6442951376,"@id":"QuirkIsEnabled2Worker"}
-{"/procedure_size":62,"/rva":307824,"/size":62,"/vaddr":6442758768,"@id":"SetProcessAffinityMask"}
-{"/procedure_size":136,"/rva":138408,"/size":136,"/vaddr":6442589352,"@id":"sub_00021CA8"}
-{"/rva":340080,"/size":59,"/vaddr":6442791024,"@id":"sub_00053070"}
-{"/procedure_size":191,"/rva":342252,"/size":191,"/vaddr":6442793196,"@id":"sub_000538EC"}
-{"/procedure_size":629,"/rva":385956,"/size":629,"/vaddr":6442836900,"@id":"sub_0005E3A4"}
-{"/procedure_size":328,"/rva":472184,"/size":328,"/vaddr":6442923128,"@id":"sub_00073478"}
+{"/rva":105069,"/size":0,"/vaddr":6442556013,"@id":"PeekConsoleInputW"}
+{"/rva":120615,"/size":0,"/vaddr":6442571559,"@id":"SetProcessAffinityMask"}
+{"/rva":136260,"/size":0,"/vaddr":6442587204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":25368,"/size":0,"/vaddr":6442476312,"@id":"__guard_xfg_dispatch_icall_fptr"}
+{"/rva":140872,"/size":0,"/vaddr":6442591816,"@id":"__hmod__ext_ms_win_kernel32_updateresource_l1_1_0_dll"}

@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464928,"/size":286,"@id":"EnumerateLocalComputerNamesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313232,"/size":7,"@id":"GetSystemTimeAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187824,"/size":156,"@id":"sub_0002DDB0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258052,"/size":795,"@id":"sub_0003F004"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451912,"/size":122,"@id":"sub_0006E548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545098,"/size":40,"@id":"sub_0008514A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4980,"/size":205,"@id":"IsWinExecPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

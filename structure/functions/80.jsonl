@@ -1,11 +1,1 @@
-{"@id":"FileTimeToSystemTime","symbol_ids":["FileTimeToSystemTime"]}
-{"@id":"FindFirstVolumeW","symbol_ids":["FindFirstVolumeW"]}
-{"@id":"FreeResource","symbol_ids":["FreeResource"]}
-{"@id":"GetSystemRegistryQuota","symbol_ids":["GetSystemRegistryQuota"]}
-{"@id":"SetThreadContext","symbol_ids":["SetThreadContext"]}
-{"@id":"WaitForDebugEvent","symbol_ids":["WaitForDebugEvent"]}
-{"@id":"_hwrite","symbol_ids":["_hwrite","_lwrite"]}
-{"@id":"sub_00020DDC","symbol_ids":["sub_00020DDC"]}
-{"@id":"sub_00058EEC","symbol_ids":["sub_00058EEC"]}
-{"@id":"sub_00063684","symbol_ids":["sub_00063684"]}
-{"@id":"sub_00085F8A","symbol_ids":["sub_00085F8A"]}
+{"@id":"WerpNotifyUseStringResourceWorker","symbol_ids":["WerpNotifyUseStringResourceWorker","WerpNotifyUseStringResourceWorker_Forwarder"]}

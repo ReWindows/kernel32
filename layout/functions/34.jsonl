@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431920,"/size":126,"@id":"BuildCommDCBW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409600,"/size":6,"@id":"EnumResourceNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371456,"/size":7,"@id":"HeapUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313776,"/size":7,"@id":"RegOpenKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425808,"/size":7,"@id":"SetProcessAffinityUpdateMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474992,"/size":8,"@id":"WriteProfileSectionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247340,"/size":397,"@id":"sub_0003C62C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344476,"/size":35,"@id":"sub_0005419C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546912,"/size":16,"@id":"sub_00085860"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"WriteProfileSectionA"}

@@ -1,9 +1,7 @@
-{"/procedure_size":313,"/rva":461424,"/size":313,"/vaddr":6442912368,"@id":"AddLocalAlternateComputerNameW"}
-{"/procedure_size":54,"/rva":298416,"/size":54,"/vaddr":6442749360,"@id":"CallbackMayRunLong"}
-{"/rva":408848,"/size":6,"/vaddr":6442859792,"@id":"GetFileSize"}
-{"/rva":308144,"/size":7,"/vaddr":6442759088,"@id":"HeapSetInformation"}
-{"/rva":410544,"/size":6,"/vaddr":6442861488,"@id":"SetConsoleCtrlHandler"}
-{"/procedure_size":428,"/rva":253392,"/size":428,"/vaddr":6442704336,"@id":"SetInformationJobObject"}
-{"/procedure_size":235,"/rva":230796,"/size":235,"/vaddr":6442681740,"@id":"sub_0003858C"}
-{"/procedure_size":816,"/rva":320432,"/size":816,"/vaddr":6442771376,"@id":"sub_0004E3B0"}
-{"/procedure_size":103,"/rva":459700,"/size":103,"/vaddr":6442910644,"@id":"sub_000703B4"}
+{"/rva":45849,"/size":0,"/vaddr":6442496793,"@id":"AddLocalAlternateComputerNameW"}
+{"/rva":47848,"/size":0,"/vaddr":6442498792,"@id":"CallbackMayRunLong"}
+{"/rva":76806,"/size":0,"/vaddr":6442527750,"@id":"GetFileSize"}
+{"/rva":94246,"/size":0,"/vaddr":6442545190,"@id":"HeapSetInformation"}
+{"/rva":116052,"/size":0,"/vaddr":6442566996,"@id":"SetConsoleCtrlHandler"}
+{"/rva":119861,"/size":0,"/vaddr":6442570805,"@id":"SetInformationJobObject"}
+{"/rva":26640,"/size":0,"/vaddr":6442477584,"@id":"__sz_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}

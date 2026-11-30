@@ -1,7 +1,7 @@
-{"/procedure_size":164,"/rva":56304,"/size":164,"/vaddr":6442507248,"@id":"CreateNamedPipeA"}
-{"/rva":408640,"/size":6,"/vaddr":6442859584,"@id":"FindVolumeClose"}
-{"/rva":303296,"/size":7,"/vaddr":6442754240,"@id":"ReplaceFileW"}
-{"/procedure_size":235,"/rva":486384,"/size":235,"/vaddr":6442937328,"@id":"SetEnvironmentStringsA"}
-{"/procedure_size":758,"/rva":160552,"/size":758,"/vaddr":6442611496,"@id":"sub_00027328"}
-{"/procedure_size":433,"/rva":350388,"/size":433,"/vaddr":6442801332,"@id":"sub_000558B4"}
-{"/procedure_size":61,"/rva":454236,"/size":61,"/vaddr":6442905180,"@id":"sub_0006EE5C"}
+{"/rva":53963,"/size":0,"/vaddr":6442504907,"@id":"CreateNamedPipeA"}
+{"/rva":66111,"/size":0,"/vaddr":6442517055,"@id":"FindVolumeClose"}
+{"/rva":9584,"/size":128,"/vaddr":6442460528,"@id":"GetCurrentPackagePath_Forwarder"}
+{"/rva":112715,"/size":0,"/vaddr":6442563659,"@id":"ReplaceFileW"}
+{"/rva":113655,"/size":0,"/vaddr":6442564599,"@id":"RtlCaptureContext2"}
+{"/rva":117908,"/size":0,"/vaddr":6442568852,"@id":"SetEnvironmentStringsA"}
+{"/rva":147792,"/size":0,"/vaddr":6442598736,"@id":"__imp_EndUpdateResourceW"}

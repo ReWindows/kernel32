@@ -1,16 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":317168,"/size":7,"@id":"CreatePipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412192,"/size":6,"@id":"DuplicatePackageVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403824,"/size":7,"@id":"GetComputerNameExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368656,"/size":903,"@id":"GetNumberFormatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409648,"/size":6,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488224,"/size":88,"@id":"ShowConsoleCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475024,"/size":8,"@id":"WriteProfileStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433616,"/size":89,"@id":"WriteTapemark"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93640,"/size":79,"@id":"sub_00016DC8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115772,"/size":120,"@id":"sub_0001C43C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127640,"/size":466,"@id":"sub_0001F298"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251116,"/size":87,"@id":"sub_0003D4EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407160,"/size":6,"@id":"sub_00063678"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448212,"/size":102,"@id":"sub_0006D6D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462480,"/size":198,"@id":"sub_00070E90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527228,"/size":750,"@id":"sub_00080B7C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":32,"@id":"WriteProfileStringA"}

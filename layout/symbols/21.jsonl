@@ -1,13 +1,4 @@
-{"/rva":696420,"/size":0,"/vaddr":6443147364,"@id":"AddDllDirectory"}
-{"/procedure_size":187,"/rva":414336,"/size":187,"/vaddr":6442865280,"@id":"FindFirstStreamTransactedW"}
-{"/rva":724965,"/size":0,"/vaddr":6443175909,"@id":"PackageNameAndPublisherIdFromFamilyName"}
-{"/rva":312480,"/size":21,"/vaddr":6442763424,"@id":"RequestDeviceWakeup"}
-{"/rva":406160,"/size":7,"/vaddr":6442857104,"@id":"SetLocaleInfoW"}
-{"/procedure_size":306,"/rva":134308,"/size":306,"/vaddr":6442585252,"@id":"sub_00020CA4"}
-{"/procedure_size":63,"/rva":188136,"/size":63,"/vaddr":6442639080,"@id":"sub_0002DEE8"}
-{"/procedure_size":590,"/rva":300712,"/size":590,"/vaddr":6442751656,"@id":"sub_000496A8"}
-{"/procedure_size":446,"/rva":332216,"/size":446,"/vaddr":6442783160,"@id":"sub_000511B8"}
-{"/procedure_size":73,"/rva":455632,"/size":73,"/vaddr":6442906576,"@id":"sub_0006F3D0"}
-{"/rva":486628,"/size":76,"/vaddr":6442937572,"@id":"sub_00076CE4"}
-{"/procedure_size":172,"/rva":491656,"/size":172,"/vaddr":6442942600,"@id":"sub_00078088"}
-{"/procedure_size":181,"/rva":501700,"/size":181,"/vaddr":6442952644,"@id":"sub_0007A7C4"}
+{"/rva":45659,"/size":0,"/vaddr":6442496603,"@id":"AddDllDirectory"}
+{"/rva":11840,"/size":0,"/vaddr":6442462784,"@id":"PackageNameAndPublisherIdFromFamilyName"}
+{"/rva":120317,"/size":0,"/vaddr":6442571261,"@id":"SetLocaleInfoW"}
+{"/rva":25080,"/size":0,"/vaddr":6442476024,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

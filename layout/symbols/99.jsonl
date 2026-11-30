@@ -1,9 +1,4 @@
-{"/rva":724460,"/size":0,"/vaddr":6443175404,"@id":"OpenState"}
-{"/procedure_size":47,"/rva":293232,"/size":47,"/vaddr":6442744176,"@id":"TerminateJobObject"}
-{"/rva":196752,"/size":7,"/vaddr":6442647696,"@id":"TlsSetValue"}
-{"/rva":410000,"/size":6,"/vaddr":6442860944,"@id":"WaitCommEvent"}
-{"/procedure_size":55,"/rva":367380,"/size":55,"/vaddr":6442818324,"@id":"sub_00059B14"}
-{"/procedure_size":601,"/rva":512424,"/size":601,"/vaddr":6442963368,"@id":"sub_0007D1A8"}
-{"/procedure_size":428,"/rva":539052,"/size":428,"/vaddr":6442989996,"@id":"sub_000839AC"}
-{"/procedure_size":699,"/rva":539488,"/size":699,"/vaddr":6442990432,"@id":"sub_00083B60"}
-{"/procedure_size":33,"/rva":547782,"/size":33,"/vaddr":6442998726,"@id":"sub_00085BC6"}
+{"/rva":126453,"/size":0,"/vaddr":6442577397,"@id":"TerminateJobObject"}
+{"/rva":127007,"/size":0,"/vaddr":6442577951,"@id":"TlsSetValue"}
+{"/rva":129799,"/size":0,"/vaddr":6442580743,"@id":"WaitCommEvent"}
+{"/rva":147928,"/size":0,"/vaddr":6442598872,"@id":"__imp_WerGetFlagsWorker"}

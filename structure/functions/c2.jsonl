@@ -1,13 +1,1 @@
-{"@id":"BaseThreadInitThunk","symbol_ids":["BaseThreadInitThunk"]}
-{"@id":"BasepAppXExtension","symbol_ids":["BasepAppXExtension"]}
-{"@id":"DeleteFileTransactedA","symbol_ids":["DeleteFileTransactedA"]}
-{"@id":"EnumTimeFormatsA","symbol_ids":["EnumTimeFormatsA"]}
-{"@id":"Heap32ListNext","symbol_ids":["Heap32ListNext"]}
-{"@id":"ReadDirectoryChangesExW","symbol_ids":["ReadDirectoryChangesExW"]}
-{"@id":"TermsrvDeleteValue","symbol_ids":["TermsrvDeleteValue"]}
-{"@id":"WerSetFlags","symbol_ids":["WerSetFlags","WerSetFlagsWorker"]}
-{"@id":"sub_0001C214","symbol_ids":["sub_0001C214"]}
-{"@id":"sub_0003E5C0","symbol_ids":["sub_0003E5C0"]}
-{"@id":"sub_000425A4","symbol_ids":["sub_000425A4"]}
-{"@id":"sub_00064AA6","symbol_ids":["sub_00064AA6"]}
-{"@id":"sub_00080914","symbol_ids":["sub_00080914"]}
+{"@id":"PackageFullNameFromId","symbol_ids":["PackageFullNameFromId","PackageFullNameFromId_Forwarder"]}

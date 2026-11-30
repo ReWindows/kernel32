@@ -1,8 +1,7 @@
-{"/rva":421232,"/size":7,"/vaddr":6442872176,"@id":"DebugActiveProcessStop"}
-{"/procedure_size":205,"/rva":414112,"/size":205,"/vaddr":6442865056,"@id":"FindFirstFileTransactedA"}
-{"/rva":411376,"/size":6,"/vaddr":6442862320,"@id":"GetConsoleAliasW"}
-{"/rva":306768,"/size":7,"/vaddr":6442757712,"@id":"GetUserDefaultLangID"}
-{"/rva":423168,"/size":7,"/vaddr":6442874112,"@id":"K32EnumPageFilesA"}
-{"/rva":380448,"/size":7,"/vaddr":6442831392,"@id":"RegLoadMUIStringW"}
-{"/rva":306976,"/size":7,"/vaddr":6442757920,"@id":"Wow64DisableWow64FsRedirection"}
-{"/procedure_size":134,"/rva":538252,"/size":134,"/vaddr":6442989196,"@id":"sub_0008368C"}
+{"/rva":56476,"/size":0,"/vaddr":6442507420,"@id":"DebugActiveProcessStop"}
+{"/rva":70905,"/size":0,"/vaddr":6442521849,"@id":"GetConsoleAliasW"}
+{"/rva":90790,"/size":0,"/vaddr":6442541734,"@id":"GetUserDefaultLangID"}
+{"/rva":98014,"/size":0,"/vaddr":6442548958,"@id":"K32EnumPageFilesA"}
+{"/rva":13152,"/size":80,"/vaddr":6442464096,"@id":"WerGetFlagsWorker_Forwarder"}
+{"/rva":132866,"/size":0,"/vaddr":6442583810,"@id":"Wow64DisableWow64FsRedirection"}
+{"/rva":25016,"/size":0,"/vaddr":6442475960,"@id":"__imp__initterm"}

@@ -1,10 +1,6 @@
-{"/rva":420496,"/size":7,"/vaddr":6442871440,"@id":"BaseInitAppcompatCacheSupport"}
-{"/procedure_size":109,"/rva":482816,"/size":109,"/vaddr":6442933760,"@id":"FindVolumeMountPointClose"}
-{"/rva":412224,"/size":6,"/vaddr":6442863168,"@id":"GetCurrentPackageVirtualizationContext"}
-{"/rva":313568,"/size":7,"/vaddr":6442764512,"@id":"GetThreadGroupAffinity"}
-{"/rva":231568,"/size":7,"/vaddr":6442682512,"@id":"VirtualAlloc"}
-{"/rva":175808,"/size":5,"/vaddr":6442626752,"@id":"lstrcmpi"}
-{"/procedure_size":217,"/rva":307496,"/size":217,"/vaddr":6442758440,"@id":"sub_0004B128"}
-{"/rva":312272,"/size":10,"/vaddr":6442763216,"@id":"sub_0004C3D0"}
-{"/procedure_size":250,"/rva":366360,"/size":250,"/vaddr":6442817304,"@id":"sub_00059718"}
-{"/rva":526108,"/size":72,"/vaddr":6442977052,"@id":"sub_0008071C"}
+{"/rva":66181,"/size":0,"/vaddr":6442517125,"@id":"FindVolumeMountPointClose"}
+{"/rva":13040,"/size":112,"/vaddr":6442463984,"@id":"GetApplicationRestartSettingsWorker_Forwarder"}
+{"/rva":88898,"/size":0,"/vaddr":6442539842,"@id":"GetThreadGroupAffinity"}
+{"/rva":129053,"/size":0,"/vaddr":6442579997,"@id":"VirtualAlloc"}
+{"/rva":14224,"/size":16,"/vaddr":6442465168,"@id":"_guard_check_icall_nop"}
+{"/rva":135494,"/size":0,"/vaddr":6442586438,"@id":"lstrcmpi"}

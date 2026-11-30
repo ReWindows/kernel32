@@ -1,10 +1,2 @@
-{"/rva":460288,"/size":11,"/vaddr":6442911232,"@id":"BaseFormatTimeOut"}
-{"/procedure_size":111,"/rva":49904,"/size":111,"/vaddr":6442500848,"@id":"CreateMailslotA"}
-{"/rva":407552,"/size":6,"/vaddr":6442858496,"@id":"GetProcessWorkingSetSize"}
-{"/procedure_size":316,"/rva":431296,"/size":316,"/vaddr":6442882240,"@id":"SetVDMCurrentDirectories"}
-{"/procedure_size":141,"/rva":416016,"/size":141,"/vaddr":6442866960,"@id":"UTRegister"}
-{"/procedure_size":253,"/rva":92804,"/size":253,"/vaddr":6442543748,"@id":"sub_00016A84"}
-{"/procedure_size":92,"/rva":503028,"/size":92,"/vaddr":6442953972,"@id":"sub_0007ACF4"}
-{"/procedure_size":451,"/rva":509736,"/size":451,"/vaddr":6442960680,"@id":"sub_0007C728"}
-{"/procedure_size":42,"/rva":527984,"/size":42,"/vaddr":6442978928,"@id":"sub_00080E70"}
-{"/procedure_size":32,"/rva":546298,"/size":32,"/vaddr":6442997242,"@id":"sub_000855FA"}
+{"/rva":53496,"/size":0,"/vaddr":6442504440,"@id":"CreateMailslotA"}
+{"/rva":84569,"/size":0,"/vaddr":6442535513,"@id":"GetProcessWorkingSetSize"}

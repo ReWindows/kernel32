@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476416,"/size":101,"@id":"CreateBoundaryDescriptorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173520,"/size":8,"@id":"GetCurrentThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259440,"/size":621,"@id":"GetTimeFormatAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287792,"/size":184,"@id":"LocalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395104,"/size":7,"@id":"SetStdHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426496,"/size":7,"@id":"ZombifyActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80152,"/size":59,"@id":"sub_00013918"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188208,"/size":85,"@id":"sub_0002DF30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385684,"/size":264,"@id":"sub_0005E294"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455536,"/size":4,"@id":"sub_0006F370"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14240,"/size":48,"@id":"LocalHandle"}

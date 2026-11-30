@@ -1,13 +1,1 @@
-{"@id":"DosPathToSessionPathA","symbol_ids":["DosPathToSessionPathA"]}
-{"@id":"EnumSystemCodePagesA","symbol_ids":["EnumSystemCodePagesA"]}
-{"@id":"FindNextVolumeW","symbol_ids":["FindNextVolumeW"]}
-{"@id":"GetLogicalDriveStringsA","symbol_ids":["GetLogicalDriveStringsA"]}
-{"@id":"GetModuleFileNameW","symbol_ids":["GetModuleFileNameW"]}
-{"@id":"GetVDMCurrentDirectories","symbol_ids":["GetVDMCurrentDirectories"]}
-{"@id":"K32EnumDeviceDrivers","symbol_ids":["K32EnumDeviceDrivers"]}
-{"@id":"LoadModule","symbol_ids":["LoadModule"]}
-{"@id":"sub_000170BC","symbol_ids":["sub_000170BC"]}
-{"@id":"sub_0001C65C","symbol_ids":["sub_0001C65C"]}
-{"@id":"sub_0003D430","symbol_ids":["sub_0003D430"]}
-{"@id":"sub_0005861C","symbol_ids":["sub_0005861C"]}
-{"@id":"sub_00072424","symbol_ids":["sub_00072424"]}
+{"@id":"GetCurrentPackageFamilyName","symbol_ids":["GetCurrentPackageFamilyName","GetCurrentPackageFamilyName_Forwarder"]}

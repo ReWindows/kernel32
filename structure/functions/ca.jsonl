@@ -1,11 +1,1 @@
-{"@id":"DeleteTimerQueueEx","symbol_ids":["DeleteTimerQueueEx"]}
-{"@id":"FreeLibraryAndExitThread","symbol_ids":["FreeLibraryAndExitThread"]}
-{"@id":"GetConsoleInputWaitHandle","symbol_ids":["GetConsoleInputWaitHandle"]}
-{"@id":"GetLongPathNameTransactedA","symbol_ids":["GetLongPathNameTransactedA"]}
-{"@id":"GetLongPathNameTransactedW","symbol_ids":["GetLongPathNameTransactedW"]}
-{"@id":"GetModuleHandleExW","symbol_ids":["GetModuleHandleExW"]}
-{"@id":"GetNLSVersionEx","symbol_ids":["GetNLSVersionEx"]}
-{"@id":"sub_0001F5C4","symbol_ids":["sub_0001F5C4"]}
-{"@id":"sub_0003D0D0","symbol_ids":["sub_0003D0D0"]}
-{"@id":"sub_0007FC94","symbol_ids":["sub_0007FC94"]}
-{"@id":"sub_00085C59","symbol_ids":["sub_00085C59"]}
+{"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}

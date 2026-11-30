@@ -1,10 +1,4 @@
-{"/procedure_size":96,"/rva":214176,"/size":96,"/vaddr":6442665120,"@id":"FindNLSStringEx"}
-{"/rva":359248,"/size":7,"/vaddr":6442810192,"@id":"GetCachedSigningLevel"}
-{"/rva":408672,"/size":6,"/vaddr":6442859616,"@id":"GetDiskFreeSpaceA"}
-{"/procedure_size":284,"/rva":419664,"/size":284,"/vaddr":6442870608,"@id":"RaiseInvalid16BitExeError"}
-{"/procedure_size":32,"/rva":231696,"/size":32,"/vaddr":6442682640,"@id":"lstrcpyW"}
-{"/procedure_size":794,"/rva":217676,"/size":794,"/vaddr":6442668620,"@id":"sub_0003524C"}
-{"/procedure_size":194,"/rva":230148,"/size":194,"/vaddr":6442681092,"@id":"sub_00038304"}
-{"/procedure_size":205,"/rva":340152,"/size":205,"/vaddr":6442791096,"@id":"sub_000530B8"}
-{"/procedure_size":652,"/rva":367684,"/size":652,"/vaddr":6442818628,"@id":"sub_00059C44"}
-{"/rva":407340,"/size":6,"/vaddr":6442858284,"@id":"sub_0006372C"}
+{"/rva":65040,"/size":0,"/vaddr":6442515984,"@id":"FindNLSStringEx"}
+{"/rva":69111,"/size":0,"/vaddr":6442520055,"@id":"GetCachedSigningLevel"}
+{"/rva":74426,"/size":0,"/vaddr":6442525370,"@id":"GetDiskFreeSpaceA"}
+{"/rva":135783,"/size":0,"/vaddr":6442586727,"@id":"lstrcpyW"}

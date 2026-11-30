@@ -1,8 +1,6 @@
-{"/rva":406064,"/size":17,"/vaddr":6442857008,"@id":"EnumResourceLanguagesExA"}
-{"/rva":714093,"/size":0,"/vaddr":6443165037,"@id":"GetNamedPipeInfo"}
-{"/rva":306912,"/size":7,"/vaddr":6442757856,"@id":"K32EnumProcessModules"}
-{"/rva":411056,"/size":6,"/vaddr":6442862000,"@id":"SetConsoleTextAttribute"}
-{"/rva":407568,"/size":6,"/vaddr":6442858512,"@id":"SetProcessWorkingSetSize"}
-{"/procedure_size":555,"/rva":60900,"/size":555,"/vaddr":6442511844,"@id":"sub_0000EDE4"}
-{"/procedure_size":79,"/rva":191148,"/size":79,"/vaddr":6442642092,"@id":"sub_0002EAAC"}
-{"/rva":517944,"/size":27,"/vaddr":6442968888,"@id":"sub_0007E738"}
+{"/rva":27016,"/size":0,"/vaddr":6442477960,"@id":"??_C@_0BH@NBGNADAH@CreateUmsThreadContext@"}
+{"/rva":60399,"/size":0,"/vaddr":6442511343,"@id":"EnumResourceLanguagesExA"}
+{"/rva":80711,"/size":0,"/vaddr":6442531655,"@id":"GetNamedPipeInfo"}
+{"/rva":98153,"/size":0,"/vaddr":6442549097,"@id":"K32EnumProcessModules"}
+{"/rva":116911,"/size":0,"/vaddr":6442567855,"@id":"SetConsoleTextAttribute"}
+{"/rva":121709,"/size":0,"/vaddr":6442572653,"@id":"SetProcessWorkingSetSize"}
