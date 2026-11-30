@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4941,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315856,"/size":32,"@id":"AddAtomA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459908,"/size":476,"@id":"BasepGetPersistedRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446364,"/size":217,"@id":"ConvertLCIDStringToCultureName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292688,"/size":32,"@id":"FlushViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422160,"/size":32,"@id":"GetCompressedFileSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105724,"/size":168,"@id":"IsValidDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423232,"/size":32,"@id":"K32GetWsChangesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467600,"/size":276,"@id":"QueryIoRateControlInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536908,"/size":180,"@id":"SdbpIsSdbCapabilityPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546666,"/size":69,"@id":"SetVolumeLabelW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339780,"/size":268,"@id":"StringCbCatExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546943,"/size":32,"@id":"`WerpCheckOkToRegister'::`1'::filt$0"}
