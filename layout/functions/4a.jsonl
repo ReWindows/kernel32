@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11088,"/size":352,"@id":"FindPackagesByPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252800,"/size":308,"@id":"GetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363088,"/size":192,"@id":"GetFullPathNameTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113060,"/size":44,"@id":"GetLocaleNullStringFromArrayInPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534994,"/size":72,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357424,"/size":16,"@id":"InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104396,"/size":196,"@id":"IsValidGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471456,"/size":128,"@id":"SetConsoleNlsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363520,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}

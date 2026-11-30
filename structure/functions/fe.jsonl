@@ -1,1 +1,8 @@
-{"@id":"ParseApplicationUserModelId","symbol_ids":["ParseApplicationUserModelId","ParseApplicationUserModelId_Forwarder"]}
+{"@id":"BaseDllReadSectionNames","symbol_ids":["BaseDllReadSectionNames"]}
+{"@id":"GetFriendlyUi$fin$1","symbol_ids":["GetFriendlyUi$fin$1"]}
+{"@id":"GetProcessTimes","symbol_ids":["GetProcessTimes","GetProcessTimesStub"]}
+{"@id":"GetSystemDirectoryA","symbol_ids":["GetSystemDirectoryA","GetSystemDirectoryAStub"]}
+{"@id":"ResolveLocaleName","symbol_ids":["ResolveLocaleName","ResolveLocaleNameStub"]}
+{"@id":"SetCalendarInfoA","symbol_ids":["SetCalendarInfoA"]}
+{"@id":"TermsrvSetValueKey","symbol_ids":["TermsrvSetValueKey"]}
+{"@id":"WerpIsProcessInAeDebugExclusionList","symbol_ids":["WerpIsProcessInAeDebugExclusionList"]}

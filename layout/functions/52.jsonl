@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":320,"@id":"GetCurrentApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6281,"/size":18,"@id":"__imp_load_GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321924,"/size":608,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371776,"/size":32,"@id":"BaseCheckAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305028,"/size":524,"@id":"BasepGetNameNonVolatile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377968,"/size":96,"@id":"CheckForReadOnlyResourceFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357824,"/size":16,"@id":"DeleteFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358000,"/size":16,"@id":"FindFirstFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220640,"/size":128,"@id":"GetSystemDirectoryW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269952,"/size":32,"@id":"IsProcessInJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356768,"/size":12,"@id":"NtWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139672,"/size":192,"@id":"SdbpReadTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233136,"/size":32,"@id":"SetThreadLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102956,"/size":128,"@id":"UpdateGregorianDayOfWeek"}

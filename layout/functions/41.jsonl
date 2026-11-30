@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":344408,"/size":460,"@id":"AslEnvVarQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396772,"/size":21,"@id":"ConvertDataBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442560,"/size":48,"@id":"GetProfileStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286096,"/size":32,"@id":"K32GetProcessImageFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356972,"/size":12,"@id":"NtTerminateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358752,"/size":16,"@id":"ReadFileScatter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321424,"/size":32,"@id":"SetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27856,"/size":2688,"@id":"SortCompareString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361692,"/size":20,"@id":"__imp_load_GetCurrentPackageVirtualizationContext"}
