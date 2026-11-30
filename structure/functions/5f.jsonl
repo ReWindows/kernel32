@@ -1,0 +1,11 @@
+{"@id":"AslPathBuildSignatureForDirectoryFile","symbol_ids":["AslPathBuildSignatureForDirectoryFile"]}
+{"@id":"BaseIsDosApplication","symbol_ids":["BaseIsDosApplication"]}
+{"@id":"BaseUpdateVDMEntry","symbol_ids":["BaseUpdateVDMEntry"]}
+{"@id":"GetFullPathNameW","symbol_ids":["GetFullPathNameW"]}
+{"@id":"InitializeSynchronizationBarrier","symbol_ids":["InitializeSynchronizationBarrier","InitializeSynchronizationBarrierStub"]}
+{"@id":"ReadFileEx","symbol_ids":["ReadFileEx"]}
+{"@id":"RegGetValueW","symbol_ids":["RegGetValueW","RegGetValueWStub"]}
+{"@id":"SetMailslotInfo","symbol_ids":["SetMailslotInfo"]}
+{"@id":"SetThreadInformation","symbol_ids":["SetThreadInformation"]}
+{"@id":"SetThreadpoolStackInformation","symbol_ids":["SetThreadpoolStackInformation","SetThreadpoolStackInformationStub"]}
+{"@id":"VerifyVersionInfoA","symbol_ids":["VerifyVersionInfoA"]}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":429104,"/size":256,"@id":"?Match@CMessageHashVector@FSPErrorMessages@@QEBAHPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253332,"/size":304,"@id":"BaseGetVdmConfigInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99936,"/size":400,"@id":"ByteMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234864,"/size":16,"@id":"CreateHardLinkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262736,"/size":114,"@id":"DeviceNameCompare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94992,"/size":16,"@id":"FlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405248,"/size":160,"@id":"GetConsoleAliasesInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150320,"/size":16,"@id":"GetFileAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244064,"/size":89,"@id":"GetFriendlyMatchComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237584,"/size":16,"@id":"PssWalkMarkerRewind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142304,"/size":16,"@id":"ReadDirectoryChangesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56532,"/size":136,"@id":"SdbFindFirstTagRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155938,"/size":22,"@id":"WerpSetFlags$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156026,"/size":22,"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0"}
