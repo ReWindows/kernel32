@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":486827,"/size":40,"@id":"AslpFileQuery16BitModuleName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":16,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361080,"/size":220,"@id":"BaseMultiByteToWideCharWithAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146832,"/size":12,"@id":"CreatePackageVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":576,"@id":"GetStartupInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103792,"/size":32,"@id":"LoadResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363856,"/size":592,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490347,"/size":40,"@id":"AslpFileQuery16BitModuleName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146576,"/size":16,"@id":"AttachConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364952,"/size":220,"@id":"BaseMultiByteToWideCharWithAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148416,"/size":12,"@id":"CreatePackageVirtualizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135536,"/size":576,"@id":"GetStartupInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105632,"/size":32,"@id":"LoadResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367728,"/size":592,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150368,"/size":212,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151204,"/size":160,"@id":"wil_details_MapReportingKind"}
