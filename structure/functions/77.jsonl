@@ -5,6 +5,7 @@
 {"@id":"GetNamedPipeServerProcessId","symbol_ids":["GetNamedPipeServerProcessId"]}
 {"@id":"GetSystemInfo","symbol_ids":["GetSystemInfo","GetSystemInfoStub"]}
 {"@id":"GetSystemWindowsDirectoryW","symbol_ids":["GetSystemWindowsDirectoryW","GetSystemWindowsDirectoryWStub"]}
+{"@id":"Initialize16BitCriticalSection","symbol_ids":["Initialize16BitCriticalSection"]}
 {"@id":"IsWow64Process","symbol_ids":["IsWow64Process","IsWow64ProcessStub"]}
 {"@id":"RegLoadKeyA","symbol_ids":["RegLoadKeyA","RegLoadKeyAStub"]}
 {"@id":"SdbpCleanupLocalDatabaseSupport","symbol_ids":["SdbpCleanupLocalDatabaseSupport"]}

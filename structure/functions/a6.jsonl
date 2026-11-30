@@ -2,6 +2,7 @@
 {"@id":"BasepSxsCloseHandles","symbol_ids":["BasepSxsCloseHandles"]}
 {"@id":"FoldStringA","symbol_ids":["FoldStringA"]}
 {"@id":"GetCalendarDateFormat","symbol_ids":["GetCalendarDateFormat"]}
+{"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}
 {"@id":"GetNumaAvailableMemoryNode","symbol_ids":["GetNumaAvailableMemoryNode"]}
 {"@id":"NlsEventDataDescCreate","symbol_ids":["NlsEventDataDescCreate","NlsEventDataDescCreateStub"]}
 {"@id":"PssWalkSnapshot","symbol_ids":["PssWalkSnapshot","PssWalkSnapshotStub"]}

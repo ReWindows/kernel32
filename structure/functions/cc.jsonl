@@ -8,4 +8,5 @@
 {"@id":"LoadModule$fin$0","symbol_ids":["LoadModule$fin$0"]}
 {"@id":"SetCommMask","symbol_ids":["SetCommMask"]}
 {"@id":"TransmitCommChar","symbol_ids":["TransmitCommChar"]}
+{"@id":"WerRegisterAppLocalDump","symbol_ids":["WerRegisterAppLocalDump","WerRegisterAppLocalDumpStub"]}
 {"@id":"sin","symbol_ids":["sin"]}

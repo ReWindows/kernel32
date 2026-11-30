@@ -3,6 +3,7 @@
 {"@id":"FindActCtxSectionStringA","symbol_ids":["FindActCtxSectionStringA"]}
 {"@id":"LZIsCharLowerA","symbol_ids":["LZIsCharLowerA"]}
 {"@id":"NlsPadIntToUnicodeString","symbol_ids":["NlsPadIntToUnicodeString"]}
+{"@id":"SdbpCheckRuntimePlatformImpl","symbol_ids":["SdbpCheckRuntimePlatformImpl"]}
 {"@id":"TestByteMatchEntry","symbol_ids":["TestByteMatchEntry"]}
 {"@id":"TlsFree","symbol_ids":["TlsFree","TlsFreeStub"]}
 {"@id":"UpdateJamoState","symbol_ids":["UpdateJamoState"]}

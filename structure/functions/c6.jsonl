@@ -1,4 +1,3 @@
-{"@id":"AslStringUpper","symbol_ids":["AslStringUpper"]}
 {"@id":"BackupWriteHeader","symbol_ids":["BackupWriteHeader"]}
 {"@id":"BaseDllCheckKeyNotEmpty","symbol_ids":["BaseDllCheckKeyNotEmpty"]}
 {"@id":"BasepInitAppCompatData","symbol_ids":["BasepInitAppCompatData"]}
@@ -14,7 +13,8 @@
 {"@id":"MoveFileExW","symbol_ids":["MoveFileExW","MoveFileExWStub"]}
 {"@id":"NtSetInformationFile","symbol_ids":["NtSetInformationFile"]}
 {"@id":"SdbReleaseDatabase","symbol_ids":["SdbReleaseDatabase"]}
-{"@id":"SdbpGetBinaryRuntimePlatform","symbol_ids":["SdbpGetBinaryRuntimePlatform"]}
+{"@id":"SdbResolveDatabaseEx","symbol_ids":["SdbResolveDatabaseEx"]}
 {"@id":"TermsrvDeleteKey","symbol_ids":["TermsrvDeleteKey"]}
+{"@id":"Upload16BitUTCData","symbol_ids":["Upload16BitUTCData"]}
 {"@id":"VirtualLock","symbol_ids":["VirtualLock","VirtualLockStub"]}
 {"@id":"WritePrivateProfileStructW","symbol_ids":["WritePrivateProfileStructW"]}

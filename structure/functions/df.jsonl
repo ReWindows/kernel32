@@ -1,6 +1,5 @@
 {"@id":"??_EPersianCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z","symbol_ids":["??_EPersianCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z","??_EYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z","??_GPersianCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z","??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"]}
 {"@id":"?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z","symbol_ids":["?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"]}
-{"@id":"?DumpTrace@CMessageTagCache@FSPErrorMessages@@AEAAXPEBDZZ","symbol_ids":["?DumpTrace@CMessageTagCache@FSPErrorMessages@@AEAAXPEBDZZ"]}
 {"@id":"BackupReadTxFsData","symbol_ids":["BackupReadTxFsData"]}
 {"@id":"BaseDllFindAppNameMapping","symbol_ids":["BaseDllFindAppNameMapping"]}
 {"@id":"BasepAccumulateIoRateControlInformationBufferSize","symbol_ids":["BasepAccumulateIoRateControlInformationBufferSize"]}
@@ -10,5 +9,4 @@
 {"@id":"PssDuplicateSnapshot","symbol_ids":["PssDuplicateSnapshot","PssDuplicateSnapshotStub"]}
 {"@id":"ReadConsoleInputA","symbol_ids":["ReadConsoleInputA"]}
 {"@id":"RtlStringCopyWorkerW","symbol_ids":["RtlStringCopyWorkerW"]}
-{"@id":"SdbpGetStandardDatabasePath","symbol_ids":["SdbpGetStandardDatabasePath"]}
 {"@id":"WriteConsoleInputA","symbol_ids":["WriteConsoleInputA"]}

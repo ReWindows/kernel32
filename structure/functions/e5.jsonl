@@ -5,6 +5,6 @@
 {"@id":"GetFullPathNameA","symbol_ids":["GetFullPathNameA"]}
 {"@id":"GetPrivateProfileIntW","symbol_ids":["GetPrivateProfileIntW"]}
 {"@id":"IsGregorianLeapYear","symbol_ids":["IsGregorianLeapYear"]}
-{"@id":"LoadEnclaveData","symbol_ids":["LoadEnclaveData"]}
 {"@id":"SdbInitDatabaseEx","symbol_ids":["SdbInitDatabaseEx"]}
+{"@id":"SdbpGetPathCustomSdb","symbol_ids":["SdbpGetPathCustomSdb"]}
 {"@id":"SetLastError","symbol_ids":["SetLastError","SetLastErrorStub"]}

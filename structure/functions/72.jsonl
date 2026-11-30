@@ -7,5 +7,7 @@
 {"@id":"GetLongPathNameW","symbol_ids":["GetLongPathNameW"]}
 {"@id":"GrowBuffer","symbol_ids":["GrowBuffer"]}
 {"@id":"Internal_InvokeSwitchCallbacksOnINIT","symbol_ids":["Internal_InvokeSwitchCallbacksOnINIT"]}
+{"@id":"SdbpGetPathCustomSdbPreRS3","symbol_ids":["SdbpGetPathCustomSdbPreRS3"]}
+{"@id":"SetUserGeoNameAndIdHelper","symbol_ids":["SetUserGeoNameAndIdHelper"]}
 {"@id":"Toolhelp32ReadProcessMemory","symbol_ids":["Toolhelp32ReadProcessMemory"]}
 {"@id":"lstrlen","symbol_ids":["lstrlen","lstrlenA","lstrlenAStub","lstrlenStub"]}

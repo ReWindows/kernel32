@@ -8,5 +8,6 @@
 {"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
 {"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW","RegDeleteTreeWStub"]}
 {"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}
+{"@id":"SdbpGetPathAppPatch","symbol_ids":["SdbpGetPathAppPatch"]}
 {"@id":"SetSearchPathMode","symbol_ids":["SetSearchPathMode"]}
 {"@id":"VirtualQuery","symbol_ids":["VirtualQuery","VirtualQueryStub"]}

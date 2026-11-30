@@ -7,7 +7,7 @@
 {"@id":"MoveFileW","symbol_ids":["MoveFileW"]}
 {"@id":"NlsStrLenW","symbol_ids":["NlsStrLenW"]}
 {"@id":"RtlLookupFunctionEntry","symbol_ids":["RtlLookupFunctionEntry","RtlLookupFunctionEntryStub"]}
+{"@id":"RtlpQueryContainersCompatMode","symbol_ids":["RtlpQueryContainersCompatMode"]}
 {"@id":"SetCalendarInfoW","symbol_ids":["SetCalendarInfoW","SetCalendarInfoWStub"]}
 {"@id":"WerUnregisterRuntimeExceptionModule","symbol_ids":["WerUnregisterRuntimeExceptionModule","WerUnregisterRuntimeExceptionModuleStub"]}
-{"@id":"WerpCleanupMessageMapping","symbol_ids":["WerpCleanupMessageMapping"]}
 {"@id":"WerpRecoveryFinished","symbol_ids":["WerpRecoveryFinished"]}

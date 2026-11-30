@@ -3,4 +3,6 @@
 {"@id":"GetDateFormatA","symbol_ids":["GetDateFormatA","GetDateFormatAStub"]}
 {"@id":"LocateXStateFeature","symbol_ids":["LocateXStateFeature","LocateXStateFeatureStub"]}
 {"@id":"RtlVirtualUnwind","symbol_ids":["RtlVirtualUnwind","RtlVirtualUnwindStub"]}
+{"@id":"SdbGetPathCustomSdb","symbol_ids":["SdbGetPathCustomSdb"]}
 {"@id":"StringCbCopyW","symbol_ids":["StringCbCopyW"]}
+{"@id":"WerUnregisterAppLocalDump","symbol_ids":["WerUnregisterAppLocalDump","WerUnregisterAppLocalDumpStub"]}

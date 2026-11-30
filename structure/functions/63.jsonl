@@ -13,6 +13,7 @@
 {"@id":"RegSetValueExA","symbol_ids":["RegSetValueExA","RegSetValueExAStub"]}
 {"@id":"RemoveSecureMemoryCacheCallback","symbol_ids":["RemoveSecureMemoryCacheCallback"]}
 {"@id":"SdbGetItemFromItemRef","symbol_ids":["SdbGetItemFromItemRef"]}
+{"@id":"SdbGetPathSystemSdb","symbol_ids":["SdbGetPathSystemSdb"]}
 {"@id":"WinExec","symbol_ids":["WinExec"]}
 {"@id":"WritePrivateProfileStringW","symbol_ids":["WritePrivateProfileStringW"]}
 {"@id":"_hread","symbol_ids":["_hread","_lread"]}

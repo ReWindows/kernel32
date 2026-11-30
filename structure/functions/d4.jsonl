@@ -5,7 +5,6 @@
 {"@id":"OpenFile","symbol_ids":["OpenFile"]}
 {"@id":"PssQuerySnapshot","symbol_ids":["PssQuerySnapshot","PssQuerySnapshotStub"]}
 {"@id":"SbGetContextDetailsByVersion","symbol_ids":["SbGetContextDetailsByVersion"]}
-{"@id":"SdbpCheckRuntimePlatformV2","symbol_ids":["SdbpCheckRuntimePlatformV2"]}
 {"@id":"SetStdHandleEx","symbol_ids":["SetStdHandleEx","SetStdHandleExStub"]}
 {"@id":"SetSystemFileCacheSize","symbol_ids":["SetSystemFileCacheSize","SetSystemFileCacheSizeStub"]}
 {"@id":"Sleep","symbol_ids":["Sleep","SleepStub"]}
