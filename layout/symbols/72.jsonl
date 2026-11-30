@@ -8,7 +8,7 @@
 {"/rva":138642,"/size":6,"/vaddr":6442589586,"@id":"DbgPrintEx"}
 {"/rva":139696,"/size":16,"/vaddr":6442590640,"@id":"FindFirstFileExA"}
 {"/rva":80400,"/size":1512,"/vaddr":6442531344,"@id":"GetLongPathNameW"}
-{"/rva":359916,"/size":124,"/vaddr":6442810860,"@id":"GrowBuffer"}
+{"/rva":359920,"/size":124,"/vaddr":6442810864,"@id":"GrowBuffer"}
 {"/procedure_size":377,"/rva":289728,"/size":377,"/vaddr":6442740672,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
 {"/rva":137664,"/size":0,"/vaddr":6442588608,"@id":"LZDone"}
 {"/rva":218896,"/size":0,"/vaddr":6442669840,"@id":"LocalCompact"}

@@ -8,7 +8,7 @@
 {"/rva":367616,"/size":144,"/vaddr":6442818560,"@id":"CallNamedPipeA"}
 {"/rva":593493,"/size":0,"/vaddr":6443044437,"@id":"CeipIsOptedIn"}
 {"/rva":124512,"/size":16,"/vaddr":6442575456,"@id":"CreateIoCompletionPortStub"}
-{"/rva":359796,"/size":120,"/vaddr":6442810740,"@id":"FreeContext"}
+{"/rva":359800,"/size":120,"/vaddr":6442810744,"@id":"FreeContext"}
 {"/rva":224944,"/size":0,"/vaddr":6442675888,"@id":"GetFileMUIInfo"}
 {"/rva":224992,"/size":16,"/vaddr":6442675936,"@id":"GetNLSVersionExStub"}
 {"/rva":124912,"/size":0,"/vaddr":6442575856,"@id":"GetPriorityClass"}

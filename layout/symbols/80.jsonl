@@ -8,7 +8,7 @@
 {"/rva":78640,"/size":160,"/vaddr":6442529584,"@id":"DeviceIoControlImplementation"}
 {"/rva":140784,"/size":16,"/vaddr":6442591728,"@id":"FileTimeToSystemTime"}
 {"/rva":139760,"/size":16,"/vaddr":6442590704,"@id":"FindFirstVolumeW"}
-{"/rva":359744,"/size":52,"/vaddr":6442810688,"@id":"FreeBuffer"}
+{"/rva":359748,"/size":52,"/vaddr":6442810692,"@id":"FreeBuffer"}
 {"/rva":129648,"/size":0,"/vaddr":6442580592,"@id":"FreeResource"}
 {"/rva":221936,"/size":128,"/vaddr":6442672880,"@id":"GetSystemRegistryQuota"}
 {"/rva":124032,"/size":16,"/vaddr":6442574976,"@id":"GetSystemTimeAdjustmentStub"}

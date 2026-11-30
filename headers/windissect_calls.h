@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3932898666U || rva >= image_size) return nullptr;
+if (live_timestamp != 3311843897U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "bd417241f3ced1ea1e3c1265de363868b15dc1b557ec1a23d39ae7497e50e352"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8dc62948f9105ae360f0101544d84e55f16e9a65487c10b753f33fe0f3a477bf"; }
 
 // RVA 0x12DB0; ?Reset@CMessageMapper@FSPErrorMessages@@QEAAXXZ; PDB internal.
 inline void CMessageMapper_Reset(void* self) {
