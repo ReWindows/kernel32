@@ -1,7 +1,7 @@
 {"/rva":552184,"/size":0,"/vaddr":6443003128,"@id":"??_C@_0BD@GBHBBJKK@Error?5reading?5data@"}
 {"/rva":548320,"/size":0,"/vaddr":6442999264,"@id":"??_C@_0BD@JBPJCCEK@SdbReleaseDatabase@"}
 {"/rva":553504,"/size":0,"/vaddr":6443004448,"@id":"??_C@_0O@JCMHJLI@Nullsoft?4NSIS@"}
-{"/rva":519528,"/size":207,"/vaddr":6442970472,"@id":"AslHashFree"}
+{"/rva":519544,"/size":207,"/vaddr":6442970488,"@id":"AslHashFree"}
 {"/rva":127008,"/size":32,"/vaddr":6442577952,"@id":"CompareStringAStub"}
 {"/rva":125392,"/size":32,"/vaddr":6442576336,"@id":"FreeEnvironmentStringsWStub"}
 {"/rva":147056,"/size":16,"/vaddr":6442598000,"@id":"GetConsoleMode"}
@@ -15,7 +15,7 @@
 {"/rva":115104,"/size":0,"/vaddr":6442566048,"@id":"MapViewOfFile"}
 {"/rva":240176,"/size":32,"/vaddr":6442691120,"@id":"RegDeleteValueAStub"}
 {"/rva":241584,"/size":0,"/vaddr":6442692528,"@id":"ReplaceFile"}
-{"/rva":515096,"/size":324,"/vaddr":6442966040,"@id":"SbpMergeApphackContexts"}
+{"/rva":515112,"/size":324,"/vaddr":6442966056,"@id":"SbpMergeApphackContexts"}
 {"/procedure_size":22,"/rva":156721,"/size":22,"/vaddr":6442607665,"@id":"SdbGetItemFromItemRef$filt$0"}
 {"/rva":100944,"/size":0,"/vaddr":6442551888,"@id":"SwitchToThread"}
 {"/rva":683594,"/size":0,"/vaddr":6443134538,"@id":"WaitForThreadpoolIoCallbacks"}

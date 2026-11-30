@@ -15,7 +15,7 @@
 {"/rva":159840,"/size":0,"/vaddr":6442610784,"@id":"FoldStringW"}
 {"/rva":299688,"/size":360,"/vaddr":6442750632,"@id":"GetCalendarDaysInYear"}
 {"/rva":430896,"/size":20,"/vaddr":6442881840,"@id":"GetConsoleKeyboardLayoutNameW"}
-{"/rva":518304,"/size":320,"/vaddr":6442969248,"@id":"IsCSVDisk"}
+{"/rva":518320,"/size":320,"/vaddr":6442969264,"@id":"IsCSVDisk"}
 {"/rva":105392,"/size":0,"/vaddr":6442556336,"@id":"LoadLibraryExW"}
 {"/rva":50000,"/size":76,"/vaddr":6442500944,"@id":"NlsInsertBidiMark"}
 {"/rva":686144,"/size":0,"/vaddr":6443137088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}

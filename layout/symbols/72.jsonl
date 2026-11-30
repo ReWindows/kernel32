@@ -16,7 +16,7 @@
 {"/rva":239248,"/size":32,"/vaddr":6442690192,"@id":"OpenFileByIdStub"}
 {"/rva":671858,"/size":0,"/vaddr":6443122802,"@id":"PrefetchVirtualMemory"}
 {"/rva":675076,"/size":0,"/vaddr":6443126020,"@id":"ReleaseSRWLockExclusive"}
-{"/rva":501088,"/size":384,"/vaddr":6442952032,"@id":"SdbpGetPathCustomSdbPreRS3"}
+{"/rva":501104,"/size":384,"/vaddr":6442952048,"@id":"SdbpGetPathCustomSdbPreRS3"}
 {"/rva":338924,"/size":548,"/vaddr":6442789868,"@id":"SetUserGeoNameAndIdHelper"}
 {"/rva":243840,"/size":140,"/vaddr":6442694784,"@id":"Toolhelp32ReadProcessMemory"}
 {"/rva":530608,"/size":0,"/vaddr":6442981552,"@id":"__imp_GetCalendarInfoEx"}

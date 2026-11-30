@@ -4,8 +4,8 @@
 {"/rva":579144,"/size":0,"/vaddr":6443030088,"@id":"??_C@_0CE@JCOOOONA@AslEnvGetProcessWowInfo?5failed?5@"}
 {"/rva":597288,"/size":0,"/vaddr":6443048232,"@id":"??_C@_0CK@DJJDHFIA@Unable?5to?5allocate?5process?5hist@"}
 {"/rva":450404,"/size":374,"/vaddr":6442901348,"@id":"?WerpInitiateRecovery@@YAJPEAUWER_RECOVERY_INFO@@@Z"}
-{"/procedure_size":40,"/rva":489495,"/size":40,"/vaddr":6442940439,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/rva":493860,"/size":230,"/vaddr":6442944804,"@id":"AslpFileLargeGetChecksum"}
+{"/procedure_size":40,"/rva":489511,"/size":40,"/vaddr":6442940455,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
+{"/rva":493876,"/size":230,"/vaddr":6442944820,"@id":"AslpFileLargeGetChecksum"}
 {"/rva":221824,"/size":0,"/vaddr":6442672768,"@id":"Beep"}
 {"/rva":146768,"/size":16,"/vaddr":6442597712,"@id":"CopyFileW"}
 {"/rva":107136,"/size":32,"/vaddr":6442558080,"@id":"FindResourceExWStub"}

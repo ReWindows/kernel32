@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":285976,"/size":608,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234384,"/size":32,"@id":"BaseCheckAppcompatCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517156,"/size":512,"@id":"BasepGetNameNonVolatile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517172,"/size":512,"@id":"BasepGetNameNonVolatile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138048,"/size":80,"@id":"CheckForReadOnlyResourceFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145072,"/size":16,"@id":"DeleteFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145248,"/size":16,"@id":"FindFirstFileNameW"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":12,"@id":"NtWaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76856,"/size":128,"@id":"SdbpReadTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105104,"/size":32,"@id":"SetThreadLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457011,"/size":24,"@id":"`WerpGetLastError'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457027,"/size":24,"@id":"`WerpGetLastError'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450778,"/size":32,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}

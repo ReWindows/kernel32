@@ -12,7 +12,7 @@
 {"/rva":242064,"/size":32,"/vaddr":6442693008,"@id":"SetCachedSigningLevelStub"}
 {"/rva":144864,"/size":16,"/vaddr":6442595808,"@id":"WaitForMultipleObjects"}
 {"/rva":144912,"/size":12,"/vaddr":6442595856,"@id":"WaitForSingleObjectEx"}
-{"/rva":457044,"/size":20,"/vaddr":6442907988,"@id":"WerpReportExceptionInProcessContext"}
+{"/rva":457060,"/size":20,"/vaddr":6442908004,"@id":"WerpReportExceptionInProcessContext"}
 {"/rva":687064,"/size":0,"/vaddr":6443138008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-1"}
 {"/rva":528936,"/size":0,"/vaddr":6442979880,"@id":"__imp_GetDriveTypeA"}
 {"/rva":527064,"/size":0,"/vaddr":6442978008,"@id":"__imp_Internal_EnumSystemCodePages"}

@@ -17,7 +17,7 @@
 {"/rva":238528,"/size":32,"/vaddr":6442689472,"@id":"K32GetDeviceDriverFileNameWStub"}
 {"/rva":144132,"/size":12,"/vaddr":6442595076,"@id":"NtUnmapViewOfSection"}
 {"/rva":114864,"/size":0,"/vaddr":6442565808,"@id":"PrivCopyFileExW"}
-{"/rva":460992,"/size":192,"/vaddr":6442911936,"@id":"QuirkGetDataWorker"}
+{"/rva":461008,"/size":192,"/vaddr":6442911952,"@id":"QuirkGetDataWorker"}
 {"/rva":144204,"/size":12,"/vaddr":6442595148,"@id":"RtlUnhandledExceptionFilter"}
 {"/rva":430544,"/size":96,"/vaddr":6442881488,"@id":"SetConsoleOS2OemFormat"}
 {"/rva":527208,"/size":0,"/vaddr":6442978152,"@id":"__imp_CreateProcessInternalA"}

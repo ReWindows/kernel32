@@ -8,8 +8,8 @@
 {"/rva":135808,"/size":0,"/vaddr":6442586752,"@id":"GetErrorMode"}
 {"/rva":238272,"/size":32,"/vaddr":6442689216,"@id":"K32EmptyWorkingSetStub"}
 {"/rva":133312,"/size":32,"/vaddr":6442584256,"@id":"RegOpenCurrentUserStub"}
-{"/rva":495948,"/size":444,"/vaddr":6442946892,"@id":"SdbpOpenLocalDatabaseEx"}
-{"/rva":475292,"/size":40,"/vaddr":6442926236,"@id":"ULongLongMult"}
+{"/rva":495964,"/size":444,"/vaddr":6442946908,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/rva":475308,"/size":40,"/vaddr":6442926252,"@id":"ULongLongMult"}
 {"/rva":105168,"/size":32,"/vaddr":6442556112,"@id":"VirtualFreeStub"}
 {"/rva":243584,"/size":32,"/vaddr":6442694528,"@id":"Wow64GetThreadContextStub"}
 {"/rva":530160,"/size":0,"/vaddr":6442981104,"@id":"__imp_EnumResourceLanguagesExW"}

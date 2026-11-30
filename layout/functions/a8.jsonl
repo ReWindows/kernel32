@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293432,"/size":232,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450948,"/size":648,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478392,"/size":336,"@id":"AslEnvGetSystem32DirPathBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463560,"/size":188,"@id":"AslRegistryEnumKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486504,"/size":205,"@id":"AslpFileGetImageNtHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478408,"/size":336,"@id":"AslEnvGetSystem32DirPathBuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463576,"/size":188,"@id":"AslRegistryEnumKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486520,"/size":205,"@id":"AslpFileGetImageNtHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32464,"/size":208,"@id":"BasepFindActCtxSectionString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362192,"/size":96,"@id":"BasepFreeActivationContextActivationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":16,"@id":"CreateDirectoryW"}

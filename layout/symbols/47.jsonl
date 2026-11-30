@@ -16,7 +16,7 @@
 {"/rva":131168,"/size":0,"/vaddr":6442582112,"@id":"OpenFileMappingW"}
 {"/rva":239600,"/size":32,"/vaddr":6442690544,"@id":"QueryActCtxSettingsWStub"}
 {"/rva":147568,"/size":16,"/vaddr":6442598512,"@id":"ReadConsoleOutputW"}
-{"/rva":508800,"/size":156,"/vaddr":6442959744,"@id":"SdbpFindMatcher"}
+{"/rva":508816,"/size":156,"/vaddr":6442959760,"@id":"SdbpFindMatcher"}
 {"/rva":108112,"/size":32,"/vaddr":6442559056,"@id":"SetThreadPriorityStub"}
 {"/rva":129808,"/size":0,"/vaddr":6442580752,"@id":"VerLanguageNameW"}
 {"/rva":129808,"/size":32,"/vaddr":6442580752,"@id":"VerLanguageNameWStub"}

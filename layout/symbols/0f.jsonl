@@ -4,7 +4,7 @@
 {"/rva":644978,"/size":0,"/vaddr":6443095922,"@id":"AppPolicyGetCreateFileAccess"}
 {"/rva":380076,"/size":544,"/vaddr":6442831020,"@id":"BackupWriteAlternateData"}
 {"/rva":380864,"/size":292,"/vaddr":6442831808,"@id":"BackupWriteEaData"}
-{"/rva":459392,"/size":16,"/vaddr":6442910336,"@id":"BaseCheckAppcompatCacheWorker"}
+{"/rva":459408,"/size":16,"/vaddr":6442910352,"@id":"BaseCheckAppcompatCacheWorker"}
 {"/rva":384528,"/size":96,"/vaddr":6442835472,"@id":"BaseWriteErrorElevationRequiredEvent"}
 {"/rva":299232,"/size":64,"/vaddr":6442750176,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
 {"/rva":108032,"/size":0,"/vaddr":6442558976,"@id":"CreateThread"}

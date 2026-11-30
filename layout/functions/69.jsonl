@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110240,"/size":32,"@id":"ReadProcessMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144864,"/size":16,"@id":"WaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144912,"/size":12,"@id":"WaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457044,"/size":20,"@id":"WerpReportExceptionInProcessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457060,"/size":20,"@id":"WerpReportExceptionInProcessContext"}

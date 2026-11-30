@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":489952,"/size":528,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489968,"/size":528,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":16,"@id":"BaseIsAppcompatInfrastructureDisabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225056,"/size":250,"@id":"BasepCopyEncryption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395924,"/size":60,"@id":"BasepOfShareToWin32Share"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395696,"/size":128,"@id":"CreatePrivateNamespaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367232,"/size":240,"@id":"DnsHostnameToComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455104,"/size":148,"@id":"MapReturnCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455104,"/size":164,"@id":"MapReturnCode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241328,"/size":32,"@id":"RegSaveKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429088,"/size":96,"@id":"SetConsoleMenuClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418688,"/size":224,"@id":"SetFirmwareEnvironmentVariableExW"}
