@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":230064,"/size":728,"@id":"BackupWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237288,"/size":208,"@id":"BaseRemoveMultiValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311296,"/size":80,"@id":"DequeueUmsCompletionListItems"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308192,"/size":410,"@id":"GetVolumePathNamesForVolumeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272656,"/size":16,"@id":"K32GetModuleFileNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128176,"/size":16,"@id":"RegQueryValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158800,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457388,"/size":132,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230048,"/size":728,"@id":"BackupWrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237272,"/size":208,"@id":"BaseRemoveMultiValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311280,"/size":80,"@id":"DequeueUmsCompletionListItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308176,"/size":410,"@id":"GetVolumePathNamesForVolumeNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272640,"/size":16,"@id":"K32GetModuleFileNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128160,"/size":16,"@id":"RegQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158784,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456924,"/size":132,"@id":"ShimExceptionHandler"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390652,"/size":88,"@id":"AreFlagsValid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158608,"/size":16,"@id":"GetConsoleCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158640,"/size":16,"@id":"GetConsoleScreenBufferInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253296,"/size":80,"@id":"SetFileAttributesTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390060,"/size":88,"@id":"AreFlagsValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158592,"/size":16,"@id":"GetConsoleCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158624,"/size":16,"@id":"GetConsoleScreenBufferInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253280,"/size":80,"@id":"SetFileAttributesTransactedA"}
