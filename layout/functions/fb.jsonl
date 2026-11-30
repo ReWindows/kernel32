@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":264052,"/size":144,"@id":"BaseGetEnvNameType_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74272,"/size":864,"@id":"BasepInitializeApphelpGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242432,"/size":32,"@id":"EnumResourceLanguagesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122624,"/size":20,"@id":"K32EnumProcessModules"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135296,"/size":16,"@id":"SetConsoleTextAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131952,"/size":16,"@id":"SetProcessWorkingSetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264212,"/size":144,"@id":"BaseGetEnvNameType_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74304,"/size":864,"@id":"BasepInitializeApphelpGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242592,"/size":32,"@id":"EnumResourceLanguagesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122656,"/size":20,"@id":"K32EnumProcessModules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135328,"/size":16,"@id":"SetConsoleTextAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":16,"@id":"SetProcessWorkingSetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42124,"/size":412,"@id":"SetupDefaultSortTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305228,"/size":76,"@id":"StringCchCopyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139644,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305388,"/size":76,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139676,"/size":336,"@id":"wil_details_GetCurrentFeatureEnabledState"}

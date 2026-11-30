@@ -1,11 +1,11 @@
-{"/rva":618544,"/size":0,"/vaddr":6443069488,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
-{"/rva":606440,"/size":0,"/vaddr":6443057384,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":330052,"/size":88,"/vaddr":6442780996,"@id":"AdjustUmAlQuraDays"}
-{"/rva":675711,"/size":0,"/vaddr":6443126655,"@id":"ExitThread"}
-{"/rva":425264,"/size":205,"/vaddr":6442876208,"@id":"FindFirstFileTransactedW"}
-{"/rva":133104,"/size":16,"/vaddr":6442584048,"@id":"GetFileAttributesExW"}
-{"/rva":317808,"/size":244,"/vaddr":6442768752,"@id":"SetLocaleInfoA"}
-{"/rva":703885,"/size":0,"/vaddr":6443154829,"@id":"SubmitThreadpoolWork"}
+{"/rva":618416,"/size":0,"/vaddr":6443069360,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
+{"/rva":606424,"/size":0,"/vaddr":6443057368,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":330212,"/size":88,"/vaddr":6442781156,"@id":"AdjustUmAlQuraDays"}
+{"/rva":675775,"/size":0,"/vaddr":6443126719,"@id":"ExitThread"}
+{"/rva":425424,"/size":205,"/vaddr":6442876368,"@id":"FindFirstFileTransactedW"}
+{"/rva":133136,"/size":16,"/vaddr":6442584080,"@id":"GetFileAttributesExW"}
+{"/rva":317968,"/size":244,"/vaddr":6442768912,"@id":"SetLocaleInfoA"}
+{"/rva":703949,"/size":0,"/vaddr":6443154893,"@id":"SubmitThreadpoolWork"}
 {"/rva":546880,"/size":0,"/vaddr":6442997824,"@id":"__imp_DeleteTimerQueueTimer"}
 {"/rva":546640,"/size":0,"/vaddr":6442997584,"@id":"__imp_GetComputerNameExW"}
 {"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"__imp_HeapReAlloc"}
@@ -13,5 +13,5 @@
 {"/rva":549160,"/size":0,"/vaddr":6443000104,"@id":"__imp_RtlEnterCriticalSection"}
 {"/rva":550376,"/size":0,"/vaddr":6443001320,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":548624,"/size":0,"/vaddr":6442999568,"@id":"__imp_RtlxAnsiStringToUnicodeSize"}
-{"/rva":620784,"/size":0,"/vaddr":6443071728,"@id":"__real@405579999999999a"}
-{"/rva":621336,"/size":0,"/vaddr":6443072280,"@id":"__real@40b15c2d0e560419"}
+{"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__real@405579999999999a"}
+{"/rva":621288,"/size":0,"/vaddr":6443072232,"@id":"__real@40b15c2d0e560419"}

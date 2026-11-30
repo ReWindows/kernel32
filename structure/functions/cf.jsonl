@@ -5,6 +5,7 @@
 {"@id":"CheckUTCLimit","symbol_ids":["CheckUTCLimit"]}
 {"@id":"CreateMutexA","symbol_ids":["CreateMutexA"]}
 {"@id":"DeactivatePackageVirtualizationContext","symbol_ids":["DeactivatePackageVirtualizationContext"]}
+{"@id":"Feature_2065408314__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2065408314__private_IsEnabledDeviceUsage"]}
 {"@id":"MakeCompressedNameW","symbol_ids":["MakeCompressedNameW"]}
 {"@id":"RtlSizeHeap","symbol_ids":["RtlSizeHeap"]}
 {"@id":"SetComputerNameExA","symbol_ids":["SetComputerNameExA","SetComputerNameExAStub"]}
