@@ -7,7 +7,7 @@
 {"/rva":314160,"/size":96,"/vaddr":6442765104,"@id":"EnumDateFormatsA"}
 {"/rva":575560,"/size":0,"/vaddr":6443026504,"@id":"Launch16BitApp"}
 {"/rva":250368,"/size":0,"/vaddr":6442701312,"@id":"MoveFileWithProgressW"}
-{"/rva":505128,"/size":200,"/vaddr":6442956072,"@id":"SdbFindFirstNamedTag"}
+{"/rva":505132,"/size":196,"/vaddr":6442956076,"@id":"SdbFindFirstNamedTag"}
 {"/rva":547344,"/size":0,"/vaddr":6442998288,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":547584,"/size":0,"/vaddr":6442998528,"@id":"__imp_RtlGetCurrentUmsThread"}
 {"/rva":547304,"/size":0,"/vaddr":6442998248,"@id":"__imp_RtlQueryInformationActivationContext"}

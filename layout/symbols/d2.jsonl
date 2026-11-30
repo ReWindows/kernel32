@@ -7,7 +7,7 @@
 {"/rva":659030,"/size":0,"/vaddr":6443109974,"@id":"AddVectoredExceptionHandler"}
 {"/rva":488400,"/size":208,"/vaddr":6442939344,"@id":"AslFileMappingEnsure"}
 {"/rva":480540,"/size":156,"/vaddr":6442931484,"@id":"AslpAllocMatchNode"}
-{"/rva":501116,"/size":528,"/vaddr":6442952060,"@id":"AslpFileVerQueryBlock"}
+{"/rva":501120,"/size":528,"/vaddr":6442952064,"@id":"AslpFileVerQueryBlock"}
 {"/rva":246432,"/size":32,"/vaddr":6442697376,"@id":"DebugActiveProcessStopStub"}
 {"/rva":748936,"/size":0,"/vaddr":6443199880,"@id":"Feature_Standalone_Future__private_featureState"}
 {"/rva":131456,"/size":32,"/vaddr":6442582400,"@id":"GetCommandLineAStub"}

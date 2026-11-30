@@ -2,7 +2,7 @@
 {"/rva":582776,"/size":0,"/vaddr":6443033720,"@id":"??_C@_1O@ONAHBNDH@?$AAF?$AAi?$AAl?$AAe?$AAI?$AAd@"}
 {"/rva":450276,"/size":262,"/vaddr":6442901220,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
 {"/rva":480416,"/size":124,"/vaddr":6442931360,"@id":"AslRegWildcardFindNext"}
-{"/procedure_size":40,"/rva":496117,"/size":40,"/vaddr":6442947061,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
+{"/procedure_size":40,"/rva":496121,"/size":40,"/vaddr":6442947065,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
 {"/rva":115968,"/size":240,"/vaddr":6442566912,"@id":"BasepIsProcessAllowed"}
 {"/rva":308144,"/size":592,"/vaddr":6442759088,"@id":"BeginUpdateResourceW"}
 {"/rva":154016,"/size":16,"/vaddr":6442604960,"@id":"ExpungeConsoleCommandHistoryA"}
