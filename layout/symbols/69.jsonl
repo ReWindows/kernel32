@@ -1,4 +1,4 @@
-{"/rva":74687,"/size":0,"/vaddr":6442525631,"@id":"GetDiskSpaceInformationA"}
-{"/rva":109912,"/size":0,"/vaddr":6442560856,"@id":"ReadProcessMemory"}
-{"/rva":129914,"/size":0,"/vaddr":6442580858,"@id":"WaitForMultipleObjects"}
-{"/rva":130136,"/size":0,"/vaddr":6442581080,"@id":"WaitForSingleObjectEx"}
+{"/rva":74697,"/size":0,"/vaddr":6442525641,"@id":"GetDiskSpaceInformationA"}
+{"/rva":109926,"/size":0,"/vaddr":6442560870,"@id":"ReadProcessMemory"}
+{"/rva":129998,"/size":0,"/vaddr":6442580942,"@id":"WaitForMultipleObjects"}
+{"/rva":130220,"/size":0,"/vaddr":6442581164,"@id":"WaitForSingleObjectEx"}

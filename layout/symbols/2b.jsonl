@@ -1,5 +1,5 @@
-{"/rva":74835,"/size":0,"/vaddr":6442525779,"@id":"GetDllDirectoryW"}
-{"/rva":75622,"/size":0,"/vaddr":6442526566,"@id":"GetEnvironmentVariableW"}
-{"/rva":79223,"/size":0,"/vaddr":6442530167,"@id":"GetMachineTypeAttributes"}
-{"/rva":128096,"/size":0,"/vaddr":6442579040,"@id":"UnregisterBadMemoryNotification"}
-{"/rva":129383,"/size":0,"/vaddr":6442580327,"@id":"VirtualProtectEx"}
+{"/rva":74845,"/size":0,"/vaddr":6442525789,"@id":"GetDllDirectoryW"}
+{"/rva":75632,"/size":0,"/vaddr":6442526576,"@id":"GetEnvironmentVariableW"}
+{"/rva":79233,"/size":0,"/vaddr":6442530177,"@id":"GetMachineTypeAttributes"}
+{"/rva":128180,"/size":0,"/vaddr":6442579124,"@id":"UnregisterBadMemoryNotification"}
+{"/rva":129467,"/size":0,"/vaddr":6442580411,"@id":"VirtualProtectEx"}

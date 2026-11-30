@@ -1,7 +1,7 @@
-{"/rva":55814,"/size":0,"/vaddr":6442506758,"@id":"CreateTimerQueueTimer"}
-{"/rva":73803,"/size":0,"/vaddr":6442524747,"@id":"GetCurrentProcessorNumberEx"}
-{"/rva":84045,"/size":0,"/vaddr":6442534989,"@id":"GetProcessMitigationPolicy"}
-{"/rva":107098,"/size":0,"/vaddr":6442558042,"@id":"QueryDosDeviceA"}
+{"/rva":55824,"/size":0,"/vaddr":6442506768,"@id":"CreateTimerQueueTimer"}
+{"/rva":73813,"/size":0,"/vaddr":6442524757,"@id":"GetCurrentProcessorNumberEx"}
+{"/rva":84055,"/size":0,"/vaddr":6442534999,"@id":"GetProcessMitigationPolicy"}
+{"/rva":107112,"/size":0,"/vaddr":6442558056,"@id":"QueryDosDeviceA"}
 {"/rva":7123,"/size":18,"/vaddr":6442458067,"@id":"__imp_load_WerGetFlagsWorker"}
-{"/rva":4712,"/size":223,"/vaddr":6442455656,"@id":"__security_init_cookie"}
+{"/rva":4712,"/size":229,"/vaddr":6442455656,"@id":"__security_init_cookie"}
 {"/rva":31096,"/size":0,"/vaddr":6442482040,"@id":"ext-ms-win-kernel32-process-l1-1-0_NULL_THUNK_DATA_DLB"}

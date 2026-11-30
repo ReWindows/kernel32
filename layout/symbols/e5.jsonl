@@ -1,6 +1,6 @@
-{"/rva":50403,"/size":0,"/vaddr":6442501347,"@id":"ConvertFiberToThread"}
-{"/rva":77636,"/size":0,"/vaddr":6442528580,"@id":"GetFullPathNameA"}
-{"/rva":82598,"/size":0,"/vaddr":6442533542,"@id":"GetPrivateProfileIntW"}
-{"/rva":100521,"/size":0,"/vaddr":6442551465,"@id":"LoadEnclaveData"}
-{"/rva":119942,"/size":0,"/vaddr":6442570886,"@id":"SetLastError"}
+{"/rva":50413,"/size":0,"/vaddr":6442501357,"@id":"ConvertFiberToThread"}
+{"/rva":77646,"/size":0,"/vaddr":6442528590,"@id":"GetFullPathNameA"}
+{"/rva":82608,"/size":0,"/vaddr":6442533552,"@id":"GetPrivateProfileIntW"}
+{"/rva":100535,"/size":0,"/vaddr":6442551479,"@id":"LoadEnclaveData"}
+{"/rva":120026,"/size":0,"/vaddr":6442570970,"@id":"SetLastError"}
 {"/rva":6525,"/size":19,"/vaddr":6442457469,"@id":"__imp_load_BeginUpdateResourceA"}

@@ -1,7 +1,7 @@
-{"/rva":68840,"/size":0,"/vaddr":6442519784,"@id":"GetBinaryTypeW"}
-{"/rva":91027,"/size":0,"/vaddr":6442541971,"@id":"GetUserGeoID"}
-{"/rva":92258,"/size":0,"/vaddr":6442543202,"@id":"GetWriteWatch"}
-{"/rva":103238,"/size":0,"/vaddr":6442554182,"@id":"NormalizeString"}
-{"/rva":104294,"/size":0,"/vaddr":6442555238,"@id":"OpenSemaphoreA"}
-{"/rva":132030,"/size":0,"/vaddr":6442582974,"@id":"WerUnregisterCustomMetadata"}
+{"/rva":68850,"/size":0,"/vaddr":6442519794,"@id":"GetBinaryTypeW"}
+{"/rva":91041,"/size":0,"/vaddr":6442541985,"@id":"GetUserGeoID"}
+{"/rva":92272,"/size":0,"/vaddr":6442543216,"@id":"GetWriteWatch"}
+{"/rva":103252,"/size":0,"/vaddr":6442554196,"@id":"NormalizeString"}
+{"/rva":104308,"/size":0,"/vaddr":6442555252,"@id":"OpenSemaphoreA"}
+{"/rva":132114,"/size":0,"/vaddr":6442583058,"@id":"WerUnregisterCustomMetadata"}
 {"/procedure_size":18,"/rva":17762,"/size":18,"/vaddr":6442468706,"@id":"__DllMainCRTStartup$filt$3"}

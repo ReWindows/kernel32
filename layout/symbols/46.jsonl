@@ -1,7 +1,7 @@
 {"/rva":7760,"/size":0,"/vaddr":6442458704,"@id":"AppPolicyGetProcessTerminationMethod"}
-{"/rva":61232,"/size":0,"/vaddr":6442512176,"@id":"EnumSystemFirmwareTables"}
-{"/rva":80538,"/size":0,"/vaddr":6442531482,"@id":"GetNamedPipeHandleStateA"}
-{"/rva":82805,"/size":0,"/vaddr":6442533749,"@id":"GetPrivateProfileSectionW"}
-{"/rva":91361,"/size":0,"/vaddr":6442542305,"@id":"GetVolumeInformationA"}
-{"/rva":101317,"/size":0,"/vaddr":6442552261,"@id":"LocalLock"}
-{"/rva":131592,"/size":0,"/vaddr":6442582536,"@id":"WerRegisterRuntimeExceptionModule"}
+{"/rva":61242,"/size":0,"/vaddr":6442512186,"@id":"EnumSystemFirmwareTables"}
+{"/rva":80548,"/size":0,"/vaddr":6442531492,"@id":"GetNamedPipeHandleStateA"}
+{"/rva":82815,"/size":0,"/vaddr":6442533759,"@id":"GetPrivateProfileSectionW"}
+{"/rva":91375,"/size":0,"/vaddr":6442542319,"@id":"GetVolumeInformationA"}
+{"/rva":101331,"/size":0,"/vaddr":6442552275,"@id":"LocalLock"}
+{"/rva":131676,"/size":0,"/vaddr":6442582620,"@id":"WerRegisterRuntimeExceptionModule"}

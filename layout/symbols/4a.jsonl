@@ -1,6 +1,6 @@
 {"/rva":8400,"/size":0,"/vaddr":6442459344,"@id":"FindPackagesByPackageFamily"}
-{"/rva":70230,"/size":0,"/vaddr":6442521174,"@id":"GetComputerNameA"}
-{"/rva":83352,"/size":0,"/vaddr":6442534296,"@id":"GetProcessDefaultCpuSets"}
-{"/rva":95320,"/size":0,"/vaddr":6442546264,"@id":"InitializeCriticalSectionEx"}
+{"/rva":70240,"/size":0,"/vaddr":6442521184,"@id":"GetComputerNameA"}
+{"/rva":83362,"/size":0,"/vaddr":6442534306,"@id":"GetProcessDefaultCpuSets"}
+{"/rva":95334,"/size":0,"/vaddr":6442546278,"@id":"InitializeCriticalSectionEx"}
 {"/rva":28808,"/size":0,"/vaddr":6442479752,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_process_l1_1_0_dll"}
-{"/rva":136216,"/size":0,"/vaddr":6442587160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":136300,"/size":0,"/vaddr":6442587244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}

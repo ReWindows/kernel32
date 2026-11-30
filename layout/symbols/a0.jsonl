@@ -1,7 +1,7 @@
-{"/rva":59128,"/size":0,"/vaddr":6442510072,"@id":"EncodeSystemPointer"}
-{"/rva":71677,"/size":0,"/vaddr":6442522621,"@id":"GetConsoleCursorInfo"}
-{"/rva":72429,"/size":0,"/vaddr":6442523373,"@id":"GetConsoleScreenBufferInfoEx"}
-{"/rva":95478,"/size":0,"/vaddr":6442546422,"@id":"InitializeProcThreadAttributeList"}
+{"/rva":59138,"/size":0,"/vaddr":6442510082,"@id":"EncodeSystemPointer"}
+{"/rva":71687,"/size":0,"/vaddr":6442522631,"@id":"GetConsoleCursorInfo"}
+{"/rva":72439,"/size":0,"/vaddr":6442523383,"@id":"GetConsoleScreenBufferInfoEx"}
+{"/rva":95492,"/size":0,"/vaddr":6442546436,"@id":"InitializeProcThreadAttributeList"}
 {"/rva":13616,"/size":64,"/vaddr":6442464560,"@id":"WerUnregisterMemoryBlockWorker_Forwarder"}
-{"/rva":147704,"/size":0,"/vaddr":6442598648,"@id":"__imp_AppPolicyGetProcessTerminationMethod"}
-{"/rva":147688,"/size":0,"/vaddr":6442598632,"@id":"__imp_AppPolicyGetWindowingModel"}
+{"/rva":147688,"/size":0,"/vaddr":6442598632,"@id":"__imp_AppPolicyGetProcessTerminationMethod"}
+{"/rva":147720,"/size":0,"/vaddr":6442598664,"@id":"__imp_AppPolicyGetWindowingModel"}

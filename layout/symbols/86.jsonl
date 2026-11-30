@@ -1,9 +1,9 @@
-{"/rva":91441,"/size":0,"/vaddr":6442542385,"@id":"GetVolumeInformationByHandleW"}
-{"/rva":97443,"/size":0,"/vaddr":6442548387,"@id":"IsValidLocale"}
-{"/rva":100778,"/size":0,"/vaddr":6442551722,"@id":"LoadLibraryW"}
-{"/rva":102623,"/size":0,"/vaddr":6442553567,"@id":"MoveFileTransactedW"}
-{"/rva":117194,"/size":0,"/vaddr":6442568138,"@id":"SetCurrentConsoleFontEx"}
-{"/rva":123423,"/size":0,"/vaddr":6442574367,"@id":"SetThreadPriority"}
-{"/rva":132232,"/size":0,"/vaddr":6442583176,"@id":"WerUnregisterFile"}
+{"/rva":91455,"/size":0,"/vaddr":6442542399,"@id":"GetVolumeInformationByHandleW"}
+{"/rva":97457,"/size":0,"/vaddr":6442548401,"@id":"IsValidLocale"}
+{"/rva":100792,"/size":0,"/vaddr":6442551736,"@id":"LoadLibraryW"}
+{"/rva":102637,"/size":0,"/vaddr":6442553581,"@id":"MoveFileTransactedW"}
+{"/rva":117278,"/size":0,"/vaddr":6442568222,"@id":"SetCurrentConsoleFontEx"}
+{"/rva":123507,"/size":0,"/vaddr":6442574451,"@id":"SetThreadPriority"}
+{"/rva":132316,"/size":0,"/vaddr":6442583260,"@id":"WerUnregisterFile"}
 {"/rva":25096,"/size":0,"/vaddr":6442476040,"@id":"__imp_HeapFree"}
 {"/rva":24992,"/size":0,"/vaddr":6442475936,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
-{"/rva":45993,"/size":0,"/vaddr":6442496937,"@id":"AddResourceAttributeAce"}
-{"/rva":46157,"/size":0,"/vaddr":6442497101,"@id":"AddScopedPolicyIDAce"}
-{"/rva":48517,"/size":0,"/vaddr":6442499461,"@id":"CheckForReadOnlyResource"}
-{"/rva":83085,"/size":0,"/vaddr":6442534029,"@id":"GetProcAddress"}
-{"/rva":122825,"/size":0,"/vaddr":6442573769,"@id":"SetThreadGroupAffinity"}
+{"/rva":46003,"/size":0,"/vaddr":6442496947,"@id":"AddResourceAttributeAce"}
+{"/rva":46167,"/size":0,"/vaddr":6442497111,"@id":"AddScopedPolicyIDAce"}
+{"/rva":48527,"/size":0,"/vaddr":6442499471,"@id":"CheckForReadOnlyResource"}
+{"/rva":83095,"/size":0,"/vaddr":6442534039,"@id":"GetProcAddress"}
+{"/rva":122909,"/size":0,"/vaddr":6442573853,"@id":"SetThreadGroupAffinity"}
 {"/rva":25000,"/size":0,"/vaddr":6442475944,"@id":"__imp___C_specific_handler"}
 {"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
