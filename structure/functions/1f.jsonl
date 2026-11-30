@@ -1,8 +1,1 @@
-{"@id":"AslpFileGetVersionBlock","symbol_ids":["AslpFileGetVersionBlock"]}
-{"@id":"BackupReadGhostedFileExtents","symbol_ids":["BackupReadGhostedFileExtents"]}
-{"@id":"DnsHostnameToComputerNameW","symbol_ids":["DnsHostnameToComputerNameW"]}
-{"@id":"FindFirstChangeNotificationW","symbol_ids":["FindFirstChangeNotificationW"]}
-{"@id":"GetNextVDMCommand$filt$2","symbol_ids":["GetNextVDMCommand$filt$2"]}
-{"@id":"GetProcessesInVirtualizationContext","symbol_ids":["GetProcessesInVirtualizationContext"]}
-{"@id":"RegCloseKey","symbol_ids":["RegCloseKey","RegCloseKeyStub"]}
-{"@id":"RtlStringCchCopyA","symbol_ids":["RtlStringCchCopyA"]}
+{"@id":"GetPackageFullName","symbol_ids":["GetPackageFullName","GetPackageFullName_Forwarder"]}

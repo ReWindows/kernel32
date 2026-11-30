@@ -1,10 +1,3 @@
-{"@id":"CopyFileTransactedA$fin$0","symbol_ids":["CopyFileTransactedA$fin$0","CopyFileTransactedW$fin$0","FindFirstFileTransactedA$fin$0","FindFirstFileTransactedW$fin$0","MoveFileTransactedA$fin$0","MoveFileTransactedW$fin$0"]}
-{"@id":"CreateDirectory2W","symbol_ids":["CreateDirectory2W"]}
-{"@id":"EndUpdateResourceA","symbol_ids":["EndUpdateResourceA"]}
-{"@id":"GetBinaryType","symbol_ids":["GetBinaryType","GetBinaryTypeA"]}
-{"@id":"GetNumaProximityNode","symbol_ids":["GetNumaProximityNode"]}
-{"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW","GetStringTypeWStub"]}
-{"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear","GetTimeZoneInformationForYearStub"]}
-{"@id":"SetConsoleCursor","symbol_ids":["SetConsoleCursor"]}
-{"@id":"SetConsoleLocalEUDC","symbol_ids":["SetConsoleLocalEUDC"]}
-{"@id":"SetPriorityClass","symbol_ids":["SetPriorityClass","SetPriorityClassStub"]}
+{"@id":"EndUpdateResourceA","symbol_ids":["EndUpdateResourceA","EndUpdateResourceA_Forwarder"]}
+{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
+{"@id":"__imp_load_AppPolicyGetClrCompat","symbol_ids":["__imp_load_AppPolicyGetClrCompat"]}
