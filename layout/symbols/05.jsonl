@@ -1,5 +1,5 @@
-{"/rva":527440,"/size":0,"/vaddr":6442978384,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":518432,"/size":0,"/vaddr":6442969376,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5s@"}
+{"/rva":527840,"/size":0,"/vaddr":6442978784,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":518880,"/size":0,"/vaddr":6442969824,"@id":"??_C@_0CG@OJALEBEI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5s@"}
 {"/rva":494792,"/size":0,"/vaddr":6442945736,"@id":"??_C@_1O@FLJJBOMO@?$AA?2?$AAT?$AAE?$AAM?$AAP?$AA?2?$AA?$AA@"}
 {"/rva":142768,"/size":0,"/vaddr":6442593712,"@id":"BaseIsAppcompatInfrastructureDisabledWorker"}
 {"/rva":409028,"/size":148,"/vaddr":6442859972,"@id":"BaseValidateNetbiosName"}
@@ -11,10 +11,10 @@
 {"/rva":267504,"/size":96,"/vaddr":6442718448,"@id":"IsBadStringPtrW"}
 {"/rva":303964,"/size":644,"/vaddr":6442754908,"@id":"IsDOSFileCorrupted"}
 {"/rva":131872,"/size":0,"/vaddr":6442582816,"@id":"LoadLibraryExA"}
-{"/rva":614752,"/size":0,"/vaddr":6443065696,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
+{"/rva":614768,"/size":0,"/vaddr":6443065712,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
 {"/rva":46736,"/size":16,"/vaddr":6442497680,"@id":"WerUnregisterFileWorker"}
 {"/procedure_size":65,"/rva":51700,"/size":65,"/vaddr":6442502644,"@id":"WerpValidatePebHeader"}
-{"/rva":625456,"/size":0,"/vaddr":6443076400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processsnapshot-l1-1-0"}
+{"/rva":625472,"/size":0,"/vaddr":6443076416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processsnapshot-l1-1-0"}
 {"/rva":476944,"/size":0,"/vaddr":6442927888,"@id":"__imp_FindNextChangeNotification"}
 {"/rva":475976,"/size":0,"/vaddr":6442926920,"@id":"__imp_GetCommTimeouts"}
 {"/rva":478400,"/size":0,"/vaddr":6442929344,"@id":"__imp_IsDBCSLeadByte"}

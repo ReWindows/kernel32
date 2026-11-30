@@ -1,5 +1,5 @@
-{"/rva":509200,"/size":0,"/vaddr":6442960144,"@id":"??_C@_0DC@LDBBGJLN@SXS?3?5RtlCreateActivationContext?$CI@"}
-{"/rva":501792,"/size":0,"/vaddr":6442952736,"@id":"??_C@_1BM@EBPMKFLG@?$AAN?$AAu?$AAl?$AAl?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAN?$AAS?$AAI?$AAS?$AA?$AA@"}
+{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"??_C@_0DC@LDBBGJLN@SXS?3?5RtlCreateActivationContext?$CI@"}
+{"/rva":502240,"/size":0,"/vaddr":6442953184,"@id":"??_C@_1BM@EBPMKFLG@?$AAN?$AAu?$AAl?$AAl?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAN?$AAS?$AAI?$AAS?$AA?$AA@"}
 {"/rva":43056,"/size":368,"/vaddr":6442494000,"@id":"BaseDllCloseIniFileOnDisk"}
 {"/rva":403504,"/size":80,"/vaddr":6442854448,"@id":"BasepTpIoCleanupCallback"}
 {"/rva":143392,"/size":16,"/vaddr":6442594336,"@id":"ConvertDefaultLocaleStub"}
@@ -14,7 +14,7 @@
 {"/rva":81836,"/size":52,"/vaddr":6442532780,"@id":"IsProcessInModernEnvironment"}
 {"/rva":112672,"/size":0,"/vaddr":6442563616,"@id":"LoadLibraryExW"}
 {"/rva":73900,"/size":68,"/vaddr":6442524844,"@id":"NlsInsertBidiMark"}
-{"/rva":624916,"/size":0,"/vaddr":6443075860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":624932,"/size":0,"/vaddr":6443075876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":475528,"/size":0,"/vaddr":6442926472,"@id":"__imp_GetStringTypeA"}
 {"/rva":480944,"/size":0,"/vaddr":6442931888,"@id":"__imp_QueryActCtxSettingsW"}
 {"/rva":476752,"/size":0,"/vaddr":6442927696,"@id":"__imp_SetLastError"}

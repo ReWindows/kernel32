@@ -7,7 +7,7 @@
 {"/rva":142976,"/size":16,"/vaddr":6442593920,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"CreateEventExA"}
 {"/rva":153568,"/size":16,"/vaddr":6442604512,"@id":"FindFirstChangeNotificationA"}
-{"/rva":599073,"/size":0,"/vaddr":6443050017,"@id":"GetCurrentPackageInfo"}
+{"/rva":599089,"/size":0,"/vaddr":6443050033,"@id":"GetCurrentPackageInfo"}
 {"/rva":91536,"/size":0,"/vaddr":6442542480,"@id":"GetQueuedCompletionStatus"}
 {"/rva":103568,"/size":0,"/vaddr":6442554512,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":154176,"/size":16,"/vaddr":6442605120,"@id":"GetVolumeInformationW"}
@@ -20,7 +20,7 @@
 {"/rva":143040,"/size":16,"/vaddr":6442593984,"@id":"SearchPathWStub"}
 {"/rva":275744,"/size":16,"/vaddr":6442726688,"@id":"SetProcessWorkingSetSizeExStub"}
 {"/rva":142192,"/size":48,"/vaddr":6442593136,"@id":"SortCloseHandle"}
-{"/rva":510160,"/size":0,"/vaddr":6442961104,"@id":"StorageServerDisallowedHashes"}
+{"/rva":510608,"/size":0,"/vaddr":6442961552,"@id":"StorageServerDisallowedHashes"}
 {"/rva":155120,"/size":16,"/vaddr":6442606064,"@id":"SwitchToFiber"}
 {"/rva":278480,"/size":164,"/vaddr":6442729424,"@id":"TermsrvCheckIniSync"}
 {"/rva":305052,"/size":340,"/vaddr":6442755996,"@id":"Upload16BitSQMData"}

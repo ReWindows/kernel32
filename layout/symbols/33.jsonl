@@ -2,7 +2,7 @@
 {"/rva":59532,"/size":224,"/vaddr":6442510476,"@id":"AslPathBuildSignature"}
 {"/rva":246192,"/size":432,"/vaddr":6442697136,"@id":"BaseDllWriteVariableValue"}
 {"/rva":272080,"/size":0,"/vaddr":6442723024,"@id":"CreateRemoteThread"}
-{"/rva":592862,"/size":0,"/vaddr":6443043806,"@id":"DeleteProcThreadAttributeList"}
+{"/rva":592878,"/size":0,"/vaddr":6443043822,"@id":"DeleteProcThreadAttributeList"}
 {"/rva":89208,"/size":348,"/vaddr":6442540152,"@id":"FindLFNorSFN_U"}
 {"/rva":272752,"/size":16,"/vaddr":6442723696,"@id":"GetAppContainerAceStub"}
 {"/rva":413392,"/size":112,"/vaddr":6442864336,"@id":"GetConsoleHardwareState"}

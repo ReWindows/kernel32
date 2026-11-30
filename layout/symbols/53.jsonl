@@ -1,9 +1,9 @@
-{"/rva":536256,"/size":0,"/vaddr":6442987200,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed?5@"}
-{"/rva":523232,"/size":0,"/vaddr":6442974176,"@id":"??_C@_0FA@FDAENFKF@WER?1ReportFault?3?$CFu?3?5ERROR?5Update@"}
+{"/rva":536624,"/size":0,"/vaddr":6442987568,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed?5@"}
+{"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"??_C@_0FA@FDAENFKF@WER?1ReportFault?3?$CFu?3?5ERROR?5Update@"}
 {"/rva":343332,"/size":36,"/vaddr":6442794276,"@id":"?MuWrite@@YAKHPEBXK@Z"}
 {"/rva":465036,"/size":353,"/vaddr":6442915980,"@id":"AslpFileGetExeWrapper"}
 {"/rva":69056,"/size":104,"/vaddr":6442520000,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
-{"/rva":509856,"/size":0,"/vaddr":6442960800,"@id":"ComputeServerDisallowedHashes"}
+{"/rva":510304,"/size":0,"/vaddr":6442961248,"@id":"ComputeServerDisallowedHashes"}
 {"/rva":365940,"/size":104,"/vaddr":6442816884,"@id":"ConvertHijriDateTimeToSystemTime"}
 {"/rva":255168,"/size":176,"/vaddr":6442706112,"@id":"CopyFileExA"}
 {"/rva":30012,"/size":80,"/vaddr":6442480956,"@id":"CptpQuirkIsEnabledForPackage"}
@@ -11,10 +11,10 @@
 {"/procedure_size":30,"/rva":162328,"/size":30,"/vaddr":6442613272,"@id":"GlobalFlags$fin$1"}
 {"/rva":139360,"/size":0,"/vaddr":6442590304,"@id":"GlobalMemoryStatusEx"}
 {"/rva":153200,"/size":16,"/vaddr":6442604144,"@id":"OpenWaitableTimerW"}
-{"/rva":612992,"/size":0,"/vaddr":6443063936,"@id":"RaiseFailFastException"}
+{"/rva":613008,"/size":0,"/vaddr":6443063952,"@id":"RaiseFailFastException"}
 {"/rva":155904,"/size":16,"/vaddr":6442606848,"@id":"SetConsoleTitleW"}
 {"/rva":669820,"/size":0,"/vaddr":6443120764,"@id":"__@@_PchSym_@00@UgsOlyqOznwGEuivUnrmpvimvoUzkkxlnkzgUhwyzkrUoryfUlyquivUznwGEUhwyzkrkOlyq@sdbapi"}
-{"/rva":625016,"/size":0,"/vaddr":6443075960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":625032,"/size":0,"/vaddr":6443075976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":477896,"/size":0,"/vaddr":6442928840,"@id":"__imp_CancelIo"}
 {"/rva":481688,"/size":0,"/vaddr":6442932632,"@id":"__imp_DeleteTimerQueueEx"}
 {"/rva":478288,"/size":0,"/vaddr":6442929232,"@id":"__imp_GetUserPreferredUILanguages"}

@@ -1,7 +1,7 @@
-{"/rva":526136,"/size":0,"/vaddr":6442977080,"@id":"??_C@_0BJ@MEOLBDOB@AslRegistryBuildUserPath?$AA@"}
-{"/rva":511376,"/size":0,"/vaddr":6442962320,"@id":"??_C@_0BM@ODMDBECF@CryptCATAdminAcquireContext?$AA@"}
-{"/rva":534808,"/size":0,"/vaddr":6442985752,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding?$AA@"}
-{"/rva":517600,"/size":0,"/vaddr":6442968544,"@id":"??_C@_1CE@IKJIFPFF@?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
+{"/rva":526536,"/size":0,"/vaddr":6442977480,"@id":"??_C@_0BJ@MEOLBDOB@AslRegistryBuildUserPath?$AA@"}
+{"/rva":511824,"/size":0,"/vaddr":6442962768,"@id":"??_C@_0BM@ODMDBECF@CryptCATAdminAcquireContext?$AA@"}
+{"/rva":535208,"/size":0,"/vaddr":6442986152,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding?$AA@"}
+{"/rva":518048,"/size":0,"/vaddr":6442968992,"@id":"??_C@_1CE@IKJIFPFF@?$AAP?$AAr?$AAo?$AAt?$AAe?$AAc?$AAt?$AAe?$AAd?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":370016,"/size":96,"/vaddr":6442820960,"@id":"AdjustPersianDays"}
 {"/rva":271360,"/size":16,"/vaddr":6442722304,"@id":"AllocateUserPhysicalPagesStub"}
 {"/rva":234580,"/size":140,"/vaddr":6442685524,"@id":"BackupWriteTxFsData"}
@@ -9,7 +9,7 @@
 {"/rva":155552,"/size":16,"/vaddr":6442606496,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":154960,"/size":16,"/vaddr":6442605904,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":312832,"/size":112,"/vaddr":6442763776,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":606474,"/size":0,"/vaddr":6443057418,"@id":"HeapReAlloc"}
+{"/rva":606490,"/size":0,"/vaddr":6443057434,"@id":"HeapReAlloc"}
 {"/rva":273536,"/size":0,"/vaddr":6442724480,"@id":"IsNormalizedString"}
 {"/rva":103168,"/size":16,"/vaddr":6442554112,"@id":"LCMapStringWStub"}
 {"/rva":286480,"/size":240,"/vaddr":6442737424,"@id":"LZOpenFileA"}
@@ -18,7 +18,7 @@
 {"/rva":274320,"/size":16,"/vaddr":6442725264,"@id":"PssWalkMarkerTell"}
 {"/rva":155712,"/size":16,"/vaddr":6442606656,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":153248,"/size":16,"/vaddr":6442604192,"@id":"ResetEvent"}
-{"/rva":615349,"/size":0,"/vaddr":6443066293,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":615365,"/size":0,"/vaddr":6443066309,"@id":"ResolveDelayLoadedAPI"}
 {"/rva":24768,"/size":64,"/vaddr":6442475712,"@id":"UnregisterWait"}
 {"/rva":143776,"/size":16,"/vaddr":6442594720,"@id":"VirtualFreeExStub"}
 {"/rva":475896,"/size":0,"/vaddr":6442926840,"@id":"__imp_BaseCleanupAppcompatCacheSupport"}

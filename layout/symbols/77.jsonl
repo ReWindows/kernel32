@@ -1,7 +1,7 @@
-{"/rva":533704,"/size":0,"/vaddr":6442984648,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size?$AA@"}
-{"/rva":517792,"/size":0,"/vaddr":6442968736,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
-{"/rva":518704,"/size":0,"/vaddr":6442969648,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInitP@"}
-{"/rva":523984,"/size":0,"/vaddr":6442974928,"@id":"??_C@_0EK@MDBKGMDO@WER?1ReportFault?3?$CFu?3?5INFO?5Snapsho@"}
+{"/rva":534104,"/size":0,"/vaddr":6442985048,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size?$AA@"}
+{"/rva":518240,"/size":0,"/vaddr":6442969184,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
+{"/rva":519152,"/size":0,"/vaddr":6442970096,"@id":"??_C@_0DA@NPHPFNLD@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpInitP@"}
+{"/rva":524432,"/size":0,"/vaddr":6442975376,"@id":"??_C@_0EK@MDBKGMDO@WER?1ReportFault?3?$CFu?3?5INFO?5Snapsho@"}
 {"/rva":368240,"/size":64,"/vaddr":6442819184,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"}
 {"/rva":49636,"/size":0,"/vaddr":6442500580,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
 {"/procedure_size":18,"/rva":313100,"/size":18,"/vaddr":6442764044,"@id":"Advance"}
@@ -11,7 +11,7 @@
 {"/rva":91280,"/size":16,"/vaddr":6442542224,"@id":"GetProcessHeapStub"}
 {"/rva":128384,"/size":0,"/vaddr":6442579328,"@id":"GetSystemInfo"}
 {"/rva":75816,"/size":124,"/vaddr":6442526760,"@id":"GetSystemWindowsDirectoryW"}
-{"/rva":606876,"/size":0,"/vaddr":6443057820,"@id":"InitOnceInitialize"}
+{"/rva":606892,"/size":0,"/vaddr":6443057836,"@id":"InitOnceInitialize"}
 {"/rva":125280,"/size":0,"/vaddr":6442576224,"@id":"IsWow64Process"}
 {"/rva":125888,"/size":80,"/vaddr":6442576832,"@id":"RegEnumKeyExWStub"}
 {"/rva":274848,"/size":0,"/vaddr":6442725792,"@id":"RegLoadKeyA"}

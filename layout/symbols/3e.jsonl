@@ -1,5 +1,5 @@
-{"/rva":507376,"/size":0,"/vaddr":6442958320,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey?$AA@"}
-{"/rva":529736,"/size":0,"/vaddr":6442980680,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":507824,"/size":0,"/vaddr":6442958768,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey?$AA@"}
+{"/rva":530136,"/size":0,"/vaddr":6442981080,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN?$AA@"}
 {"/rva":495920,"/size":0,"/vaddr":6442946864,"@id":"??_C@_1O@FMMKHOD@?$AAN?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":432364,"/size":112,"/vaddr":6442883308,"@id":"?GetAppName@CConfig@FSPErrorMessages@@QEAAXPEAG@Z"}
 {"/rva":55776,"/size":0,"/vaddr":6442506720,"@id":"?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
@@ -7,12 +7,12 @@
 {"/rva":462816,"/size":232,"/vaddr":6442913760,"@id":"AslpFileGet16BitDescription"}
 {"/rva":78444,"/size":84,"/vaddr":6442529388,"@id":"BaseDllInitializeMemoryManager"}
 {"/rva":137472,"/size":104,"/vaddr":6442588416,"@id":"CmdBatNotification"}
-{"/rva":596319,"/size":0,"/vaddr":6443047263,"@id":"FormatApplicationUserModelId"}
-{"/rva":596517,"/size":0,"/vaddr":6443047461,"@id":"FreeLibraryWhenCallbackReturns"}
+{"/rva":596335,"/size":0,"/vaddr":6443047279,"@id":"FormatApplicationUserModelId"}
+{"/rva":596533,"/size":0,"/vaddr":6443047477,"@id":"FreeLibraryWhenCallbackReturns"}
 {"/rva":154640,"/size":16,"/vaddr":6442605584,"@id":"GetCalendarInfoW"}
 {"/rva":154784,"/size":16,"/vaddr":6442605728,"@id":"GetCommState"}
 {"/rva":266928,"/size":176,"/vaddr":6442717872,"@id":"GetMaximumProcessorCount"}
-{"/rva":602504,"/size":0,"/vaddr":6443053448,"@id":"GetPackagePath"}
+{"/rva":602520,"/size":0,"/vaddr":6443053464,"@id":"GetPackagePath"}
 {"/rva":143584,"/size":0,"/vaddr":6442594528,"@id":"GetProcessVersion"}
 {"/rva":142240,"/size":0,"/vaddr":6442593184,"@id":"GetSystemDefaultLangID"}
 {"/rva":273328,"/size":16,"/vaddr":6442724272,"@id":"GetThreadPriorityBoostStub"}
@@ -20,7 +20,7 @@
 {"/rva":135040,"/size":0,"/vaddr":6442585984,"@id":"HeapCreate"}
 {"/rva":285424,"/size":176,"/vaddr":6442736368,"@id":"LZClose"}
 {"/rva":152384,"/size":0,"/vaddr":6442603328,"@id":"RtlMoveMemory"}
-{"/rva":618713,"/size":0,"/vaddr":6443069657,"@id":"SetProtectedPolicy"}
+{"/rva":618729,"/size":0,"/vaddr":6443069673,"@id":"SetProtectedPolicy"}
 {"/rva":154480,"/size":16,"/vaddr":6442605424,"@id":"UnlockFileEx"}
 {"/rva":477072,"/size":0,"/vaddr":6442928016,"@id":"__imp_GetDiskFreeSpaceW"}
 {"/rva":479656,"/size":0,"/vaddr":6442930600,"@id":"__imp_GetThreadTimes"}

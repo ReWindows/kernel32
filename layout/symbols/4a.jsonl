@@ -1,12 +1,12 @@
-{"/rva":537224,"/size":0,"/vaddr":6442988168,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock?$AA@"}
-{"/rva":504408,"/size":0,"/vaddr":6442955352,"@id":"??_C@_1DE@OKDNAFCL@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
-{"/rva":505104,"/size":0,"/vaddr":6442956048,"@id":"BaseDllIniDefaultUserKeyPath"}
+{"/rva":499408,"/size":0,"/vaddr":6442950352,"@id":"??_C@_0BI@BMLCACDA@AslpFileGetVersionBlock?$AA@"}
+{"/rva":504856,"/size":0,"/vaddr":6442955800,"@id":"??_C@_1DE@OKDNAFCL@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
+{"/rva":505552,"/size":0,"/vaddr":6442956496,"@id":"BaseDllIniDefaultUserKeyPath"}
 {"/rva":143200,"/size":16,"/vaddr":6442594144,"@id":"ChangeTimerQueueTimerStub"}
-{"/rva":595929,"/size":0,"/vaddr":6443046873,"@id":"FindPackagesByPackageFamily"}
+{"/rva":595945,"/size":0,"/vaddr":6443046889,"@id":"FindPackagesByPackageFamily"}
 {"/rva":115280,"/size":140,"/vaddr":6442566224,"@id":"GetComputerNameA"}
 {"/rva":241776,"/size":151,"/vaddr":6442692720,"@id":"GetFullPathNameTransactedA"}
 {"/rva":82528,"/size":48,"/vaddr":6442533472,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/rva":603049,"/size":0,"/vaddr":6443053993,"@id":"GetProcessDefaultCpuSets"}
+{"/rva":603065,"/size":0,"/vaddr":6443054009,"@id":"GetProcessDefaultCpuSets"}
 {"/procedure_size":60,"/rva":309818,"/size":60,"/vaddr":6442760762,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":153120,"/size":16,"/vaddr":6442604064,"@id":"InitializeCriticalSectionEx"}
 {"/rva":374224,"/size":168,"/vaddr":6442825168,"@id":"IsValidGregBasedDateTime"}
@@ -14,7 +14,7 @@
 {"/rva":128496,"/size":16,"/vaddr":6442579440,"@id":"QueryProcessCycleTimeStub"}
 {"/rva":415168,"/size":80,"/vaddr":6442866112,"@id":"SetConsoleNlsMode"}
 {"/rva":242416,"/size":112,"/vaddr":6442693360,"@id":"Wow64GetThreadSelectorEntry"}
-{"/rva":625076,"/size":0,"/vaddr":6443076020,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":625092,"/size":0,"/vaddr":6443076036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":475136,"/size":0,"/vaddr":6442926080,"@id":"__imp_BaseDllFreeResourceId"}
 {"/rva":475280,"/size":0,"/vaddr":6442926224,"@id":"__imp_BasepNotifyTrackingService"}
 {"/rva":475432,"/size":0,"/vaddr":6442926376,"@id":"__imp_LocalAlloc"}

@@ -5,7 +5,7 @@
 {"/rva":273840,"/size":0,"/vaddr":6442724784,"@id":"K32GetModuleBaseNameW"}
 {"/rva":105612,"/size":144,"/vaddr":6442556556,"@id":"LUAGetUserType"}
 {"/rva":125872,"/size":0,"/vaddr":6442576816,"@id":"VirtualUnlock"}
-{"/rva":625696,"/size":0,"/vaddr":6443076640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-realtime-l1-1-0"}
+{"/rva":625712,"/size":0,"/vaddr":6443076656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-realtime-l1-1-0"}
 {"/rva":481576,"/size":0,"/vaddr":6442932520,"@id":"__imp_GetLogicalProcessorInformation"}
 {"/rva":480304,"/size":0,"/vaddr":6442931248,"@id":"__imp_K32QueryWorkingSet"}
 {"/rva":480552,"/size":0,"/vaddr":6442931496,"@id":"__imp_RegRestoreKeyW"}

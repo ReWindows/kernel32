@@ -1,6 +1,6 @@
 {"/rva":538632,"/size":0,"/vaddr":6442989576,"@id":"??_C@_0BG@HGDCKIPM@AslpFileGetExeWrapper?$AA@"}
 {"/rva":493080,"/size":0,"/vaddr":6442944024,"@id":"??_C@_19BHIGINDB@?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":525712,"/size":0,"/vaddr":6442976656,"@id":"??_C@_1IG@PNACCAJH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
+{"/rva":526128,"/size":0,"/vaddr":6442977072,"@id":"??_C@_1IG@PNACCAJH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":385644,"/size":76,"/vaddr":6442836588,"@id":"?NormalizeLongitude@Longitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":36008,"/size":0,"/vaddr":6442486952,"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z"}
 {"/rva":271552,"/size":0,"/vaddr":6442722496,"@id":"BaseInitAppcompatCacheSupport"}
@@ -14,7 +14,7 @@
 {"/rva":113392,"/size":0,"/vaddr":6442564336,"@id":"VirtualAlloc"}
 {"/procedure_size":498,"/rva":55272,"/size":498,"/vaddr":6442506216,"@id":"WerpHeapAlloc"}
 {"/rva":157316,"/size":156,"/vaddr":6442608260,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":625656,"/size":0,"/vaddr":6443076600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
+{"/rva":625672,"/size":0,"/vaddr":6443076616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
 {"/rva":479960,"/size":0,"/vaddr":6442930904,"@id":"__imp_QueryProcessAffinityUpdateMode"}
 {"/rva":483024,"/size":0,"/vaddr":6442933968,"@id":"__imp_RtlEqualSid"}
 {"/rva":482320,"/size":0,"/vaddr":6442933264,"@id":"__imp_RtlGetUmsCompletionListEvent"}

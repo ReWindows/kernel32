@@ -1,9 +1,9 @@
 {"/rva":538008,"/size":0,"/vaddr":6442988952,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5faile@"}
-{"/rva":503136,"/size":0,"/vaddr":6442954080,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
-{"/rva":517376,"/size":0,"/vaddr":6442968320,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":586389,"/size":0,"/vaddr":6443037333,"@id":"AcquireSRWLockExclusive"}
+{"/rva":503584,"/size":0,"/vaddr":6442954528,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
+{"/rva":517824,"/size":0,"/vaddr":6442968768,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":586405,"/size":0,"/vaddr":6443037349,"@id":"AcquireSRWLockExclusive"}
 {"/rva":126384,"/size":64,"/vaddr":6442577328,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
-{"/rva":590038,"/size":0,"/vaddr":6443040982,"@id":"CloseThreadpoolTimer"}
+{"/rva":590054,"/size":0,"/vaddr":6443040998,"@id":"CloseThreadpoolTimer"}
 {"/rva":305424,"/size":64,"/vaddr":6442756368,"@id":"DeleteVolumeMountPointA"}
 {"/rva":120336,"/size":0,"/vaddr":6442571280,"@id":"GetCPInfo"}
 {"/rva":372960,"/size":76,"/vaddr":6442823904,"@id":"GetGregBasedDayOfYear"}
@@ -12,10 +12,10 @@
 {"/procedure_size":154,"/rva":389804,"/size":154,"/vaddr":6442840748,"@id":"IsGeoIDExcluded"}
 {"/rva":380816,"/size":152,"/vaddr":6442831760,"@id":"IsValidHebrewDateTime"}
 {"/rva":103184,"/size":0,"/vaddr":6442554128,"@id":"LocalAlloc"}
-{"/rva":505200,"/size":0,"/vaddr":6442956144,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
+{"/rva":505648,"/size":0,"/vaddr":6442956592,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
 {"/rva":275120,"/size":16,"/vaddr":6442726064,"@id":"RegSaveKeyExAStub"}
 {"/rva":125536,"/size":16,"/vaddr":6442576480,"@id":"SetEnvironmentVariableAStub"}
-{"/rva":499600,"/size":0,"/vaddr":6442950544,"@id":"SxsManifestSuffix"}
+{"/rva":500048,"/size":0,"/vaddr":6442950992,"@id":"SxsManifestSuffix"}
 {"/rva":276048,"/size":0,"/vaddr":6442726992,"@id":"WaitNamedPipeW"}
 {"/rva":484464,"/size":0,"/vaddr":6442935408,"@id":"__imp_NtClose"}
 {"/rva":541664,"/size":0,"/vaddr":6442992608,"@id":"__xmm@bea01b2b29a4692bbf246f22cd8a61ee"}

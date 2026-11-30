@@ -1,11 +1,11 @@
-{"/rva":508524,"/size":0,"/vaddr":6442959468,"@id":"??_C@_01IPJKGB@?$CD?$AA@"}
-{"/rva":533792,"/size":0,"/vaddr":6442984736,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribute@"}
+{"/rva":508972,"/size":0,"/vaddr":6442959916,"@id":"??_C@_01IPJKGB@?$CD?$AA@"}
+{"/rva":534192,"/size":0,"/vaddr":6442985136,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribute@"}
 {"/rva":429500,"/size":576,"/vaddr":6442880444,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K@Z"}
 {"/rva":442872,"/size":84,"/vaddr":6442893816,"@id":"AslStringUpper"}
 {"/rva":232748,"/size":200,"/vaddr":6442683692,"@id":"BackupWriteHeader"}
 {"/rva":243412,"/size":192,"/vaddr":6442694356,"@id":"BaseDllCheckKeyNotEmpty"}
 {"/rva":142960,"/size":16,"/vaddr":6442593904,"@id":"BasepReleaseAppXContext"}
-{"/rva":589787,"/size":0,"/vaddr":6443040731,"@id":"CloseState"}
+{"/rva":589803,"/size":0,"/vaddr":6443040747,"@id":"CloseState"}
 {"/rva":256288,"/size":321,"/vaddr":6442707232,"@id":"CreateFileTransactedW"}
 {"/rva":119408,"/size":144,"/vaddr":6442570352,"@id":"CreateJobObjectW"}
 {"/rva":319328,"/size":48,"/vaddr":6442770272,"@id":"CreateJobSet"}
@@ -29,4 +29,4 @@
 {"/rva":484840,"/size":0,"/vaddr":6442935784,"@id":"__imp_NtAccessCheck"}
 {"/rva":480736,"/size":0,"/vaddr":6442931680,"@id":"__imp_RegDeleteTreeA"}
 {"/rva":541120,"/size":0,"/vaddr":6442992064,"@id":"__real@40c1a6e000000000"}
-{"/rva":503528,"/size":0,"/vaddr":6442954472,"@id":"g_CompatCacheServiceApi"}
+{"/rva":503976,"/size":0,"/vaddr":6442954920,"@id":"g_CompatCacheServiceApi"}

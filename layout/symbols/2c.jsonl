@@ -1,9 +1,9 @@
-{"/rva":507064,"/size":0,"/vaddr":6442958008,"@id":"??_C@_0BD@DDLEEPCL@TermsrvCopyIniFile?$AA@"}
-{"/rva":533440,"/size":0,"/vaddr":6442984384,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler?$AA@"}
-{"/rva":521744,"/size":0,"/vaddr":6442972688,"@id":"??_C@_0CH@IHDEKAAG@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5e@"}
-{"/rva":528560,"/size":0,"/vaddr":6442979504,"@id":"??_C@_0CO@LGFEAHBJ@AslPathIsOnRemovableMedia?5failed@"}
-{"/rva":508744,"/size":0,"/vaddr":6442959688,"@id":"??_C@_0O@IGJNKHBG@CreateActCtxA?$AA@"}
-{"/rva":532480,"/size":0,"/vaddr":6442983424,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
+{"/rva":507512,"/size":0,"/vaddr":6442958456,"@id":"??_C@_0BD@DDLEEPCL@TermsrvCopyIniFile?$AA@"}
+{"/rva":533840,"/size":0,"/vaddr":6442984784,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler?$AA@"}
+{"/rva":522192,"/size":0,"/vaddr":6442973136,"@id":"??_C@_0CH@IHDEKAAG@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5e@"}
+{"/rva":528960,"/size":0,"/vaddr":6442979904,"@id":"??_C@_0CO@LGFEAHBJ@AslPathIsOnRemovableMedia?5failed@"}
+{"/rva":509192,"/size":0,"/vaddr":6442960136,"@id":"??_C@_0O@IGJNKHBG@CreateActCtxA?$AA@"}
+{"/rva":532880,"/size":0,"/vaddr":6442983824,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
 {"/rva":430140,"/size":320,"/vaddr":6442881084,"@id":"?GetModuleVersionFromFileNameNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEBGPEAK1@Z"}
 {"/rva":441656,"/size":360,"/vaddr":6442892600,"@id":"AslGuidToString_UStr"}
 {"/rva":670248,"/size":0,"/vaddr":6443121192,"@id":"BaseCSDNumber"}
@@ -23,7 +23,7 @@
 {"/rva":97304,"/size":76,"/vaddr":6442548248,"@id":"SdbpGetTagHeadSize"}
 {"/rva":91344,"/size":80,"/vaddr":6442542288,"@id":"TermsrvOpenRegEntry"}
 {"/rva":124688,"/size":0,"/vaddr":6442575632,"@id":"WriteProcessMemory"}
-{"/rva":625976,"/size":0,"/vaddr":6443076920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-1"}
+{"/rva":625992,"/size":0,"/vaddr":6443076936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-1"}
 {"/rva":477768,"/size":0,"/vaddr":6442928712,"@id":"__imp_HeapCreate"}
 {"/rva":484592,"/size":0,"/vaddr":6442935536,"@id":"__imp_LdrDisableThreadCalloutsForDll"}
 {"/rva":479824,"/size":0,"/vaddr":6442930768,"@id":"__imp_SuspendThread"}

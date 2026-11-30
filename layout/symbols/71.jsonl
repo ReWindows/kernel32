@@ -4,7 +4,7 @@
 {"/procedure_size":40,"/rva":465389,"/size":40,"/vaddr":6442916333,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/rva":98376,"/size":244,"/vaddr":6442549320,"@id":"AslpFileMappingGetFileKind"}
 {"/rva":320592,"/size":160,"/vaddr":6442771536,"@id":"CreateHardLinkTransactedA"}
-{"/rva":593621,"/size":0,"/vaddr":6443044565,"@id":"EncodePointer"}
+{"/rva":593637,"/size":0,"/vaddr":6443044581,"@id":"EncodePointer"}
 {"/rva":153520,"/size":16,"/vaddr":6442604464,"@id":"FileTimeToLocalFileTime"}
 {"/rva":113776,"/size":16,"/vaddr":6442564720,"@id":"FindActCtxSectionGuidStub"}
 {"/rva":412480,"/size":20,"/vaddr":6442863424,"@id":"GetConsoleTitleA"}
@@ -19,8 +19,8 @@
 {"/rva":152816,"/size":16,"/vaddr":6442603760,"@id":"SetProcessInformation"}
 {"/rva":134512,"/size":0,"/vaddr":6442585456,"@id":"SuspendThread"}
 {"/rva":281744,"/size":48,"/vaddr":6442732688,"@id":"Wow64SetThreadContext"}
-{"/rva":625136,"/size":0,"/vaddr":6443076080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
-{"/rva":624836,"/size":0,"/vaddr":6443075780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-0"}
+{"/rva":625152,"/size":0,"/vaddr":6443076096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":624852,"/size":0,"/vaddr":6443075796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-0"}
 {"/rva":476528,"/size":0,"/vaddr":6442927472,"@id":"__imp_FillConsoleOutputCharacterW"}
 {"/rva":481552,"/size":0,"/vaddr":6442932496,"@id":"__imp_GetPhysicallyInstalledSystemMemory"}
 {"/rva":479712,"/size":0,"/vaddr":6442930656,"@id":"__imp_GetProcessId"}

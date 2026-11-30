@@ -1,11 +1,11 @@
 {"/rva":336780,"/size":512,"/vaddr":6442787724,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"}
 {"/rva":538472,"/size":0,"/vaddr":6442989416,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE?$AA@"}
-{"/rva":533280,"/size":0,"/vaddr":6442984224,"@id":"??_C@_0CK@BJCPMFIC@Insufficient?5buffer?5for?5the?5data@"}
-{"/rva":508912,"/size":0,"/vaddr":6442959856,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchitec@"}
+{"/rva":533680,"/size":0,"/vaddr":6442984624,"@id":"??_C@_0CK@BJCPMFIC@Insufficient?5buffer?5for?5the?5data@"}
+{"/rva":509360,"/size":0,"/vaddr":6442960304,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchitec@"}
 {"/rva":51536,"/size":92,"/vaddr":6442502480,"@id":"?WerpAcquirePebLock@@YAJXZ"}
-{"/rva":526416,"/size":0,"/vaddr":6442977360,"@id":"AslpCrc32Table"}
+{"/rva":526816,"/size":0,"/vaddr":6442977760,"@id":"AslpCrc32Table"}
 {"/rva":115420,"/size":228,"/vaddr":6442566364,"@id":"BasepUnicodeToAnsi"}
-{"/rva":589235,"/size":0,"/vaddr":6443040179,"@id":"CancelThreadpoolIo"}
+{"/rva":589251,"/size":0,"/vaddr":6443040195,"@id":"CancelThreadpoolIo"}
 {"/rva":121088,"/size":0,"/vaddr":6442572032,"@id":"CompareStringW"}
 {"/rva":121088,"/size":16,"/vaddr":6442572032,"@id":"CompareStringWStub"}
 {"/rva":415952,"/size":144,"/vaddr":6442866896,"@id":"GetConsoleProcessList"}
@@ -22,7 +22,7 @@
 {"/rva":95060,"/size":712,"/vaddr":6442546004,"@id":"SdbGetItemFromItemRef"}
 {"/rva":269920,"/size":432,"/vaddr":6442720864,"@id":"WinExec"}
 {"/rva":31184,"/size":96,"/vaddr":6442482128,"@id":"WritePrivateProfileStringW"}
-{"/rva":624343,"/size":0,"/vaddr":6443075287,"@id":"__chkstk"}
+{"/rva":624359,"/size":0,"/vaddr":6443075303,"@id":"__chkstk"}
 {"/rva":479704,"/size":0,"/vaddr":6442930648,"@id":"__imp_GetProcessTimes"}
 {"/rva":476784,"/size":0,"/vaddr":6442927728,"@id":"__imp_GetThreadErrorMode"}
 {"/rva":480232,"/size":0,"/vaddr":6442931176,"@id":"__imp_K32GetProcessMemoryInfo"}

@@ -1,6 +1,6 @@
 {"/rva":538896,"/size":0,"/vaddr":6442989840,"@id":"??_C@_04MBIOBMOF@?4ps4?$AA@"}
-{"/rva":536032,"/size":0,"/vaddr":6442986976,"@id":"??_C@_0CO@ODFLHDNN@RtlFileMapInitializeByFilePath?5f@"}
-{"/rva":511200,"/size":0,"/vaddr":6442962144,"@id":"??_C@_1DA@LHMPEPOO@?$AAP?$AAr?$AAe?$AAv?$AAi?$AAo?$AAu?$AAs?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":536440,"/size":0,"/vaddr":6442987384,"@id":"??_C@_0CO@ODFLHDNN@RtlFileMapInitializeByFilePath?5f@"}
+{"/rva":511648,"/size":0,"/vaddr":6442962592,"@id":"??_C@_1DA@LHMPEPOO@?$AAP?$AAr?$AAe?$AAv?$AAi?$AAo?$AAu?$AAs?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":341880,"/size":792,"/vaddr":6442792824,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
 {"/rva":77012,"/size":156,"/vaddr":6442527956,"@id":"?ReadDwordFromRegistry@FSPErrorMessages@@YAJPEAXPEBGPEAK@Z"}
 {"/procedure_size":40,"/rva":464389,"/size":40,"/vaddr":6442915333,"@id":"AslpFileGetClrVersion$filt$0"}
@@ -10,7 +10,7 @@
 {"/rva":142912,"/size":16,"/vaddr":6442593856,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":33668,"/size":332,"/vaddr":6442484612,"@id":"InternalFindAtom"}
 {"/procedure_size":32,"/rva":260263,"/size":32,"/vaddr":6442711207,"@id":"LocalFlags$filt$0"}
-{"/rva":610748,"/size":0,"/vaddr":6443061692,"@id":"OpenState"}
+{"/rva":610764,"/size":0,"/vaddr":6443061708,"@id":"OpenState"}
 {"/rva":670456,"/size":0,"/vaddr":6443121400,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":458840,"/size":64,"/vaddr":6442909784,"@id":"SdbpCheckUptoVersion"}
 {"/rva":147824,"/size":16,"/vaddr":6442598768,"@id":"SetThreadPriorityBoostStub"}

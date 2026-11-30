@@ -1,6 +1,6 @@
-{"/rva":527472,"/size":0,"/vaddr":6442978416,"@id":"??_C@_0BH@PMLFCJCK@AslPathGetLongFileName?$AA@"}
-{"/rva":535008,"/size":0,"/vaddr":6442985952,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer?$AA@"}
-{"/rva":508328,"/size":0,"/vaddr":6442959272,"@id":"??_C@_1BG@NOLOJABN@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AAR?$AAO?$AAO?$AAT?$AA?$AA@"}
+{"/rva":527872,"/size":0,"/vaddr":6442978816,"@id":"??_C@_0BH@PMLFCJCK@AslPathGetLongFileName?$AA@"}
+{"/rva":535408,"/size":0,"/vaddr":6442986352,"@id":"??_C@_0BP@JNLJBLGM@Failed?5to?5allocate?5temp?5buffer?$AA@"}
+{"/rva":508776,"/size":0,"/vaddr":6442959720,"@id":"??_C@_1BG@NOLOJABN@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AAR?$AAO?$AAO?$AAT?$AA?$AA@"}
 {"/rva":232948,"/size":428,"/vaddr":6442683892,"@id":"BackupWriteLinkData"}
 {"/rva":105376,"/size":128,"/vaddr":6442556320,"@id":"BasepCheckForElevatedCaller"}
 {"/rva":272576,"/size":16,"/vaddr":6442723520,"@id":"EnumSystemCodePagesWStub"}
@@ -10,7 +10,7 @@
 {"/rva":458776,"/size":64,"/vaddr":6442909720,"@id":"SdbpCheckFromVersion"}
 {"/rva":275680,"/size":0,"/vaddr":6442726624,"@id":"SetFileIoOverlappedRange"}
 {"/rva":317568,"/size":80,"/vaddr":6442768512,"@id":"SetTapeParameters"}
-{"/rva":625936,"/size":0,"/vaddr":6443076880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":625952,"/size":0,"/vaddr":6443076896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":477872,"/size":0,"/vaddr":6442928816,"@id":"__imp_CreateIoCompletionPort"}
 {"/rva":478136,"/size":0,"/vaddr":6442929080,"@id":"__imp_FreeLibrary"}
 {"/rva":475992,"/size":0,"/vaddr":6442926936,"@id":"__imp_GetCommProperties"}

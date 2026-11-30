@@ -1,7 +1,7 @@
-{"/rva":507088,"/size":0,"/vaddr":6442958032,"@id":"??_C@_0BB@GNPNGNIC@TermsrvGetString?$AA@"}
-{"/rva":529120,"/size":0,"/vaddr":6442980064,"@id":"??_C@_0BO@JIGJHMGC@SIZE_T?5arithmetic?5failed?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":536392,"/size":0,"/vaddr":6442987336,"@id":"??_C@_0CA@FHIHKCPF@AslFileMappingGetFileKindDetail?$AA@"}
-{"/rva":534872,"/size":0,"/vaddr":6442985816,"@id":"??_C@_0CF@DDPIMIDA@Failed?5to?5initialize?5SEARCHDBCON@"}
+{"/rva":507536,"/size":0,"/vaddr":6442958480,"@id":"??_C@_0BB@GNPNGNIC@TermsrvGetString?$AA@"}
+{"/rva":529520,"/size":0,"/vaddr":6442980464,"@id":"??_C@_0BO@JIGJHMGC@SIZE_T?5arithmetic?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":536760,"/size":0,"/vaddr":6442987704,"@id":"??_C@_0CA@FHIHKCPF@AslFileMappingGetFileKindDetail?$AA@"}
+{"/rva":535272,"/size":0,"/vaddr":6442986216,"@id":"??_C@_0CF@DDPIMIDA@Failed?5to?5initialize?5SEARCHDBCON@"}
 {"/rva":497424,"/size":0,"/vaddr":6442948368,"@id":"??_C@_17BOCHJNM@?$AA?2?$AA?$CD?$AA?$CB?$AA?$AA@"}
 {"/rva":130428,"/size":0,"/vaddr":6442581372,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
 {"/rva":77252,"/size":108,"/vaddr":6442528196,"@id":"BasepInitializeTermsrvFpns"}
@@ -12,8 +12,8 @@
 {"/procedure_size":32,"/rva":303893,"/size":32,"/vaddr":6442754837,"@id":"GetVDMCurrentDirectories$filt$0"}
 {"/rva":110780,"/size":68,"/vaddr":6442561724,"@id":"RtlStringCbCopyW"}
 {"/rva":79836,"/size":124,"/vaddr":6442530780,"@id":"StringCbPrintfW"}
-{"/rva":621522,"/size":0,"/vaddr":6443072466,"@id":"UnmapViewOfFileEx"}
-{"/rva":625476,"/size":0,"/vaddr":6443076420,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":621538,"/size":0,"/vaddr":6443072482,"@id":"UnmapViewOfFileEx"}
+{"/rva":625492,"/size":0,"/vaddr":6443076436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":479416,"/size":0,"/vaddr":6442930360,"@id":"__imp_FreeEnvironmentStringsW"}
 {"/rva":479360,"/size":0,"/vaddr":6442930304,"@id":"__imp_GetEnvironmentVariableA"}
 {"/rva":479488,"/size":0,"/vaddr":6442930432,"@id":"__imp_GetStdHandle"}

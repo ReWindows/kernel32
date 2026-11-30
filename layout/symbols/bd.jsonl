@@ -1,7 +1,7 @@
-{"/rva":531296,"/size":0,"/vaddr":6442982240,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer?$AA@"}
-{"/rva":535072,"/size":0,"/vaddr":6442986016,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding?$AA@"}
-{"/rva":536888,"/size":0,"/vaddr":6442987832,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5f@"}
-{"/rva":518920,"/size":0,"/vaddr":6442969864,"@id":"??_C@_0DN@LLJCBOJL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Too?5long?5@"}
+{"/rva":531696,"/size":0,"/vaddr":6442982640,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer?$AA@"}
+{"/rva":535472,"/size":0,"/vaddr":6442986416,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding?$AA@"}
+{"/rva":537256,"/size":0,"/vaddr":6442988200,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5f@"}
+{"/rva":519368,"/size":0,"/vaddr":6442970312,"@id":"??_C@_0DN@LLJCBOJL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Too?5long?5@"}
 {"/rva":236144,"/size":388,"/vaddr":6442687088,"@id":"BaseAddMultiNameInReg"}
 {"/rva":237104,"/size":212,"/vaddr":6442688048,"@id":"BaseIsAltDnsFQHostname"}
 {"/rva":132536,"/size":164,"/vaddr":6442583480,"@id":"BasepGetPebFromProcess"}
@@ -17,7 +17,7 @@
 {"/rva":96240,"/size":120,"/vaddr":6442547184,"@id":"SdbReadWORDTag"}
 {"/rva":41264,"/size":60,"/vaddr":6442492208,"@id":"TermsrvGetWindowsDirectoryW"}
 {"/rva":139788,"/size":276,"/vaddr":6442590732,"@id":"WerpRegisterRestart"}
-{"/rva":625036,"/size":0,"/vaddr":6443075980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":625052,"/size":0,"/vaddr":6443075996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":480312,"/size":0,"/vaddr":6442931256,"@id":"__imp_K32EmptyWorkingSet"}
 {"/rva":478376,"/size":0,"/vaddr":6442929320,"@id":"__imp_LCMapStringW"}
 {"/rva":483344,"/size":0,"/vaddr":6442934288,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}

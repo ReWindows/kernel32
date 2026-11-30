@@ -1,7 +1,7 @@
-{"/rva":510752,"/size":0,"/vaddr":6442961696,"@id":"??_C@_06JGICMKHF@?4reloc?$AA@"}
-{"/rva":537512,"/size":0,"/vaddr":6442988456,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid?$AA@"}
-{"/rva":530280,"/size":0,"/vaddr":6442981224,"@id":"??_C@_0CD@NMKNANJ@Can?8t?5find?5DATABASE?5tag?5in?5main?5@"}
-{"/rva":521656,"/size":0,"/vaddr":6442972600,"@id":"??_C@_0CH@KAIEIAOO@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5p@"}
+{"/rva":511200,"/size":0,"/vaddr":6442962144,"@id":"??_C@_06JGICMKHF@?4reloc?$AA@"}
+{"/rva":499696,"/size":0,"/vaddr":6442950640,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid?$AA@"}
+{"/rva":530680,"/size":0,"/vaddr":6442981624,"@id":"??_C@_0CD@NMKNANJ@Can?8t?5find?5DATABASE?5tag?5in?5main?5@"}
+{"/rva":522104,"/size":0,"/vaddr":6442973048,"@id":"??_C@_0CH@KAIEIAOO@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5p@"}
 {"/rva":435192,"/size":256,"/vaddr":6442886136,"@id":"?Construct@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAHPEBGKPEAVCMessageHashVector@2@@Z"}
 {"/rva":321456,"/size":576,"/vaddr":6442772400,"@id":"BasepSxsCreateProcessCsrMessage"}
 {"/rva":307248,"/size":318,"/vaddr":6442758192,"@id":"FindNextVolumeMountPointA"}
@@ -9,7 +9,7 @@
 {"/rva":142448,"/size":16,"/vaddr":6442593392,"@id":"GetPriorityClassStub"}
 {"/rva":82384,"/size":12,"/vaddr":6442533328,"@id":"GetSystemWindowsDirectoryWStub"}
 {"/rva":243344,"/size":32,"/vaddr":6442694288,"@id":"GlobalFindAtomA"}
-{"/rva":607690,"/size":0,"/vaddr":6443058634,"@id":"InterlockedPushListSListEx"}
+{"/rva":607706,"/size":0,"/vaddr":6443058650,"@id":"InterlockedPushListSListEx"}
 {"/rva":377660,"/size":152,"/vaddr":6442828604,"@id":"IsValidUmAlQuraDateTime"}
 {"/rva":94144,"/size":0,"/vaddr":6442545088,"@id":"QueryPerformanceFrequency"}
 {"/rva":275152,"/size":0,"/vaddr":6442726096,"@id":"RegSetKeySecurity"}
@@ -22,4 +22,4 @@
 {"/rva":479280,"/size":0,"/vaddr":6442930224,"@id":"__imp_NormalizeString"}
 {"/rva":483184,"/size":0,"/vaddr":6442934128,"@id":"__imp_NtSetThreadExecutionState"}
 {"/rva":540800,"/size":0,"/vaddr":6442991744,"@id":"__real@406d400000000000"}
-{"/rva":503744,"/size":0,"/vaddr":6442954688,"@id":"__real@40e193e097635e74"}
+{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"__real@40e193e097635e74"}

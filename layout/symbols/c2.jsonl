@@ -1,6 +1,6 @@
-{"/rva":534200,"/size":0,"/vaddr":6442985144,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry?$AA@"}
+{"/rva":534600,"/size":0,"/vaddr":6442985544,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry?$AA@"}
 {"/rva":537928,"/size":0,"/vaddr":6442988872,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttribu@"}
-{"/rva":515776,"/size":0,"/vaddr":6442966720,"@id":"??_C@_1IK@FBEHNJAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":516224,"/size":0,"/vaddr":6442967168,"@id":"??_C@_1IK@FBEHNJAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":77168,"/size":84,"/vaddr":6442528112,"@id":"BaseThreadInitThunk"}
 {"/rva":140800,"/size":48,"/vaddr":6442591744,"@id":"BasepAppXExtension"}
 {"/rva":252256,"/size":80,"/vaddr":6442703200,"@id":"DeleteFileTransactedA"}
@@ -8,8 +8,8 @@
 {"/rva":272720,"/size":16,"/vaddr":6442723664,"@id":"FoldStringWStub"}
 {"/procedure_size":60,"/rva":309327,"/size":60,"/vaddr":6442760271,"@id":"GetVolumePathNameA$fin$0"}
 {"/rva":282736,"/size":224,"/vaddr":6442733680,"@id":"Heap32ListNext"}
-{"/rva":608036,"/size":0,"/vaddr":6443058980,"@id":"IsProcessCritical"}
-{"/rva":611125,"/size":0,"/vaddr":6443062069,"@id":"PackageFullNameFromId"}
+{"/rva":608052,"/size":0,"/vaddr":6443058996,"@id":"IsProcessCritical"}
+{"/rva":611141,"/size":0,"/vaddr":6443062085,"@id":"PackageFullNameFromId"}
 {"/rva":447920,"/size":176,"/vaddr":6442898864,"@id":"SdbGetAppPatchDirEx"}
 {"/rva":127184,"/size":64,"/vaddr":6442578128,"@id":"TermsrvDeleteValue"}
 {"/rva":670016,"/size":0,"/vaddr":6443120960,"@id":"TimerData"}

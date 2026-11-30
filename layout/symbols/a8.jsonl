@@ -1,8 +1,8 @@
-{"/rva":508648,"/size":0,"/vaddr":6442959592,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF?$AA@"}
-{"/rva":508888,"/size":0,"/vaddr":6442959832,"@id":"??_C@_0BE@CEDOHPED@CreateActCtxWWorker?$AA@"}
-{"/rva":528536,"/size":0,"/vaddr":6442979480,"@id":"??_C@_0BG@BJEOBAEC@AslPathBuildSignature?$AA@"}
-{"/rva":537104,"/size":0,"/vaddr":6442988048,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5?$FL@"}
-{"/rva":509384,"/size":0,"/vaddr":6442960328,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
+{"/rva":509096,"/size":0,"/vaddr":6442960040,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF?$AA@"}
+{"/rva":509336,"/size":0,"/vaddr":6442960280,"@id":"??_C@_0BE@CEDOHPED@CreateActCtxWWorker?$AA@"}
+{"/rva":528936,"/size":0,"/vaddr":6442979880,"@id":"??_C@_0BG@BJEOBAEC@AslPathBuildSignature?$AA@"}
+{"/rva":537472,"/size":0,"/vaddr":6442988416,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5?$FL@"}
+{"/rva":509832,"/size":0,"/vaddr":6442960776,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
 {"/rva":343368,"/size":208,"/vaddr":6442794312,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/rva":430564,"/size":336,"/vaddr":6442881508,"@id":"?PopulateModuleInformation@CMessageMapper@FSPErrorMessages@@AEAAJPEBGKPEAUtagWerpMessageId@@@Z"}
 {"/rva":55272,"/size":0,"/vaddr":6442506216,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
@@ -21,7 +21,7 @@
 {"/rva":286720,"/size":160,"/vaddr":6442737664,"@id":"LZOpenFileW"}
 {"/rva":259984,"/size":32,"/vaddr":6442710928,"@id":"LocalShrink"}
 {"/rva":139344,"/size":16,"/vaddr":6442590288,"@id":"OutputDebugStringAStub"}
-{"/rva":625856,"/size":0,"/vaddr":6443076800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-0"}
+{"/rva":625872,"/size":0,"/vaddr":6443076816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-0"}
 {"/rva":475784,"/size":0,"/vaddr":6442926728,"@id":"__imp_FatalAppExitW"}
 {"/rva":480280,"/size":0,"/vaddr":6442931224,"@id":"__imp_K32GetWsChanges"}
 {"/rva":483976,"/size":0,"/vaddr":6442934920,"@id":"__imp_NtDeleteValueKey"}

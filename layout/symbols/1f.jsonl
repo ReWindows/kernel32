@@ -1,11 +1,11 @@
-{"/rva":467888,"/size":1082,"/vaddr":6442918832,"@id":"AslpFileGetVersionBlock"}
+{"/rva":467888,"/size":1108,"/vaddr":6442918832,"@id":"AslpFileGetVersionBlock"}
 {"/rva":120496,"/size":208,"/vaddr":6442571440,"@id":"DnsHostnameToComputerNameW"}
 {"/rva":153584,"/size":16,"/vaddr":6442604528,"@id":"FindFirstChangeNotificationW"}
 {"/procedure_size":24,"/rva":252562,"/size":24,"/vaddr":6442703506,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
 {"/procedure_size":32,"/rva":302892,"/size":32,"/vaddr":6442753836,"@id":"GetNextVDMCommand$filt$2"}
-{"/rva":602381,"/size":0,"/vaddr":6443053325,"@id":"GetPackageFullName"}
+{"/rva":602397,"/size":0,"/vaddr":6443053341,"@id":"GetPackageFullName"}
 {"/rva":273952,"/size":16,"/vaddr":6442724896,"@id":"K32GetWsChangesStub"}
-{"/rva":505232,"/size":0,"/vaddr":6442956176,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
+{"/rva":505680,"/size":0,"/vaddr":6442956624,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
 {"/rva":78708,"/size":128,"/vaddr":6442529652,"@id":"RealWerpNotifyLoadStringResourceEx"}
 {"/rva":141824,"/size":0,"/vaddr":6442592768,"@id":"RegCloseKey"}
 {"/rva":287672,"/size":120,"/vaddr":6442738616,"@id":"RtlStringCchCopyA"}

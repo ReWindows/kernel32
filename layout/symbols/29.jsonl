@@ -1,7 +1,7 @@
-{"/rva":528784,"/size":0,"/vaddr":6442979728,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr?$AA@"}
-{"/rva":533832,"/size":0,"/vaddr":6442984776,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path?$AA@"}
-{"/rva":501696,"/size":0,"/vaddr":6442952640,"@id":"??_C@_0BL@IANPBHBI@Illustrate?4Spoon?4Installer?$AA@"}
-{"/rva":522384,"/size":0,"/vaddr":6442973328,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
+{"/rva":529184,"/size":0,"/vaddr":6442980128,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr?$AA@"}
+{"/rva":534232,"/size":0,"/vaddr":6442985176,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path?$AA@"}
+{"/rva":502144,"/size":0,"/vaddr":6442953088,"@id":"??_C@_0BL@IANPBHBI@Illustrate?4Spoon?4Installer?$AA@"}
+{"/rva":522832,"/size":0,"/vaddr":6442973776,"@id":"??_C@_0EB@MOPGNPPE@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5ov@"}
 {"/rva":493632,"/size":0,"/vaddr":6442944576,"@id":"??_C@_1GM@OIFCPHHB@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
 {"/rva":78836,"/size":0,"/vaddr":6442529780,"@id":"?GetModuleFileNameFromHandleNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEAUHINSTANCE__@@PEAGK@Z"}
 {"/rva":147856,"/size":0,"/vaddr":6442598800,"@id":"EnumUILanguagesW"}
@@ -11,9 +11,9 @@
 {"/rva":319392,"/size":128,"/vaddr":6442770336,"@id":"OpenJobObjectA"}
 {"/rva":275728,"/size":0,"/vaddr":6442726672,"@id":"SetProcessPreferredUILanguages"}
 {"/rva":147360,"/size":0,"/vaddr":6442598304,"@id":"SetThreadpoolThreadMinimum"}
-{"/rva":621334,"/size":0,"/vaddr":6443072278,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/rva":621350,"/size":0,"/vaddr":6443072294,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
 {"/rva":49872,"/size":12,"/vaddr":6442500816,"@id":"WerRegisterMemoryBlockWorker"}
-{"/rva":625096,"/size":0,"/vaddr":6443076040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-2"}
+{"/rva":625112,"/size":0,"/vaddr":6443076056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-2"}
 {"/rva":477792,"/size":0,"/vaddr":6442928736,"@id":"__imp_GetProcessHeaps"}
 {"/rva":483632,"/size":0,"/vaddr":6442934576,"@id":"__imp_LdrQueryImageFileKeyOption"}
 {"/rva":483832,"/size":0,"/vaddr":6442934776,"@id":"__imp_NtWriteFile"}
