@@ -7,7 +7,7 @@
 {"@id":"GetGraphemeStartPositions","symbol_ids":["GetGraphemeStartPositions"]}
 {"@id":"GetProfileSectionA","symbol_ids":["GetProfileSectionA"]}
 {"@id":"GetStdHandle","symbol_ids":["GetStdHandle","GetStdHandleStub"]}
-{"@id":"GlobalUnlock$fin$1","symbol_ids":["GlobalUnlock$fin$1"]}
 {"@id":"HeapDestroy","symbol_ids":["HeapDestroy","HeapDestroyStub"]}
 {"@id":"NeedCurrentDirectoryForExePathW","symbol_ids":["NeedCurrentDirectoryForExePathW","NeedCurrentDirectoryForExePathWStub"]}
+{"@id":"_FindMemBlockByAddress","symbol_ids":["_FindMemBlockByAddress"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}

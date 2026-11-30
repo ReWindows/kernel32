@@ -9,5 +9,6 @@
 {"@id":"ReadConsoleInputW","symbol_ids":["ReadConsoleInputW"]}
 {"@id":"RegisterApplicationRestart","symbol_ids":["RegisterApplicationRestart","RegisterApplicationRestartStub"]}
 {"@id":"RtlInstallFunctionTableCallback","symbol_ids":["RtlInstallFunctionTableCallback","RtlInstallFunctionTableCallbackStub"]}
+{"@id":"SdbGetMergeRedirectPath","symbol_ids":["SdbGetMergeRedirectPath"]}
 {"@id":"SetEnvironmentStringsW","symbol_ids":["SetEnvironmentStringsW","SetEnvironmentStringsWStub"]}
 {"@id":"WTSGetActiveConsoleSessionId","symbol_ids":["WTSGetActiveConsoleSessionId"]}

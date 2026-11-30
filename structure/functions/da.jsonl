@@ -1,4 +1,3 @@
-{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ","symbol_ids":["?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"]}
 {"@id":"AslpFileGetCrcChecksum","symbol_ids":["AslpFileGetCrcChecksum"]}
 {"@id":"CheckElevationEnabled","symbol_ids":["CheckElevationEnabled"]}
@@ -9,6 +8,7 @@
 {"@id":"QuirksLookupByName","symbol_ids":["QuirksLookupByName"]}
 {"@id":"RegisterWaitForSingleObjectEx","symbol_ids":["RegisterWaitForSingleObjectEx","RegisterWaitForSingleObjectExStub"]}
 {"@id":"SdbpCheckMatchingFiles","symbol_ids":["SdbpCheckMatchingFiles"]}
+{"@id":"SdbpGetNextIndexedRecord","symbol_ids":["SdbpGetNextIndexedRecord"]}
 {"@id":"SetCommBreak","symbol_ids":["SetCommBreak"]}
 {"@id":"WerRegisterRuntimeExceptionModuleWorker","symbol_ids":["WerRegisterRuntimeExceptionModuleWorker"]}
 {"@id":"WerpReportExceptionInProcessContext$filt$0","symbol_ids":["WerpReportExceptionInProcessContext$filt$0"]}

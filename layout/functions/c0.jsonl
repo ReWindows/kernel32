@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":358992,"/size":328,"@id":"AddLocalAlternateComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230272,"/size":64,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144384,"/size":16,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105908,"/size":112,"@id":"GetNumberFormatW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126160,"/size":32,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146016,"/size":16,"@id":"SetConsoleCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114448,"/size":240,"@id":"SetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88164,"/size":188,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369568,"/size":328,"@id":"AddLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154128,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132000,"/size":16,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156204,"/size":132,"@id":"GetNumberFormatW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101504,"/size":32,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133632,"/size":16,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93104,"/size":224,"@id":"SetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87764,"/size":72,"@id":"WerpCurrentPeb"}

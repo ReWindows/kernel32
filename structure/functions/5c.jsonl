@@ -1,3 +1,4 @@
+{"@id":"AslRegistryGetString","symbol_ids":["AslRegistryGetString"]}
 {"@id":"ConvertUmAlQuraDateTimeToSystemTime","symbol_ids":["ConvertUmAlQuraDateTimeToSystemTime"]}
 {"@id":"GetComPlusPackageInstallStatus","symbol_ids":["GetComPlusPackageInstallStatus"]}
 {"@id":"GetEraOffsets","symbol_ids":["GetEraOffsets"]}
@@ -6,3 +7,4 @@
 {"@id":"SetEnvironmentVariableA","symbol_ids":["SetEnvironmentVariableA","SetEnvironmentVariableAStub"]}
 {"@id":"SetVolumeMountPointWStub","symbol_ids":["SetVolumeMountPointWStub"]}
 {"@id":"SortGetHashCode","symbol_ids":["SortGetHashCode"]}
+{"@id":"WerpHeapLock","symbol_ids":["WerpHeapLock"]}

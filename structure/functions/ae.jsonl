@@ -6,6 +6,6 @@
 {"@id":"GetMailslotInfo","symbol_ids":["GetMailslotInfo"]}
 {"@id":"GetOEMCP","symbol_ids":["GetOEMCP","GetOEMCPStub"]}
 {"@id":"GetProcessDEPPolicy","symbol_ids":["GetProcessDEPPolicy"]}
-{"@id":"GlobalUnWire","symbol_ids":["GlobalUnWire"]}
+{"@id":"GlobalUnWire","symbol_ids":["GlobalUnWire","GlobalUnlock","GlobalUnlockStub"]}
 {"@id":"IsCallerAdminOrSystem","symbol_ids":["IsCallerAdminOrSystem"]}
 {"@id":"ReadConsoleOutputAttribute","symbol_ids":["ReadConsoleOutputAttribute"]}

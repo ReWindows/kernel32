@@ -3,7 +3,7 @@
 {"@id":"DnsHostnameToComputerNameExW","symbol_ids":["DnsHostnameToComputerNameExW","DnsHostnameToComputerNameExWStub"]}
 {"@id":"FreeLibrary","symbol_ids":["FreeLibrary","FreeLibraryStub"]}
 {"@id":"GetStringTypeExW","symbol_ids":["GetStringTypeExW","GetStringTypeExWStub"]}
-{"@id":"LocalSize","symbol_ids":["LocalSize"]}
+{"@id":"LocalSize","symbol_ids":["LocalSize","LocalSizeStub"]}
 {"@id":"OutputDebugStringA","symbol_ids":["OutputDebugStringA","OutputDebugStringAStub"]}
 {"@id":"RegLoadMUIStringA","symbol_ids":["RegLoadMUIStringA","RegLoadMUIStringAStub"]}
 {"@id":"RtlDeleteFunctionTable","symbol_ids":["RtlDeleteFunctionTable","RtlDeleteFunctionTableStub"]}

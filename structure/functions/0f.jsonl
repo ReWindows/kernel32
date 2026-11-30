@@ -7,6 +7,6 @@
 {"@id":"CreateThread","symbol_ids":["CreateThread","CreateThreadStub"]}
 {"@id":"EndUpdateResourceW","symbol_ids":["EndUpdateResourceW"]}
 {"@id":"GetUmAlQuraDaysInMonth","symbol_ids":["GetUmAlQuraDaysInMonth"]}
-{"@id":"LocalFlags","symbol_ids":["LocalFlags"]}
+{"@id":"LocalFlags","symbol_ids":["LocalFlags","LocalFlagsStub"]}
 {"@id":"MoveFileTransactedA$fin$0","symbol_ids":["MoveFileTransactedA$fin$0"]}
 {"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}

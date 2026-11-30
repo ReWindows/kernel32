@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":288464,"/size":388,"@id":"?IsResUpdateAllowable@@YAHPEAU_UPDATEDATA@@PEBGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488400,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389984,"/size":160,"@id":"CallNamedPipeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379940,"/size":140,"@id":"FreeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232512,"/size":32,"@id":"GetFileMUIInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131280,"/size":32,"@id":"GetPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319116,"/size":84,"@id":"UpdateHebrewDayOfWeek"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216688,"/size":64,"@id":"uaw_wcscpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298176,"/size":388,"@id":"?IsResUpdateAllowable@@YAHPEAU_UPDATEDATA@@PEBGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500140,"/size":104,"@id":"AslpFileVerBlockGetValueOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401088,"/size":160,"@id":"CallNamedPipeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390608,"/size":140,"@id":"FreeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241296,"/size":32,"@id":"GetFileMUIInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103712,"/size":32,"@id":"GetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332936,"/size":84,"@id":"UpdateHebrewDayOfWeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87924,"/size":99,"@id":"WerpAcquirePebLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222928,"/size":64,"@id":"uaw_wcscpy"}

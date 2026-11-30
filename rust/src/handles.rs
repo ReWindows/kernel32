@@ -8,6 +8,9 @@ pub struct COMPAT_CACHE_AUTO_EXE { _opaque: [u8; 0] }
 pub struct MetroHash64 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct RtlMemoryStream { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Windows_Globalization_Calendars { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -33,4 +36,19 @@ pub struct Windows_Globalization_Calendars_PersianCalendar { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Windows_Globalization_Calendars_YearMonthCalendar { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tlx_unique_any_struct_tlx__file_handle_traits { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_struct__KEY_VALUE_PARTIAL_INFORMATION__struct_tlx__generic_delete_struct__KEY_VALUE_PARTIAL_INFORMATION__struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_struct__PROC_THREAD_ATTRIBUTE_LIST__struct_tlx__generic_delete_struct__PROC_THREAD_ATTRIBUTE_LIST__struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct utl_unique_ptr_wchar_t_0___struct_tlx__generic_delete_wchar_t_0___struct_virtualfree_release { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct wer_ProcessInformation { _opaque: [u8; 0] }
 

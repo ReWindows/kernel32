@@ -2,5 +2,5 @@
 {"@id":"BaseCreateVDMEnvironment","symbol_ids":["BaseCreateVDMEnvironment"]}
 {"@id":"FindFirstStreamTransactedW","symbol_ids":["FindFirstStreamTransactedW"]}
 {"@id":"FindFirstVolumeA$fin$0","symbol_ids":["FindFirstVolumeA$fin$0"]}
-{"@id":"GlobalHandle$fin$1","symbol_ids":["GlobalHandle$fin$1"]}
 {"@id":"SetLocaleInfoW","symbol_ids":["SetLocaleInfoW","SetLocaleInfoWStub"]}
+{"@id":"WerpCheckOkToRegister","symbol_ids":["WerpCheckOkToRegister"]}

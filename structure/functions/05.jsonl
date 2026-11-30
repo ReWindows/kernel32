@@ -4,8 +4,8 @@
 {"@id":"FlushFileBuffers","symbol_ids":["FlushFileBuffers"]}
 {"@id":"GetAdvanceHijriDate","symbol_ids":["GetAdvanceHijriDate"]}
 {"@id":"GetPrivateProfileIntA","symbol_ids":["GetPrivateProfileIntA"]}
-{"@id":"GetTokenILValue","symbol_ids":["GetTokenILValue"]}
 {"@id":"IsBadStringPtrW","symbol_ids":["IsBadStringPtrW"]}
 {"@id":"IsDOSFileCorrupted","symbol_ids":["IsDOSFileCorrupted"]}
 {"@id":"LoadLibraryExA","symbol_ids":["LoadLibraryExA","LoadLibraryExAStub"]}
 {"@id":"WerUnregisterFileWorker","symbol_ids":["WerUnregisterFileWorker"]}
+{"@id":"WerpValidatePebHeader","symbol_ids":["WerpValidatePebHeader"]}

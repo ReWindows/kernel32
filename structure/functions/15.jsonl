@@ -1,13 +1,12 @@
 {"@id":"?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","symbol_ids":["?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"]}
 {"@id":"BaseDllInitialize","symbol_ids":["BaseDllInitialize"]}
-{"@id":"BasepSxsCreateFileStreamEx","symbol_ids":["BasepSxsCreateFileStreamEx"]}
 {"@id":"CancelTimerQueueTimer","symbol_ids":["CancelTimerQueueTimer"]}
 {"@id":"CreateFileMappingNumaW","symbol_ids":["CreateFileMappingNumaW","CreateFileMappingNumaWStub"]}
 {"@id":"CreateSemaphoreExA","symbol_ids":["CreateSemaphoreExA"]}
 {"@id":"DeleteBoundaryDescriptor","symbol_ids":["DeleteBoundaryDescriptor","DeleteBoundaryDescriptorStub"]}
 {"@id":"FormatMessageA","symbol_ids":["FormatMessageA","FormatMessageAStub"]}
 {"@id":"GetLogicalProcessorInformation","symbol_ids":["GetLogicalProcessorInformation","GetLogicalProcessorInformationStub"]}
-{"@id":"GlobalReAlloc","symbol_ids":["GlobalReAlloc"]}
+{"@id":"GlobalReAlloc","symbol_ids":["GlobalReAlloc","GlobalReAllocStub"]}
 {"@id":"IsPersianLeapYear","symbol_ids":["IsPersianLeapYear"]}
 {"@id":"RegCreateKeyExA","symbol_ids":["RegCreateKeyExA","RegCreateKeyExAStub"]}
 {"@id":"RegLoadKeyW","symbol_ids":["RegLoadKeyW","RegLoadKeyWStub"]}

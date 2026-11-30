@@ -4,4 +4,5 @@
 {"@id":"CreateMutexW","symbol_ids":["CreateMutexW"]}
 {"@id":"DeleteUmsCompletionList","symbol_ids":["DeleteUmsCompletionList","DeleteUmsThreadContext"]}
 {"@id":"GetTickCount64","symbol_ids":["GetTickCount64","GetTickCount64Kernel32"]}
+{"@id":"SdbpGetManifestedMergeStubAlloc","symbol_ids":["SdbpGetManifestedMergeStubAlloc"]}
 {"@id":"__imp_load_DuplicatePackageVirtualizationContext","symbol_ids":["__imp_load_DuplicatePackageVirtualizationContext"]}

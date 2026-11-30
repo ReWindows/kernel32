@@ -7,5 +7,6 @@
 {"@id":"IsOOBESupported","symbol_ids":["IsOOBESupported"]}
 {"@id":"IsValidCalId","symbol_ids":["IsValidCalId"]}
 {"@id":"NtQueryValueKey","symbol_ids":["NtQueryValueKey"]}
+{"@id":"SdbFindParentTagFromAncestors","symbol_ids":["SdbFindParentTagFromAncestors"]}
 {"@id":"SdbGuestHostArchsToRuntimePlatformFlag","symbol_ids":["SdbGuestHostArchsToRuntimePlatformFlag"]}
 {"@id":"lstrcpyn","symbol_ids":["lstrcpyn","lstrcpynA","lstrcpynAStub","lstrcpynStub"]}

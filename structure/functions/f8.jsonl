@@ -10,6 +10,5 @@
 {"@id":"IsQueryOOBESupportPresent","symbol_ids":["IsQueryOOBESupportPresent"]}
 {"@id":"LeaveCriticalSection","symbol_ids":["LeaveCriticalSection"]}
 {"@id":"LoadStringBaseExW","symbol_ids":["LoadStringBaseExW","LoadStringBaseExWStub"]}
-{"@id":"LocalSize$filt$0","symbol_ids":["LocalSize$filt$0"]}
 {"@id":"TlsAlloc","symbol_ids":["TlsAlloc","TlsAllocStub"]}
 {"@id":"UnhandledExceptionFilter","symbol_ids":["UnhandledExceptionFilter","UnhandledExceptionFilterStub"]}

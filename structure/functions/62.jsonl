@@ -7,5 +7,6 @@
 {"@id":"FindNextVolumeMountPointA$fin$0","symbol_ids":["FindNextVolumeMountPointA$fin$0"]}
 {"@id":"GetNamedPipeHandleStateW","symbol_ids":["GetNamedPipeHandleStateW","GetNamedPipeHandleStateWStub"]}
 {"@id":"GetStartupInfoW","symbol_ids":["GetStartupInfoW","GetStartupInfoWStub"]}
-{"@id":"GlobalSize","symbol_ids":["GlobalSize"]}
+{"@id":"GlobalSize","symbol_ids":["GlobalSize","GlobalSizeStub"]}
 {"@id":"MulDiv","symbol_ids":["MulDiv"]}
+{"@id":"WerpHeapUnLock","symbol_ids":["WerpHeapUnLock"]}

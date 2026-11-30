@@ -3,8 +3,10 @@
 {"@id":"GetShortPathNameA$fin$0","symbol_ids":["GetShortPathNameA$fin$0"]}
 {"@id":"IsValidGregBasedDate","symbol_ids":["IsValidGregBasedDate"]}
 {"@id":"IsValidLanguageGroup","symbol_ids":["IsValidLanguageGroup","IsValidLanguageGroupStub"]}
+{"@id":"SdbMakeIndexKeyFromStringEx","symbol_ids":["SdbMakeIndexKeyFromStringEx"]}
 {"@id":"ThpAllocateSnapshotSection","symbol_ids":["ThpAllocateSnapshotSection"]}
 {"@id":"VirtualFree","symbol_ids":["VirtualFree","VirtualFreeStub"]}
+{"@id":"WerpPathTail","symbol_ids":["WerpPathTail"]}
 {"@id":"WerpRegisterRecovery$fin$0","symbol_ids":["WerpRegisterRecovery$fin$0"]}
 {"@id":"WriteFileGather","symbol_ids":["WriteFileGather"]}
 {"@id":"lstrcpyA$filt$0","symbol_ids":["lstrcpyA$filt$0"]}

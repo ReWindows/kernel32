@@ -14,4 +14,6 @@
 #include "utilities/COMPAT_CACHE_AUTO_EXE.h"
 #include "utilities/GregorianCalendar.h"
 #include "utilities/MetroHash64.h"
+#include "utilities/RtlMemoryStream.h"
 #include "utilities/Longitude.h"
+#include "utilities/ProcessInformation.h"

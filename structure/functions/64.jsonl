@@ -6,7 +6,6 @@
 {"@id":"ExitVDM","symbol_ids":["ExitVDM"]}
 {"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}
 {"@id":"GetThreadPriority","symbol_ids":["GetThreadPriority","GetThreadPriorityStub"]}
-{"@id":"GlobalLock$filt$0","symbol_ids":["GlobalLock$filt$0"]}
 {"@id":"RtlAllocateHeap","symbol_ids":["RtlAllocateHeap"]}
 {"@id":"SetCommTimeouts","symbol_ids":["SetCommTimeouts"]}
 {"@id":"SetFirmwareEnvironmentVariableW","symbol_ids":["SetFirmwareEnvironmentVariableW"]}

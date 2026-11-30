@@ -2,5 +2,6 @@
 {"@id":"GetFileTime","symbol_ids":["GetFileTime"]}
 {"@id":"GetFriendlyUi","symbol_ids":["GetFriendlyUi"]}
 {"@id":"RegCopyTreeW","symbol_ids":["RegCopyTreeW","RegCopyTreeWStub"]}
+{"@id":"SdbpIsEntryIdAvailableInOtherDb","symbol_ids":["SdbpIsEntryIdAvailableInOtherDb"]}
 {"@id":"UpdateResourceA$fin$0","symbol_ids":["UpdateResourceA$fin$0"]}
 {"@id":"lstrcmp","symbol_ids":["lstrcmp","lstrcmpA","lstrcmpAStub","lstrcmpStub"]}

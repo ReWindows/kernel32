@@ -8,6 +8,7 @@
 {"@id":"PeekConsoleInputA","symbol_ids":["PeekConsoleInputA"]}
 {"@id":"RegQueryInfoKeyA","symbol_ids":["RegQueryInfoKeyA","RegQueryInfoKeyAStub"]}
 {"@id":"RtlPcToFileHeader","symbol_ids":["RtlPcToFileHeader","RtlPcToFileHeaderStub"]}
+{"@id":"SdbpGetMergeSdbsDisabled","symbol_ids":["SdbpGetMergeSdbsDisabled"]}
 {"@id":"SortNlsStrLenW","symbol_ids":["SortNlsStrLenW"]}
 {"@id":"WerpUnregisterMemoryBlock","symbol_ids":["WerpUnregisterMemoryBlock"]}
 {"@id":"_tlgKeywordOn","symbol_ids":["_tlgKeywordOn"]}

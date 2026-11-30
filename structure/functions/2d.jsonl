@@ -1,4 +1,3 @@
-{"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"]}
 {"@id":"BackupWriteObjectId","symbol_ids":["BackupWriteObjectId"]}
 {"@id":"CreateFiberEx","symbol_ids":["CreateFiberEx"]}
 {"@id":"DeactivateActCtxWorker","symbol_ids":["DeactivateActCtxWorker"]}
@@ -6,4 +5,5 @@
 {"@id":"FillConsoleOutputAttribute","symbol_ids":["FillConsoleOutputAttribute"]}
 {"@id":"FreeUserPhysicalPages","symbol_ids":["FreeUserPhysicalPages","FreeUserPhysicalPagesStub"]}
 {"@id":"QuirkIsEnabledForPackage4Worker","symbol_ids":["QuirkIsEnabledForPackage4Worker"]}
+{"@id":"SdbPdbIsRedirected","symbol_ids":["SdbPdbIsRedirected"]}
 {"@id":"SdbpCheckMatchingWildcardRegistryEntry","symbol_ids":["SdbpCheckMatchingWildcardRegistryEntry"]}

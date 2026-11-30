@@ -1,5 +1,4 @@
 {"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z","symbol_ids":["??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"]}
-{"@id":"?WerpAcquirePebLock@@YAJXZ","symbol_ids":["?WerpAcquirePebLock@@YAJXZ"]}
 {"@id":"BasepUnicodeToAnsi","symbol_ids":["BasepUnicodeToAnsi"]}
 {"@id":"CompareStringW","symbol_ids":["CompareStringW","CompareStringWStub"]}
 {"@id":"GetConsoleProcessList","symbol_ids":["GetConsoleProcessList"]}
@@ -16,4 +15,5 @@
 {"@id":"SdbGetPathSystemSdb","symbol_ids":["SdbGetPathSystemSdb"]}
 {"@id":"WinExec","symbol_ids":["WinExec"]}
 {"@id":"WritePrivateProfileStringW","symbol_ids":["WritePrivateProfileStringW"]}
+{"@id":"__chkstk","symbol_ids":["__chkstk"]}
 {"@id":"_hread","symbol_ids":["_hread","_lread"]}

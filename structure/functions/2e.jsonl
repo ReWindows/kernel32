@@ -3,6 +3,6 @@
 {"@id":"DeleteVolumeMountPointW","symbol_ids":["DeleteVolumeMountPointW"]}
 {"@id":"DosPathToSessionPathW","symbol_ids":["DosPathToSessionPathW"]}
 {"@id":"GetProcessIoCounters","symbol_ids":["GetProcessIoCounters"]}
-{"@id":"GlobalFlags","symbol_ids":["GlobalFlags"]}
+{"@id":"GlobalFlags","symbol_ids":["GlobalFlags","GlobalFlagsStub"]}
 {"@id":"SdbGetBinaryTagData","symbol_ids":["SdbGetBinaryTagData"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

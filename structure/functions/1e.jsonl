@@ -9,5 +9,7 @@
 {"@id":"OpenConsoleWStub","symbol_ids":["OpenConsoleWStub"]}
 {"@id":"ReadConsoleOutputCharacterW","symbol_ids":["ReadConsoleOutputCharacterW"]}
 {"@id":"ResetEvent","symbol_ids":["ResetEvent"]}
+{"@id":"SdbInitDatabaseEx$filt$1","symbol_ids":["SdbInitDatabaseEx$filt$1"]}
 {"@id":"UnregisterWait","symbol_ids":["UnregisterWait"]}
 {"@id":"WerUnregisterExcludedMemoryBlock","symbol_ids":["WerUnregisterExcludedMemoryBlock","WerUnregisterExcludedMemoryBlockStub"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

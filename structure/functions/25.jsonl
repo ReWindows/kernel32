@@ -2,7 +2,7 @@
 {"@id":"?Compute@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CA?AVLongitude@2345@VMomentInUniversalTime@2345@@Z","symbol_ids":["?Compute@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CA?AVLongitude@2345@VMomentInUniversalTime@2345@@Z"]}
 {"@id":"AslpFileGet16BitModuleName","symbol_ids":["AslpFileGet16BitModuleName"]}
 {"@id":"CreateFileW","symbol_ids":["CreateFileW"]}
-{"@id":"GlobalLock","symbol_ids":["GlobalLock"]}
+{"@id":"GlobalLock","symbol_ids":["GlobalLock","GlobalLockStub","GlobalWire"]}
 {"@id":"HeapSummary","symbol_ids":["HeapSummary","HeapSummaryStub"]}
 {"@id":"IsValidHijriMonth","symbol_ids":["IsValidHijriMonth"]}
 {"@id":"IsValidLocaleName","symbol_ids":["IsValidLocaleName","IsValidLocaleNameStub"]}

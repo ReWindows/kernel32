@@ -5,5 +5,6 @@
 {"@id":"GetFileInformationByHandle","symbol_ids":["GetFileInformationByHandle"]}
 {"@id":"HeapValidate","symbol_ids":["HeapValidate","HeapValidateStub"]}
 {"@id":"IsBadWritePtr","symbol_ids":["IsBadWritePtr"]}
+{"@id":"SdbpGetFileTimestamp","symbol_ids":["SdbpGetFileTimestamp"]}
 {"@id":"SetMessageWaitingIndicator","symbol_ids":["SetMessageWaitingIndicator"]}
 {"@id":"TermsrvConvertSysRootToUserDir","symbol_ids":["TermsrvConvertSysRootToUserDir"]}
