@@ -1,2 +1,10 @@
-{"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
-{"@id":"__imp_load_AppPolicyGetClrCompat","symbol_ids":["__imp_load_AppPolicyGetClrCompat"]}
+{"@id":"CopyFileTransactedA$fin$0","symbol_ids":["CopyFileTransactedA$fin$0"]}
+{"@id":"EndUpdateResourceA","symbol_ids":["EndUpdateResourceA"]}
+{"@id":"GetBinaryType","symbol_ids":["GetBinaryType","GetBinaryTypeA"]}
+{"@id":"GetNumaProximityNode","symbol_ids":["GetNumaProximityNode"]}
+{"@id":"GetStringTypeW","symbol_ids":["GetStringTypeW","GetStringTypeWStub"]}
+{"@id":"GetTimeZoneInformationForYear","symbol_ids":["GetTimeZoneInformationForYear","GetTimeZoneInformationForYearStub"]}
+{"@id":"GlobalWire","symbol_ids":["GlobalWire"]}
+{"@id":"SetConsoleCursor","symbol_ids":["SetConsoleCursor"]}
+{"@id":"SetConsoleLocalEUDC","symbol_ids":["SetConsoleLocalEUDC"]}
+{"@id":"SetPriorityClass","symbol_ids":["SetPriorityClass","SetPriorityClassStub"]}
