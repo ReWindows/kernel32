@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":296712,"/size":516,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444392,"/size":76,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302980,"/size":408,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232598,"/size":38,"@id":"BasepCopyEncryption$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112208,"/size":32,"@id":"FlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244560,"/size":32,"@id":"GetTimeFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100192,"/size":280,"@id":"LoadAppInitDlls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":16,"@id":"ReadConsoleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":32,"@id":"RegOpenCurrentUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70764,"/size":164,"@id":"SdbTagRefToTagID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514276,"/size":284,"@id":"SdbpMatchList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26123,"/size":139,"@id":"__imp_load_GetCurrentPackageId"}
