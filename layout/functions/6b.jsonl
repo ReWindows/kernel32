@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5152,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87916,"/size":932,"@id":"AsciiCompareString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":312,"@id":"CompatCachepGetPackageAlias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226220,"/size":24,"@id":"FindFirstFileNameTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293116,"/size":156,"@id":"GetFirstDayWeekOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134352,"/size":112,"@id":"IsTSAppCompatEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439852,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20488,"/size":128,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258304,"/size":32,"@id":"VDMOperationStarted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151024,"/size":16,"@id":"WriteFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153592,"/size":12,"@id":"_local_unwind"}

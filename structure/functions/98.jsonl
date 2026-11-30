@@ -1,0 +1,11 @@
+{"@id":"AslpFileGetChecksum","symbol_ids":["AslpFileGetChecksum"]}
+{"@id":"GetEnvironmentVariableA","symbol_ids":["GetEnvironmentVariableA","GetEnvironmentVariableAStub"]}
+{"@id":"GetLocaleInfoA","symbol_ids":["GetLocaleInfoA","GetLocaleInfoAStub"]}
+{"@id":"GetShortPathNameW$fin$0","symbol_ids":["GetShortPathNameW$fin$0"]}
+{"@id":"GetThreadTimes","symbol_ids":["GetThreadTimes","GetThreadTimesStub"]}
+{"@id":"IsBadReadPtr","symbol_ids":["IsBadReadPtr"]}
+{"@id":"IsBadStringPtrA","symbol_ids":["IsBadStringPtrA"]}
+{"@id":"RtlCaptureStackBackTrace","symbol_ids":["RtlCaptureStackBackTrace","RtlCaptureStackBackTraceStub"]}
+{"@id":"SdbReadQWORDTag","symbol_ids":["SdbReadQWORDTag"]}
+{"@id":"SetUnhandledExceptionFilter","symbol_ids":["SetUnhandledExceptionFilter","SetUnhandledExceptionFilterStub"]}
+{"@id":"WerpLaunchAeDebug","symbol_ids":["WerpLaunchAeDebug"]}
