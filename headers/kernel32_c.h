@@ -685,7 +685,6 @@ extern "C" {
 // Export: SetThreadPriorityBoostStub (ABI unverified)
 // Export: BaseInitAppcompatCacheSupportWorker (ABI unverified)
 // Export: CloseProfileUserMapping (ABI unverified)
-// Export: Feature_Servicing_ThpCreateRawSnapManyModules__private_IsEnabledPreCheck (ABI unverified)
 // Export: LZStart (ABI unverified)
 // Export: OpenProfileUserMapping (ABI unverified)
 // Export: timeGetDevCaps (ABI unverified)
