@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":432548,"/size":80,"@id":"?GetHeapSizeFromKey@CConfig@FSPErrorMessages@@AEAAKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434252,"/size":228,"@id":"?Lookup@CMessageTagCache@FSPErrorMessages@@QEAAHPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432692,"/size":80,"@id":"?GetHeapSizeFromKey@CConfig@FSPErrorMessages@@AEAAKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434396,"/size":228,"@id":"?Lookup@CMessageTagCache@FSPErrorMessages@@QEAAHPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261856,"/size":400,"@id":"CallNamedPipeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143712,"/size":16,"@id":"CheckRemoteDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155792,"/size":16,"@id":"SetConsoleCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120448,"/size":16,"@id":"VirtualProtect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144544,"/size":16,"@id":"CheckRemoteDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156624,"/size":16,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121280,"/size":16,"@id":"VirtualProtect"}

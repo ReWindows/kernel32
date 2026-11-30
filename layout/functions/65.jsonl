@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50212,"/size":193,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51300,"/size":79,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157136,"/size":22,"@id":"BaseDumpAppcompatCacheWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52132,"/size":193,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53220,"/size":79,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157968,"/size":22,"@id":"BaseDumpAppcompatCacheWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348576,"/size":240,"@id":"ConvertCalDateTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124048,"/size":16,"@id":"IsProcessorFeaturePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124880,"/size":16,"@id":"IsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309884,"/size":468,"@id":"IsThisAVolumeName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280428,"/size":1172,"@id":"TermsrvPutSyncTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":64,"@id":"TermsrvSyncUserIniFileExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154464,"/size":16,"@id":"UnlockFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":64,"@id":"TermsrvSyncUserIniFileExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155296,"/size":16,"@id":"UnlockFile"}
