@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354912,"/size":472,"@id":"BackupSeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354896,"/size":472,"@id":"BackupSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70496,"/size":1168,"@id":"BaseDllAdvanceTextPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":80,"@id":"Basep8BitStringToDynamicUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252312,"/size":250,"@id":"ConvertRtsControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252568,"/size":250,"@id":"ConvertRtsControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141584,"/size":16,"@id":"CreateEventExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126608,"/size":16,"@id":"GetLocaleInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137248,"/size":80,"@id":"GetNumaProcessorNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386354,"/size":82,"@id":"LoadModule$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386338,"/size":82,"@id":"LoadModule$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143616,"/size":16,"@id":"SetCommMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143680,"/size":16,"@id":"TransmitCommChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228512,"/size":16,"@id":"WerRegisterAppLocalDump"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147205,"/size":6,"@id":"sin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228864,"/size":16,"@id":"WerRegisterAppLocalDump"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147541,"/size":6,"@id":"sin"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341000,"/size":384,"@id":"BaseAddMultiNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341932,"/size":208,"@id":"BaseIsAltDnsFQHostname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340984,"/size":384,"@id":"BaseAddMultiNameInReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341916,"/size":208,"@id":"BaseIsAltDnsFQHostname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123524,"/size":172,"@id":"BasepGetPebFromProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253216,"/size":64,"@id":"EraseTape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253472,"/size":64,"@id":"EraseTape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":880,"@id":"GetParentAppContainerMoniker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100900,"/size":68,"@id":"Load32BitPEHeaders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294704,"/size":400,"@id":"MuiEtwGetStringFromMultiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294960,"/size":400,"@id":"MuiEtwGetStringFromMultiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141284,"/size":6,"@id":"NtCreateSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406932,"/size":156,"@id":"ReadFileSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407012,"/size":156,"@id":"ReadFileSync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63312,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":112,"@id":"SdbReadWORDTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61088,"/size":20,"@id":"TermsrvGetWindowsDirectoryW"}

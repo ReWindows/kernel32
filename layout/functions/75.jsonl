@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96260,"/size":120,"@id":"?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465456,"/size":272,"@id":"GetExtents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465536,"/size":272,"@id":"GetExtents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":16,"@id":"GetNumberFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405784,"/size":128,"@id":"NTVDMProviderUnderCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405864,"/size":128,"@id":"NTVDMProviderUnderCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107040,"/size":16,"@id":"OutputDebugStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228304,"/size":16,"@id":"SetTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389584,"/size":64,"@id":"UnregisterWaitUntilOOBECompleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228656,"/size":16,"@id":"SetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389568,"/size":64,"@id":"UnregisterWaitUntilOOBECompleted"}

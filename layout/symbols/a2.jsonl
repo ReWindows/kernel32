@@ -1,14 +1,14 @@
 {"/rva":506952,"/size":0,"/vaddr":6442957896,"@id":"??_C@_07OAFCOIMD@OCTS?$DNON?$AA@"}
 {"/rva":515360,"/size":0,"/vaddr":6442966304,"@id":"??_C@_0BJ@EENDKEFE@BasepSxsCreateFileStream?$AA@"}
 {"/rva":508368,"/size":0,"/vaddr":6442959312,"@id":"??_C@_17JCBKHJFJ@?$AAM?$AAU?$AAI?$AA?$AA@"}
-{"/procedure_size":40,"/rva":442816,"/size":40,"/vaddr":6442893760,"@id":"AslpFileQuery16BitModuleName$filt$0"}
+{"/procedure_size":40,"/rva":442896,"/size":40,"/vaddr":6442893840,"@id":"AslpFileQuery16BitModuleName$filt$0"}
 {"/rva":144160,"/size":16,"/vaddr":6442595104,"@id":"AttachConsole"}
-{"/rva":342612,"/size":184,"/vaddr":6442793556,"@id":"BaseMultiByteToWideCharWithAlloc"}
+{"/rva":342596,"/size":184,"/vaddr":6442793540,"@id":"BaseMultiByteToWideCharWithAlloc"}
 {"/rva":119424,"/size":544,"/vaddr":6442570368,"@id":"GetStartupInfoA"}
 {"/rva":83664,"/size":48,"/vaddr":6442534608,"@id":"GlobalFreeStub"}
 {"/rva":113360,"/size":0,"/vaddr":6442564304,"@id":"LoadResource"}
-{"/rva":226208,"/size":16,"/vaddr":6442677152,"@id":"MapUserPhysicalPagesStub"}
-{"/rva":345104,"/size":544,"/vaddr":6442796048,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/rva":226560,"/size":16,"/vaddr":6442677504,"@id":"MapUserPhysicalPagesStub"}
+{"/rva":345088,"/size":544,"/vaddr":6442796032,"@id":"RemoveLocalAlternateComputerNameW"}
 {"/rva":474112,"/size":0,"/vaddr":6442925056,"@id":"SXSManifestInstallers"}
 {"/rva":481328,"/size":0,"/vaddr":6442932272,"@id":"__imp_DeactivateActCtx"}
 {"/rva":475864,"/size":0,"/vaddr":6442926808,"@id":"__imp_EnumSystemLanguageGroupsW"}
@@ -18,4 +18,4 @@
 {"/rva":540576,"/size":0,"/vaddr":6442991520,"@id":"__real@405ccccccccccccd"}
 {"/rva":541136,"/size":0,"/vaddr":6442992080,"@id":"__real@40dd3a7f7ced9168"}
 {"/rva":473552,"/size":0,"/vaddr":6442924496,"@id":"g_Methods"}
-{"/rva":228704,"/size":0,"/vaddr":6442679648,"@id":"lstrcpynAStub"}
+{"/rva":229056,"/size":0,"/vaddr":6442680000,"@id":"lstrcpynAStub"}

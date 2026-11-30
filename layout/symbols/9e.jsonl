@@ -4,7 +4,7 @@
 {"/rva":143328,"/size":16,"/vaddr":6442594272,"@id":"CallNamedPipeW"}
 {"/rva":130800,"/size":0,"/vaddr":6442581744,"@id":"CheckRemoteDebuggerPresent"}
 {"/rva":105376,"/size":96,"/vaddr":6442556320,"@id":"CompareStringExStub"}
-{"/rva":602319,"/size":0,"/vaddr":6443053263,"@id":"GetPackagesByPackageFamily"}
+{"/rva":602351,"/size":0,"/vaddr":6443053295,"@id":"GetPackagesByPackageFamily"}
 {"/rva":513520,"/size":0,"/vaddr":6442964464,"@id":"N2C"}
 {"/rva":144512,"/size":16,"/vaddr":6442595456,"@id":"SetConsoleCP"}
 {"/rva":115408,"/size":0,"/vaddr":6442566352,"@id":"VirtualProtect"}

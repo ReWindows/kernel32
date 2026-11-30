@@ -3,12 +3,12 @@
 {"/rva":513736,"/size":0,"/vaddr":6442964680,"@id":"??_C@_1BG@OFEBIDHK@?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT?$AA?$AA@"}
 {"/rva":498288,"/size":0,"/vaddr":6442949232,"@id":"??_C@_1CE@ENLOCPFL@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAe?$AAd?$AAg?$AAe?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":497040,"/size":0,"/vaddr":6442947984,"@id":"??_C@_1EA@HOLNJKMB@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn?$AAa?$AAl?$AA?2?$AAG?$AAe?$AAo?$AA?$AA@"}
-{"/rva":307368,"/size":92,"/vaddr":6442758312,"@id":"AdjustPersianMonths"}
-{"/rva":372912,"/size":160,"/vaddr":6442823856,"@id":"CreateSymbolicLinkA"}
-{"/rva":224640,"/size":16,"/vaddr":6442675584,"@id":"EnumSystemLocalesAStub"}
+{"/rva":307352,"/size":92,"/vaddr":6442758296,"@id":"AdjustPersianMonths"}
+{"/rva":372896,"/size":160,"/vaddr":6442823840,"@id":"CreateSymbolicLinkA"}
+{"/rva":224976,"/size":16,"/vaddr":6442675920,"@id":"EnumSystemLocalesAStub"}
 {"/rva":73312,"/size":32,"/vaddr":6442524256,"@id":"GlobalAddAtomExW"}
 {"/rva":126416,"/size":160,"/vaddr":6442577360,"@id":"GlobalHandle"}
-{"/rva":608140,"/size":0,"/vaddr":6443059084,"@id":"IsThreadpoolTimerSet"}
+{"/rva":608172,"/size":0,"/vaddr":6443059116,"@id":"IsThreadpoolTimerSet"}
 {"/rva":129152,"/size":0,"/vaddr":6442580096,"@id":"K32GetModuleInformation"}
 {"/rva":66576,"/size":68,"/vaddr":6442517520,"@id":"SdbpReadMappedData"}
 {"/rva":130768,"/size":0,"/vaddr":6442581712,"@id":"SetThreadPriorityBoost"}
