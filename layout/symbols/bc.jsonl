@@ -1,6 +1,6 @@
-{"/rva":613976,"/size":0,"/vaddr":6443064920,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
-{"/rva":617040,"/size":0,"/vaddr":6443067984,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
-{"/rva":611696,"/size":0,"/vaddr":6443062640,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
+{"/rva":614160,"/size":0,"/vaddr":6443065104,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData@"}
+{"/rva":617024,"/size":0,"/vaddr":6443067968,"@id":"??_C@_0BE@JIJEOMJI@Invalid?5buffer?5size@"}
+{"/rva":611752,"/size":0,"/vaddr":6443062696,"@id":"??_C@_0BG@BONEHGND@ViewFileOffset?3?5?$CFI64u@"}
 {"/rva":609680,"/size":0,"/vaddr":6443060624,"@id":"??_C@_0BL@MMANKHCP@File?5mapping?5not?5a?5PE?5?$FL?$CFx?$FN@"}
 {"/rva":596040,"/size":0,"/vaddr":6443046984,"@id":"??_C@_0DJ@PKNOBDIF@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":562296,"/size":0,"/vaddr":6443013240,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
@@ -10,7 +10,7 @@
 {"/rva":157760,"/size":32,"/vaddr":6442608704,"@id":"ExpandEnvironmentStringsAStub"}
 {"/rva":559992,"/size":0,"/vaddr":6443010936,"@id":"GUID_DEFAULT_SORT_ID"}
 {"/rva":135264,"/size":16,"/vaddr":6442586208,"@id":"GetConsoleAliasesW"}
-{"/rva":679270,"/size":0,"/vaddr":6443130214,"@id":"GetConsoleInputExeNameW"}
+{"/rva":679318,"/size":0,"/vaddr":6443130262,"@id":"GetConsoleInputExeNameW"}
 {"/rva":12336,"/size":264,"/vaddr":6442463280,"@id":"GetGeoInfoW"}
 {"/rva":243472,"/size":0,"/vaddr":6442694416,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":330600,"/size":140,"/vaddr":6442781544,"@id":"GetUmAlQuraDayOfYear"}
@@ -23,5 +23,5 @@
 {"/rva":540952,"/size":0,"/vaddr":6442991896,"@id":"__imp_ReadConsoleOutputAttribute"}
 {"/rva":548336,"/size":0,"/vaddr":6442999280,"@id":"__imp_RtlCreateEnvironment"}
 {"/rva":550440,"/size":0,"/vaddr":6443001384,"@id":"__imp_RtlFreeHeap"}
-{"/rva":620896,"/size":0,"/vaddr":6443071840,"@id":"__real@4062433333333333"}
+{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__real@4062433333333333"}
 {"/rva":533696,"/size":0,"/vaddr":6442984640,"@id":"_load_config_used"}

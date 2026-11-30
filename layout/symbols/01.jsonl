@@ -1,5 +1,5 @@
 {"/rva":591344,"/size":0,"/vaddr":6443042288,"@id":"??_C@_0BC@IBBEBNIG@TermsrvRestoreKey@"}
-{"/rva":614208,"/size":0,"/vaddr":6443065152,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
+{"/rva":614328,"/size":0,"/vaddr":6443065272,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
 {"/rva":597888,"/size":0,"/vaddr":6443048832,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
 {"/rva":591440,"/size":0,"/vaddr":6443042384,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm@"}
 {"/rva":469872,"/size":80,"/vaddr":6442920816,"@id":"BasepGetApphelpChpeModSettingsFromQueryResultProc"}
@@ -9,7 +9,7 @@
 {"/rva":104448,"/size":32,"/vaddr":6442555392,"@id":"GetPriorityClassStub"}
 {"/rva":122128,"/size":16,"/vaddr":6442573072,"@id":"GetSystemWindowsDirectoryWStub"}
 {"/rva":159808,"/size":32,"/vaddr":6442610752,"@id":"GlobalFindAtomA"}
-{"/rva":689648,"/size":0,"/vaddr":6443140592,"@id":"InterlockedPushListSListEx"}
+{"/rva":689696,"/size":0,"/vaddr":6443140640,"@id":"InterlockedPushListSListEx"}
 {"/rva":331320,"/size":160,"/vaddr":6442782264,"@id":"IsValidUmAlQuraDateTime"}
 {"/rva":83056,"/size":0,"/vaddr":6442534000,"@id":"QueryPerformanceFrequency"}
 {"/rva":247200,"/size":0,"/vaddr":6442698144,"@id":"RegSetKeySecurity"}
@@ -21,5 +21,5 @@
 {"/rva":542544,"/size":0,"/vaddr":6442993488,"@id":"__imp_MoveFileExW"}
 {"/rva":544440,"/size":0,"/vaddr":6442995384,"@id":"__imp_NormalizeString"}
 {"/rva":549752,"/size":0,"/vaddr":6443000696,"@id":"__imp_NtSetThreadExecutionState"}
-{"/rva":621032,"/size":0,"/vaddr":6443071976,"@id":"__real@406d400000000000"}
+{"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"__real@406d400000000000"}
 {"/rva":574720,"/size":0,"/vaddr":6443025664,"@id":"__real@40e193e097635e74"}

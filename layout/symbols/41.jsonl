@@ -13,7 +13,7 @@
 {"/rva":442448,"/size":16,"/vaddr":6442893392,"@id":"SetConsoleMaximumWindowSize"}
 {"/rva":248224,"/size":0,"/vaddr":6442699168,"@id":"SetProcessPriorityBoost"}
 {"/rva":108864,"/size":2352,"/vaddr":6442559808,"@id":"SortCompareString"}
-{"/rva":709752,"/size":0,"/vaddr":6443160696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
+{"/rva":709800,"/size":0,"/vaddr":6443160744,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
 {"/rva":540360,"/size":0,"/vaddr":6442991304,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":543312,"/size":0,"/vaddr":6442994256,"@id":"__imp_EnumResourceNamesA"}
 {"/rva":541864,"/size":0,"/vaddr":6442992808,"@id":"__imp_GetFileSizeEx"}
@@ -21,6 +21,6 @@
 {"/rva":549336,"/size":0,"/vaddr":6443000280,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":545800,"/size":0,"/vaddr":6442996744,"@id":"__imp_RegSetValueExA"}
 {"/rva":136044,"/size":20,"/vaddr":6442586988,"@id":"__imp_load_GetCurrentPackageVirtualizationContext"}
-{"/rva":620504,"/size":0,"/vaddr":6443071448,"@id":"__real@4014cccccccccccd"}
+{"/rva":620552,"/size":0,"/vaddr":6443071496,"@id":"__real@4014cccccccccccd"}
 {"/rva":758264,"/size":0,"/vaddr":6443209208,"@id":"__security_cookie_complement"}
 {"/procedure_size":32,"/rva":452968,"/size":32,"/vaddr":6442903912,"@id":"`_FindFileByPath'::`1'::filt$0"}

@@ -8,7 +8,7 @@
 {"/rva":86256,"/size":0,"/vaddr":6442537200,"@id":"FlsSetValue"}
 {"/rva":157984,"/size":32,"/vaddr":6442608928,"@id":"GetErrorModeStub"}
 {"/rva":105376,"/size":32,"/vaddr":6442556320,"@id":"GlobalSizeStub"}
-{"/rva":703151,"/size":0,"/vaddr":6443154095,"@id":"SetThreadpoolWait"}
+{"/rva":703199,"/size":0,"/vaddr":6443154143,"@id":"SetThreadpoolWait"}
 {"/rva":100608,"/size":0,"/vaddr":6442551552,"@id":"UnregisterWaitEx"}
 {"/rva":278144,"/size":16,"/vaddr":6442729088,"@id":"WerRegisterFileWorker"}
 {"/rva":540576,"/size":0,"/vaddr":6442991520,"@id":"__imp_ClearCommBreak"}
@@ -16,6 +16,6 @@
 {"/rva":547424,"/size":0,"/vaddr":6442998368,"@id":"__imp_InitializeContext2"}
 {"/rva":546792,"/size":0,"/vaddr":6442997736,"@id":"__imp_SetComputerNameEx2W"}
 {"/rva":541640,"/size":0,"/vaddr":6442992584,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":620648,"/size":0,"/vaddr":6443071592,"@id":"__real@403d000000000000"}
+{"/rva":620696,"/size":0,"/vaddr":6443071640,"@id":"__real@403d000000000000"}
 {"/rva":437824,"/size":112,"/vaddr":6442888768,"@id":"_lcreat"}
 {"/rva":542728,"/size":0,"/vaddr":6442993672,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

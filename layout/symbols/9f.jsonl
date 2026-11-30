@@ -1,5 +1,5 @@
-{"/rva":568240,"/size":0,"/vaddr":6443019184,"@id":"??_C@_0BL@MGAJOICL@SdbpMergeAreTagValuesEqual@"}
-{"/rva":617640,"/size":0,"/vaddr":6443068584,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":568352,"/size":0,"/vaddr":6443019296,"@id":"??_C@_0BL@MGAJOICL@SdbpMergeAreTagValuesEqual@"}
+{"/rva":617768,"/size":0,"/vaddr":6443068712,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
 {"/rva":446540,"/size":100,"/vaddr":6442897484,"@id":"ConsoleCallServerWithBuffers"}
 {"/rva":227200,"/size":176,"/vaddr":6442678144,"@id":"CreateDirectoryTransactedA"}
 {"/rva":10832,"/size":224,"/vaddr":6442461776,"@id":"GetFirmwareEnvironmentVariableExW"}
@@ -14,4 +14,4 @@
 {"/rva":550392,"/size":0,"/vaddr":6443001336,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
 {"/rva":542280,"/size":0,"/vaddr":6442993224,"@id":"__imp_WriteFileGather"}
 {"/rva":539680,"/size":0,"/vaddr":6442990624,"@id":"__imp_lstrcmpW"}
-{"/rva":620424,"/size":0,"/vaddr":6443071368,"@id":"__real@3fe0000000000000"}
+{"/rva":620472,"/size":0,"/vaddr":6443071416,"@id":"__real@3fe0000000000000"}

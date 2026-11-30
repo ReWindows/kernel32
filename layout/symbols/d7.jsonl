@@ -1,9 +1,9 @@
 {"/rva":278836,"/size":7004,"/vaddr":6442729780,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
-{"/rva":618696,"/size":0,"/vaddr":6443069640,"@id":"??_C@_0BD@OHIEOCON@Failed?5to?5get?5HWID@"}
+{"/rva":618768,"/size":0,"/vaddr":6443069712,"@id":"??_C@_0BD@OHIEOCON@Failed?5to?5get?5HWID@"}
 {"/rva":600800,"/size":0,"/vaddr":6443051744,"@id":"??_C@_0BM@DFKMNOKK@AslDoesDirectoryExistNtPath@"}
 {"/rva":601464,"/size":0,"/vaddr":6443052408,"@id":"??_C@_0BN@BPIAEPDK@Failed?5to?5get?5full?5path?5?$FL?$CFx?$FN@"}
 {"/rva":597176,"/size":0,"/vaddr":6443048120,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCb@"}
-{"/rva":615888,"/size":0,"/vaddr":6443066832,"@id":"??_C@_0DC@PFAPBPOE@SdbFileDetails?5missing?5function@"}
+{"/rva":616024,"/size":0,"/vaddr":6443066968,"@id":"??_C@_0DC@PFAPBPOE@SdbFileDetails?5missing?5function@"}
 {"/rva":581656,"/size":0,"/vaddr":6443032600,"@id":"??_C@_1BK@KPGJEHOP@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAD?$AAi?$AAa?$AAl?$AAo?$AAg@"}
 {"/rva":584384,"/size":0,"/vaddr":6443035328,"@id":"??_C@_1CO@FPKJGHPA@?$AAM?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAl?$AAe?$AAa@"}
 {"/rva":44796,"/size":120,"/vaddr":6442495740,"@id":"AslPackageAliasGetSize"}
@@ -14,7 +14,7 @@
 {"/rva":131808,"/size":16,"/vaddr":6442582752,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/rva":83280,"/size":336,"/vaddr":6442534224,"@id":"Process32NextW"}
 {"/rva":245568,"/size":32,"/vaddr":6442696512,"@id":"PssWalkMarkerSeekToBeginningStub"}
-{"/rva":708772,"/size":0,"/vaddr":6443159716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":708820,"/size":0,"/vaddr":6443159764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":760336,"/size":0,"/vaddr":6443211280,"@id":"__hmod__ext_ms_win_oobe_query_l1_1_0_dll"}
 {"/rva":545064,"/size":0,"/vaddr":6442996008,"@id":"__imp_CreateProcessA"}
 {"/rva":541512,"/size":0,"/vaddr":6442992456,"@id":"__imp_DebugBreak"}
@@ -22,4 +22,4 @@
 {"/rva":544992,"/size":0,"/vaddr":6442995936,"@id":"__imp_SwitchToThread"}
 {"/rva":547904,"/size":0,"/vaddr":6442998848,"@id":"__imp_TpAllocTimer"}
 {"/rva":546304,"/size":0,"/vaddr":6442997248,"@id":"__imp_WaitForMultipleObjectsEx"}
-{"/rva":620696,"/size":0,"/vaddr":6443071640,"@id":"__real@4046a66666666666"}
+{"/rva":620744,"/size":0,"/vaddr":6443071688,"@id":"__real@4046a66666666666"}

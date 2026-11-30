@@ -1,4 +1,4 @@
-{"/rva":618656,"/size":0,"/vaddr":6443069600,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
+{"/rva":618632,"/size":0,"/vaddr":6443069576,"@id":"??_C@_0CD@LALAIDGB@No?5device?5query?5callback?5specif@"}
 {"/rva":597496,"/size":0,"/vaddr":6443048440,"@id":"??_C@_0CH@IHDEKAAG@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":606432,"/size":0,"/vaddr":6443057376,"@id":"??_C@_1BG@IBFJLDBC@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$CF@"}
 {"/rva":486204,"/size":264,"/vaddr":6442937148,"@id":"AslStringPatternMatchExW"}
@@ -6,11 +6,11 @@
 {"/rva":378880,"/size":244,"/vaddr":6442829824,"@id":"BasepQueryIoRateControlInformationCallback"}
 {"/rva":326648,"/size":380,"/vaddr":6442777592,"@id":"GetGregorianWeekOfYearFullDays"}
 {"/rva":243792,"/size":0,"/vaddr":6442694736,"@id":"GetProcessShutdownParameters"}
-{"/rva":685470,"/size":0,"/vaddr":6443136414,"@id":"GetStagedPackagePathByFullName"}
+{"/rva":685518,"/size":0,"/vaddr":6443136462,"@id":"GetStagedPackagePathByFullName"}
 {"/rva":243984,"/size":0,"/vaddr":6442694928,"@id":"GetThreadEnabledXStateFeatures"}
 {"/rva":105760,"/size":0,"/vaddr":6442556704,"@id":"GetThreadUILanguage"}
 {"/rva":97664,"/size":0,"/vaddr":6442548608,"@id":"QueryActCtxW"}
-{"/rva":695395,"/size":0,"/vaddr":6443146339,"@id":"QueueUserAPC2"}
+{"/rva":695443,"/size":0,"/vaddr":6443146387,"@id":"QueueUserAPC2"}
 {"/rva":442256,"/size":96,"/vaddr":6442893200,"@id":"SetConsoleFont"}
 {"/rva":425520,"/size":192,"/vaddr":6442876464,"@id":"SetDllDirectoryA"}
 {"/rva":541176,"/size":0,"/vaddr":6442992120,"@id":"__imp_GetConsoleCommandHistoryA"}
@@ -20,7 +20,7 @@
 {"/rva":545736,"/size":0,"/vaddr":6442996680,"@id":"__imp_RegSaveKeyExW"}
 {"/rva":547976,"/size":0,"/vaddr":6442998920,"@id":"__imp_RtlDisableThreadProfiling"}
 {"/rva":550272,"/size":0,"/vaddr":6443001216,"@id":"__imp_ZwQuerySystemInformation"}
-{"/rva":619544,"/size":0,"/vaddr":6443070488,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":619584,"/size":0,"/vaddr":6443070528,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":130112,"/size":36,"/vaddr":6442581056,"@id":"__security_check_cookie"}
 {"/rva":563440,"/size":0,"/vaddr":6443014384,"@id":"__sz_RPCRT4_dll"}
 {"/rva":137776,"/size":268,"/vaddr":6442588720,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

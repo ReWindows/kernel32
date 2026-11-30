@@ -4,7 +4,7 @@
 {"/rva":609104,"/size":0,"/vaddr":6443060048,"@id":"??_C@_0CH@FAEAGNAP@AslpFileQueryVersionString?5fail@"}
 {"/rva":564232,"/size":0,"/vaddr":6443015176,"@id":"??_C@_0DB@NDANEPN@SXS?3?5?$CFs?$CI?$CJ?5NtOpenFile?$CI?$CFwZ?$CJ?5faile@"}
 {"/rva":593560,"/size":0,"/vaddr":6443044504,"@id":"??_C@_0DD@KKNFMBJB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
-{"/rva":565032,"/size":0,"/vaddr":6443015976,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
+{"/rva":564968,"/size":0,"/vaddr":6443015912,"@id":"??_C@_0DL@CHKJMHHK@SdbpResolveInitSdbPath?5failed?5t@"}
 {"/rva":591768,"/size":0,"/vaddr":6443042712,"@id":"??_C@_0DO@LLIHLPEN@SXS?3?5?$CFs?$CI?$CJ?5CsrCaptureMessageMult@"}
 {"/rva":122640,"/size":32,"/vaddr":6442573584,"@id":"EnumCalendarInfoExExStub"}
 {"/rva":534016,"/size":0,"/vaddr":6442984960,"@id":"ModernFakeExePathSuffix"}
@@ -14,7 +14,7 @@
 {"/rva":511592,"/size":168,"/vaddr":6442962536,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":427440,"/size":80,"/vaddr":6442878384,"@id":"SetProcessAffinityMask"}
 {"/rva":248192,"/size":32,"/vaddr":6442699136,"@id":"SetProcessPreferredUILanguagesStub"}
-{"/rva":709192,"/size":0,"/vaddr":6443160136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":709240,"/size":0,"/vaddr":6443160184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":550608,"/size":0,"/vaddr":6443001552,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":541952,"/size":0,"/vaddr":6442992896,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":549472,"/size":0,"/vaddr":6443000416,"@id":"__imp_NtReadFile"}
@@ -23,6 +23,6 @@
 {"/rva":542680,"/size":0,"/vaddr":6442993624,"@id":"__imp_ReadDirectoryChangesExW"}
 {"/rva":545208,"/size":0,"/vaddr":6442996152,"@id":"__imp_SetProcessPriorityBoost"}
 {"/rva":574664,"/size":0,"/vaddr":6443025608,"@id":"__real@3f198867422e78b9"}
-{"/rva":620752,"/size":0,"/vaddr":6443071696,"@id":"__real@405179999999999a"}
+{"/rva":620800,"/size":0,"/vaddr":6443071744,"@id":"__real@405179999999999a"}
 {"/rva":588324,"/size":0,"/vaddr":6443039268,"@id":"pXWSeparator"}
 {"/rva":547496,"/size":0,"/vaddr":6442998440,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

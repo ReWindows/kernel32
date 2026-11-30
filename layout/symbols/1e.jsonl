@@ -1,5 +1,5 @@
 {"/rva":582440,"/size":0,"/vaddr":6443033384,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
-{"/rva":612424,"/size":0,"/vaddr":6443063368,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
+{"/rva":612416,"/size":0,"/vaddr":6443063360,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
 {"/rva":594592,"/size":0,"/vaddr":6443045536,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
 {"/rva":608896,"/size":0,"/vaddr":6443059840,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
 {"/rva":570792,"/size":0,"/vaddr":6443021736,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
@@ -10,7 +10,7 @@
 {"/rva":134512,"/size":16,"/vaddr":6442585456,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":133872,"/size":16,"/vaddr":6442584816,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":271392,"/size":48,"/vaddr":6442722336,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":688346,"/size":0,"/vaddr":6443139290,"@id":"HeapReAlloc"}
+{"/rva":688394,"/size":0,"/vaddr":6443139338,"@id":"HeapReAlloc"}
 {"/rva":158512,"/size":0,"/vaddr":6442609456,"@id":"IsNormalizedString"}
 {"/rva":78480,"/size":32,"/vaddr":6442529424,"@id":"LCMapStringWStub"}
 {"/rva":251312,"/size":240,"/vaddr":6442702256,"@id":"LZOpenFileA"}
@@ -19,7 +19,7 @@
 {"/rva":245536,"/size":32,"/vaddr":6442696480,"@id":"PssWalkMarkerTell"}
 {"/rva":134704,"/size":16,"/vaddr":6442585648,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":131952,"/size":16,"/vaddr":6442582896,"@id":"ResetEvent"}
-{"/rva":698202,"/size":0,"/vaddr":6443149146,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":698250,"/size":0,"/vaddr":6443149194,"@id":"ResolveDelayLoadedAPI"}
 {"/procedure_size":22,"/rva":150516,"/size":22,"/vaddr":6442601460,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/rva":13648,"/size":64,"/vaddr":6442464592,"@id":"UnregisterWait"}
 {"/rva":159472,"/size":32,"/vaddr":6442610416,"@id":"VirtualFreeExStub"}

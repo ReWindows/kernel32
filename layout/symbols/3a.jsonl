@@ -14,7 +14,7 @@
 {"/rva":159152,"/size":32,"/vaddr":6442610096,"@id":"RtlFillMemoryStub"}
 {"/procedure_size":33,"/rva":255681,"/size":33,"/vaddr":6442706625,"@id":"SetDefaultCommConfigA$fin$0"}
 {"/rva":97296,"/size":32,"/vaddr":6442548240,"@id":"UnmapViewOfFileStub"}
-{"/rva":709952,"/size":0,"/vaddr":6443160896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":710000,"/size":0,"/vaddr":6443160944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":542824,"/size":0,"/vaddr":6442993768,"@id":"__imp_HeapWalk"}
 {"/rva":546336,"/size":0,"/vaddr":6442997280,"@id":"__imp_ResetEvent"}
 {"/rva":548216,"/size":0,"/vaddr":6442999160,"@id":"__imp_RtlGetFullPathName_U"}

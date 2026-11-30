@@ -2,7 +2,7 @@
 {"/rva":564488,"/size":0,"/vaddr":6443015432,"@id":"??_C@_0BF@GLMGGLJH@AslRegistryGetUInt32@"}
 {"/rva":610376,"/size":0,"/vaddr":6443061320,"@id":"??_C@_0BM@MCOOAJNA@AslpFileGet16BitDescription@"}
 {"/rva":609024,"/size":0,"/vaddr":6443059968,"@id":"??_C@_0CE@OAAMAOIJ@AslpFileMakeStringVersionAttrib@"}
-{"/rva":614592,"/size":0,"/vaddr":6443065536,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
+{"/rva":614544,"/size":0,"/vaddr":6443065488,"@id":"??_C@_0CK@IMGMBCDN@Magic?5does?5not?5match?5a?5valid?5va@"}
 {"/rva":39940,"/size":444,"/vaddr":6442490884,"@id":"CompatCachepUserPermLayerExists"}
 {"/rva":412560,"/size":142,"/vaddr":6442863504,"@id":"DeleteFileTransactedW"}
 {"/rva":89040,"/size":208,"/vaddr":6442539984,"@id":"GetSystemPowerStatus"}
@@ -10,10 +10,10 @@
 {"/rva":91856,"/size":32,"/vaddr":6442542800,"@id":"ReleaseActCtxWorker"}
 {"/rva":240392,"/size":136,"/vaddr":6442691336,"@id":"RtlStringCchPrintfW"}
 {"/rva":255728,"/size":334,"/vaddr":6442706672,"@id":"SetDefaultCommConfigW"}
-{"/rva":703076,"/size":0,"/vaddr":6443154020,"@id":"SetThreadpoolTimer"}
+{"/rva":703124,"/size":0,"/vaddr":6443154068,"@id":"SetThreadpoolTimer"}
 {"/rva":32432,"/size":168,"/vaddr":6442483376,"@id":"SortGetHandle"}
 {"/rva":329660,"/size":96,"/vaddr":6442780604,"@id":"UpdateGregBasedDayOfWeek"}
-{"/rva":708712,"/size":0,"/vaddr":6443159656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":708760,"/size":0,"/vaddr":6443159704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":549064,"/size":0,"/vaddr":6443000008,"@id":"__imp_NtFindAtom"}
 {"/rva":549736,"/size":0,"/vaddr":6443000680,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":545848,"/size":0,"/vaddr":6442996792,"@id":"__imp_RegOpenKeyExA"}
@@ -22,6 +22,6 @@
 {"/rva":548672,"/size":0,"/vaddr":6442999616,"@id":"__imp_RtlGetCurrentProcessorNumberEx"}
 {"/rva":549704,"/size":0,"/vaddr":6443000648,"@id":"__imp_RtlSwitchedVVI"}
 {"/rva":136421,"/size":18,"/vaddr":6442587365,"@id":"__imp_load_RpcBindingFree"}
-{"/rva":620952,"/size":0,"/vaddr":6443071896,"@id":"__real@406440f5c28f5c29"}
+{"/rva":621000,"/size":0,"/vaddr":6443071944,"@id":"__real@406440f5c28f5c29"}
 {"/rva":162112,"/size":0,"/vaddr":6442613056,"@id":"lstrcpy"}
 {"/rva":761408,"/size":0,"/vaddr":6443212352,"@id":"pfnWowGlobalFreeHook"}

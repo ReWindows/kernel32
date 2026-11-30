@@ -2,7 +2,7 @@
 {"/rva":591392,"/size":0,"/vaddr":6443042336,"@id":"??_C@_0BH@NEGBEHAL@TermsrvOpenUserClasses@"}
 {"/rva":563560,"/size":0,"/vaddr":6443014504,"@id":"??_C@_0BO@CLDDHGMP@SXS?3?5?$CFs?$CI?$CJ?5empty?5lpSource?5?$CFls?6@"}
 {"/rva":581120,"/size":0,"/vaddr":6443032064,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
-{"/rva":615280,"/size":0,"/vaddr":6443066224,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
+{"/rva":615320,"/size":0,"/vaddr":6443066264,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
 {"/rva":240784,"/size":32,"/vaddr":6442691728,"@id":"AddScopedPolicyIDAceStub"}
 {"/procedure_size":70,"/rva":319964,"/size":70,"/vaddr":6442770908,"@id":"CopyLangDataFromReg"}
 {"/procedure_size":29,"/rva":412702,"/size":29,"/vaddr":6442863646,"@id":"DeleteFileTransactedW$fin$0"}
@@ -12,7 +12,7 @@
 {"/rva":508560,"/size":208,"/vaddr":6442959504,"@id":"SdbGetPathCustomSdb"}
 {"/rva":76496,"/size":104,"/vaddr":6442527440,"@id":"StringCbCopyW"}
 {"/rva":248816,"/size":0,"/vaddr":6442699760,"@id":"WerUnregisterAppLocalDump"}
-{"/rva":710412,"/size":0,"/vaddr":6443161356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
+{"/rva":710460,"/size":0,"/vaddr":6443161404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
 {"/rva":544592,"/size":0,"/vaddr":6442995536,"@id":"__imp_ExpandEnvironmentStringsA"}
 {"/rva":542160,"/size":0,"/vaddr":6442993104,"@id":"__imp_ReadFileScatter"}
 {"/rva":546840,"/size":0,"/vaddr":6442997784,"@id":"__imp_SetComputerNameA"}

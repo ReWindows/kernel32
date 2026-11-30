@@ -1,4 +1,4 @@
-{"/rva":615472,"/size":0,"/vaddr":6443066416,"@id":"??_C@_0BE@MLFMMAEH@SdbpGetPathAppPatch@"}
+{"/rva":615488,"/size":0,"/vaddr":6443066432,"@id":"??_C@_0BE@MLFMMAEH@SdbpGetPathAppPatch@"}
 {"/rva":561664,"/size":0,"/vaddr":6443012608,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs@"}
 {"/rva":562368,"/size":0,"/vaddr":6443013312,"@id":"??_C@_1EA@HOLNJKMB@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAI@"}
 {"/rva":121152,"/size":16,"/vaddr":6442572096,"@id":"?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
@@ -17,12 +17,12 @@
 {"/rva":144792,"/size":124,"/vaddr":6442595736,"@id":"SdbpBinarySearchUnique"}
 {"/rva":248128,"/size":32,"/vaddr":6442699072,"@id":"SetLocalTimeStub"}
 {"/rva":159664,"/size":12,"/vaddr":6442610608,"@id":"WerGetFlagsWorker"}
-{"/rva":709612,"/size":0,"/vaddr":6443160556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-3"}
-{"/rva":708532,"/size":0,"/vaddr":6443159476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":709660,"/size":0,"/vaddr":6443160604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-3"}
+{"/rva":708580,"/size":0,"/vaddr":6443159524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":542496,"/size":0,"/vaddr":6442993440,"@id":"__imp_FindFirstFileNameW"}
 {"/rva":547640,"/size":0,"/vaddr":6442998584,"@id":"__imp_GetAppContainerAce"}
 {"/rva":547576,"/size":0,"/vaddr":6442998520,"@id":"__imp_GetTokenInformation"}
 {"/rva":547800,"/size":0,"/vaddr":6442998744,"@id":"__imp_RtlSizeHeap"}
 {"/rva":548128,"/size":0,"/vaddr":6442999072,"@id":"__imp_RtlZombifyActivationContext"}
-{"/rva":621128,"/size":0,"/vaddr":6443072072,"@id":"__real@4070e8c71b478423"}
+{"/rva":621176,"/size":0,"/vaddr":6443072120,"@id":"__real@4070e8c71b478423"}
 {"/rva":543056,"/size":0,"/vaddr":6442994000,"@id":"api-ms-win-core-largeinteger-l1-1-0_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
-{"/rva":614504,"/size":0,"/vaddr":6443065448,"@id":"??_C@_0BH@KGGJNBJB@Failed?5to?5map?5SDB?5?$FL?$CFx?$FN@"}
-{"/rva":618376,"/size":0,"/vaddr":6443069320,"@id":"??_C@_0BI@KPPGBPPA@Failed?5to?5map?5file?5?$FL?$CFx?$FN@"}
+{"/rva":614464,"/size":0,"/vaddr":6443065408,"@id":"??_C@_0BH@KGGJNBJB@Failed?5to?5map?5SDB?5?$FL?$CFx?$FN@"}
+{"/rva":618488,"/size":0,"/vaddr":6443069432,"@id":"??_C@_0BI@KPPGBPPA@Failed?5to?5map?5file?5?$FL?$CFx?$FN@"}
 {"/rva":607592,"/size":0,"/vaddr":6443058536,"@id":"??_C@_0BM@LFKGHHKF@Unhandled?5ASL_FILE_KIND?3?5?$CFd@"}
 {"/rva":606072,"/size":0,"/vaddr":6443057016,"@id":"??_C@_0CJ@JMPLFPEH@RtlAnsiStringToUnicodeString?5fa@"}
 {"/rva":607168,"/size":0,"/vaddr":6443058112,"@id":"??_C@_0CO@ODFLHDNN@RtlFileMapInitializeByFilePath?5@"}
@@ -8,13 +8,13 @@
 {"/rva":590224,"/size":0,"/vaddr":6443041168,"@id":"??_C@_1CG@HFFMKFNE@?$AA?$CF?$AAw?$AAs?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
 {"/rva":36864,"/size":1208,"/vaddr":6442487808,"@id":"BasepConstructSxsCreateProcessMessage"}
 {"/rva":418272,"/size":176,"/vaddr":6442869216,"@id":"DefineDosDeviceA"}
-{"/rva":676560,"/size":0,"/vaddr":6443127504,"@id":"FindFirstStreamW"}
+{"/rva":676608,"/size":0,"/vaddr":6443127552,"@id":"FindFirstStreamW"}
 {"/rva":11840,"/size":496,"/vaddr":6442462784,"@id":"GetCalendarDateFormatEx"}
 {"/rva":135344,"/size":16,"/vaddr":6442586288,"@id":"GetConsoleDisplayMode"}
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"GlobalLockStub"}
 {"/rva":133232,"/size":16,"/vaddr":6442584176,"@id":"SetFileAttributesW"}
 {"/rva":134400,"/size":16,"/vaddr":6442585344,"@id":"WriteConsoleA"}
-{"/rva":709272,"/size":0,"/vaddr":6443160216,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-1"}
+{"/rva":709320,"/size":0,"/vaddr":6443160264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-1"}
 {"/rva":543416,"/size":0,"/vaddr":6442994360,"@id":"__imp_GetCalendarInfoW"}
 {"/rva":543888,"/size":0,"/vaddr":6442994832,"@id":"__imp_NlsCheckPolicy"}
 {"/rva":136295,"/size":18,"/vaddr":6442587239,"@id":"__imp_load_RpcBindingFromStringBindingW"}

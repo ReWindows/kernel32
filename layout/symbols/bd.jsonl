@@ -1,5 +1,5 @@
 {"/rva":582392,"/size":0,"/vaddr":6443033336,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF@"}
-{"/rva":566640,"/size":0,"/vaddr":6443017584,"@id":"??_C@_0BE@OGJJJAOO@SdbGetMergeStubPath@"}
+{"/rva":566728,"/size":0,"/vaddr":6443017672,"@id":"??_C@_0BE@OGJJJAOO@SdbGetMergeStubPath@"}
 {"/rva":601048,"/size":0,"/vaddr":6443051992,"@id":"??_C@_0O@NALGGDJF@Out?5of?5memory@"}
 {"/rva":372008,"/size":420,"/vaddr":6442822952,"@id":"BaseAddMultiNameInReg"}
 {"/rva":373108,"/size":264,"/vaddr":6442824052,"@id":"BaseIsAltDnsFQHostname"}
@@ -15,8 +15,8 @@
 {"/rva":66584,"/size":216,"/vaddr":6442517528,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":60488,"/size":116,"/vaddr":6442511432,"@id":"SdbReadWORDTag"}
 {"/rva":88992,"/size":48,"/vaddr":6442539936,"@id":"TermsrvGetWindowsDirectoryW"}
-{"/rva":708872,"/size":0,"/vaddr":6443159816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":708920,"/size":0,"/vaddr":6443159864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":545536,"/size":0,"/vaddr":6442996480,"@id":"__imp_K32EmptyWorkingSet"}
 {"/rva":543768,"/size":0,"/vaddr":6442994712,"@id":"__imp_LCMapStringW"}
 {"/rva":548768,"/size":0,"/vaddr":6442999712,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}
-{"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"__real@40e5fd9c49ba5e35"}
+{"/rva":621568,"/size":0,"/vaddr":6443072512,"@id":"__real@40e5fd9c49ba5e35"}

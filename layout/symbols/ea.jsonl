@@ -1,8 +1,8 @@
 {"/rva":591272,"/size":0,"/vaddr":6443042216,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey@"}
 {"/rva":609144,"/size":0,"/vaddr":6443060088,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
-{"/rva":618976,"/size":0,"/vaddr":6443069920,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
+{"/rva":619104,"/size":0,"/vaddr":6443070048,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
 {"/rva":603192,"/size":0,"/vaddr":6443054136,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile@"}
-{"/rva":565600,"/size":0,"/vaddr":6443016544,"@id":"??_C@_0CA@IFEDNAHO@Can?8t?5find?5tag?5for?5tag?5ref?50x?$CFx@"}
+{"/rva":565560,"/size":0,"/vaddr":6443016504,"@id":"??_C@_0CA@IFEDNAHO@Can?8t?5find?5tag?5for?5tag?5ref?50x?$CFx@"}
 {"/rva":609936,"/size":0,"/vaddr":6443060880,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
 {"/rva":336104,"/size":88,"/vaddr":6442787048,"@id":"?GetDaysInMonth@PersianCalendar@Calendars@Globalization@Windows@@AEBAHHH@Z"}
 {"/procedure_size":34,"/rva":150206,"/size":34,"/vaddr":6442601150,"@id":"AicGetPackageActivationTokenForSxS$filt$0"}
@@ -22,5 +22,5 @@
 {"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"__imp_EtwEventRegister"}
 {"/rva":545528,"/size":0,"/vaddr":6442996472,"@id":"__imp_K32EnumPageFilesW"}
 {"/rva":549656,"/size":0,"/vaddr":6443000600,"@id":"__imp_RtlCreateQueryDebugBuffer"}
-{"/rva":621448,"/size":0,"/vaddr":6443072392,"@id":"__real@40e0188ef837b4a2"}
-{"/rva":621600,"/size":0,"/vaddr":6443072544,"@id":"__real@40fa5dcb4bc6a7f0"}
+{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__real@40e0188ef837b4a2"}
+{"/rva":621648,"/size":0,"/vaddr":6443072592,"@id":"__real@40fa5dcb4bc6a7f0"}

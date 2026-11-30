@@ -19,5 +19,5 @@
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"__imp_CopyFileW"}
 {"/rva":548840,"/size":0,"/vaddr":6442999784,"@id":"__imp_RtlGetActiveConsoleId"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"__imp_VirtualProtectEx"}
-{"/rva":620912,"/size":0,"/vaddr":6443071856,"@id":"__real@4062b2d0e5604189"}
+{"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__real@4062b2d0e5604189"}
 {"/rva":545264,"/size":0,"/vaddr":6442996208,"@id":"api-ms-win-core-processthreads-l1-1-3_NULL_THUNK_DATA"}

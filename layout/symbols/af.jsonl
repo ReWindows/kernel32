@@ -12,7 +12,7 @@
 {"/rva":102512,"/size":32,"/vaddr":6442553456,"@id":"GetLocaleInfoWStub"}
 {"/rva":338404,"/size":156,"/vaddr":6442789348,"@id":"GetPersianDaysInMonth"}
 {"/rva":133040,"/size":16,"/vaddr":6442583984,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":689945,"/size":0,"/vaddr":6443140889,"@id":"IsEnclaveTypeSupported"}
+{"/rva":689993,"/size":0,"/vaddr":6443140937,"@id":"IsEnclaveTypeSupported"}
 {"/rva":244976,"/size":32,"/vaddr":6442695920,"@id":"LCMapStringAStub"}
 {"/rva":87536,"/size":0,"/vaddr":6442538480,"@id":"ProcessIdToSessionId"}
 {"/rva":61236,"/size":68,"/vaddr":6442512180,"@id":"SdbpFindLocalDatabaseByPDB"}
@@ -22,7 +22,7 @@
 {"/rva":543480,"/size":0,"/vaddr":6442994424,"@id":"__imp_GetCPInfo"}
 {"/rva":545256,"/size":0,"/vaddr":6442996200,"@id":"__imp_SetProcessInformation"}
 {"/rva":547264,"/size":0,"/vaddr":6442998208,"@id":"__imp_Wow64DisableWow64FsRedirection"}
-{"/rva":621888,"/size":0,"/vaddr":6443072832,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
-{"/rva":760392,"/size":0,"/vaddr":6443211336,"@id":"g_ExpectedAlgorithm"}
+{"/rva":621936,"/size":0,"/vaddr":6443072880,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
+{"/rva":760380,"/size":0,"/vaddr":6443211324,"@id":"g_ExpectedAlgorithm"}
 {"/rva":761104,"/size":0,"/vaddr":6443212048,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
 {"/procedure_size":24,"/rva":162078,"/size":24,"/vaddr":6442613022,"@id":"lstrcatW$filt$0"}

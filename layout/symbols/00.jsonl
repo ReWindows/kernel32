@@ -1,11 +1,11 @@
 {"/rva":591416,"/size":0,"/vaddr":6443042360,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
 {"/rva":607432,"/size":0,"/vaddr":6443058376,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
-{"/rva":567296,"/size":0,"/vaddr":6443018240,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
+{"/rva":567216,"/size":0,"/vaddr":6443018160,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
 {"/rva":608264,"/size":0,"/vaddr":6443059208,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
 {"/rva":571968,"/size":0,"/vaddr":6443022912,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":345308,"/size":240,"/vaddr":6442796252,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":121184,"/size":16,"/vaddr":6442572128,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":666566,"/size":0,"/vaddr":6443117510,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":666614,"/size":0,"/vaddr":6443117558,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":88,"/rva":274436,"/size":88,"/vaddr":6442725380,"@id":"ConvertParity"}
 {"/rva":134016,"/size":16,"/vaddr":6442584960,"@id":"DeleteFiber"}
 {"/rva":441776,"/size":176,"/vaddr":6442892720,"@id":"GetConsoleFontInfo"}
@@ -14,7 +14,7 @@
 {"/rva":247360,"/size":0,"/vaddr":6442698304,"@id":"RtlAddFunctionTable"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"SbSupportedOsList"}
 {"/rva":519000,"/size":812,"/vaddr":6442969944,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":709872,"/size":0,"/vaddr":6443160816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":709920,"/size":0,"/vaddr":6443160864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":543864,"/size":0,"/vaddr":6442994808,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":544120,"/size":0,"/vaddr":6442995064,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":544448,"/size":0,"/vaddr":6442995392,"@id":"__imp_IsNormalizedString"}

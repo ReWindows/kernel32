@@ -1,6 +1,6 @@
-{"/rva":618312,"/size":0,"/vaddr":6443069256,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding@"}
+{"/rva":618280,"/size":0,"/vaddr":6443069224,"@id":"??_C@_0BN@CECBNFLP@Failed?5to?5read?5text?5encoding@"}
 {"/rva":564080,"/size":0,"/vaddr":6443015024,"@id":"??_C@_0HI@MKDJBDPO@SXS?3?5Invalid?5parameter?$CIs?$CJ?5passe@"}
-{"/rva":615680,"/size":0,"/vaddr":6443066624,"@id":"??_C@_1BG@GDIBOBAP@?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAS?$AAD?$AAB@"}
+{"/rva":615672,"/size":0,"/vaddr":6443066616,"@id":"??_C@_1BG@GDIBOBAP@?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAS?$AAD?$AAB@"}
 {"/rva":121216,"/size":16,"/vaddr":6442572160,"@id":"?get_FirstYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":337312,"/size":80,"/vaddr":6442788256,"@id":"?get_NumberOfDaysInThisMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/procedure_size":353,"/rva":7348,"/size":353,"/vaddr":6442458292,"@id":"AicpCreateBindingHandle"}
@@ -8,7 +8,7 @@
 {"/rva":105984,"/size":0,"/vaddr":6442556928,"@id":"CloseProfileUserMapping"}
 {"/rva":600688,"/size":0,"/vaddr":6443051632,"@id":"GUID_SYSMAIN_SDB"}
 {"/rva":135248,"/size":16,"/vaddr":6442586192,"@id":"GetConsoleAliasesLengthW"}
-{"/rva":679211,"/size":0,"/vaddr":6443130155,"@id":"GetConsoleInputExeNameA"}
+{"/rva":679259,"/size":0,"/vaddr":6443130203,"@id":"GetConsoleInputExeNameA"}
 {"/rva":444692,"/size":208,"/vaddr":6442895636,"@id":"GetHdr"}
 {"/rva":328856,"/size":36,"/vaddr":6442779800,"@id":"GetMaxJapanEras"}
 {"/rva":243664,"/size":0,"/vaddr":6442694608,"@id":"GetNumaProximityNodeEx"}
@@ -18,7 +18,7 @@
 {"/rva":247904,"/size":32,"/vaddr":6442698848,"@id":"SetCurrentDirectoryAStub"}
 {"/rva":159376,"/size":0,"/vaddr":6442610320,"@id":"SignalObjectAndWait"}
 {"/rva":440592,"/size":144,"/vaddr":6442891536,"@id":"WriteConsoleInputVDMW"}
-{"/rva":709452,"/size":0,"/vaddr":6443160396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":709500,"/size":0,"/vaddr":6443160444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"__imp_HeapCompact"}
 {"/rva":549152,"/size":0,"/vaddr":6443000096,"@id":"__imp_NtFlushKey"}
 {"/rva":549080,"/size":0,"/vaddr":6443000024,"@id":"__imp_RtlAddAtomToAtomTable"}

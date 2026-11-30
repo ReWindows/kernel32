@@ -1,5 +1,5 @@
 {"/rva":562784,"/size":0,"/vaddr":6443013728,"@id":"??_C@_0BA@JIDJAHPK@ClientProcessId@"}
-{"/rva":613640,"/size":0,"/vaddr":6443064584,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
+{"/rva":613672,"/size":0,"/vaddr":6443064616,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
 {"/rva":565280,"/size":0,"/vaddr":6443016224,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
 {"/rva":588248,"/size":0,"/vaddr":6443039192,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
 {"/rva":299480,"/size":808,"/vaddr":6442750424,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
@@ -8,7 +8,7 @@
 {"/rva":128560,"/size":32,"/vaddr":6442579504,"@id":"DeleteBoundaryDescriptorStub"}
 {"/rva":244112,"/size":32,"/vaddr":6442695056,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":18756,"/size":368,"/vaddr":6442469700,"@id":"InternalFindAtom"}
-{"/rva":693307,"/size":0,"/vaddr":6443144251,"@id":"OpenState"}
+{"/rva":693355,"/size":0,"/vaddr":6443144299,"@id":"OpenState"}
 {"/rva":761172,"/size":0,"/vaddr":6443212116,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":144648,"/size":144,"/vaddr":6442595592,"@id":"SdbpBinarySearchFirst"}
 {"/rva":524400,"/size":68,"/vaddr":6442975344,"@id":"SdbpCheckUptoVersion"}
@@ -23,4 +23,4 @@
 {"/rva":548144,"/size":0,"/vaddr":6442999088,"@id":"__imp_RtlActivateActivationContext"}
 {"/rva":548648,"/size":0,"/vaddr":6442999592,"@id":"__imp_RtlInitAnsiStringEx"}
 {"/rva":541624,"/size":0,"/vaddr":6442992568,"@id":"__imp_SetErrorMode"}
-{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"__real@4008000000000000"}
+{"/rva":620512,"/size":0,"/vaddr":6443071456,"@id":"__real@4008000000000000"}

@@ -4,10 +4,10 @@
 {"/rva":609288,"/size":0,"/vaddr":6443060232,"@id":"??_C@_1DE@HIDLCMCE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":571984,"/size":0,"/vaddr":6443022928,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@9@9"}
 {"/rva":121168,"/size":16,"/vaddr":6442572112,"@id":"?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":666980,"/size":0,"/vaddr":6443117924,"@id":"AppPolicyGetWindowingModel"}
+{"/rva":667028,"/size":0,"/vaddr":6443117972,"@id":"AppPolicyGetWindowingModel"}
 {"/rva":447768,"/size":684,"/vaddr":6442898712,"@id":"BasepSxsCreateResourceStreamFromFileHandle"}
 {"/rva":761576,"/size":0,"/vaddr":6443212520,"@id":"Feature_Servicing_MercuryNewSdbTagsForBackup__private_reporting"}
-{"/rva":686829,"/size":0,"/vaddr":6443137773,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/rva":686877,"/size":0,"/vaddr":6443137821,"@id":"GetThreadSelectedCpuSetMasks"}
 {"/rva":230720,"/size":48,"/vaddr":6442681664,"@id":"GlobalFix"}
 {"/rva":581424,"/size":0,"/vaddr":6443032368,"@id":"MS_Windows_UAC_Provider"}
 {"/rva":159088,"/size":32,"/vaddr":6442610032,"@id":"RegQueryValueExWStub"}
@@ -16,5 +16,5 @@
 {"/rva":103232,"/size":32,"/vaddr":6442554176,"@id":"VirtualLockStub"}
 {"/rva":577952,"/size":0,"/vaddr":6443028896,"@id":"_TraceLoggingMetadata"}
 {"/rva":548696,"/size":0,"/vaddr":6442999640,"@id":"__imp_RtlSetSearchPathMode"}
-{"/rva":620856,"/size":0,"/vaddr":6443071800,"@id":"__real@405dc4395810624e"}
+{"/rva":620904,"/size":0,"/vaddr":6443071848,"@id":"__real@405dc4395810624e"}
 {"/procedure_size":32,"/rva":224940,"/size":32,"/vaddr":6442675884,"@id":"uaw_lstrlenW$filt$0"}

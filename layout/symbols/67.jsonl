@@ -1,4 +1,4 @@
-{"/rva":566352,"/size":0,"/vaddr":6443017296,"@id":"??_C@_0BO@NLDKDFDD@Failed?5to?5query?5partial?5info?4@"}
+{"/rva":566440,"/size":0,"/vaddr":6443017384,"@id":"??_C@_0BO@NLDKDFDD@Failed?5to?5query?5partial?5info?4@"}
 {"/rva":578752,"/size":0,"/vaddr":6443029696,"@id":"??_C@_1DE@OKDNAFCL@?$AAR?$AAe?$AAq?$AAu?$AAi?$AAr?$AAe?$AAS?$AAi?$AAg?$AAn?$AAe?$AAd?$AAA?$AAp@"}
 {"/rva":588976,"/size":0,"/vaddr":6443039920,"@id":"??_C@_1GI@EMBKIOJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":345548,"/size":136,"/vaddr":6442796492,"@id":"?Pack@GregorianCalendar@Calendars@Globalization@Windows@@SA?AUFixedDate@234@HHH@Z"}
@@ -14,18 +14,18 @@
 {"/rva":92592,"/size":0,"/vaddr":6442543536,"@id":"OpenThread"}
 {"/rva":104000,"/size":32,"/vaddr":6442554944,"@id":"OutputDebugStringWStub"}
 {"/rva":245920,"/size":32,"/vaddr":6442696864,"@id":"RegCopyTreeWStub"}
-{"/rva":698327,"/size":0,"/vaddr":6443149271,"@id":"RestoreLastError"}
+{"/rva":698375,"/size":0,"/vaddr":6443149319,"@id":"RestoreLastError"}
 {"/rva":159216,"/size":0,"/vaddr":6442610160,"@id":"RtlUnwind"}
 {"/rva":517616,"/size":80,"/vaddr":6442968560,"@id":"SdbpCheckOSKind"}
 {"/rva":133760,"/size":16,"/vaddr":6442584704,"@id":"SetCommConfig"}
-{"/rva":704806,"/size":0,"/vaddr":6443155750,"@id":"TryEnterCriticalSection"}
+{"/rva":704854,"/size":0,"/vaddr":6443155798,"@id":"TryEnterCriticalSection"}
 {"/rva":278208,"/size":16,"/vaddr":6442729152,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/rva":544064,"/size":0,"/vaddr":6442995008,"@id":"__imp_GetLargePageMinimum"}
 {"/rva":546760,"/size":0,"/vaddr":6442997704,"@id":"__imp_GetSystemFirmwareTable"}
 {"/rva":540312,"/size":0,"/vaddr":6442991256,"@id":"__imp_MapViewOfFileExNuma"}
 {"/rva":544952,"/size":0,"/vaddr":6442995896,"@id":"__imp_ProcessIdToSessionId"}
 {"/rva":546824,"/size":0,"/vaddr":6442997768,"@id":"__imp_SetComputerNameW"}
-{"/rva":621112,"/size":0,"/vaddr":6443072056,"@id":"__real@4070a66666666666"}
+{"/rva":621160,"/size":0,"/vaddr":6443072104,"@id":"__real@4070a66666666666"}
 {"/procedure_size":27,"/rva":449165,"/size":27,"/vaddr":6442900109,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
 {"/rva":761592,"/size":0,"/vaddr":6443212536,"@id":"pfnDuplicateEncryptionInfoFile"}
 {"/rva":540488,"/size":0,"/vaddr":6442991432,"@id":"api-ms-win-core-appcompat-l1-1-1_NULL_THUNK_DATA"}

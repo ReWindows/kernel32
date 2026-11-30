@@ -1,10 +1,10 @@
 {"/rva":580528,"/size":0,"/vaddr":6443031472,"@id":"??_C@_04HEOBMJEH@?$AE?$AB?$AA?$AA@"}
 {"/rva":609456,"/size":0,"/vaddr":6443060400,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
 {"/rva":603040,"/size":0,"/vaddr":6443053984,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":566384,"/size":0,"/vaddr":6443017328,"@id":"??_C@_0CB@FKBBCIKN@Failed?5to?5allocate?5partial?5info@"}
+{"/rva":566288,"/size":0,"/vaddr":6443017232,"@id":"??_C@_0CB@FKBBCIKN@Failed?5to?5allocate?5partial?5info@"}
 {"/rva":608984,"/size":0,"/vaddr":6443059928,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
 {"/rva":582512,"/size":0,"/vaddr":6443033456,"@id":"??_C@_0CL@DJPCDGDC@SXS?3?5?$CFs?$CI?$CJ?5Null?5?$CFp?5or?5size?50x?$CFlx@"}
-{"/rva":611888,"/size":0,"/vaddr":6443062832,"@id":"??_C@_0EA@NDEIOECD@AslEnvGetProcessWowInfo?5failed?5@"}
+{"/rva":611872,"/size":0,"/vaddr":6443062816,"@id":"??_C@_0EA@NDEIOECD@AslEnvGetProcessWowInfo?5failed?5@"}
 {"/rva":596592,"/size":0,"/vaddr":6443047536,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuer@"}
 {"/rva":584128,"/size":0,"/vaddr":6443035072,"@id":"??_C@_1CA@HNCMOGDF@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
 {"/procedure_size":71,"/rva":7040,"/size":71,"/vaddr":6442457984,"@id":"AicpImpersonatingCrossSession"}
@@ -26,7 +26,7 @@
 {"/rva":305856,"/size":640,"/vaddr":6442756800,"@id":"UpdateResourceW"}
 {"/rva":87568,"/size":12,"/vaddr":6442538512,"@id":"WerSetFlagsWorker"}
 {"/rva":454612,"/size":180,"/vaddr":6442905556,"@id":"WerpGetFlags"}
-{"/rva":760396,"/size":0,"/vaddr":6443211340,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhwyzkrUoryfUlyquivUznwGEUhwyzkrkOlyq@sdbapi"}
+{"/rva":760392,"/size":0,"/vaddr":6443211336,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhwyzkrUoryfUlyquivUznwGEUhwyzkrkOlyq@sdbapi"}
 {"/rva":540584,"/size":0,"/vaddr":6442991528,"@id":"__imp_GetCommModemStatus"}
 {"/rva":544912,"/size":0,"/vaddr":6442995856,"@id":"__imp_GetCurrentProcess"}
 {"/rva":544976,"/size":0,"/vaddr":6442995920,"@id":"__imp_GetThreadPriority"}

@@ -1,18 +1,18 @@
-{"/rva":612656,"/size":0,"/vaddr":6443063600,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
+{"/rva":612608,"/size":0,"/vaddr":6443063552,"@id":"??_C@_0BA@MLBCOPLJ@SdbpReadTagData@"}
 {"/rva":608864,"/size":0,"/vaddr":6443059808,"@id":"??_C@_1BK@OCJLMIBB@?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAa?$AAl?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":371584,"/size":96,"/vaddr":6442822528,"@id":"AddLocalAlternateComputerNameA"}
 {"/rva":382160,"/size":512,"/vaddr":6442833104,"@id":"BackupGetSparseMap"}
 {"/rva":53528,"/size":280,"/vaddr":6442504472,"@id":"BaseDllFindKeyword"}
 {"/rva":330408,"/size":92,"/vaddr":6442781352,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
 {"/rva":25616,"/size":1540,"/vaddr":6442476560,"@id":"CreateActCtxWWorker"}
-{"/rva":673525,"/size":0,"/vaddr":6443124469,"@id":"DecodeSystemPointer"}
+{"/rva":673573,"/size":0,"/vaddr":6443124517,"@id":"DecodeSystemPointer"}
 {"/rva":242304,"/size":32,"/vaddr":6442693248,"@id":"EnumDateFormatsExExStub"}
 {"/rva":242720,"/size":32,"/vaddr":6442693664,"@id":"EnumSystemLocalesExStub"}
 {"/rva":43664,"/size":812,"/vaddr":6442494608,"@id":"GetComputerNameW"}
 {"/rva":134576,"/size":16,"/vaddr":6442585520,"@id":"GetConsoleScreenBufferInfo"}
 {"/rva":103584,"/size":0,"/vaddr":6442554528,"@id":"GetVersion"}
 {"/rva":158288,"/size":0,"/vaddr":6442609232,"@id":"GetWindowsDirectoryA"}
-{"/rva":691548,"/size":0,"/vaddr":6443142492,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":691596,"/size":0,"/vaddr":6443142540,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/rva":105536,"/size":32,"/vaddr":6442556480,"@id":"LocalSizeStub"}
 {"/rva":160512,"/size":48,"/vaddr":6442611456,"@id":"MoveFileExA"}
 {"/rva":317044,"/size":352,"/vaddr":6442767988,"@id":"NlsAnsiToUnicode"}
@@ -21,7 +21,7 @@
 {"/rva":145540,"/size":304,"/vaddr":6442596484,"@id":"SdbpCheckFromStringVersion"}
 {"/rva":519812,"/size":348,"/vaddr":6442970756,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":104608,"/size":32,"/vaddr":6442555552,"@id":"SetPriorityClassStub"}
-{"/rva":701591,"/size":0,"/vaddr":6443152535,"@id":"SetProcessDynamicEHContinuationTargets"}
+{"/rva":701639,"/size":0,"/vaddr":6443152583,"@id":"SetProcessDynamicEHContinuationTargets"}
 {"/rva":103136,"/size":0,"/vaddr":6442554080,"@id":"SetProcessShutdownParameters"}
 {"/rva":276000,"/size":128,"/vaddr":6442726944,"@id":"SetTapePosition"}
 {"/rva":762592,"/size":0,"/vaddr":6443213536,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUoryUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcache"}
@@ -31,5 +31,5 @@
 {"/rva":545472,"/size":0,"/vaddr":6442996416,"@id":"__imp_K32GetDeviceDriverBaseNameW"}
 {"/rva":548056,"/size":0,"/vaddr":6442999000,"@id":"__imp_NtUnmapViewOfSection"}
 {"/rva":548488,"/size":0,"/vaddr":6442999432,"@id":"__imp_RtlInitUnicodeStringEx"}
-{"/rva":620672,"/size":0,"/vaddr":6443071616,"@id":"__real@4042800000000000"}
+{"/rva":620720,"/size":0,"/vaddr":6443071664,"@id":"__real@4042800000000000"}
 {"/rva":761544,"/size":0,"/vaddr":6443212488,"@id":"gpTermsrvBuildSysIniPath"}

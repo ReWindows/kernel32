@@ -3,7 +3,7 @@
 {"/rva":610328,"/size":0,"/vaddr":6443061272,"@id":"??_C@_0CK@NDCMLJOK@AslpFileQuery16BitDescription?5f@"}
 {"/rva":608776,"/size":0,"/vaddr":6443059720,"@id":"??_C@_1BI@KBKGFMKH@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAn?$AAy?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":606552,"/size":0,"/vaddr":6443057496,"@id":"??_C@_1BK@JEOALCGP@?$AA?$CF?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":614928,"/size":0,"/vaddr":6443065872,"@id":"??_C@_1EM@CBGMHAB@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAS?$AAD@"}
+{"/rva":615136,"/size":0,"/vaddr":6443066080,"@id":"??_C@_1EM@CBGMHAB@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AAI?$AAN?$AAG?$AA_?$AAS?$AAD@"}
 {"/rva":38192,"/size":176,"/vaddr":6442489136,"@id":"AslPathBuildSignatureLongpath"}
 {"/rva":51584,"/size":400,"/vaddr":6442502528,"@id":"BaseDllCloseIniFileOnDisk"}
 {"/rva":364992,"/size":48,"/vaddr":6442815936,"@id":"BasepTpIoCleanupCallback"}
@@ -18,7 +18,7 @@
 {"/rva":527868,"/size":320,"/vaddr":6442978812,"@id":"IsCSVDisk"}
 {"/rva":81296,"/size":0,"/vaddr":6442532240,"@id":"LoadLibraryExW"}
 {"/rva":25184,"/size":76,"/vaddr":6442476128,"@id":"NlsInsertBidiMark"}
-{"/rva":708652,"/size":0,"/vaddr":6443159596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":708700,"/size":0,"/vaddr":6443159644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":540144,"/size":0,"/vaddr":6442991088,"@id":"__imp_GetStringTypeA"}
 {"/rva":542872,"/size":0,"/vaddr":6442993816,"@id":"__imp_GlobalLock"}
 {"/rva":546168,"/size":0,"/vaddr":6442997112,"@id":"__imp_QueryActCtxSettingsW"}

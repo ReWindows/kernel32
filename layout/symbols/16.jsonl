@@ -1,5 +1,5 @@
 {"/rva":448652,"/size":44,"/vaddr":6442899596,"@id":"??1?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@QEAA@XZ"}
-{"/rva":612920,"/size":0,"/vaddr":6443063864,"@id":"??_C@_0BD@COEPMOEJ@SdbGetStringTagPtr@"}
+{"/rva":612864,"/size":0,"/vaddr":6443063808,"@id":"??_C@_0BD@COEPMOEJ@SdbGetStringTagPtr@"}
 {"/rva":609544,"/size":0,"/vaddr":6443060488,"@id":"??_C@_0CC@HPCEKKIJ@AslpFileGetPeExportNameExeWrapp@"}
 {"/rva":593336,"/size":0,"/vaddr":6443044280,"@id":"??_C@_0CF@ILCOPMBJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":606928,"/size":0,"/vaddr":6443057872,"@id":"??_C@_0CI@KLEGFALM@AslEnvGetSystem32DirPathBuf?5fai@"}
@@ -18,4 +18,4 @@
 {"/rva":549872,"/size":0,"/vaddr":6443000816,"@id":"__imp_RtlQueryEnvironmentVariable_U"}
 {"/rva":549048,"/size":0,"/vaddr":6442999992,"@id":"__imp_RtlUnicodeToMultiByteSize"}
 {"/rva":544624,"/size":0,"/vaddr":6442995568,"@id":"__imp_SetEnvironmentVariableA"}
-{"/rva":621104,"/size":0,"/vaddr":6443072048,"@id":"__real@40704deb851eb852"}
+{"/rva":621152,"/size":0,"/vaddr":6443072096,"@id":"__real@40704deb851eb852"}

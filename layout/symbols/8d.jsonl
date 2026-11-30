@@ -1,5 +1,5 @@
 {"/rva":590904,"/size":0,"/vaddr":6443041848,"@id":"??_C@_0BJ@DHHOJICN@TermsrvUpdateAllUserMenu@"}
-{"/rva":568136,"/size":0,"/vaddr":6443019080,"@id":"??_C@_0BN@MAJDMDHG@Attribute?5size?5doesn?8t?5match@"}
+{"/rva":568176,"/size":0,"/vaddr":6443019120,"@id":"??_C@_0BN@MAJDMDHG@Attribute?5size?5doesn?8t?5match@"}
 {"/rva":588228,"/size":0,"/vaddr":6443039172,"@id":"??_C@_13IMODFHAA@?$AA?9@"}
 {"/rva":591480,"/size":0,"/vaddr":6443042424,"@id":"??_C@_1BM@CDOBDDEN@?$AAP?$AAa?$AAr?$AAe?$AAn?$AAt?$AAM?$AAo?$AAn?$AAi?$AAk?$AAe?$AAr@"}
 {"/rva":589240,"/size":0,"/vaddr":6443040184,"@id":"??_C@_1M@OAIKJHEO@?$AA?$DP?$AA?2?$AAU?$AAN?$AAC@"}
@@ -7,7 +7,7 @@
 {"/rva":760896,"/size":0,"/vaddr":6443211840,"@id":"BasepAppCertDllsList"}
 {"/rva":600720,"/size":0,"/vaddr":6443051664,"@id":"GUID_MSIMAIN_SDB"}
 {"/rva":371328,"/size":48,"/vaddr":6442822272,"@id":"GetAtomNameA"}
-{"/rva":683813,"/size":0,"/vaddr":6443134757,"@id":"GetPackageFamilyName"}
+{"/rva":683861,"/size":0,"/vaddr":6443134805,"@id":"GetPackageFamilyName"}
 {"/rva":17136,"/size":32,"/vaddr":6442468080,"@id":"GlobalAddAtomW"}
 {"/rva":101040,"/size":32,"/vaddr":6442551984,"@id":"GlobalMemoryStatusExStub"}
 {"/rva":330876,"/size":444,"/vaddr":6442781820,"@id":"GregorianToUmAlQura"}
@@ -16,7 +16,7 @@
 {"/rva":269872,"/size":112,"/vaddr":6442720816,"@id":"RegisterWowExec"}
 {"/rva":87360,"/size":32,"/vaddr":6442538304,"@id":"RtlLookupFunctionEntryStub"}
 {"/rva":522524,"/size":468,"/vaddr":6442973468,"@id":"SdbpOpenCompressedDatabase"}
-{"/rva":704689,"/size":0,"/vaddr":6443155633,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":704737,"/size":0,"/vaddr":6443155681,"@id":"TryAcquireSRWLockExclusive"}
 {"/rva":460472,"/size":527,"/vaddr":6442911416,"@id":"WerpRegisterRuntimeExceptionModule"}
 {"/rva":400160,"/size":112,"/vaddr":6442851104,"@id":"WritePrivateProfileStringA"}
 {"/procedure_size":178,"/rva":452492,"/size":178,"/vaddr":6442903436,"@id":"_DeleteElement"}

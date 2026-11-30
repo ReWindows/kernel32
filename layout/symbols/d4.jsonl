@@ -8,7 +8,7 @@
 {"/rva":242912,"/size":32,"/vaddr":6442693856,"@id":"FreeEnvironmentStringsAStub"}
 {"/rva":78544,"/size":0,"/vaddr":6442529488,"@id":"GetThreadLocale"}
 {"/rva":244656,"/size":32,"/vaddr":6442695600,"@id":"K32EnumPageFilesWStub"}
-{"/rva":692326,"/size":0,"/vaddr":6443143270,"@id":"MapViewOfFileFromApp"}
+{"/rva":692374,"/size":0,"/vaddr":6443143318,"@id":"MapViewOfFileFromApp"}
 {"/rva":406704,"/size":1362,"/vaddr":6442857648,"@id":"OpenFile"}
 {"/rva":245440,"/size":0,"/vaddr":6442696384,"@id":"PssQuerySnapshot"}
 {"/rva":73396,"/size":128,"/vaddr":6442524340,"@id":"SbGetContextDetailsByVersion"}
@@ -27,6 +27,6 @@
 {"/rva":547912,"/size":0,"/vaddr":6442998856,"@id":"__imp_TpAllocIoCompletion"}
 {"/rva":550224,"/size":0,"/vaddr":6443001168,"@id":"__imp_ZwQueryInformationFile"}
 {"/rva":548272,"/size":0,"/vaddr":6442999216,"@id":"__imp_toupper"}
-{"/rva":620888,"/size":0,"/vaddr":6443071832,"@id":"__real@4060980000000000"}
-{"/rva":621304,"/size":0,"/vaddr":6443072248,"@id":"__real@40a7b4e560418937"}
+{"/rva":620936,"/size":0,"/vaddr":6443071880,"@id":"__real@4060980000000000"}
+{"/rva":621352,"/size":0,"/vaddr":6443072296,"@id":"__real@40a7b4e560418937"}
 {"/rva":761896,"/size":0,"/vaddr":6443212840,"@id":"gpGetTermsrCompatFlags"}
