@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":336,"@id":"GetPackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353836,"/size":100,"@id":"BaseIsConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":448,"@id":"CreateMailslotW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356048,"/size":16,"@id":"CreateMutexExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273344,"/size":32,"@id":"K32QueryWorkingSetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543780,"/size":32,"@id":"LoadModule$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360604,"/size":20,"@id":"__imp_load_ReleasePackageVirtualizationContext"}
