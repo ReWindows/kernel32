@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355520,"/size":444,"@id":"BackupWriteLinkData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98940,"/size":124,"@id":"BasepCheckForElevatedCaller"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65380,"/size":52,"@id":"IsFusionFullySupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136096,"/size":16,"@id":"NlsUpdateLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475484,"/size":60,"@id":"SdbpCheckFromVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220640,"/size":16,"@id":"SetFileIoOverlappedRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246064,"/size":80,"@id":"SetTapeParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355168,"/size":444,"@id":"BackupWriteLinkData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99564,"/size":124,"@id":"BasepCheckForElevatedCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66004,"/size":52,"@id":"IsFusionFullySupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136720,"/size":16,"@id":"NlsUpdateLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475116,"/size":60,"@id":"SdbpCheckFromVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220288,"/size":16,"@id":"SetFileIoOverlappedRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245712,"/size":80,"@id":"SetTapeParameters"}
