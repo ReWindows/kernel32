@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":144,"@id":"GetPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54848,"/size":812,"@id":"BaseDllReadWriteIniFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417504,"/size":32,"@id":"DebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358208,"/size":512,"@id":"EnumerateLocalComputerNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521192,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284752,"/size":32,"@id":"FreeEnvironmentStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407296,"/size":16,"@id":"GetCurrentConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247424,"/size":32,"@id":"GetModuleHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400384,"/size":128,"@id":"InitAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87876,"/size":148,"@id":"IsValidGregorianDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266976,"/size":32,"@id":"OpenFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406576,"/size":16,"@id":"ReadConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361428,"/size":156,"@id":"SdbpFindMatcher"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289488,"/size":32,"@id":"VerLanguageNameW"}

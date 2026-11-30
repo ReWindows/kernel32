@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13760,"/size":112,"@id":"WerpNotifyLoadStringResourceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433536,"/size":64,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496052,"/size":76,"@id":"AslFileClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132176,"/size":640,"@id":"AslFileMappingCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403440,"/size":16,"@id":"CreateMutexExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278004,"/size":144,"@id":"GetMinSupportedCalendarYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252912,"/size":32,"@id":"GetModuleHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447852,"/size":180,"@id":"GetPersianSupportedDateRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419440,"/size":32,"@id":"K32EnumPageFilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210032,"/size":368,"@id":"Module32First"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533232,"/size":272,"@id":"SdbpGetFirstIndexedRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480224,"/size":288,"@id":"SetFirmwareEnvironmentVariableExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152992,"/size":352,"@id":"timeBeginPeriod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152256,"/size":96,"@id":"timeGetTime"}

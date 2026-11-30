@@ -1,2 +1,12 @@
-{"@id":"BuildCommDCBA","symbol_ids":["BuildCommDCBA","BuildCommDCBW","DebugSetProcessKillOnExit","GetPrivateProfileStructW","IsBadCodePtr","IsBadHugeReadPtr","IsBadHugeWritePtr","IsBadReadPtr","IsBadStringPtrA","IsBadStringPtrW","IsBadWritePtr","SetProcessDEPPolicy","WritePrivateProfileStructW"]}
-{"@id":"_initterm","symbol_ids":["_initterm"]}
+{"@id":"AdjustUmAlQuraMonths","symbol_ids":["AdjustUmAlQuraMonths"]}
+{"@id":"AslPathGetLongFileNameLongpath","symbol_ids":["AslPathGetLongFileNameLongpath"]}
+{"@id":"BaseDllWriteApplicationVariables","symbol_ids":["BaseDllWriteApplicationVariables"]}
+{"@id":"BasepAllocateActivationContextActivationBlock","symbol_ids":["BasepAllocateActivationContextActivationBlock"]}
+{"@id":"BasepGetTargetPlatformProperties","symbol_ids":["BasepGetTargetPlatformProperties"]}
+{"@id":"BuildCommDCBA","symbol_ids":["BuildCommDCBA"]}
+{"@id":"GetTempFileNameA","symbol_ids":["GetTempFileNameA"]}
+{"@id":"GetUserPreferredUILanguages","symbol_ids":["GetUserPreferredUILanguages","GetUserPreferredUILanguagesStub"]}
+{"@id":"IsPersianLeapDay","symbol_ids":["IsPersianLeapDay"]}
+{"@id":"NonInstallerDefault","symbol_ids":["NonInstallerDefault"]}
+{"@id":"SearchPathW","symbol_ids":["SearchPathW","SearchPathWStub"]}
+{"@id":"WerUnregisterMemoryBlock","symbol_ids":["WerUnregisterMemoryBlock","WerUnregisterMemoryBlockStub"]}

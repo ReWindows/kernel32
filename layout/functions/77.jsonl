@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":445744,"/size":64,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383036,"/size":19,"@id":"Advance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298608,"/size":32,"@id":"GetCPInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265440,"/size":64,"@id":"GetNamedPipeServerProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256704,"/size":20,"@id":"GetSystemInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102176,"/size":16,"@id":"GetSystemWindowsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488224,"/size":40,"@id":"Initialize16BitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233808,"/size":32,"@id":"IsWow64Process"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420896,"/size":32,"@id":"RegLoadKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139888,"/size":104,"@id":"SdbpCleanupLocalDatabaseSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407392,"/size":16,"@id":"SetConsoleNumberOfCommandsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252528,"/size":32,"@id":"SetErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":32,"@id":"SetThreadStackGuarantee"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293280,"/size":32,"@id":"SetThreadUILanguage"}
