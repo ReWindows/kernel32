@@ -1,8 +1,8 @@
-{"/rva":612568,"/size":0,"/vaddr":6443063512,"@id":"??_C@_0BI@GGKGBHLM@Error?5reading?5size?5data@"}
-{"/rva":614240,"/size":0,"/vaddr":6443065184,"@id":"??_C@_0DL@FBOPHJOL@Failed?5to?5create?5file?5mapping?5f@"}
-{"/rva":600320,"/size":0,"/vaddr":6443051264,"@id":"??_C@_0EC@HPPCIIHD@BasepIsRemovableMedia?3?5NtQueryV@"}
-{"/rva":589784,"/size":0,"/vaddr":6443040728,"@id":"??_C@_19LFKNNOGN@?$AA?2?$AAD?$AAf?$AAs@"}
-{"/rva":584496,"/size":0,"/vaddr":6443035440,"@id":"??_C@_1EA@FKNKBIGM@?$AAU?$AAs?$AAe?$AAr?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAP?$AAr?$AAo@"}
+{"/rva":612672,"/size":0,"/vaddr":6443063616,"@id":"??_C@_0BI@GGKGBHLM@Error?5reading?5size?5data@"}
+{"/rva":614512,"/size":0,"/vaddr":6443065456,"@id":"??_C@_0DL@FBOPHJOL@Failed?5to?5create?5file?5mapping?5f@"}
+{"/rva":600448,"/size":0,"/vaddr":6443051392,"@id":"??_C@_0EC@HPPCIIHD@BasepIsRemovableMedia?3?5NtQueryV@"}
+{"/rva":589912,"/size":0,"/vaddr":6443040856,"@id":"??_C@_19LFKNNOGN@?$AA?2?$AAD?$AAf?$AAs@"}
+{"/rva":584624,"/size":0,"/vaddr":6443035568,"@id":"??_C@_1EA@FKNKBIGM@?$AAU?$AAs?$AAe?$AAr?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAP?$AAr?$AAo@"}
 {"/rva":355812,"/size":36,"/vaddr":6442806756,"@id":"AddBytesToHash"}
 {"/rva":372992,"/size":116,"/vaddr":6442823936,"@id":"BaseEnumAltDnsFQHostnames"}
 {"/rva":157888,"/size":32,"/vaddr":6442608832,"@id":"CopyFile2Stub"}
@@ -10,9 +10,9 @@
 {"/rva":424880,"/size":361,"/vaddr":6442875824,"@id":"DosPathToSessionPathW"}
 {"/rva":102848,"/size":64,"/vaddr":6442553792,"@id":"GetProcessIoCounters"}
 {"/rva":244336,"/size":0,"/vaddr":6442695280,"@id":"GlobalFlags"}
-{"/rva":698785,"/size":0,"/vaddr":6443149729,"@id":"RtlIsEcCode"}
+{"/rva":698945,"/size":0,"/vaddr":6443149889,"@id":"RtlIsEcCode"}
 {"/rva":506912,"/size":116,"/vaddr":6442957856,"@id":"SdbGetBinaryTagData"}
-{"/rva":583296,"/size":0,"/vaddr":6443034240,"@id":"WebBladeDisallowedHashes"}
+{"/rva":583424,"/size":0,"/vaddr":6443034368,"@id":"WebBladeDisallowedHashes"}
 {"/rva":546976,"/size":0,"/vaddr":6442997920,"@id":"__imp_ChangeTimerQueueTimer"}
 {"/rva":550528,"/size":0,"/vaddr":6443001472,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":547840,"/size":0,"/vaddr":6442998784,"@id":"__imp_NtSetValueKey"}

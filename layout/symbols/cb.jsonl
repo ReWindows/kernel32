@@ -1,10 +1,10 @@
-{"/rva":613376,"/size":0,"/vaddr":6443064320,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
-{"/rva":603808,"/size":0,"/vaddr":6443054752,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":613552,"/size":0,"/vaddr":6443064496,"@id":"??_C@_0BN@OPBEPIGD@SdbpGetMappedStringFromTable@"}
+{"/rva":603936,"/size":0,"/vaddr":6443054880,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":564792,"/size":0,"/vaddr":6443015736,"@id":"??_C@_0CE@FAEPDLBG@Failed?5to?5allocate?5path?5string?5@"}
-{"/rva":607928,"/size":0,"/vaddr":6443058872,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
-{"/rva":596088,"/size":0,"/vaddr":6443047032,"@id":"??_C@_0DL@GHOHIKKH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
-{"/rva":569224,"/size":0,"/vaddr":6443020168,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
-{"/rva":588104,"/size":0,"/vaddr":6443039048,"@id":"?DaysToMonth365@GregorianCalendar@Calendars@Globalization@Windows@@0QBHB"}
+{"/rva":608056,"/size":0,"/vaddr":6443059000,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5@"}
+{"/rva":596216,"/size":0,"/vaddr":6443047160,"@id":"??_C@_0DL@GHOHIKKH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":569240,"/size":0,"/vaddr":6443020184,"@id":"??_C@_1BI@NLDFJKDE@?$AAp?$AAc?$AAa?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":588232,"/size":0,"/vaddr":6443039176,"@id":"?DaysToMonth365@GregorianCalendar@Calendars@Globalization@Windows@@0QBHB"}
 {"/rva":63640,"/size":124,"/vaddr":6442514584,"@id":"AslPathToSystemPathBuf"}
 {"/rva":242816,"/size":0,"/vaddr":6442693760,"@id":"EnumSystemCodePagesW"}
 {"/rva":442144,"/size":32,"/vaddr":6442893088,"@id":"GetConsoleKeyboardLayoutNameA"}
@@ -14,5 +14,5 @@
 {"/procedure_size":83,"/rva":88376,"/size":83,"/vaddr":6442539320,"@id":"StringCopyWorkerW"}
 {"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"__imp_ReleaseMutex"}
 {"/rva":542272,"/size":0,"/vaddr":6442993216,"@id":"__imp_SetFileInformationByHandle"}
-{"/rva":620408,"/size":0,"/vaddr":6443071352,"@id":"__real@3f60e66cb10342ab"}
+{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__real@3f60e66cb10342ab"}
 {"/rva":547136,"/size":0,"/vaddr":6442998080,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

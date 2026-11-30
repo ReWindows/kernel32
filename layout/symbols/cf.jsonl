@@ -1,8 +1,8 @@
 {"/rva":537680,"/size":0,"/vaddr":6442988624,"@id":"??_7PersianCalendar@Calendars@Globalization@Windows@@6B@"}
-{"/rva":612200,"/size":0,"/vaddr":6443063144,"@id":"??_C@_0BE@GPAGCIPD@Invalid?5tagid?50x?$CFlx@"}
-{"/rva":594040,"/size":0,"/vaddr":6443044984,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":611392,"/size":0,"/vaddr":6443062336,"@id":"??_C@_0DK@GKAIOMFA@ZwMapViewOfSection?5failed?5to?5ma@"}
-{"/rva":598144,"/size":0,"/vaddr":6443049088,"@id":"??_C@_0EG@FOCNEMJA@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5page@"}
+{"/rva":612328,"/size":0,"/vaddr":6443063272,"@id":"??_C@_0BE@GPAGCIPD@Invalid?5tagid?50x?$CFlx@"}
+{"/rva":594168,"/size":0,"/vaddr":6443045112,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":611520,"/size":0,"/vaddr":6443062464,"@id":"??_C@_0DK@GKAIOMFA@ZwMapViewOfSection?5failed?5to?5ma@"}
+{"/rva":598272,"/size":0,"/vaddr":6443049216,"@id":"??_C@_0EG@FOCNEMJA@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5page@"}
 {"/rva":7708,"/size":52,"/vaddr":6442458652,"@id":"?AicpAsyncCloseHandle@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":505708,"/size":120,"/vaddr":6442956652,"@id":"AslpFileLargeMapDelete"}
 {"/rva":100704,"/size":48,"/vaddr":6442551648,"@id":"AssignProcessToJobObject"}
@@ -25,7 +25,7 @@
 {"/rva":545496,"/size":0,"/vaddr":6442996440,"@id":"__imp_QueryFullProcessImageNameW"}
 {"/rva":549456,"/size":0,"/vaddr":6443000400,"@id":"__imp_RtlRaiseStatus"}
 {"/rva":548160,"/size":0,"/vaddr":6442999104,"@id":"__imp_swprintf_s"}
-{"/rva":621384,"/size":0,"/vaddr":6443072328,"@id":"__real@40d076c48b439581"}
+{"/rva":621544,"/size":0,"/vaddr":6443072488,"@id":"__real@40d076c48b439581"}
 {"/rva":121424,"/size":112,"/vaddr":6442572368,"@id":"timeGetDevCaps"}
 {"/rva":543000,"/size":0,"/vaddr":6442993944,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":648936,"/size":0,"/vaddr":6443099880,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":649096,"/size":0,"/vaddr":6443100040,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLB"}

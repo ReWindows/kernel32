@@ -1,6 +1,6 @@
 {"/rva":563056,"/size":0,"/vaddr":6443014000,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx@"}
-{"/rva":614472,"/size":0,"/vaddr":6443065416,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
-{"/rva":580864,"/size":0,"/vaddr":6443031808,"@id":"??_C@_1BI@CBOLNBDL@?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAV?$AAa?$AAl?$AAu?$AAe@"}
+{"/rva":614704,"/size":0,"/vaddr":6443065648,"@id":"??_C@_0BP@DEIGBGOF@Failed?5to?5read?5database?5header@"}
+{"/rva":580992,"/size":0,"/vaddr":6443031936,"@id":"??_C@_1BI@CBOLNBDL@?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAV?$AAa?$AAl?$AAu?$AAe@"}
 {"/rva":563280,"/size":0,"/vaddr":6443014224,"@id":"??_C@_1EO@OAMAPFNA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":231580,"/size":168,"/vaddr":6442682524,"@id":"ByteMatchGetAppendedDataOffset"}
 {"/rva":242144,"/size":32,"/vaddr":6442693088,"@id":"CreateSymbolicLinkWStub"}
@@ -12,8 +12,8 @@
 {"/rva":393196,"/size":60,"/vaddr":6442844140,"@id":"ResetAccessDate"}
 {"/rva":61160,"/size":76,"/vaddr":6442512104,"@id":"SdbTagIDToTagRef"}
 {"/rva":437920,"/size":48,"/vaddr":6442888864,"@id":"TermsrvRestoreKey"}
-{"/rva":584960,"/size":0,"/vaddr":6443035904,"@id":"YearsInfo"}
-{"/rva":708960,"/size":0,"/vaddr":6443159904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":585088,"/size":0,"/vaddr":6443036032,"@id":"YearsInfo"}
+{"/rva":709120,"/size":0,"/vaddr":6443160064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":547112,"/size":0,"/vaddr":6442998056,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":540392,"/size":0,"/vaddr":6442991336,"@id":"__imp_GetEraNameCountedString"}
 {"/rva":544192,"/size":0,"/vaddr":6442995136,"@id":"__imp_GetProcessWorkingSetSizeEx"}

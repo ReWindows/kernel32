@@ -1,8 +1,8 @@
-{"/rva":582368,"/size":0,"/vaddr":6443033312,"@id":"??_C@_07FJAMPEF@ODSR?$DNON@"}
-{"/rva":566656,"/size":0,"/vaddr":6443017600,"@id":"??_C@_0BO@CFMLEMPN@Failed?5to?5allocate?5stub?5path?4@"}
-{"/rva":607880,"/size":0,"/vaddr":6443058824,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
+{"/rva":582496,"/size":0,"/vaddr":6443033440,"@id":"??_C@_07FJAMPEF@ODSR?$DNON@"}
+{"/rva":566728,"/size":0,"/vaddr":6443017672,"@id":"??_C@_0BO@CFMLEMPN@Failed?5to?5allocate?5stub?5path?4@"}
+{"/rva":608008,"/size":0,"/vaddr":6443058952,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrapp@"}
 {"/rva":561848,"/size":0,"/vaddr":6443012792,"@id":"??_C@_1BI@LIHNICPI@?$AAT?$AAS?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
-{"/rva":592752,"/size":0,"/vaddr":6443043696,"@id":"??_C@_1LC@DBOHGNHO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":592880,"/size":0,"/vaddr":6443043824,"@id":"??_C@_1LC@DBOHGNHO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":349392,"/size":108,"/vaddr":6442800336,"@id":"?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/procedure_size":36,"/rva":150616,"/size":36,"/vaddr":6442601560,"@id":"BaseDllReadWriteIniFileOnDisk$fin$0"}
 {"/rva":411568,"/size":447,"/vaddr":6442862512,"@id":"BasepOpenFileForMove"}
@@ -14,8 +14,8 @@
 {"/rva":131200,"/size":12,"/vaddr":6442582144,"@id":"NtQueryValueKey"}
 {"/rva":140464,"/size":96,"/vaddr":6442591408,"@id":"SdbFindParentTagFromAncestors"}
 {"/rva":63904,"/size":144,"/vaddr":6442514848,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":708760,"/size":0,"/vaddr":6443159704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-2"}
-{"/rva":709280,"/size":0,"/vaddr":6443160224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":708920,"/size":0,"/vaddr":6443159864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-2"}
+{"/rva":709440,"/size":0,"/vaddr":6443160384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":544952,"/size":0,"/vaddr":6442995896,"@id":"__imp_OpenProcessToken"}
-{"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__real@4062f9999999999a"}
+{"/rva":621088,"/size":0,"/vaddr":6443072032,"@id":"__real@4062f9999999999a"}
 {"/rva":159824,"/size":0,"/vaddr":6442610768,"@id":"lstrcpyn"}

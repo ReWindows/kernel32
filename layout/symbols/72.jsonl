@@ -1,6 +1,6 @@
-{"/rva":600264,"/size":0,"/vaddr":6443051208,"@id":"??_C@_0DB@CADMPJLJ@WER?1ReportFault?3?$CFu?3?5ERROR?5Inval@"}
-{"/rva":613104,"/size":0,"/vaddr":6443064048,"@id":"??_C@_0EH@PNILNHFJ@InitOnceGetStringTableOffset?5su@"}
-{"/rva":617552,"/size":0,"/vaddr":6443068496,"@id":"??_C@_1CK@ILAJNKFE@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":600392,"/size":0,"/vaddr":6443051336,"@id":"??_C@_0DB@CADMPJLJ@WER?1ReportFault?3?$CFu?3?5ERROR?5Inval@"}
+{"/rva":613360,"/size":0,"/vaddr":6443064304,"@id":"??_C@_0EH@PNILNHFJ@InitOnceGetStringTableOffset?5su@"}
+{"/rva":617784,"/size":0,"/vaddr":6443068728,"@id":"??_C@_1CK@ILAJNKFE@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":88336,"/size":0,"/vaddr":6442539280,"@id":"?StringCchCopyW@@YAJPEA_W_KPEB_W@Z"}
 {"/rva":340476,"/size":88,"/vaddr":6442791420,"@id":"AdjustHijriDays"}
 {"/rva":45348,"/size":236,"/vaddr":6442496292,"@id":"AslPackageAliasEncode"}
@@ -15,8 +15,8 @@
 {"/rva":234176,"/size":32,"/vaddr":6442685120,"@id":"LocalCompact"}
 {"/rva":225904,"/size":64,"/vaddr":6442676848,"@id":"MIDL_user_allocate"}
 {"/rva":159024,"/size":32,"/vaddr":6442609968,"@id":"OpenFileByIdStub"}
-{"/rva":694360,"/size":0,"/vaddr":6443145304,"@id":"PrefetchVirtualMemory"}
-{"/rva":697656,"/size":0,"/vaddr":6443148600,"@id":"ReleaseSRWLockExclusive"}
+{"/rva":694520,"/size":0,"/vaddr":6443145464,"@id":"PrefetchVirtualMemory"}
+{"/rva":697816,"/size":0,"/vaddr":6443148760,"@id":"ReleaseSRWLockExclusive"}
 {"/rva":511232,"/size":384,"/vaddr":6442962176,"@id":"SdbpGetPathCustomSdbPreRS3"}
 {"/rva":350476,"/size":564,"/vaddr":6442801420,"@id":"SetUserGeoNameAndIdHelper"}
 {"/rva":249424,"/size":140,"/vaddr":6442700368,"@id":"Toolhelp32ReadProcessMemory"}
@@ -28,4 +28,4 @@
 {"/rva":550600,"/size":0,"/vaddr":6443001544,"@id":"__imp_floor"}
 {"/rva":136403,"/size":18,"/vaddr":6442587347,"@id":"__imp_load_RpcAsyncCancelCall"}
 {"/rva":78640,"/size":0,"/vaddr":6442529584,"@id":"lstrlen"}
-{"/rva":648312,"/size":0,"/vaddr":6443099256,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":648472,"/size":0,"/vaddr":6443099416,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLN"}

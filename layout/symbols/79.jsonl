@@ -1,7 +1,7 @@
-{"/rva":582264,"/size":0,"/vaddr":6443033208,"@id":"??_C@_01EOFPKCAF@?$EA@"}
-{"/rva":568024,"/size":0,"/vaddr":6443018968,"@id":"??_C@_0BK@EPBAEFNO@SdbpGetFirstIndexedRecord@"}
-{"/rva":582584,"/size":0,"/vaddr":6443033528,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchite@"}
-{"/rva":580208,"/size":0,"/vaddr":6443031152,"@id":"??_C@_1EM@NJFPDGIO@?$AAE?$AAX?$AAE?$AA?5?$AAd?$AA?8?$AAa?$AAu?$AAt?$AAo?$AA?9?$AAe?$AAx?$AAt?$AAr@"}
+{"/rva":582392,"/size":0,"/vaddr":6443033336,"@id":"??_C@_01EOFPKCAF@?$EA@"}
+{"/rva":567920,"/size":0,"/vaddr":6443018864,"@id":"??_C@_0BK@EPBAEFNO@SdbpGetFirstIndexedRecord@"}
+{"/rva":582712,"/size":0,"/vaddr":6443033656,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchite@"}
+{"/rva":580336,"/size":0,"/vaddr":6443031280,"@id":"??_C@_1EM@NJFPDGIO@?$AAE?$AAX?$AAE?$AA?5?$AAd?$AA?8?$AAa?$AAu?$AAt?$AAo?$AA?9?$AAe?$AAx?$AAt?$AAr@"}
 {"/rva":369984,"/size":128,"/vaddr":6442820928,"@id":"BasepAnsiStringToDynamicUnicodeString"}
 {"/rva":132112,"/size":16,"/vaddr":6442583056,"@id":"CompareFileTime"}
 {"/rva":157952,"/size":0,"/vaddr":6442608896,"@id":"ExpandEnvironmentStringsA"}
@@ -12,8 +12,8 @@
 {"/rva":428768,"/size":32,"/vaddr":6442879712,"@id":"SetFirmwareEnvironmentVariableA"}
 {"/rva":271680,"/size":36,"/vaddr":6442722624,"@id":"SetUmsThreadInformation"}
 {"/procedure_size":65,"/rva":434492,"/size":65,"/vaddr":6442885436,"@id":"StringLengthWorkerW"}
-{"/rva":580800,"/size":0,"/vaddr":6443031744,"@id":"WNF_NLS_GEOID_CHANGED"}
+{"/rva":580928,"/size":0,"/vaddr":6443031872,"@id":"WNF_NLS_GEOID_CHANGED"}
 {"/rva":543152,"/size":0,"/vaddr":6442994096,"@id":"__imp_EnumResourceLanguagesExA"}
 {"/rva":548128,"/size":0,"/vaddr":6442999072,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":708282,"/size":0,"/vaddr":6443159226,"@id":"__misaligned_access"}
-{"/rva":621176,"/size":0,"/vaddr":6443072120,"@id":"__real@4073a00000000000"}
+{"/rva":708442,"/size":0,"/vaddr":6443159386,"@id":"__misaligned_access"}
+{"/rva":621336,"/size":0,"/vaddr":6443072280,"@id":"__real@4073a00000000000"}

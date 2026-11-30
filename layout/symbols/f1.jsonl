@@ -1,8 +1,8 @@
-{"/rva":582268,"/size":0,"/vaddr":6443033212,"@id":"??_C@_03GMOBGHL@1?45@"}
-{"/rva":591376,"/size":0,"/vaddr":6443042320,"@id":"??_C@_0BH@NEGBEHAL@TermsrvOpenUserClasses@"}
+{"/rva":582396,"/size":0,"/vaddr":6443033340,"@id":"??_C@_03GMOBGHL@1?45@"}
+{"/rva":591504,"/size":0,"/vaddr":6443042448,"@id":"??_C@_0BH@NEGBEHAL@TermsrvOpenUserClasses@"}
 {"/rva":563624,"/size":0,"/vaddr":6443014568,"@id":"??_C@_0BO@CLDDHGMP@SXS?3?5?$CFs?$CI?$CJ?5empty?5lpSource?5?$CFls?6@"}
-{"/rva":581104,"/size":0,"/vaddr":6443032048,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
-{"/rva":615272,"/size":0,"/vaddr":6443066216,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
+{"/rva":581232,"/size":0,"/vaddr":6443032176,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
+{"/rva":615440,"/size":0,"/vaddr":6443066384,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
 {"/rva":240976,"/size":32,"/vaddr":6442691920,"@id":"AddScopedPolicyIDAceStub"}
 {"/procedure_size":70,"/rva":320156,"/size":70,"/vaddr":6442771100,"@id":"CopyLangDataFromReg"}
 {"/procedure_size":29,"/rva":412894,"/size":29,"/vaddr":6442863838,"@id":"DeleteFileTransactedW$fin$0"}
@@ -13,7 +13,7 @@
 {"/rva":508752,"/size":208,"/vaddr":6442959696,"@id":"SdbGetPathCustomSdb"}
 {"/rva":76496,"/size":104,"/vaddr":6442527440,"@id":"StringCbCopyW"}
 {"/rva":249008,"/size":0,"/vaddr":6442699952,"@id":"WerUnregisterAppLocalDump"}
-{"/rva":710620,"/size":0,"/vaddr":6443161564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
+{"/rva":710780,"/size":0,"/vaddr":6443161724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
 {"/rva":544656,"/size":0,"/vaddr":6442995600,"@id":"__imp_ExpandEnvironmentStringsA"}
 {"/rva":542224,"/size":0,"/vaddr":6442993168,"@id":"__imp_ReadFileScatter"}
 {"/rva":546904,"/size":0,"/vaddr":6442997848,"@id":"__imp_SetComputerNameA"}

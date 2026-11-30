@@ -1,6 +1,6 @@
-{"/rva":600400,"/size":0,"/vaddr":6443051344,"@id":"??_C@_0EJ@EPMEENNL@BasepIsRemovableMedia?3?5Host?5dev@"}
-{"/rva":598752,"/size":0,"/vaddr":6443049696,"@id":"??_C@_0EM@KGJIFJDO@WER?1ReportFault?3?$CFu?3?5ERROR?5Faile@"}
-{"/rva":588736,"/size":0,"/vaddr":6443039680,"@id":"??_C@_1BE@JGLKKBGB@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAI?$AAd@"}
+{"/rva":600528,"/size":0,"/vaddr":6443051472,"@id":"??_C@_0EJ@EPMEENNL@BasepIsRemovableMedia?3?5Host?5dev@"}
+{"/rva":598880,"/size":0,"/vaddr":6443049824,"@id":"??_C@_0EM@KGJIFJDO@WER?1ReportFault?3?$CFu?3?5ERROR?5Faile@"}
+{"/rva":588864,"/size":0,"/vaddr":6443039808,"@id":"??_C@_1BE@JGLKKBGB@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAI?$AAd@"}
 {"/rva":448888,"/size":88,"/vaddr":6442899832,"@id":"?Clear@ProcessInformation@wer@@QEAAXXZ"}
 {"/rva":349264,"/size":128,"/vaddr":6442800208,"@id":"?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":41628,"/size":248,"/vaddr":6442492572,"@id":"CompatCachepGetProcessCommandline"}
@@ -12,7 +12,7 @@
 {"/rva":245792,"/size":0,"/vaddr":6442696736,"@id":"PssWalkMarkerSetPosition"}
 {"/rva":97728,"/size":0,"/vaddr":6442548672,"@id":"SetEnvironmentVariableW"}
 {"/rva":248256,"/size":0,"/vaddr":6442699200,"@id":"SetFileApisToOEM"}
-{"/rva":710120,"/size":0,"/vaddr":6443161064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
+{"/rva":710280,"/size":0,"/vaddr":6443161224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
 {"/rva":541776,"/size":0,"/vaddr":6442992720,"@id":"__imp_FlsFree"}
 {"/rva":790680,"/size":0,"/vaddr":6443241624,"@id":"__imp_GetProcessesInVirtualizationContext"}
 {"/rva":548008,"/size":0,"/vaddr":6442998952,"@id":"__imp_LdrFindResourceEx_U"}
@@ -20,6 +20,6 @@
 {"/rva":549392,"/size":0,"/vaddr":6443000336,"@id":"__imp_NtSetEaFile"}
 {"/rva":546064,"/size":0,"/vaddr":6442997008,"@id":"__imp_RtlInstallFunctionTableCallback"}
 {"/rva":546376,"/size":0,"/vaddr":6442997320,"@id":"__imp_SleepEx"}
-{"/rva":621680,"/size":0,"/vaddr":6443072624,"@id":"__real@be8096dd18f8b401"}
-{"/rva":621688,"/size":0,"/vaddr":6443072632,"@id":"__real@bf7392189bd8383b"}
+{"/rva":621840,"/size":0,"/vaddr":6443072784,"@id":"__real@be8096dd18f8b401"}
+{"/rva":621848,"/size":0,"/vaddr":6443072792,"@id":"__real@bf7392189bd8383b"}
 {"/rva":761712,"/size":0,"/vaddr":6443212656,"@id":"rghLZFileTable"}

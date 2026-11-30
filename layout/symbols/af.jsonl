@@ -1,7 +1,7 @@
-{"/rva":590768,"/size":0,"/vaddr":6443041712,"@id":"??_C@_0BJ@DADJHEHA@TermsrvLogInstallIniFile@"}
-{"/rva":597984,"/size":0,"/vaddr":6443048928,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
+{"/rva":590896,"/size":0,"/vaddr":6443041840,"@id":"??_C@_0BJ@DADJHEHA@TermsrvLogInstallIniFile@"}
+{"/rva":598112,"/size":0,"/vaddr":6443049056,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
 {"/rva":560096,"/size":0,"/vaddr":6443011040,"@id":"??_C@_17OAIDBDBP@?$AAc?$AA?3?$AA?2@"}
-{"/rva":569200,"/size":0,"/vaddr":6443020144,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":569216,"/size":0,"/vaddr":6443020160,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":561816,"/size":0,"/vaddr":6443012760,"@id":"??_C@_1BO@LHGDFNDP@?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP?$AAa?$AAt?$AAh?$AAM?$AAo?$AAd?$AAe@"}
 {"/rva":336048,"/size":52,"/vaddr":6442786992,"@id":"?AdjustMonth@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHH@Z"}
 {"/rva":7040,"/size":0,"/vaddr":6442457984,"@id":"?AicpImpersonatingCrossSession@@YAHXZ"}
@@ -12,7 +12,7 @@
 {"/rva":102512,"/size":32,"/vaddr":6442553456,"@id":"GetLocaleInfoWStub"}
 {"/rva":338596,"/size":156,"/vaddr":6442789540,"@id":"GetPersianDaysInMonth"}
 {"/rva":133040,"/size":16,"/vaddr":6442583984,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":690153,"/size":0,"/vaddr":6443141097,"@id":"IsEnclaveTypeSupported"}
+{"/rva":690313,"/size":0,"/vaddr":6443141257,"@id":"IsEnclaveTypeSupported"}
 {"/rva":245168,"/size":32,"/vaddr":6442696112,"@id":"LCMapStringAStub"}
 {"/rva":87536,"/size":0,"/vaddr":6442538480,"@id":"ProcessIdToSessionId"}
 {"/rva":61236,"/size":68,"/vaddr":6442512180,"@id":"SdbpFindLocalDatabaseByPDB"}
@@ -22,7 +22,7 @@
 {"/rva":543544,"/size":0,"/vaddr":6442994488,"@id":"__imp_GetCPInfo"}
 {"/rva":545320,"/size":0,"/vaddr":6442996264,"@id":"__imp_SetProcessInformation"}
 {"/rva":547328,"/size":0,"/vaddr":6442998272,"@id":"__imp_Wow64DisableWow64FsRedirection"}
-{"/rva":621888,"/size":0,"/vaddr":6443072832,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
-{"/rva":760392,"/size":0,"/vaddr":6443211336,"@id":"g_ExpectedAlgorithm"}
+{"/rva":622048,"/size":0,"/vaddr":6443072992,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
+{"/rva":760380,"/size":0,"/vaddr":6443211324,"@id":"g_ExpectedAlgorithm"}
 {"/rva":761104,"/size":0,"/vaddr":6443212048,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
 {"/procedure_size":24,"/rva":162270,"/size":24,"/vaddr":6442613214,"@id":"lstrcatW$filt$0"}

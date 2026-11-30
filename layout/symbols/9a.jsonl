@@ -1,6 +1,6 @@
-{"/rva":590696,"/size":0,"/vaddr":6443041640,"@id":"??_C@_0BH@KFFDFILH@TermsrvBuildSysIniPath@"}
-{"/rva":566008,"/size":0,"/vaddr":6443016952,"@id":"??_C@_0BL@BHDEBEEE@Failed?5to?5query?5reg?5value?4@"}
-{"/rva":607344,"/size":0,"/vaddr":6443058288,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
+{"/rva":590824,"/size":0,"/vaddr":6443041768,"@id":"??_C@_0BH@KFFDFILH@TermsrvBuildSysIniPath@"}
+{"/rva":566088,"/size":0,"/vaddr":6443017032,"@id":"??_C@_0BL@BHDEBEEE@Failed?5to?5query?5reg?5value?4@"}
+{"/rva":607472,"/size":0,"/vaddr":6443058416,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
 {"/rva":563696,"/size":0,"/vaddr":6443014640,"@id":"??_C@_19BHIGINDB@?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":559024,"/size":0,"/vaddr":6443009968,"@id":"??_C@_1GM@MBFKIMOI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":67256,"/size":44,"/vaddr":6442518200,"@id":"AslImageFileToArchitecture"}
@@ -9,13 +9,13 @@
 {"/rva":78360,"/size":88,"/vaddr":6442529304,"@id":"BasepIsTestSigningEnabled"}
 {"/rva":271296,"/size":48,"/vaddr":6442722240,"@id":"DequeueUmsCompletionListItems"}
 {"/rva":349856,"/size":320,"/vaddr":6442800800,"@id":"EnumSystemGeoNames"}
-{"/rva":579048,"/size":0,"/vaddr":6443029992,"@id":"FREEFILEKEYINFO_NAME"}
+{"/rva":579176,"/size":0,"/vaddr":6443030120,"@id":"FREEFILEKEYINFO_NAME"}
 {"/rva":104320,"/size":32,"/vaddr":6442555264,"@id":"GetDynamicTimeZoneInformationStub"}
 {"/rva":423712,"/size":448,"/vaddr":6442874656,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/rva":103840,"/size":0,"/vaddr":6442554784,"@id":"K32GetModuleFileNameExW"}
-{"/rva":693052,"/size":0,"/vaddr":6443143996,"@id":"OfferVirtualMemory"}
+{"/rva":693212,"/size":0,"/vaddr":6443144156,"@id":"OfferVirtualMemory"}
 {"/rva":159280,"/size":0,"/vaddr":6442610224,"@id":"RegQueryValueExW"}
-{"/rva":698201,"/size":0,"/vaddr":6443149145,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":698361,"/size":0,"/vaddr":6443149305,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":134752,"/size":16,"/vaddr":6442585696,"@id":"ScrollConsoleScreenBufferW"}
 {"/rva":521952,"/size":136,"/vaddr":6442972896,"@id":"ShimExceptionHandler"}
 {"/procedure_size":438,"/rva":449392,"/size":438,"/vaddr":6442900336,"@id":"WerpAddRuntimeDllToPEB"}

@@ -1,9 +1,9 @@
-{"/rva":610024,"/size":0,"/vaddr":6443060968,"@id":"??_C@_0BI@CIECNOJK@AslpFileQueryExportName@"}
-{"/rva":567008,"/size":0,"/vaddr":6443017952,"@id":"??_C@_0BP@DKOOEOKM@Failed?5to?5check?5timestamp?5?$FL?$CFx?$FN@"}
-{"/rva":616968,"/size":0,"/vaddr":6443067912,"@id":"??_C@_0CB@LHPEPCLM@AslEnvExpandStrings2?5failed?5?$FL?$CFx@"}
-{"/rva":579432,"/size":0,"/vaddr":6443030376,"@id":"??_C@_0CD@IMEJCBCA@ThraexSoftware?4AstrumInstallWiz@"}
-{"/rva":600096,"/size":0,"/vaddr":6443051040,"@id":"??_C@_0FG@JOAIFOOP@WER?1ReportFault?3?$CFu?3?5ERROR?5RtlWe@"}
-{"/rva":590408,"/size":0,"/vaddr":6443041352,"@id":"??_C@_1DM@LKICNFFF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":610152,"/size":0,"/vaddr":6443061096,"@id":"??_C@_0BI@CIECNOJK@AslpFileQueryExportName@"}
+{"/rva":567064,"/size":0,"/vaddr":6443018008,"@id":"??_C@_0BP@DKOOEOKM@Failed?5to?5check?5timestamp?5?$FL?$CFx?$FN@"}
+{"/rva":617072,"/size":0,"/vaddr":6443068016,"@id":"??_C@_0CB@LHPEPCLM@AslEnvExpandStrings2?5failed?5?$FL?$CFx@"}
+{"/rva":579560,"/size":0,"/vaddr":6443030504,"@id":"??_C@_0CD@IMEJCBCA@ThraexSoftware?4AstrumInstallWiz@"}
+{"/rva":600224,"/size":0,"/vaddr":6443051168,"@id":"??_C@_0FG@JOAIFOOP@WER?1ReportFault?3?$CFu?3?5ERROR?5RtlWe@"}
+{"/rva":590536,"/size":0,"/vaddr":6443041480,"@id":"??_C@_1DM@LKICNFFF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":128400,"/size":0,"/vaddr":6442579344,"@id":"AddSIDToBoundaryDescriptor"}
 {"/rva":373108,"/size":192,"/vaddr":6442824052,"@id":"BaseGetMultiValueIndex"}
 {"/rva":128336,"/size":32,"/vaddr":6442579280,"@id":"CreatePrivateNamespaceWStub"}
@@ -26,7 +26,7 @@
 {"/rva":540728,"/size":0,"/vaddr":6442991672,"@id":"__imp_SetConsoleMode"}
 {"/rva":541408,"/size":0,"/vaddr":6442992352,"@id":"__imp_SetConsoleNumberOfCommandsW"}
 {"/rva":550352,"/size":0,"/vaddr":6443001296,"@id":"__imp_ZwMapViewOfSection"}
-{"/rva":621672,"/size":0,"/vaddr":6443072616,"@id":"__real@418392cd00000000"}
+{"/rva":621832,"/size":0,"/vaddr":6443072776,"@id":"__real@418392cd00000000"}
 {"/rva":381988,"/size":12,"/vaddr":6442832932,"@id":"_tlgDefineProvider_annotation__Tlgg_hNTVDMProviderProv"}
 {"/rva":540528,"/size":0,"/vaddr":6442991472,"@id":"api-ms-win-core-appcompat-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":547424,"/size":0,"/vaddr":6442998368,"@id":"api-ms-win-core-wow64-l1-1-3_NULL_THUNK_DATA"}

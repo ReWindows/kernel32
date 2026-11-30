@@ -1,9 +1,9 @@
-{"/rva":580620,"/size":0,"/vaddr":6443031564,"@id":"??_C@_04ODNMDDAK@ESIV@"}
+{"/rva":580748,"/size":0,"/vaddr":6443031692,"@id":"??_C@_04ODNMDDAK@ESIV@"}
 {"/rva":561508,"/size":0,"/vaddr":6443012452,"@id":"??_C@_06BKIGOAFJ@Enter?4@"}
-{"/rva":581072,"/size":0,"/vaddr":6443032016,"@id":"??_C@_0BO@CIJJMFHD@NtVdm64RaiseInvalid16BitError@"}
+{"/rva":581200,"/size":0,"/vaddr":6443032144,"@id":"??_C@_0BO@CIJJMFHD@NtVdm64RaiseInvalid16BitError@"}
 {"/rva":565040,"/size":0,"/vaddr":6443015984,"@id":"??_C@_0BP@EOBDJNOH@Failed?5to?5allocate?5sdb?5context@"}
-{"/rva":592240,"/size":0,"/vaddr":6443043184,"@id":"??_C@_1GI@PJFADLLG@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAs?$AAy?$AAs?$AAt?$AAe@"}
-{"/rva":566240,"/size":0,"/vaddr":6443017184,"@id":"??_C@_1LO@CIIALCBM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":592368,"/size":0,"/vaddr":6443043312,"@id":"??_C@_1GI@PJFADLLG@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAs?$AAy?$AAs?$AAt?$AAe@"}
+{"/rva":566128,"/size":0,"/vaddr":6443017072,"@id":"??_C@_1LO@CIIALCBM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":121248,"/size":16,"/vaddr":6442572192,"@id":"?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":278032,"/size":16,"/vaddr":6442728976,"@id":"ApplicationRecoveryInProgress"}
 {"/rva":483592,"/size":436,"/vaddr":6442934536,"@id":"AslpPathWildcardMakeLeaves"}
@@ -19,7 +19,7 @@
 {"/rva":246560,"/size":0,"/vaddr":6442697504,"@id":"RegEnumValueA"}
 {"/rva":61552,"/size":112,"/vaddr":6442512496,"@id":"SdbGetNextChild"}
 {"/rva":126576,"/size":32,"/vaddr":6442577520,"@id":"SetProcessAffinityUpdateModeStub"}
-{"/rva":709520,"/size":0,"/vaddr":6443160464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":709680,"/size":0,"/vaddr":6443160624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":542728,"/size":0,"/vaddr":6442993672,"@id":"__imp_CreateHardLinkA"}
 {"/rva":540160,"/size":0,"/vaddr":6442991104,"@id":"__imp_GetUserOverrideWord"}
 {"/rva":543720,"/size":0,"/vaddr":6442994664,"@id":"__imp_LCMapStringEx"}

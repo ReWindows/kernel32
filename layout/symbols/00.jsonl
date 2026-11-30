@@ -1,11 +1,11 @@
-{"/rva":591400,"/size":0,"/vaddr":6443042344,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
-{"/rva":607416,"/size":0,"/vaddr":6443058360,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
-{"/rva":567376,"/size":0,"/vaddr":6443018320,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
-{"/rva":608248,"/size":0,"/vaddr":6443059192,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
-{"/rva":572032,"/size":0,"/vaddr":6443022976,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
+{"/rva":591528,"/size":0,"/vaddr":6443042472,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
+{"/rva":607544,"/size":0,"/vaddr":6443058488,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
+{"/rva":567280,"/size":0,"/vaddr":6443018224,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
+{"/rva":608376,"/size":0,"/vaddr":6443059320,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
+{"/rva":572048,"/size":0,"/vaddr":6443022992,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":345500,"/size":240,"/vaddr":6442796444,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":121184,"/size":16,"/vaddr":6442572128,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":666774,"/size":0,"/vaddr":6443117718,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":666934,"/size":0,"/vaddr":6443117878,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":88,"/rva":274628,"/size":88,"/vaddr":6442725572,"@id":"ConvertParity"}
 {"/rva":134016,"/size":16,"/vaddr":6442584960,"@id":"DeleteFiber"}
 {"/rva":441968,"/size":176,"/vaddr":6442892912,"@id":"GetConsoleFontInfo"}
@@ -14,7 +14,7 @@
 {"/rva":247552,"/size":0,"/vaddr":6442698496,"@id":"RtlAddFunctionTable"}
 {"/rva":533008,"/size":0,"/vaddr":6442983952,"@id":"SbSupportedOsList"}
 {"/rva":519224,"/size":812,"/vaddr":6442970168,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":710080,"/size":0,"/vaddr":6443161024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":710240,"/size":0,"/vaddr":6443161184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":543928,"/size":0,"/vaddr":6442994872,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":544184,"/size":0,"/vaddr":6442995128,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":544512,"/size":0,"/vaddr":6442995456,"@id":"__imp_IsNormalizedString"}
@@ -22,5 +22,5 @@
 {"/rva":549592,"/size":0,"/vaddr":6443000536,"@id":"__imp_RtlPrefixUnicodeString"}
 {"/rva":543728,"/size":0,"/vaddr":6442994672,"@id":"__imp_SetCalendarInfoW"}
 {"/rva":135980,"/size":20,"/vaddr":6442586924,"@id":"__imp_load_DeactivatePackageVirtualizationContext"}
-{"/rva":587952,"/size":0,"/vaddr":6443038896,"@id":"wszAddHijriTempValue"}
+{"/rva":588080,"/size":0,"/vaddr":6443039024,"@id":"wszAddHijriTempValue"}
 {"/rva":547024,"/size":0,"/vaddr":6442997968,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}

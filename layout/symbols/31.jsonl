@@ -1,4 +1,4 @@
-{"/rva":613080,"/size":0,"/vaddr":6443064024,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
+{"/rva":613104,"/size":0,"/vaddr":6443064048,"@id":"??_C@_0BF@BCCGBNAE@No?5stringtable?5in?5DB@"}
 {"/rva":565432,"/size":0,"/vaddr":6443016376,"@id":"??_C@_0BG@LDNEOIAO@Can?8t?5convert?5tag?5ref@"}
 {"/rva":559360,"/size":0,"/vaddr":6443010304,"@id":"??_C@_1GM@EFHCHLHD@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":330156,"/size":88,"/vaddr":6442781100,"@id":"AbsoluteToUmAlQura"}
@@ -18,11 +18,11 @@
 {"/rva":327220,"/size":208,"/vaddr":6442778164,"@id":"IsGregorianLeapDay"}
 {"/rva":226192,"/size":288,"/vaddr":6442677136,"@id":"IsNativeVhdBoot"}
 {"/rva":232484,"/size":96,"/vaddr":6442683428,"@id":"LoadImageFile"}
-{"/rva":581328,"/size":0,"/vaddr":6443032272,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
+{"/rva":581456,"/size":0,"/vaddr":6443032400,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
 {"/rva":86640,"/size":20,"/vaddr":6442537584,"@id":"ReadProcessMemoryStub"}
 {"/rva":247632,"/size":32,"/vaddr":6442698576,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":140560,"/size":192,"/vaddr":6442591504,"@id":"SdbpFindFirstNamedTagHelper"}
 {"/rva":433792,"/size":312,"/vaddr":6442884736,"@id":"SetTermsrvAppInstallMode"}
-{"/rva":704304,"/size":0,"/vaddr":6443155248,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
+{"/rva":704464,"/size":0,"/vaddr":6443155408,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
 {"/rva":540064,"/size":0,"/vaddr":6442991008,"@id":"__imp_GetPtrCalDataArray"}
 {"/rva":542944,"/size":0,"/vaddr":6442993888,"@id":"__imp_GlobalUnlock"}

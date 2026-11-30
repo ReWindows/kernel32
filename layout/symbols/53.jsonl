@@ -1,10 +1,10 @@
-{"/rva":612376,"/size":0,"/vaddr":6443063320,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
-{"/rva":610872,"/size":0,"/vaddr":6443061816,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
+{"/rva":612528,"/size":0,"/vaddr":6443063472,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
+{"/rva":611000,"/size":0,"/vaddr":6443061944,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
 {"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
-{"/rva":599640,"/size":0,"/vaddr":6443050584,"@id":"??_C@_0DF@IONFOFH@WER?1ReportFault?3?$CFu?3?5ERROR?5MapVi@"}
+{"/rva":599768,"/size":0,"/vaddr":6443050712,"@id":"??_C@_0DF@IONFOFH@WER?1ReportFault?3?$CFu?3?5ERROR?5MapVi@"}
 {"/rva":494860,"/size":388,"/vaddr":6442945804,"@id":"AslpFileGetExeWrapper"}
 {"/rva":31488,"/size":116,"/vaddr":6442482432,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
-{"/rva":582992,"/size":0,"/vaddr":6443033936,"@id":"ComputeServerDisallowedHashes"}
+{"/rva":583120,"/size":0,"/vaddr":6443034064,"@id":"ComputeServerDisallowedHashes"}
 {"/rva":340856,"/size":104,"/vaddr":6442791800,"@id":"ConvertHijriDateTimeToSystemTime"}
 {"/rva":405584,"/size":192,"/vaddr":6442856528,"@id":"CopyFileExA"}
 {"/rva":13712,"/size":96,"/vaddr":6442464656,"@id":"CptpQuirkIsEnabledForPackage"}
@@ -13,10 +13,10 @@
 {"/rva":135184,"/size":16,"/vaddr":6442586128,"@id":"GetConsoleAliasExesW"}
 {"/rva":101040,"/size":0,"/vaddr":6442551984,"@id":"GlobalMemoryStatusEx"}
 {"/rva":131904,"/size":16,"/vaddr":6442582848,"@id":"OpenWaitableTimerW"}
-{"/rva":695973,"/size":0,"/vaddr":6443146917,"@id":"RaiseFailFastException"}
+{"/rva":696133,"/size":0,"/vaddr":6443147077,"@id":"RaiseFailFastException"}
 {"/rva":134912,"/size":16,"/vaddr":6442585856,"@id":"SetConsoleTitleW"}
 {"/rva":248944,"/size":0,"/vaddr":6442699888,"@id":"WerRegisterExcludedMemoryBlock"}
-{"/rva":709020,"/size":0,"/vaddr":6443159964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":709180,"/size":0,"/vaddr":6443160124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":543072,"/size":0,"/vaddr":6442994016,"@id":"__imp_CancelIo"}
 {"/rva":547000,"/size":0,"/vaddr":6442997944,"@id":"__imp_DeleteTimerQueueEx"}
 {"/rva":543360,"/size":0,"/vaddr":6442994304,"@id":"__imp_EnumResourceNamesW"}

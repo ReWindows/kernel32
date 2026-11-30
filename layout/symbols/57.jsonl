@@ -1,5 +1,5 @@
-{"/rva":600952,"/size":0,"/vaddr":6443051896,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
-{"/rva":614000,"/size":0,"/vaddr":6443064944,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
+{"/rva":601080,"/size":0,"/vaddr":6443052024,"@id":"??_C@_0BK@GEIFCLB@AslRegistryGetUInt32_UStr@"}
+{"/rva":614048,"/size":0,"/vaddr":6443064992,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past@"}
 {"/rva":332356,"/size":88,"/vaddr":6442783300,"@id":"AdjustHebrewDays"}
 {"/procedure_size":120,"/rva":7220,"/size":120,"/vaddr":6442458164,"@id":"AicpAsyncFinishCall"}
 {"/rva":102480,"/size":32,"/vaddr":6442553424,"@id":"AreFileApisANSIStub"}
@@ -19,6 +19,6 @@
 {"/rva":544928,"/size":0,"/vaddr":6442995872,"@id":"__imp_GetStartupInfoW"}
 {"/rva":545640,"/size":0,"/vaddr":6442996584,"@id":"__imp_QueryIdleProcessorCycleTime"}
 {"/rva":550376,"/size":0,"/vaddr":6443001320,"@id":"__imp_RtlGetVersion"}
-{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__real@4031000000000000"}
-{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__real@4063c00000000000"}
-{"/rva":621120,"/size":0,"/vaddr":6443072064,"@id":"__real@4070c00000000000"}
+{"/rva":620728,"/size":0,"/vaddr":6443071672,"@id":"__real@4031000000000000"}
+{"/rva":621104,"/size":0,"/vaddr":6443072048,"@id":"__real@4063c00000000000"}
+{"/rva":621280,"/size":0,"/vaddr":6443072224,"@id":"__real@4070c00000000000"}

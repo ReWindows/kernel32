@@ -1,9 +1,9 @@
-{"/rva":591256,"/size":0,"/vaddr":6443042200,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey@"}
-{"/rva":609128,"/size":0,"/vaddr":6443060072,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
-{"/rva":618976,"/size":0,"/vaddr":6443069920,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
-{"/rva":603176,"/size":0,"/vaddr":6443054120,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile@"}
+{"/rva":591384,"/size":0,"/vaddr":6443042328,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey@"}
+{"/rva":609256,"/size":0,"/vaddr":6443060200,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
+{"/rva":619216,"/size":0,"/vaddr":6443070160,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
+{"/rva":603304,"/size":0,"/vaddr":6443054248,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile@"}
 {"/rva":565672,"/size":0,"/vaddr":6443016616,"@id":"??_C@_0CA@IFEDNAHO@Can?8t?5find?5tag?5for?5tag?5ref?50x?$CFx@"}
-{"/rva":609920,"/size":0,"/vaddr":6443060864,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
+{"/rva":610048,"/size":0,"/vaddr":6443060992,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
 {"/rva":336296,"/size":88,"/vaddr":6442787240,"@id":"?GetDaysInMonth@PersianCalendar@Calendars@Globalization@Windows@@AEBAHHH@Z"}
 {"/procedure_size":34,"/rva":150398,"/size":34,"/vaddr":6442601342,"@id":"AicGetPackageActivationTokenForSxS$filt$0"}
 {"/rva":38824,"/size":332,"/vaddr":6442489768,"@id":"AslPathIsOnRemovableMedia"}
@@ -22,5 +22,5 @@
 {"/rva":547904,"/size":0,"/vaddr":6442998848,"@id":"__imp_EtwEventRegister"}
 {"/rva":545592,"/size":0,"/vaddr":6442996536,"@id":"__imp_K32EnumPageFilesW"}
 {"/rva":549720,"/size":0,"/vaddr":6443000664,"@id":"__imp_RtlCreateQueryDebugBuffer"}
-{"/rva":621448,"/size":0,"/vaddr":6443072392,"@id":"__real@40e0188ef837b4a2"}
-{"/rva":621600,"/size":0,"/vaddr":6443072544,"@id":"__real@40fa5dcb4bc6a7f0"}
+{"/rva":621608,"/size":0,"/vaddr":6443072552,"@id":"__real@40e0188ef837b4a2"}
+{"/rva":621760,"/size":0,"/vaddr":6443072704,"@id":"__real@40fa5dcb4bc6a7f0"}

@@ -1,5 +1,5 @@
-{"/rva":598216,"/size":0,"/vaddr":6443049160,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
-{"/rva":611136,"/size":0,"/vaddr":6443062080,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
+{"/rva":598344,"/size":0,"/vaddr":6443049288,"@id":"??_C@_0CM@MFJJEGOP@WER?1Heap?3?$CFu?3?5ERROR?5Failed?5to?5lo@"}
+{"/rva":611264,"/size":0,"/vaddr":6443062208,"@id":"??_C@_0CN@BPAIAFGD@AslFileMappingGetFileKindDetail@"}
 {"/rva":388012,"/size":244,"/vaddr":6442838956,"@id":"BackupTestRestartStream"}
 {"/rva":241360,"/size":32,"/vaddr":6442692304,"@id":"BaseUpdateAppcompatCacheStub"}
 {"/rva":368580,"/size":668,"/vaddr":6442819524,"@id":"BasepRegGetValue"}
@@ -15,7 +15,7 @@
 {"/rva":518628,"/size":596,"/vaddr":6442969572,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":228944,"/size":336,"/vaddr":6442679888,"@id":"SetFileShortNameW"}
 {"/rva":124688,"/size":0,"/vaddr":6442575632,"@id":"SetThreadIdealProcessor"}
-{"/rva":706473,"/size":0,"/vaddr":6443157417,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":706633,"/size":0,"/vaddr":6443157577,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":550696,"/size":0,"/vaddr":6443001640,"@id":"__guard_eh_cont_table"}
 {"/rva":540520,"/size":0,"/vaddr":6442991464,"@id":"__imp_BaseUpdateAppcompatCache"}
 {"/rva":548600,"/size":0,"/vaddr":6442999544,"@id":"__imp_LdrUnloadDll"}
