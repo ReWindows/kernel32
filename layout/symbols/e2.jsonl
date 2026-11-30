@@ -5,9 +5,9 @@
 {"/rva":507680,"/size":0,"/vaddr":6442958624,"@id":"??_C@_1BI@LCMGNPAJ@?$AAf?$AAr?$AAx?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
 {"/rva":94848,"/size":0,"/vaddr":6442545792,"@id":"CompareStringEx"}
 {"/rva":135104,"/size":16,"/vaddr":6442586048,"@id":"FindFirstFileExW"}
-{"/rva":281712,"/size":116,"/vaddr":6442732656,"@id":"GetDurationFormat"}
+{"/rva":282064,"/size":116,"/vaddr":6442733008,"@id":"GetDurationFormat"}
 {"/rva":123584,"/size":0,"/vaddr":6442574528,"@id":"GetTimeFormatW"}
-{"/rva":639028,"/size":0,"/vaddr":6443089972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":639060,"/size":0,"/vaddr":6443090004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":485048,"/size":0,"/vaddr":6442935992,"@id":"__imp_GetConsoleTitleW"}
 {"/rva":486456,"/size":0,"/vaddr":6442937400,"@id":"__imp_GetFileInformationByHandleEx"}
 {"/rva":493320,"/size":0,"/vaddr":6442944264,"@id":"__imp_NtUnlockFile"}

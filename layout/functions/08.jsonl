@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126064,"/size":8,"@id":"CreateThreadpoolIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":48,"@id":"DebugBreakProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218000,"/size":16,"@id":"K32GetDeviceDriverFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373312,"/size":48,"@id":"MoveFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280908,"/size":684,"@id":"NumberToHebrewLetter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":48,"@id":"DebugBreakProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218320,"/size":16,"@id":"K32GetDeviceDriverFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373392,"/size":48,"@id":"MoveFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281260,"/size":684,"@id":"NumberToHebrewLetter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52652,"/size":108,"@id":"SdbReadBinaryTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220256,"/size":16,"@id":"SetFileApisToANSI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220576,"/size":16,"@id":"SetFileApisToANSI"}

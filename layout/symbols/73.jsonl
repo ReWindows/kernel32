@@ -1,10 +1,10 @@
 {"/rva":543784,"/size":0,"/vaddr":6442994728,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribut@"}
 {"/rva":503516,"/size":0,"/vaddr":6442954460,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":547672,"/size":0,"/vaddr":6442998616,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4?$AA?$AA@"}
-{"/rva":454972,"/size":176,"/vaddr":6442905916,"@id":"AslpFileVerStringBlockGetValue"}
-{"/procedure_size":27,"/rva":224382,"/size":27,"/vaddr":6442675326,"@id":"CommConfigDialogA$fin$0"}
+{"/rva":455052,"/size":176,"/vaddr":6442905996,"@id":"AslpFileVerStringBlockGetValue"}
+{"/procedure_size":27,"/rva":224702,"/size":27,"/vaddr":6442675646,"@id":"CommConfigDialogA$fin$0"}
 {"/rva":134480,"/size":16,"/vaddr":6442585424,"@id":"CreateMutexW"}
-{"/rva":241040,"/size":48,"/vaddr":6442691984,"@id":"DeleteUmsCompletionList"}
+{"/rva":241360,"/size":48,"/vaddr":6442692304,"@id":"DeleteUmsCompletionList"}
 {"/rva":117328,"/size":16,"/vaddr":6442568272,"@id":"GetSystemInfoStub"}
 {"/rva":94640,"/size":0,"/vaddr":6442545584,"@id":"GetTickCount64"}
 {"/rva":491496,"/size":0,"/vaddr":6442942440,"@id":"__imp_RtlFindActivationContextSectionGuid"}

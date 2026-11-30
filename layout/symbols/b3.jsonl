@@ -2,14 +2,14 @@
 {"/rva":537896,"/size":0,"/vaddr":6442988840,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":530680,"/size":0,"/vaddr":6442981624,"@id":"??_C@_1CG@GCCGBKIE@?$AAW?$AAe?$AAr?$AAF?$AAa?$AAu?$AAl?$AAt?$AAS?$AAe?$AAc?$AAu?$AAr?$AAe?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":509216,"/size":0,"/vaddr":6442960160,"@id":"??_C@_1EM@NJFPDGIO@?$AAE?$AAX?$AAE?$AA?5?$AAd?$AA?8?$AAa?$AAu?$AAt?$AAo?$AA?9?$AAe?$AAx?$AAt?$AAr?$AAa?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAd?$AA?8?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS@"}
-{"/rva":264600,"/size":56,"/vaddr":6442715544,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
-{"/rva":438948,"/size":156,"/vaddr":6442889892,"@id":"AslStringSearchA"}
+{"/rva":264920,"/size":56,"/vaddr":6442715864,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
+{"/rva":439028,"/size":156,"/vaddr":6442889972,"@id":"AslStringSearchA"}
 {"/rva":95580,"/size":648,"/vaddr":6442546524,"@id":"BasepIsServiceSidBlocked"}
-{"/rva":369968,"/size":128,"/vaddr":6442820912,"@id":"CreateDirectoryExA"}
+{"/rva":370048,"/size":128,"/vaddr":6442820992,"@id":"CreateDirectoryExA"}
 {"/rva":129520,"/size":0,"/vaddr":6442580464,"@id":"GetCurrentActCtx"}
-{"/rva":218336,"/size":0,"/vaddr":6442669280,"@id":"NeedCurrentDirectoryForExePathA"}
-{"/rva":219424,"/size":0,"/vaddr":6442670368,"@id":"RegOpenKeyExA"}
-{"/rva":312624,"/size":24,"/vaddr":6442763568,"@id":"SetUserGeoName"}
+{"/rva":218656,"/size":0,"/vaddr":6442669600,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/rva":219744,"/size":0,"/vaddr":6442670688,"@id":"RegOpenKeyExA"}
+{"/rva":312704,"/size":24,"/vaddr":6442763648,"@id":"SetUserGeoName"}
 {"/rva":125168,"/size":16,"/vaddr":6442576112,"@id":"TerminateProcessStub"}
 {"/rva":490040,"/size":0,"/vaddr":6442940984,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"__imp_CsrClientCallServer"}
@@ -21,5 +21,5 @@
 {"/rva":492328,"/size":0,"/vaddr":6442943272,"@id":"__imp_RtlSubAuthoritySid"}
 {"/rva":491344,"/size":0,"/vaddr":6442942288,"@id":"__imp_RtlpConvertLCIDsToCultureNames"}
 {"/rva":493048,"/size":0,"/vaddr":6442943992,"@id":"__imp_wcsstr"}
-{"/rva":687632,"/size":0,"/vaddr":6443138576,"@id":"fhWin32File"}
+{"/rva":687648,"/size":0,"/vaddr":6443138592,"@id":"fhWin32File"}
 {"/rva":487056,"/size":0,"/vaddr":6442938000,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

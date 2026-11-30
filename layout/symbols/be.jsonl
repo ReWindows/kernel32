@@ -1,10 +1,10 @@
 {"/rva":537488,"/size":0,"/vaddr":6442988432,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSize@"}
 {"/rva":513256,"/size":0,"/vaddr":6442964200,"@id":"??_C@_1BI@CBOLNBDL@?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
-{"/rva":360556,"/size":732,"/vaddr":6442811500,"@id":"BaseDllWriteSection"}
-{"/rva":215744,"/size":0,"/vaddr":6442666688,"@id":"ContinueDebugEvent"}
-{"/rva":605314,"/size":0,"/vaddr":6443056258,"@id":"DisassociateCurrentThreadFromCallback"}
-{"/rva":216848,"/size":16,"/vaddr":6442667792,"@id":"FindNLSStringStub"}
-{"/rva":364224,"/size":80,"/vaddr":6442815168,"@id":"GetBinaryTypeA"}
+{"/rva":360636,"/size":732,"/vaddr":6442811580,"@id":"BaseDllWriteSection"}
+{"/rva":216080,"/size":0,"/vaddr":6442667024,"@id":"ContinueDebugEvent"}
+{"/rva":605346,"/size":0,"/vaddr":6443056290,"@id":"DisassociateCurrentThreadFromCallback"}
+{"/rva":217184,"/size":16,"/vaddr":6442668128,"@id":"FindNLSStringStub"}
+{"/rva":364304,"/size":80,"/vaddr":6442815248,"@id":"GetBinaryTypeA"}
 {"/rva":136224,"/size":16,"/vaddr":6442587168,"@id":"GetEnvironmentStringsA"}
 {"/rva":86640,"/size":1152,"/vaddr":6442537584,"@id":"GetShortPathNameW"}
 {"/rva":136544,"/size":16,"/vaddr":6442587488,"@id":"GetSystemWow64DirectoryW"}
@@ -12,7 +12,7 @@
 {"/rva":122720,"/size":128,"/vaddr":6442573664,"@id":"PowerClearRequest"}
 {"/rva":684764,"/size":0,"/vaddr":6443135708,"@id":"QuirksGlobalOverride"}
 {"/rva":124880,"/size":160,"/vaddr":6442575824,"@id":"SetDllDirectoryW"}
-{"/rva":347424,"/size":0,"/vaddr":6442798368,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
+{"/rva":347504,"/size":0,"/vaddr":6442798448,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
 {"/rva":687040,"/size":0,"/vaddr":6443137984,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuyzhvUdrmDCUxorvmgUwzbglmzUlyquivUznwGEUyzhvwooOlyq@kernel32"}
 {"/rva":486152,"/size":0,"/vaddr":6442937096,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":492256,"/size":0,"/vaddr":6442943200,"@id":"__imp_RtlWow64LogMessageInEventLogger"}
