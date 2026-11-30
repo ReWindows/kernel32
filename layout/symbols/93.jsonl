@@ -1,6 +1,6 @@
-{"/rva":77541,"/size":0,"/vaddr":6442528485,"@id":"CreateEnclave"}
-{"/rva":110565,"/size":0,"/vaddr":6442561509,"@id":"GetProfileSectionW"}
-{"/rva":135386,"/size":0,"/vaddr":6442586330,"@id":"ReclaimVirtualMemory"}
-{"/rva":150599,"/size":0,"/vaddr":6442601543,"@id":"SetupComm"}
+{"/rva":77739,"/size":0,"/vaddr":6442528683,"@id":"CreateEnclave"}
+{"/rva":110923,"/size":0,"/vaddr":6442561867,"@id":"GetProfileSectionW"}
+{"/rva":135744,"/size":0,"/vaddr":6442586688,"@id":"ReclaimVirtualMemory"}
+{"/rva":151085,"/size":0,"/vaddr":6442602029,"@id":"SetupComm"}
 {"/rva":6528,"/size":18,"/vaddr":6442457472,"@id":"__imp_load_FindPackagesByPackageFamily"}
 {"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

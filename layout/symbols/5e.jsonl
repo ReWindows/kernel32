@@ -1,8 +1,8 @@
-{"/rva":81854,"/size":0,"/vaddr":6442532798,"@id":"CreateWaitableTimerW"}
-{"/rva":82399,"/size":0,"/vaddr":6442533343,"@id":"DefineDosDeviceW"}
-{"/rva":87425,"/size":0,"/vaddr":6442538369,"@id":"EnumTimeFormatsEx"}
-{"/rva":93574,"/size":0,"/vaddr":6442544518,"@id":"GetActiveProcessorGroupCount"}
-{"/rva":94736,"/size":0,"/vaddr":6442545680,"@id":"GetCalendarInfoEx"}
+{"/rva":82104,"/size":0,"/vaddr":6442533048,"@id":"CreateWaitableTimerW"}
+{"/rva":82649,"/size":0,"/vaddr":6442533593,"@id":"DefineDosDeviceW"}
+{"/rva":87783,"/size":0,"/vaddr":6442538727,"@id":"EnumTimeFormatsEx"}
+{"/rva":93932,"/size":0,"/vaddr":6442544876,"@id":"GetActiveProcessorGroupCount"}
+{"/rva":95094,"/size":0,"/vaddr":6442546038,"@id":"GetCalendarInfoEx"}
 {"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"OpenPackageInfoByFullName"}
 {"/rva":54732,"/size":0,"/vaddr":6442505676,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_appmodel_runtime_l1_1_1_dll"}
 {"/rva":6383,"/size":0,"/vaddr":6442457327,"@id":"__tailMerge_api_ms_win_appmodel_runtime_l1_1_2_dll"}

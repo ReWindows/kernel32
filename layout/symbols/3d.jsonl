@@ -1,6 +1,6 @@
-{"/rva":79622,"/size":0,"/vaddr":6442530566,"@id":"CreateNamedPipeW"}
-{"/rva":83641,"/size":0,"/vaddr":6442534585,"@id":"DeviceIoControl"}
+{"/rva":79872,"/size":0,"/vaddr":6442530816,"@id":"CreateNamedPipeW"}
+{"/rva":83999,"/size":0,"/vaddr":6442534943,"@id":"DeviceIoControl"}
 {"/rva":16256,"/size":336,"/vaddr":6442467200,"@id":"GetPackagesByPackageFamily_Forwarder"}
-{"/rva":124645,"/size":0,"/vaddr":6442575589,"@id":"K32GetPerformanceInfo"}
-{"/rva":130597,"/size":0,"/vaddr":6442581541,"@id":"PostQueuedCompletionStatus"}
-{"/rva":161612,"/size":0,"/vaddr":6442612556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":125003,"/size":0,"/vaddr":6442575947,"@id":"K32GetPerformanceInfo"}
+{"/rva":130955,"/size":0,"/vaddr":6442581899,"@id":"PostQueuedCompletionStatus"}
+{"/rva":162096,"/size":0,"/vaddr":6442613040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}

@@ -1,6 +1,6 @@
-{"/rva":76941,"/size":0,"/vaddr":6442527885,"@id":"CreateBoundaryDescriptorA"}
-{"/rva":99374,"/size":0,"/vaddr":6442550318,"@id":"GetCurrentThread"}
+{"/rva":77011,"/size":0,"/vaddr":6442527955,"@id":"CreateBoundaryDescriptorA"}
+{"/rva":99732,"/size":0,"/vaddr":6442550676,"@id":"GetCurrentThread"}
 {"/rva":24944,"/size":48,"/vaddr":6442475888,"@id":"LocalHandle"}
-{"/rva":147130,"/size":0,"/vaddr":6442598074,"@id":"SetStdHandle"}
-{"/rva":159910,"/size":0,"/vaddr":6442610854,"@id":"ZombifyActCtx"}
+{"/rva":147616,"/size":0,"/vaddr":6442598560,"@id":"SetStdHandle"}
+{"/rva":160396,"/size":0,"/vaddr":6442611340,"@id":"ZombifyActCtx"}
 {"/rva":55408,"/size":0,"/vaddr":6442506352,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLN"}

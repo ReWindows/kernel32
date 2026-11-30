@@ -1,8 +1,8 @@
 {"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"GetUmsCompletionListEvent"}
-{"/rva":129485,"/size":0,"/vaddr":6442580429,"@id":"OpenPrivateNamespaceA"}
-{"/rva":140962,"/size":0,"/vaddr":6442591906,"@id":"SetComputerNameExW"}
-{"/rva":141856,"/size":0,"/vaddr":6442592800,"@id":"SetConsoleOutputCP"}
-{"/rva":144338,"/size":0,"/vaddr":6442595282,"@id":"SetFilePointerEx"}
+{"/rva":129843,"/size":0,"/vaddr":6442580787,"@id":"OpenPrivateNamespaceA"}
+{"/rva":141448,"/size":0,"/vaddr":6442592392,"@id":"SetComputerNameExW"}
+{"/rva":142342,"/size":0,"/vaddr":6442593286,"@id":"SetConsoleOutputCP"}
+{"/rva":144824,"/size":0,"/vaddr":6442595768,"@id":"SetFilePointerEx"}
 {"/rva":20896,"/size":0,"/vaddr":6442471840,"@id":"UpdateResourceW"}
 {"/rva":22832,"/size":0,"/vaddr":6442473776,"@id":"WerSetFlagsWorker"}
 {"/rva":37560,"/size":0,"/vaddr":6442488504,"@id":"__imp_GetCurrentProcess"}

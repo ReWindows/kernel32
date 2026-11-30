@@ -1,5 +1,5 @@
-{"/rva":88325,"/size":0,"/vaddr":6442539269,"@id":"ExpungeConsoleCommandHistoryW"}
-{"/rva":97522,"/size":0,"/vaddr":6442548466,"@id":"GetConsoleOriginalTitleA"}
+{"/rva":88683,"/size":0,"/vaddr":6442539627,"@id":"ExpungeConsoleCommandHistoryW"}
+{"/rva":97880,"/size":0,"/vaddr":6442548824,"@id":"GetConsoleOriginalTitleA"}
 {"/procedure_size":18,"/rva":31052,"/size":18,"/vaddr":6442481996,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":176304,"/size":0,"/vaddr":6442627248,"@id":"__imp_GetStagedPackagePathByFullName"}
-{"/rva":161092,"/size":0,"/vaddr":6442612036,"@id":"lstrcpynA"}
+{"/rva":161578,"/size":0,"/vaddr":6442612522,"@id":"lstrcpynA"}

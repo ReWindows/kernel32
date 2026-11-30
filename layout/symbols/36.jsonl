@@ -2,5 +2,5 @@
 {"/rva":10464,"/size":320,"/vaddr":6442461408,"@id":"AppPolicyGetWindowingModel_Forwarder"}
 {"/rva":26304,"/size":384,"/vaddr":6442477248,"@id":"DeleteUmsThreadContext_Forwarder"}
 {"/rva":21216,"/size":288,"/vaddr":6442472160,"@id":"GetApplicationRecoveryCallbackWorker_Forwarder"}
-{"/rva":115018,"/size":0,"/vaddr":6442565962,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/rva":115376,"/size":0,"/vaddr":6442566320,"@id":"GetThreadSelectedCpuSetMasks"}
 {"/rva":44264,"/size":0,"/vaddr":6442495208,"@id":"_TraceLoggingMetadata"}

@@ -1,8 +1,8 @@
-{"/rva":79433,"/size":0,"/vaddr":6442530377,"@id":"CreateMutexExW"}
-{"/rva":105300,"/size":0,"/vaddr":6442556244,"@id":"GetModuleHandleA"}
-{"/rva":123475,"/size":0,"/vaddr":6442574419,"@id":"K32EnumPageFilesW"}
-{"/rva":127594,"/size":0,"/vaddr":6442578538,"@id":"Module32First"}
-{"/rva":144627,"/size":0,"/vaddr":6442595571,"@id":"SetFirmwareEnvironmentVariableExA"}
+{"/rva":79683,"/size":0,"/vaddr":6442530627,"@id":"CreateMutexExW"}
+{"/rva":105658,"/size":0,"/vaddr":6442556602,"@id":"GetModuleHandleA"}
+{"/rva":123833,"/size":0,"/vaddr":6442574777,"@id":"K32EnumPageFilesW"}
+{"/rva":127952,"/size":0,"/vaddr":6442578896,"@id":"Module32First"}
+{"/rva":145113,"/size":0,"/vaddr":6442596057,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"WerpNotifyLoadStringResourceWorker"}
-{"/rva":161432,"/size":0,"/vaddr":6442612376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":161916,"/size":0,"/vaddr":6442612860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":176344,"/size":0,"/vaddr":6442627288,"@id":"api-ms-win-appmodel-runtime-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -1,7 +1,7 @@
-{"/rva":91885,"/size":0,"/vaddr":6442542829,"@id":"FlsGetValue2"}
-{"/rva":100449,"/size":0,"/vaddr":6442551393,"@id":"GetDriveTypeW"}
-{"/rva":114849,"/size":0,"/vaddr":6442565793,"@id":"GetThreadPriority"}
-{"/rva":140694,"/size":0,"/vaddr":6442591638,"@id":"SetCommTimeouts"}
-{"/rva":144825,"/size":0,"/vaddr":6442595769,"@id":"SetFirmwareEnvironmentVariableW"}
+{"/rva":92243,"/size":0,"/vaddr":6442543187,"@id":"FlsGetValue2"}
+{"/rva":100807,"/size":0,"/vaddr":6442551751,"@id":"GetDriveTypeW"}
+{"/rva":115207,"/size":0,"/vaddr":6442566151,"@id":"GetThreadPriority"}
+{"/rva":141180,"/size":0,"/vaddr":6442592124,"@id":"SetCommTimeouts"}
+{"/rva":145311,"/size":0,"/vaddr":6442596255,"@id":"SetFirmwareEnvironmentVariableW"}
 {"/rva":176264,"/size":0,"/vaddr":6442627208,"@id":"__imp_GetCurrentPackageId"}
 {"/rva":57288,"/size":0,"/vaddr":6442508232,"@id":"ext-ms-win-kernel32-updateresource-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,9 +1,9 @@
-{"/rva":73917,"/size":0,"/vaddr":6442524861,"@id":"CancelWaitableTimer"}
-{"/rva":89200,"/size":0,"/vaddr":6442540144,"@id":"FindActCtxSectionStringW"}
-{"/rva":99115,"/size":0,"/vaddr":6442550059,"@id":"GetCurrentProcessId"}
-{"/rva":100393,"/size":0,"/vaddr":6442551337,"@id":"GetDriveTypeA"}
-{"/rva":133179,"/size":0,"/vaddr":6442584123,"@id":"QueryMemoryResourceNotification"}
-{"/rva":144130,"/size":0,"/vaddr":6442595074,"@id":"SetFileInformationByHandle"}
-{"/rva":144452,"/size":0,"/vaddr":6442595396,"@id":"SetFileValidData"}
-{"/rva":153963,"/size":0,"/vaddr":6442604907,"@id":"VerSetConditionMask"}
+{"/rva":73987,"/size":0,"/vaddr":6442524931,"@id":"CancelWaitableTimer"}
+{"/rva":89558,"/size":0,"/vaddr":6442540502,"@id":"FindActCtxSectionStringW"}
+{"/rva":99473,"/size":0,"/vaddr":6442550417,"@id":"GetCurrentProcessId"}
+{"/rva":100751,"/size":0,"/vaddr":6442551695,"@id":"GetDriveTypeA"}
+{"/rva":133537,"/size":0,"/vaddr":6442584481,"@id":"QueryMemoryResourceNotification"}
+{"/rva":144616,"/size":0,"/vaddr":6442595560,"@id":"SetFileInformationByHandle"}
+{"/rva":144938,"/size":0,"/vaddr":6442595882,"@id":"SetFileValidData"}
+{"/rva":154449,"/size":0,"/vaddr":6442605393,"@id":"VerSetConditionMask"}
 {"/rva":37768,"/size":0,"/vaddr":6442488712,"@id":"__guard_dispatch_icall_fptr"}

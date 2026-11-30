@@ -1,10 +1,10 @@
-{"/rva":101020,"/size":0,"/vaddr":6442551964,"@id":"GetEnvironmentVariableA"}
-{"/rva":103875,"/size":0,"/vaddr":6442554819,"@id":"GetLocaleInfoA"}
-{"/rva":115273,"/size":0,"/vaddr":6442566217,"@id":"GetThreadTimes"}
+{"/rva":101378,"/size":0,"/vaddr":6442552322,"@id":"GetEnvironmentVariableA"}
+{"/rva":104233,"/size":0,"/vaddr":6442555177,"@id":"GetLocaleInfoA"}
+{"/rva":115631,"/size":0,"/vaddr":6442566575,"@id":"GetThreadTimes"}
 {"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsBadReadPtr"}
 {"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsBadStringPtrA"}
-{"/rva":138996,"/size":0,"/vaddr":6442589940,"@id":"RtlCaptureStackBackTrace"}
-{"/rva":149878,"/size":0,"/vaddr":6442600822,"@id":"SetUnhandledExceptionFilter"}
-{"/rva":155119,"/size":0,"/vaddr":6442606063,"@id":"WaitForDebugEventEx"}
-{"/rva":161712,"/size":0,"/vaddr":6442612656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":139482,"/size":0,"/vaddr":6442590426,"@id":"RtlCaptureStackBackTrace"}
+{"/rva":150364,"/size":0,"/vaddr":6442601308,"@id":"SetUnhandledExceptionFilter"}
+{"/rva":155605,"/size":0,"/vaddr":6442606549,"@id":"WaitForDebugEventEx"}
+{"/rva":162196,"/size":0,"/vaddr":6442613140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":176504,"/size":0,"/vaddr":6442627448,"@id":"ext-ms-win-kernel32-updateresource-l1-1-0_NULL_THUNK_DATA_DLA"}
