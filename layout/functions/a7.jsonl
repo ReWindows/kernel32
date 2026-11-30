@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":386820,"/size":236,"@id":"BackupTestRestartStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125744,"/size":1552,"@id":"BasepSetFileEncryptionCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137488,"/size":32,"@id":"CreateActCtxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152224,"/size":16,"@id":"CreateDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118496,"/size":112,"@id":"CreateProcessA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152896,"/size":16,"@id":"GetFinalPathNameByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244992,"/size":32,"@id":"IsNLSDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370476,"/size":132,"@id":"IsThisARootDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138768,"/size":48,"@id":"RegisterApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512448,"/size":596,"@id":"SdbpGetMatchingTextAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231952,"/size":336,"@id":"SetFileShortNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148672,"/size":32,"@id":"SetThreadIdealProcessor"}
