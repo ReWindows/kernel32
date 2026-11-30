@@ -1,0 +1,16 @@
+{"/rva":541760,"/size":0,"/vaddr":6442992704,"@id":"??_C@_0BP@NAHNFMLD@AslpPathWildcardAllocMatchNode?$AA@"}
+{"/rva":456304,"/size":240,"/vaddr":6442907248,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/rva":109664,"/size":496,"/vaddr":6442560608,"@id":"BaseReadAppCompatDataForProcessWorker"}
+{"/rva":606225,"/size":0,"/vaddr":6443057169,"@id":"CloseThreadpoolWork"}
+{"/rva":121856,"/size":16,"/vaddr":6442572800,"@id":"HeapSetInformationStub"}
+{"/rva":218240,"/size":0,"/vaddr":6442669184,"@id":"K32GetMappedFileNameW"}
+{"/rva":219616,"/size":0,"/vaddr":6442670560,"@id":"RegNotifyChangeKeyValue"}
+{"/rva":461732,"/size":268,"/vaddr":6442912676,"@id":"SdbpGetCustomSdbFileName"}
+{"/rva":113952,"/size":96,"/vaddr":6442564896,"@id":"SetFileCompletionNotificationModes"}
+{"/rva":39424,"/size":216,"/vaddr":6442490368,"@id":"StringCchCopyExW"}
+{"/procedure_size":22,"/rva":416234,"/size":22,"/vaddr":6442867178,"@id":"WerpUnregisterMemoryBlock$fin$0"}
+{"/rva":363232,"/size":96,"/vaddr":6442814176,"@id":"WritePrivateProfileSectionA"}
+{"/rva":642004,"/size":0,"/vaddr":6443092948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-1"}
+{"/rva":490872,"/size":0,"/vaddr":6442941816,"@id":"__imp_CancelIoEx"}
+{"/rva":492128,"/size":0,"/vaddr":6442943072,"@id":"__imp_ConnectNamedPipe"}
+{"/rva":496496,"/size":0,"/vaddr":6442947440,"@id":"__imp_RtlAcquireSRWLockExclusive"}

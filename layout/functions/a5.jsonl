@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":443990,"/size":40,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61620,"/size":332,"@id":"BaseCheckDetectionMethods"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339272,"/size":252,"@id":"BaseCreateMultiValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102944,"/size":16,"@id":"BasepNotifyLoadStringResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248464,"/size":48,"@id":"BasepReportFault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216624,"/size":16,"@id":"EnterSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":16,"@id":"FindStringOrdinal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399636,"/size":88,"@id":"FreeGlobalBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134176,"/size":16,"@id":"GetTempPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217872,"/size":16,"@id":"HeapLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292732,"/size":88,"@id":"IsGregBasedLeapYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424336,"/size":660,"@id":"QuirkIsEnabledForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90624,"/size":16,"@id":"ResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471908,"/size":852,"@id":"SdbpResolveMatchingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81872,"/size":360,"@id":"SortChangeCase"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":215632,"/size":16,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29516,"/size":100,"@id":"AslFileMappingDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33724,"/size":132,"@id":"AslFileMappingEnsureMappedAs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107312,"/size":80,"@id":"BaseElevationPostProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116168,"/size":520,"@id":"BasePrepareReasonContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344400,"/size":460,"@id":"BasepIterateOverVolumeDeviceNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117216,"/size":16,"@id":"GetFileMUIPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125088,"/size":16,"@id":"GetProductInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364800,"/size":493,"@id":"GetShortPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217664,"/size":16,"@id":"GetSystemDefaultLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128752,"/size":16,"@id":"IdnToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":128,"@id":"ResourceDataMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207216,"/size":288,"@id":"SetFileBandwidthReservation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40492,"/size":212,"@id":"StringCchCatW"}
