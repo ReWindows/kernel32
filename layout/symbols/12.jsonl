@@ -3,13 +3,13 @@
 {"/rva":536672,"/size":0,"/vaddr":6442987616,"@id":"??_C@_0DK@GKAIOMFA@ZwMapViewOfSection?5failed?5to?5map@"}
 {"/rva":531072,"/size":0,"/vaddr":6442982016,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4?$AA?$AA@"}
 {"/rva":130832,"/size":0,"/vaddr":6442581776,"@id":"AddRefActCtx"}
-{"/rva":433628,"/size":220,"/vaddr":6442884572,"@id":"AslRegistryGetUInt32_UStr"}
+{"/rva":433692,"/size":220,"/vaddr":6442884636,"@id":"AslRegistryGetUInt32_UStr"}
 {"/rva":142320,"/size":16,"/vaddr":6442593264,"@id":"ClearCommError"}
 {"/rva":142384,"/size":16,"/vaddr":6442593328,"@id":"GetCommModemStatus"}
 {"/rva":141360,"/size":16,"/vaddr":6442592304,"@id":"GetDiskFreeSpaceExA"}
 {"/rva":128464,"/size":16,"/vaddr":6442579408,"@id":"InitializeContextStub"}
 {"/rva":71088,"/size":384,"/vaddr":6442522032,"@id":"InternalGetAtomName"}
-{"/rva":226192,"/size":0,"/vaddr":6442677136,"@id":"PssFreeSnapshot"}
+{"/rva":226512,"/size":0,"/vaddr":6442677456,"@id":"PssFreeSnapshot"}
 {"/rva":497512,"/size":0,"/vaddr":6442948456,"@id":"QUIRKS_DEBUG_EVENT"}
 {"/rva":128752,"/size":16,"/vaddr":6442579696,"@id":"RegNotifyChangeKeyValueStub"}
 {"/rva":482840,"/size":0,"/vaddr":6442933784,"@id":"__imp_EnumCalendarInfoW"}

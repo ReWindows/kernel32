@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":309928,"/size":76,"@id":"AdjustHijriDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309992,"/size":76,"@id":"AdjustHijriDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53220,"/size":220,"@id":"AslPackageAliasEncode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223344,"/size":16,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402452,"/size":80,"@id":"CopyDateTimeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223680,"/size":16,"@id":"CheckTokenCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402516,"/size":80,"@id":"CopyDateTimeStamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140098,"/size":6,"@id":"DbgPrintEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141152,"/size":16,"@id":"FindFirstFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81856,"/size":1512,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359840,"/size":124,"@id":"GrowBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289648,"/size":377,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228608,"/size":116,"@id":"Toolhelp32ReadProcessMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359904,"/size":124,"@id":"GrowBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290000,"/size":377,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228928,"/size":116,"@id":"Toolhelp32ReadProcessMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110208,"/size":16,"@id":"lstrlen"}

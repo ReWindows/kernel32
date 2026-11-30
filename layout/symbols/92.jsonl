@@ -4,10 +4,10 @@
 {"/rva":506144,"/size":0,"/vaddr":6442957088,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AA?$AA@"}
 {"/rva":534664,"/size":0,"/vaddr":6442985608,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAE?$AA4?$AA?2?$AA?$AA@"}
 {"/rva":48176,"/size":1204,"/vaddr":6442499120,"@id":"BasepConstructSxsCreateProcessMessage"}
-{"/rva":378960,"/size":144,"/vaddr":6442829904,"@id":"DefineDosDeviceA"}
-{"/rva":599706,"/size":0,"/vaddr":6443050650,"@id":"FindFirstStreamW"}
+{"/rva":379024,"/size":144,"/vaddr":6442829968,"@id":"DefineDosDeviceA"}
+{"/rva":599722,"/size":0,"/vaddr":6443050666,"@id":"FindFirstStreamW"}
 {"/rva":28448,"/size":480,"/vaddr":6442479392,"@id":"GetCalendarDateFormatEx"}
-{"/rva":397696,"/size":80,"/vaddr":6442848640,"@id":"GetConsoleDisplayMode"}
+{"/rva":397760,"/size":80,"/vaddr":6442848704,"@id":"GetConsoleDisplayMode"}
 {"/rva":141984,"/size":16,"/vaddr":6442592928,"@id":"SetFileAttributesW"}
 {"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"WriteConsoleA"}
 {"/rva":482520,"/size":0,"/vaddr":6442933464,"@id":"__imp_GetCalendarInfoW"}

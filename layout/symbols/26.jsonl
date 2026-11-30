@@ -3,10 +3,10 @@
 {"/rva":519832,"/size":0,"/vaddr":6442970776,"@id":"??_C@_0CE@IOGMNIPL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":516820,"/size":0,"/vaddr":6442967764,"@id":"??_C@_13ENNFDPBH@?$AA_?$AA?$AA@"}
 {"/rva":515168,"/size":0,"/vaddr":6442966112,"@id":"??_C@_19LFKNNOGN@?$AA?2?$AAD?$AAf?$AAs?$AA?$AA@"}
-{"/rva":271708,"/size":388,"/vaddr":6442722652,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
-{"/rva":272768,"/size":260,"/vaddr":6442723712,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/rva":440236,"/size":444,"/vaddr":6442891180,"@id":"AslFileMappingGetFileKindDetail"}
-{"/rva":223168,"/size":16,"/vaddr":6442674112,"@id":"BaseCheckAppcompatCacheStub"}
+{"/rva":272028,"/size":388,"/vaddr":6442722972,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
+{"/rva":273088,"/size":260,"/vaddr":6442724032,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
+{"/rva":440300,"/size":444,"/vaddr":6442891244,"@id":"AslFileMappingGetFileKindDetail"}
+{"/rva":223504,"/size":16,"/vaddr":6442674448,"@id":"BaseCheckAppcompatCacheStub"}
 {"/rva":140432,"/size":16,"/vaddr":6442591376,"@id":"CancelWaitableTimer"}
 {"/rva":126592,"/size":0,"/vaddr":6442577536,"@id":"FindActCtxSectionStringW"}
 {"/rva":70592,"/size":116,"/vaddr":6442521536,"@id":"FindActCtxSectionStringWWorker"}
@@ -16,10 +16,10 @@
 {"/rva":506160,"/size":0,"/vaddr":6442957104,"@id":"GregorianDaysToMonth366"}
 {"/rva":139104,"/size":0,"/vaddr":6442590048,"@id":"QueryMemoryResourceNotification"}
 {"/rva":61296,"/size":88,"/vaddr":6442512240,"@id":"SdbpInitializeMatchers"}
-{"/rva":467024,"/size":20,"/vaddr":6442917968,"@id":"SdbpMatchOne"}
+{"/rva":467088,"/size":20,"/vaddr":6442918032,"@id":"SdbpMatchOne"}
 {"/rva":142000,"/size":16,"/vaddr":6442592944,"@id":"SetFileInformationByHandle"}
 {"/rva":142064,"/size":16,"/vaddr":6442593008,"@id":"SetFileValidData"}
-{"/rva":626397,"/size":0,"/vaddr":6443077341,"@id":"VerSetConditionMask"}
+{"/rva":626413,"/size":0,"/vaddr":6443077357,"@id":"VerSetConditionMask"}
 {"/rva":489456,"/size":0,"/vaddr":6442940400,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":481600,"/size":0,"/vaddr":6442932544,"@id":"__imp_GetVolumeInformationA"}
 {"/rva":488816,"/size":0,"/vaddr":6442939760,"@id":"__imp_NtQueryFullAttributesFile"}

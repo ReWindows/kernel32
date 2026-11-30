@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":16,"@id":"?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92384,"/size":192,"@id":"CompatCachepSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395288,"/size":120,"@id":"ExpungeConsoleCommandHistoryInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395352,"/size":120,"@id":"ExpungeConsoleCommandHistoryInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112288,"/size":96,"@id":"OpenMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140688,"/size":16,"@id":"OpenMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375488,"/size":1012,"@id":"PrivMoveFileIdentityW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226560,"/size":16,"@id":"RegDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375552,"/size":1012,"@id":"PrivMoveFileIdentityW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226880,"/size":16,"@id":"RegDeleteValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143520,"/size":16,"@id":"SetConsoleWindowInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144784,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145120,"/size":32,"@id":"__GSHandlerCheck"}

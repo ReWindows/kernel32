@@ -3,9 +3,9 @@
 {"/rva":510376,"/size":0,"/vaddr":6442961320,"@id":"??_C@_0BO@OEKMNOJM@WTHelperProvDataFromStateData?$AA@"}
 {"/rva":103664,"/size":0,"/vaddr":6442554608,"@id":"CompareStringEx"}
 {"/rva":141168,"/size":16,"/vaddr":6442592112,"@id":"FindFirstFileExW"}
-{"/rva":288704,"/size":116,"/vaddr":6442739648,"@id":"GetDurationFormat"}
+{"/rva":289056,"/size":116,"/vaddr":6442740000,"@id":"GetDurationFormat"}
 {"/rva":126016,"/size":0,"/vaddr":6442576960,"@id":"GetTimeFormatW"}
-{"/rva":630496,"/size":0,"/vaddr":6443081440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
+{"/rva":630512,"/size":0,"/vaddr":6443081456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":480344,"/size":0,"/vaddr":6442931288,"@id":"__imp_GetConsoleTitleW"}
 {"/rva":481728,"/size":0,"/vaddr":6442932672,"@id":"__imp_GetFileInformationByHandleEx"}
 {"/rva":488440,"/size":0,"/vaddr":6442939384,"@id":"__imp_NtUnlockFile"}

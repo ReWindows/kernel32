@@ -3,10 +3,10 @@
 {"/rva":120208,"/size":8,"/vaddr":6442571152,"@id":"EnumCalendarInfoExExStub"}
 {"/rva":477024,"/size":0,"/vaddr":6442927968,"@id":"ModernFakeExePathSuffix"}
 {"/rva":143248,"/size":16,"/vaddr":6442594192,"@id":"PeekConsoleInputW"}
-{"/rva":226368,"/size":16,"/vaddr":6442677312,"@id":"QueryProcessAffinityUpdateModeStub"}
-{"/rva":431792,"/size":320,"/vaddr":6442882736,"@id":"QuirkIsEnabled2Worker"}
-{"/rva":385792,"/size":64,"/vaddr":6442836736,"@id":"SetProcessAffinityMask"}
-{"/rva":227872,"/size":16,"/vaddr":6442678816,"@id":"SetProcessPreferredUILanguagesStub"}
+{"/rva":226688,"/size":16,"/vaddr":6442677632,"@id":"QueryProcessAffinityUpdateModeStub"}
+{"/rva":431856,"/size":320,"/vaddr":6442882800,"@id":"QuirkIsEnabled2Worker"}
+{"/rva":385856,"/size":64,"/vaddr":6442836800,"@id":"SetProcessAffinityMask"}
+{"/rva":228192,"/size":16,"/vaddr":6442679136,"@id":"SetProcessPreferredUILanguagesStub"}
 {"/rva":481408,"/size":0,"/vaddr":6442932352,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":488456,"/size":0,"/vaddr":6442939400,"@id":"__imp_NtReadFile"}
 {"/rva":488224,"/size":0,"/vaddr":6442939168,"@id":"__imp_NtTerminateJobObject"}

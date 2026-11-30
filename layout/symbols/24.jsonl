@@ -6,11 +6,11 @@
 {"/rva":531152,"/size":0,"/vaddr":6442982096,"@id":"??_C@_1HM@GHDLPNLE@?$AA?$HL?$AA?$CF?$AA0?$AA8?$AAl?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAh?$AAx?$AA?9?$AA?$CF?$AA0?$AA4?$AAh?$AAx?$AA?9?$AA?$CF?$AA0?$AA2?$AAh?$AAx?$AA?$CF?$AA0?$AA2?$AAh?$AAx?$AA?9?$AA?$CF?$AA0@"}
 {"/rva":475280,"/size":0,"/vaddr":6442926224,"@id":"BaseDllIniSoftwareKeyPath"}
 {"/rva":141248,"/size":16,"/vaddr":6442592192,"@id":"FindNextFileA"}
-{"/rva":381728,"/size":16,"/vaddr":6442832672,"@id":"FindNextVolumeMountPointW"}
-{"/rva":224544,"/size":0,"/vaddr":6442675488,"@id":"GetAppContainerNamedObjectPath"}
+{"/rva":381792,"/size":16,"/vaddr":6442832736,"@id":"FindNextVolumeMountPointW"}
+{"/rva":224880,"/size":0,"/vaddr":6442675824,"@id":"GetAppContainerNamedObjectPath"}
 {"/rva":75984,"/size":32,"/vaddr":6442526928,"@id":"GlobalAddAtomA"}
 {"/rva":142016,"/size":16,"/vaddr":6442592960,"@id":"SetFilePointer"}
-{"/rva":349232,"/size":484,"/vaddr":6442800176,"@id":"SetIoRateControlInformationJobObject"}
+{"/rva":349296,"/size":484,"/vaddr":6442800240,"@id":"SetIoRateControlInformationJobObject"}
 {"/rva":80336,"/size":16,"/vaddr":6442531280,"@id":"SleepStub"}
 {"/rva":481384,"/size":0,"/vaddr":6442932328,"@id":"__imp_FindNextFileW"}
 {"/rva":482048,"/size":0,"/vaddr":6442932992,"@id":"__imp_MulDiv"}

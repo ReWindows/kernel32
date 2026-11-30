@@ -2,13 +2,13 @@
 {"/rva":529456,"/size":0,"/vaddr":6442980400,"@id":"??_C@_0CE@NBBPAGPJ@Long?5path?5conversion?5failed?5?$CFd?5?$FL@"}
 {"/rva":543104,"/size":0,"/vaddr":6442994048,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5th@"}
 {"/rva":538424,"/size":0,"/vaddr":6442989368,"@id":"??_C@_0DG@GGNJABMO@PDB?5was?5not?5supplied?5for?5InitOnc@"}
-{"/rva":347936,"/size":112,"/vaddr":6442798880,"@id":"CreateJobObjectA"}
+{"/rva":348000,"/size":112,"/vaddr":6442798944,"@id":"CreateJobObjectA"}
 {"/rva":76256,"/size":224,"/vaddr":6442527200,"@id":"FindResourceExA"}
 {"/rva":123280,"/size":0,"/vaddr":6442574224,"@id":"FreeEnvironmentStringsA"}
-{"/rva":225760,"/size":16,"/vaddr":6442676704,"@id":"K32GetModuleFileNameExAStub"}
+{"/rva":226080,"/size":16,"/vaddr":6442677024,"@id":"K32GetModuleFileNameExAStub"}
 {"/rva":102992,"/size":16,"/vaddr":6442553936,"@id":"QueryPerformanceFrequencyStub"}
-{"/rva":309484,"/size":76,"/vaddr":6442760428,"@id":"UpdatePersianDayOfWeek"}
-{"/rva":228160,"/size":16,"/vaddr":6442679104,"@id":"VirtualProtectExStub"}
+{"/rva":309548,"/size":76,"/vaddr":6442760492,"@id":"UpdatePersianDayOfWeek"}
+{"/rva":228480,"/size":16,"/vaddr":6442679424,"@id":"VirtualProtectExStub"}
 {"/rva":485016,"/size":0,"/vaddr":6442935960,"@id":"__imp_ActivateActCtx"}
 {"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"__imp_FindStringOrdinal"}
 {"/rva":486512,"/size":0,"/vaddr":6442937456,"@id":"__imp_RtlGetActiveActivationContext"}

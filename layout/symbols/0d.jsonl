@@ -2,15 +2,15 @@
 {"/rva":537016,"/size":0,"/vaddr":6442987960,"@id":"??_C@_0BD@GMBLCEKJ@ViewFileSize?5?5?3?5?$CFu?$AA@"}
 {"/rva":505632,"/size":0,"/vaddr":6442956576,"@id":"??_C@_0M@FIIDFBBP@nsisinstall?$AA@"}
 {"/rva":51756,"/size":436,"/vaddr":6442502700,"@id":"CompatCachepUserPermLayerExists"}
-{"/rva":374064,"/size":111,"/vaddr":6442825008,"@id":"DeleteFileTransactedW"}
+{"/rva":374128,"/size":111,"/vaddr":6442825072,"@id":"DeleteFileTransactedW"}
 {"/rva":105920,"/size":192,"/vaddr":6442556864,"@id":"GetSystemPowerStatus"}
-{"/rva":255216,"/size":36,"/vaddr":6442706160,"@id":"ReadThreadProfilingData"}
+{"/rva":255536,"/size":36,"/vaddr":6442706480,"@id":"ReadThreadProfilingData"}
 {"/rva":115232,"/size":16,"/vaddr":6442566176,"@id":"ReleaseActCtxWorker"}
-{"/rva":222756,"/size":140,"/vaddr":6442673700,"@id":"RtlStringCchPrintfW"}
-{"/rva":234288,"/size":284,"/vaddr":6442685232,"@id":"SetDefaultCommConfigW"}
-{"/rva":623950,"/size":0,"/vaddr":6443074894,"@id":"SetThreadpoolTimer"}
+{"/rva":223092,"/size":140,"/vaddr":6442674036,"@id":"RtlStringCchPrintfW"}
+{"/rva":234608,"/size":284,"/vaddr":6442685552,"@id":"SetDefaultCommConfigW"}
+{"/rva":623966,"/size":0,"/vaddr":6443074910,"@id":"SetThreadpoolTimer"}
 {"/rva":39328,"/size":148,"/vaddr":6442490272,"@id":"SortGetHandle"}
-{"/rva":300212,"/size":92,"/vaddr":6442751156,"@id":"UpdateGregBasedDayOfWeek"}
+{"/rva":300288,"/size":92,"/vaddr":6442751232,"@id":"UpdateGregBasedDayOfWeek"}
 {"/rva":488040,"/size":0,"/vaddr":6442938984,"@id":"__imp_NtFindAtom"}
 {"/rva":487536,"/size":0,"/vaddr":6442938480,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":484720,"/size":0,"/vaddr":6442935664,"@id":"__imp_RegOpenKeyExA"}
@@ -22,4 +22,4 @@
 {"/rva":489080,"/size":0,"/vaddr":6442940024,"@id":"__imp__vsnprintf"}
 {"/rva":545080,"/size":0,"/vaddr":6442996024,"@id":"__real@406440f5c28f5c29"}
 {"/rva":115920,"/size":0,"/vaddr":6442566864,"@id":"lstrcpy"}
-{"/rva":675040,"/size":0,"/vaddr":6443125984,"@id":"pfnWowGlobalFreeHook"}
+{"/rva":675056,"/size":0,"/vaddr":6443126000,"@id":"pfnWowGlobalFreeHook"}
