@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":482444,"/size":148,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478716,"/size":148,"@id":"BaseValidateNetbiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124576,"/size":16,"@id":"DeactivateActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255536,"/size":48,"@id":"EnableThreadProfiling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252032,"/size":48,"@id":"EnableThreadProfiling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139840,"/size":16,"@id":"FlushFileBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311300,"/size":320,"@id":"GetAdvanceHijriDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307796,"/size":320,"@id":"GetAdvanceHijriDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70336,"/size":112,"@id":"GetPrivateProfileIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221008,"/size":96,"@id":"IsBadStringPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246028,"/size":640,"@id":"IsDOSFileCorrupted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":96,"@id":"IsBadStringPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242524,"/size":640,"@id":"IsDOSFileCorrupted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124240,"/size":16,"@id":"LoadLibraryExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255072,"/size":16,"@id":"WerUnregisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251568,"/size":16,"@id":"WerUnregisterFileWorker"}
