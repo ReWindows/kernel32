@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235104,"/size":16,"@id":"BaseCleanupAppcompatCacheSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355136,"/size":232,"@id":"BasepQueryIoRateControlInformationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308420,"/size":388,"@id":"GetGregorianWeekOfYearFullDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236880,"/size":16,"@id":"GetProcessShutdownParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234880,"/size":16,"@id":"BaseCleanupAppcompatCacheSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355024,"/size":232,"@id":"BasepQueryIoRateControlInformationCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308308,"/size":388,"@id":"GetGregorianWeekOfYearFullDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236656,"/size":16,"@id":"GetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":16,"@id":"GetThreadUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118400,"/size":16,"@id":"QueryActCtxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409888,"/size":80,"@id":"SetConsoleFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393920,"/size":176,"@id":"SetDllDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146400,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410080,"/size":80,"@id":"SetConsoleFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393808,"/size":176,"@id":"SetDllDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146208,"/size":36,"@id":"__security_check_cookie"}

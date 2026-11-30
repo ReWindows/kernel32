@@ -8,6 +8,7 @@
 {"@id":"IsTerminalServerCompatible","symbol_ids":["IsTerminalServerCompatible"]}
 {"@id":"LockFile","symbol_ids":["LockFile"]}
 {"@id":"PeekNamedPipe","symbol_ids":["PeekNamedPipe","PeekNamedPipeStub"]}
+{"@id":"RegQueryDWordW","symbol_ids":["RegQueryDWordW"]}
 {"@id":"ReplaceFileA","symbol_ids":["ReplaceFileA"]}
 {"@id":"RtlStringCbCatW","symbol_ids":["RtlStringCbCatW"]}
 {"@id":"SetFileAttributesTransactedW$fin$0","symbol_ids":["SetFileAttributesTransactedW$fin$0"]}
