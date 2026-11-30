@@ -1,14 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450660,"/size":364,"@id":"?WerpInitiateRecovery@@YAJPEAUWER_RECOVERY_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487559,"/size":40,"@id":"AslpFileHasActiveMarkWrapper$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491948,"/size":230,"@id":"AslpFileLargeGetChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223424,"/size":160,"@id":"Beep"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152016,"/size":16,"@id":"CopyFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237504,"/size":32,"@id":"GetAppContainerAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29616,"/size":76,"@id":"GetCalendarDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333636,"/size":88,"@id":"GetHijriDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421232,"/size":128,"@id":"GetNumaNodeProcessorMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238976,"/size":32,"@id":"HeapQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230960,"/size":32,"@id":"IsSystemResumeAutomatic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152832,"/size":16,"@id":"ScrollConsoleScreenBufferA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425892,"/size":924,"@id":"TermsrvIniSyncLoop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":336,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19072,"/size":32,"@id":"IsSystemResumeAutomatic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27062,"/size":18,"@id":"__imp_load_AppPolicyGetMediaFoundationCodecLoading"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":400,"@id":"__report_gsfailure"}

@@ -1,8 +1,1 @@
-{"@id":"GetComputerNameA","symbol_ids":["GetComputerNameA"]}
-{"@id":"GetFullPathNameTransactedA","symbol_ids":["GetFullPathNameTransactedA"]}
-{"@id":"GetLocaleNullStringFromArrayInPool","symbol_ids":["GetLocaleNullStringFromArrayInPool"]}
-{"@id":"GetVolumePathNamesForVolumeNameA$fin$0","symbol_ids":["GetVolumePathNamesForVolumeNameA$fin$0"]}
-{"@id":"InitializeCriticalSectionEx","symbol_ids":["InitializeCriticalSectionEx"]}
-{"@id":"IsValidGregBasedDateTime","symbol_ids":["IsValidGregBasedDateTime"]}
-{"@id":"SetConsoleNlsMode","symbol_ids":["SetConsoleNlsMode"]}
-{"@id":"Wow64GetThreadSelectorEntry","symbol_ids":["Wow64GetThreadSelectorEntry"]}
+{"@id":"FindPackagesByPackageFamily","symbol_ids":["FindPackagesByPackageFamily","FindPackagesByPackageFamily_Forwarder"]}
