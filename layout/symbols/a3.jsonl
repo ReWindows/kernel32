@@ -1,7 +1,7 @@
 {"/rva":554544,"/size":0,"/vaddr":6443005488,"@id":"??_C@_04KICJCOBC@DKNJ@"}
 {"/rva":553448,"/size":0,"/vaddr":6443004392,"@id":"??_C@_0BE@HFKKDFKL@InstallShield?4Setup@"}
 {"/rva":582040,"/size":0,"/vaddr":6443032984,"@id":"??_C@_1CA@HOFNBFLB@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAI?$AAE?$AA?$DN?$AA?$CF?$AAX?$AA?$CF?$AAX?$AA?5?$AA?$CF?$AAs@"}
-{"/rva":461940,"/size":76,"/vaddr":6442912884,"@id":"AslComputeCrc32"}
+{"/rva":461956,"/size":76,"/vaddr":6442912900,"@id":"AslComputeCrc32"}
 {"/rva":235744,"/size":0,"/vaddr":6442686688,"@id":"EnumCalendarInfoW"}
 {"/rva":131488,"/size":32,"/vaddr":6442582432,"@id":"GetUserDefaultUILanguageStub"}
 {"/rva":144256,"/size":16,"/vaddr":6442595200,"@id":"GetVolumeNameForVolumeMountPointW"}
@@ -9,7 +9,7 @@
 {"/rva":160176,"/size":0,"/vaddr":6442611120,"@id":"K32EnumProcessModulesEx"}
 {"/rva":307320,"/size":144,"/vaddr":6442758264,"@id":"MachinePrefersNumericFirstYear"}
 {"/rva":239200,"/size":32,"/vaddr":6442690144,"@id":"NotifyMountMgrStub"}
-{"/rva":474544,"/size":124,"/vaddr":6442925488,"@id":"RtlUnicodeStringCatString"}
+{"/rva":474560,"/size":124,"/vaddr":6442925504,"@id":"RtlUnicodeStringCatString"}
 {"/procedure_size":116,"/rva":423980,"/size":116,"/vaddr":6442874924,"@id":"StringCopyWorkerW#1"}
 {"/rva":100944,"/size":32,"/vaddr":6442551888,"@id":"SwitchToThreadStub"}
 {"/rva":529344,"/size":0,"/vaddr":6442980288,"@id":"__imp_CompareFileTime"}

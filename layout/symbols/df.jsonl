@@ -13,7 +13,7 @@
 {"/rva":147152,"/size":16,"/vaddr":6442598096,"@id":"ReadConsoleInputA"}
 {"/rva":160368,"/size":32,"/vaddr":6442611312,"@id":"RegLoadMUIStringWStub"}
 {"/procedure_size":83,"/rva":104004,"/size":83,"/vaddr":6442554948,"@id":"RtlStringCopyWorkerW"}
-{"/rva":474504,"/size":40,"/vaddr":6442925448,"@id":"RtlUShortAdd"}
+{"/rva":474520,"/size":40,"/vaddr":6442925464,"@id":"RtlUShortAdd"}
 {"/rva":125600,"/size":32,"/vaddr":6442576544,"@id":"RtlUnwindExStub"}
 {"/rva":243680,"/size":32,"/vaddr":6442694624,"@id":"Wow64SuspendThreadStub"}
 {"/rva":147792,"/size":16,"/vaddr":6442598736,"@id":"WriteConsoleInputA"}

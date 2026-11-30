@@ -3,8 +3,8 @@
 {"/rva":586552,"/size":0,"/vaddr":6443037496,"@id":"??_C@_0CD@MLDHNGPC@LdrResFindResource?5failed?5?$CFls?5?$FL@"}
 {"/rva":593432,"/size":0,"/vaddr":6443044376,"@id":"??_C@_0CF@OLEHGKON@SdbpGetProcessHostGuestArchitec@"}
 {"/rva":549544,"/size":0,"/vaddr":6443000488,"@id":"??_C@_1CA@LOHPKAEB@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAS?$AAk?$AAi?$AAp?$AAO?$AAO?$AAB?$AAE@"}
-{"/rva":482936,"/size":213,"/vaddr":6442933880,"@id":"AslpFileGetChecksum"}
-{"/rva":459984,"/size":608,"/vaddr":6442910928,"@id":"BasepQueryModuleChpeSettings"}
+{"/rva":482952,"/size":213,"/vaddr":6442933896,"@id":"AslpFileGetChecksum"}
+{"/rva":460000,"/size":608,"/vaddr":6442910944,"@id":"BasepQueryModuleChpeSettings"}
 {"/rva":122336,"/size":0,"/vaddr":6442573280,"@id":"GetEnvironmentVariableA"}
 {"/rva":132192,"/size":0,"/vaddr":6442583136,"@id":"GetLocaleInfoA"}
 {"/procedure_size":110,"/rva":156070,"/size":110,"/vaddr":6442607014,"@id":"GetShortPathNameW$fin$0"}
@@ -15,8 +15,8 @@
 {"/rva":142256,"/size":32,"/vaddr":6442593200,"@id":"K32GetModuleFileNameExWStub"}
 {"/rva":239408,"/size":32,"/vaddr":6442690352,"@id":"PssWalkMarkerCreateStub"}
 {"/rva":676062,"/size":0,"/vaddr":6443127006,"@id":"RtlCaptureStackBackTrace"}
-{"/rva":497060,"/size":160,"/vaddr":6442948004,"@id":"SdbReadQWORDTag"}
-{"/rva":497456,"/size":376,"/vaddr":6442948400,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/rva":497076,"/size":160,"/vaddr":6442948020,"@id":"SdbReadQWORDTag"}
+{"/rva":497472,"/size":376,"/vaddr":6442948416,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/rva":126608,"/size":0,"/vaddr":6442577552,"@id":"SetUnhandledExceptionFilter"}
 {"/rva":683426,"/size":0,"/vaddr":6443134370,"@id":"WaitForDebugEventEx"}
 {"/rva":243488,"/size":32,"/vaddr":6442694432,"@id":"WerUnregisterExcludedMemoryBlockStub"}

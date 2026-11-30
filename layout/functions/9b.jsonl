@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5952,"/size":112,"@id":"CreateMailslotA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144368,"/size":16,"@id":"GetProcessWorkingSetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403524,"/size":236,"@id":"MoveFileWithProgressTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498004,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498020,"/size":356,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264400,"/size":298,"@id":"SetVDMCurrentDirectories"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228288,"/size":144,"@id":"UTRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157386,"/size":32,"@id":"`WerpCurrentPeb'::`1'::filt$0"}

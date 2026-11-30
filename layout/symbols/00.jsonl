@@ -14,7 +14,7 @@
 {"/rva":164048,"/size":144,"/vaddr":6442614992,"@id":"OpenFileMappingA"}
 {"/rva":133504,"/size":0,"/vaddr":6442584448,"@id":"RtlAddFunctionTable"}
 {"/rva":520672,"/size":0,"/vaddr":6442971616,"@id":"SbSupportedOsList"}
-{"/rva":509552,"/size":804,"/vaddr":6442960496,"@id":"SdbpGetRegistryMatchingAttributes"}
+{"/rva":509568,"/size":804,"/vaddr":6442960512,"@id":"SdbpGetRegistryMatchingAttributes"}
 {"/rva":687364,"/size":0,"/vaddr":6443138308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":530768,"/size":0,"/vaddr":6442981712,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":531040,"/size":0,"/vaddr":6442981984,"@id":"__imp_GetSystemFileCacheSize"}

@@ -17,7 +17,7 @@
 {"/rva":106572,"/size":280,"/vaddr":6442557516,"@id":"NlsAnsiToUnicode"}
 {"/rva":143916,"/size":12,"/vaddr":6442594860,"@id":"NtQueryInformationProcess"}
 {"/rva":240848,"/size":32,"/vaddr":6442691792,"@id":"RegOpenKeyExAStub"}
-{"/rva":510356,"/size":348,"/vaddr":6442961300,"@id":"SdbpInitializeSearchDBContext"}
+{"/rva":510372,"/size":348,"/vaddr":6442961316,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":132512,"/size":32,"/vaddr":6442583456,"@id":"SetPriorityClassStub"}
 {"/rva":679139,"/size":0,"/vaddr":6443130083,"@id":"SetProcessDynamicEHContinuationTargets"}
 {"/rva":131040,"/size":0,"/vaddr":6442581984,"@id":"SetProcessShutdownParameters"}

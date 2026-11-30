@@ -10,7 +10,7 @@
 {"/rva":129984,"/size":64,"/vaddr":6442580928,"@id":"GetProcessIoCounters"}
 {"/rva":130272,"/size":352,"/vaddr":6442581216,"@id":"GlobalFlags"}
 {"/rva":676205,"/size":0,"/vaddr":6443127149,"@id":"RtlIsEcCode"}
-{"/rva":496768,"/size":116,"/vaddr":6442947712,"@id":"SdbGetBinaryTagData"}
+{"/rva":496784,"/size":116,"/vaddr":6442947728,"@id":"SdbGetBinaryTagData"}
 {"/rva":561680,"/size":0,"/vaddr":6443012624,"@id":"WebBladeDisallowedHashes"}
 {"/rva":533904,"/size":0,"/vaddr":6442984848,"@id":"__imp_ChangeTimerQueueTimer"}
 {"/rva":537432,"/size":0,"/vaddr":6442988376,"@id":"__imp_NtQuerySystemInformation"}

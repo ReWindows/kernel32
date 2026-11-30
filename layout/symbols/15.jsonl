@@ -18,8 +18,8 @@
 {"/rva":559664,"/size":0,"/vaddr":6443010608,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_LOAD_FAILURE"}
 {"/rva":239984,"/size":0,"/vaddr":6442690928,"@id":"RegCreateKeyExA"}
 {"/rva":240752,"/size":0,"/vaddr":6442691696,"@id":"RegLoadKeyW"}
-{"/procedure_size":56,"/rva":475116,"/size":56,"/vaddr":6442926060,"@id":"RtlUnicodeStringValidateWorker"}
-{"/rva":505336,"/size":1016,"/vaddr":6442956280,"@id":"SdbpCheckMatchingTextEntry"}
+{"/procedure_size":56,"/rva":475132,"/size":56,"/vaddr":6442926076,"@id":"RtlUnicodeStringValidateWorker"}
+{"/rva":505352,"/size":1016,"/vaddr":6442956296,"@id":"SdbpCheckMatchingTextEntry"}
 {"/rva":679261,"/size":0,"/vaddr":6443130205,"@id":"SetProcessDynamicEnforcedCetCompatibleRanges"}
 {"/rva":107168,"/size":64,"/vaddr":6442558112,"@id":"TermsrvGetPreSetValue"}
 {"/rva":686704,"/size":0,"/vaddr":6443137648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l2-1-0"}

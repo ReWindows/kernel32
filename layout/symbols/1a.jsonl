@@ -15,7 +15,7 @@
 {"/rva":50484,"/size":160,"/vaddr":6442501428,"@id":"IsValidDate"}
 {"/rva":238752,"/size":0,"/vaddr":6442689696,"@id":"K32GetWsChangesEx"}
 {"/rva":371968,"/size":272,"/vaddr":6442822912,"@id":"QueryIoRateControlInformationJobObject"}
-{"/rva":510704,"/size":196,"/vaddr":6442961648,"@id":"SdbpIsSdbCapabilityPresent"}
+{"/rva":510720,"/size":196,"/vaddr":6442961664,"@id":"SdbpIsSdbCapabilityPresent"}
 {"/procedure_size":71,"/rva":420297,"/size":71,"/vaddr":6442871241,"@id":"SetVolumeLabelW$fin$0"}
 {"/rva":423592,"/size":248,"/vaddr":6442874536,"@id":"StringCbCatExW"}
 {"/rva":536176,"/size":0,"/vaddr":6442987120,"@id":"__imp_NtCreateKey"}

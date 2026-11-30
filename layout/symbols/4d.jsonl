@@ -13,7 +13,7 @@
 {"/rva":160208,"/size":32,"/vaddr":6442611152,"@id":"LocalLockStub"}
 {"/rva":564736,"/size":0,"/vaddr":6443015680,"@id":"LunarMonthLen"}
 {"/rva":112560,"/size":152,"/vaddr":6442563504,"@id":"OOBEComplete"}
-{"/rva":514856,"/size":60,"/vaddr":6442965800,"@id":"SdbpCheckVersion"}
+{"/rva":514872,"/size":60,"/vaddr":6442965816,"@id":"SdbpCheckVersion"}
 {"/rva":120400,"/size":32,"/vaddr":6442571344,"@id":"SetThreadStackGuaranteeStub"}
 {"/rva":126560,"/size":48,"/vaddr":6442577504,"@id":"TermsrvSetKeySecurity"}
 {"/rva":35360,"/size":128,"/vaddr":6442486304,"@id":"UpdateCalendarDayOfWeek"}

@@ -4,14 +4,14 @@
 {"/rva":330988,"/size":104,"/vaddr":6442781932,"@id":"?AsLocalTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@QEAA?AVMomentInLocalTime@2345@VLongitude@2345@@Z"}
 {"/rva":133936,"/size":16,"/vaddr":6442584880,"@id":"?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":357852,"/size":952,"/vaddr":6442808796,"@id":"AeWERQueryFileInfo"}
-{"/rva":476692,"/size":156,"/vaddr":6442927636,"@id":"AslStringSearchW"}
+{"/rva":476708,"/size":156,"/vaddr":6442927652,"@id":"AslStringSearchW"}
 {"/rva":132544,"/size":0,"/vaddr":6442583488,"@id":"ConnectNamedPipe"}
 {"/rva":302608,"/size":48,"/vaddr":6442753552,"@id":"EnumLanguageGroupLocalesA"}
 {"/rva":110000,"/size":32,"/vaddr":6442560944,"@id":"GetFileInformationByHandleExStub"}
 {"/rva":160144,"/size":32,"/vaddr":6442611088,"@id":"HeapWalkStub"}
 {"/rva":241232,"/size":0,"/vaddr":6442692176,"@id":"RegRestoreKeyA"}
 {"/rva":241760,"/size":32,"/vaddr":6442692704,"@id":"RtlRaiseExceptionStub"}
-{"/rva":500096,"/size":400,"/vaddr":6442951040,"@id":"SdbpGetPathAppPatchPreRS3"}
+{"/rva":500112,"/size":400,"/vaddr":6442951056,"@id":"SdbpGetPathAppPatchPreRS3"}
 {"/rva":133088,"/size":64,"/vaddr":6442584032,"@id":"SetThreadpoolThreadMinimumStub"}
 {"/rva":243328,"/size":32,"/vaddr":6442694272,"@id":"WerRegisterAppLocalDumpStub"}
 {"/procedure_size":50,"/rva":443575,"/size":50,"/vaddr":6442894519,"@id":"WerpGetRecoveryRoutine$fin$0"}

@@ -6,8 +6,8 @@
 {"/rva":589536,"/size":0,"/vaddr":6443040480,"@id":"??_C@_0EA@NDEIOECD@AslEnvGetProcessWowInfo?5failed?5@"}
 {"/rva":574608,"/size":0,"/vaddr":6443025552,"@id":"??_C@_0GH@BPBBFPDN@WER?1CrashAPI?3?$CFu?3?5WARNING?5NtQuer@"}
 {"/rva":562464,"/size":0,"/vaddr":6443013408,"@id":"??_C@_1CA@HNCMOGDF@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
-{"/rva":468724,"/size":3024,"/vaddr":6442919668,"@id":"AslPathWildcardFindNext"}
-{"/rva":459408,"/size":16,"/vaddr":6442910352,"@id":"BaseCleanupAppcompatCacheSupportWorker"}
+{"/rva":468740,"/size":3024,"/vaddr":6442919684,"@id":"AslPathWildcardFindNext"}
+{"/rva":459424,"/size":16,"/vaddr":6442910368,"@id":"BaseCleanupAppcompatCacheSupportWorker"}
 {"/rva":110304,"/size":80,"/vaddr":6442561248,"@id":"CreateThreadpoolTimerStub"}
 {"/rva":130176,"/size":32,"/vaddr":6442581120,"@id":"FlsFreeStub"}
 {"/rva":316608,"/size":340,"/vaddr":6442767552,"@id":"GetGregBasedSupportedDateRange"}
@@ -16,7 +16,7 @@
 {"/rva":239888,"/size":32,"/vaddr":6442690832,"@id":"ReOpenFileStub"}
 {"/rva":240112,"/size":32,"/vaddr":6442691056,"@id":"RegDeleteTreeAStub"}
 {"/rva":372348,"/size":208,"/vaddr":6442823292,"@id":"RtlStringCbCopyUnicodeStringEx"}
-{"/rva":501472,"/size":168,"/vaddr":6442952416,"@id":"SdbpGetPathSystem"}
+{"/rva":501488,"/size":168,"/vaddr":6442952432,"@id":"SdbpGetPathSystem"}
 {"/rva":242224,"/size":0,"/vaddr":6442693168,"@id":"SetComputerNameExW"}
 {"/rva":147680,"/size":16,"/vaddr":6442598624,"@id":"SetConsoleOutputCP"}
 {"/rva":146128,"/size":16,"/vaddr":6442597072,"@id":"SetFilePointerEx"}

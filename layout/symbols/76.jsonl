@@ -3,7 +3,7 @@
 {"/rva":572288,"/size":0,"/vaddr":6443023232,"@id":"??_C@_0EN@KADABJFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
 {"/rva":598384,"/size":0,"/vaddr":6443049328,"@id":"??_C@_1DA@GNFAFNCP@?$AAD?$AAn?$AAs?$AAc?$AAa?$AAc?$AAh?$AAe?$AAT?$AAc?$AAp?$AAi?$AAp?$AAP?$AAa@"}
 {"/rva":568224,"/size":0,"/vaddr":6443019168,"@id":"??_C@_1M@OHNKMGCB@?$AAW?$AAo?$AAw?$AA6?$AA4@"}
-{"/rva":476848,"/size":112,"/vaddr":6442927792,"@id":"AslStringXmlSanitize"}
+{"/rva":476864,"/size":112,"/vaddr":6442927808,"@id":"AslStringXmlSanitize"}
 {"/rva":146832,"/size":16,"/vaddr":6442597776,"@id":"CreateFiber"}
 {"/rva":558864,"/size":0,"/vaddr":6443009808,"@id":"FECLIENT_DLL_STRING"}
 {"/rva":237488,"/size":0,"/vaddr":6442688432,"@id":"GetSystemWindowsDirectoryA#1"}
@@ -14,7 +14,7 @@
 {"/rva":125600,"/size":0,"/vaddr":6442576544,"@id":"RtlUnwindEx"}
 {"/rva":75852,"/size":132,"/vaddr":6442526796,"@id":"SdbFindNextTag"}
 {"/rva":243168,"/size":0,"/vaddr":6442694112,"@id":"VirtualFreeEx"}
-{"/rva":457344,"/size":1842,"/vaddr":6442908288,"@id":"WerpReportFaultInternal"}
+{"/rva":457360,"/size":1842,"/vaddr":6442908304,"@id":"WerpReportFaultInternal"}
 {"/rva":687924,"/size":0,"/vaddr":6443138868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-ansi-l1-1-0"}
 {"/rva":529000,"/size":0,"/vaddr":6442979944,"@id":"__imp_FindClose"}
 {"/rva":530464,"/size":0,"/vaddr":6442981408,"@id":"__imp_IsDBCSLeadByteEx"}

@@ -12,7 +12,7 @@
 {"/rva":160176,"/size":32,"/vaddr":6442611120,"@id":"K32EnumProcessModulesExStub"}
 {"/rva":403524,"/size":236,"/vaddr":6442854468,"@id":"MoveFileWithProgressTransactedA"}
 {"/rva":133504,"/size":32,"/vaddr":6442584448,"@id":"RtlAddFunctionTableStub"}
-{"/rva":498004,"/size":356,"/vaddr":6442948948,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/rva":498020,"/size":356,"/vaddr":6442948964,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/rva":264400,"/size":298,"/vaddr":6442715344,"@id":"SetVDMCurrentDirectories"}
 {"/rva":228288,"/size":144,"/vaddr":6442679232,"@id":"UTRegister"}
 {"/rva":527600,"/size":0,"/vaddr":6442978544,"@id":"__imp_SetCommConfig"}

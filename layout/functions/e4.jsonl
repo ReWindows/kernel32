@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437488,"/size":36,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375612,"/size":132,"@id":"BackupReadBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230032,"/size":32,"@id":"BasepGetPackagedAppInfoForFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459564,"/size":180,"@id":"BasepGetPeb32FromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459580,"/size":180,"@id":"BasepGetPeb32FromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122400,"/size":32,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147072,"/size":16,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145872,"/size":16,"@id":"GetVolumePathNameW"}

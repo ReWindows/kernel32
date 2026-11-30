@@ -2,7 +2,7 @@
 {"/rva":592960,"/size":0,"/vaddr":6443043904,"@id":"??_C@_1CO@KPOKBNLL@?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AAA?$AAl?$AAw?$AAa?$AAy@"}
 {"/rva":112192,"/size":0,"/vaddr":6442563136,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":325792,"/size":28,"/vaddr":6442776736,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":484520,"/size":139,"/vaddr":6442935464,"@id":"AslpFileGetCrcChecksum"}
+{"/rva":484536,"/size":139,"/vaddr":6442935480,"@id":"AslpFileGetCrcChecksum"}
 {"/rva":129840,"/size":80,"/vaddr":6442580784,"@id":"CheckElevationEnabled"}
 {"/rva":236064,"/size":0,"/vaddr":6442687008,"@id":"EnumResourceTypesExW"}
 {"/rva":128464,"/size":32,"/vaddr":6442579408,"@id":"EnumTimeFormatsExStub"}
@@ -12,12 +12,12 @@
 {"/rva":92896,"/size":32,"/vaddr":6442543840,"@id":"GetQueuedCompletionStatusStub"}
 {"/rva":114480,"/size":32,"/vaddr":6442565424,"@id":"HeapValidateStub"}
 {"/rva":128708,"/size":104,"/vaddr":6442579652,"@id":"LUAShouldElevate"}
-{"/rva":461504,"/size":248,"/vaddr":6442912448,"@id":"QuirksLookupByName"}
+{"/rva":461520,"/size":248,"/vaddr":6442912464,"@id":"QuirksLookupByName"}
 {"/rva":241552,"/size":0,"/vaddr":6442692496,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":502496,"/size":752,"/vaddr":6442953440,"@id":"SdbpCheckMatchingFiles"}
+{"/rva":502512,"/size":752,"/vaddr":6442953456,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":146592,"/size":16,"/vaddr":6442597536,"@id":"SetCommBreak"}
 {"/rva":272688,"/size":16,"/vaddr":6442723632,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
-{"/procedure_size":24,"/rva":457064,"/size":24,"/vaddr":6442908008,"@id":"WerpReportExceptionInProcessContext$filt$0"}
+{"/procedure_size":24,"/rva":457080,"/size":24,"/vaddr":6442908024,"@id":"WerpReportExceptionInProcessContext$filt$0"}
 {"/rva":142996,"/size":32,"/vaddr":6442593940,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":686064,"/size":0,"/vaddr":6443137008,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":688024,"/size":0,"/vaddr":6443138968,"@id":"__NULL_IMPORT_DESCRIPTOR"}

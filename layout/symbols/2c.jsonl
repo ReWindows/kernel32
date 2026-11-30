@@ -5,7 +5,7 @@
 {"/rva":545776,"/size":0,"/vaddr":6442996720,"@id":"??_C@_1CM@DHJDDPJO@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAS?$AAe?$AAt?$AAu?$AAp?$AAI?$AAn?$AAP?$AAr@"}
 {"/rva":547960,"/size":0,"/vaddr":6442998904,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":357264,"/size":216,"/vaddr":6442808208,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
-{"/rva":475552,"/size":372,"/vaddr":6442926496,"@id":"AslGuidToString_UStr"}
+{"/rva":475568,"/size":372,"/vaddr":6442926512,"@id":"AslGuidToString_UStr"}
 {"/rva":229408,"/size":176,"/vaddr":6442680352,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/rva":243980,"/size":32,"/vaddr":6442694924,"@id":"ConvertDosFHToWin32"}
 {"/rva":396592,"/size":217,"/vaddr":6442847536,"@id":"CopyFileTransactedW"}
@@ -20,8 +20,8 @@
 {"/rva":668323,"/size":0,"/vaddr":6443119267,"@id":"IsWow64GuestMachineSupported"}
 {"/rva":239408,"/size":0,"/vaddr":6442690352,"@id":"PssWalkMarkerCreate"}
 {"/rva":146016,"/size":16,"/vaddr":6442596960,"@id":"RemoveDirectoryA"}
-{"/rva":504064,"/size":960,"/vaddr":6442955008,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/rva":508500,"/size":140,"/vaddr":6442959444,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/rva":504080,"/size":960,"/vaddr":6442955024,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/rva":508516,"/size":140,"/vaddr":6442959460,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/rva":77212,"/size":72,"/vaddr":6442528156,"@id":"SdbpGetTagHeadSize"}
 {"/rva":98960,"/size":48,"/vaddr":6442549904,"@id":"TermsrvOpenRegEntry"}
 {"/rva":221428,"/size":192,"/vaddr":6442672372,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

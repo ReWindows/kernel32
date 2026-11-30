@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327988,"/size":172,"@id":"IsPersianLeapYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239984,"/size":32,"@id":"RegCreateKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240752,"/size":32,"@id":"RegLoadKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475116,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505336,"/size":1016,"@id":"SdbpCheckMatchingTextEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475132,"/size":56,"@id":"RtlUnicodeStringValidateWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505352,"/size":1016,"@id":"SdbpCheckMatchingTextEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107168,"/size":64,"@id":"TermsrvGetPreSetValue"}

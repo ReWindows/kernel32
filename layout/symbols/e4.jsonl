@@ -4,7 +4,7 @@
 {"/rva":437488,"/size":36,"/vaddr":6442888432,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
 {"/rva":375612,"/size":132,"/vaddr":6442826556,"@id":"BackupReadBuffer"}
 {"/rva":230032,"/size":32,"/vaddr":6442680976,"@id":"BasepGetPackagedAppInfoForFile"}
-{"/rva":459564,"/size":180,"/vaddr":6442910508,"@id":"BasepGetPeb32FromProcess"}
+{"/rva":459580,"/size":180,"/vaddr":6442910524,"@id":"BasepGetPeb32FromProcess"}
 {"/rva":560200,"/size":0,"/vaddr":6443011144,"@id":"CfgmgrDllString"}
 {"/rva":122400,"/size":0,"/vaddr":6442573344,"@id":"GetCommandLineW"}
 {"/rva":147072,"/size":16,"/vaddr":6442598016,"@id":"GetConsoleOutputCP"}

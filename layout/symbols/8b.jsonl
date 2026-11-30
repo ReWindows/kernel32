@@ -11,7 +11,7 @@
 {"/rva":37048,"/size":64,"/vaddr":6442487992,"@id":"IsFusionFullySupported"}
 {"/rva":238848,"/size":32,"/vaddr":6442689792,"@id":"K32QueryWorkingSetExStub"}
 {"/rva":146928,"/size":16,"/vaddr":6442597872,"@id":"NlsUpdateLocale"}
-{"/rva":514720,"/size":68,"/vaddr":6442965664,"@id":"SdbpCheckFromVersion"}
+{"/rva":514736,"/size":68,"/vaddr":6442965680,"@id":"SdbpCheckFromVersion"}
 {"/rva":242448,"/size":0,"/vaddr":6442693392,"@id":"SetFileIoOverlappedRange"}
 {"/rva":270352,"/size":80,"/vaddr":6442721296,"@id":"SetTapeParameters"}
 {"/rva":687644,"/size":0,"/vaddr":6443138588,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}

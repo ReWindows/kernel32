@@ -6,7 +6,7 @@
 {"/rva":553248,"/size":0,"/vaddr":6443004192,"@id":"??_C@_1CK@NHMKGNFO@?$AAR?$AAo?$AAs?$AAh?$AAa?$AAl?$AA?4?$AAW?$AAi?$AAn?$AAR?$AAA?$AAR?$AA?4?$AAW@"}
 {"/rva":587008,"/size":0,"/vaddr":6443037952,"@id":"??_C@_1DE@EMJBEPGN@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":290816,"/size":60,"/vaddr":6442741760,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
-{"/rva":486756,"/size":343,"/vaddr":6442937700,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/rva":486772,"/size":343,"/vaddr":6442937716,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/rva":153856,"/size":32,"/vaddr":6442604800,"@id":"BaseThreadInitXfgThunk"}
 {"/procedure_size":32,"/rva":414713,"/size":32,"/vaddr":6442865657,"@id":"DosPathToSessionPathW$filt$0"}
 {"/rva":435520,"/size":268,"/vaddr":6442886464,"@id":"GetCorruptDetectionState"}
@@ -14,7 +14,7 @@
 {"/rva":566296,"/size":0,"/vaddr":6443017240,"@id":"HijriMonthDays"}
 {"/rva":144768,"/size":16,"/vaddr":6442595712,"@id":"ReleaseMutex"}
 {"/rva":247100,"/size":0,"/vaddr":6442698044,"@id":"RtlStringCbCopyA"}
-{"/rva":503548,"/size":516,"/vaddr":6442954492,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/rva":503564,"/size":516,"/vaddr":6442954508,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/rva":110128,"/size":32,"/vaddr":6442561072,"@id":"SetThreadUILanguageStub"}
 {"/rva":391712,"/size":16,"/vaddr":6442842656,"@id":"WriteProfileSectionW"}
 {"/rva":87676,"/size":1340,"/vaddr":6442538620,"@id":"_BaseDllInitialize"}

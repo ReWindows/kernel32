@@ -12,7 +12,7 @@
 {"/rva":238144,"/size":0,"/vaddr":6442689088,"@id":"IsNLSDefinedString"}
 {"/rva":362772,"/size":140,"/vaddr":6442813716,"@id":"IsThisARootDirectory"}
 {"/rva":272560,"/size":48,"/vaddr":6442723504,"@id":"RegisterApplicationRecoveryCallback"}
-{"/rva":508956,"/size":596,"/vaddr":6442959900,"@id":"SdbpGetMatchingTextAttributes"}
+{"/rva":508972,"/size":596,"/vaddr":6442959916,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":224720,"/size":336,"/vaddr":6442675664,"@id":"SetFileShortNameW"}
 {"/rva":142016,"/size":0,"/vaddr":6442592960,"@id":"SetThreadIdealProcessor"}
 {"/rva":683757,"/size":0,"/vaddr":6443134701,"@id":"WaitForThreadpoolWorkCallbacks"}

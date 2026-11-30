@@ -9,7 +9,7 @@
 {"/rva":228448,"/size":96,"/vaddr":6442679392,"@id":"GetNamedPipeClientSessionId"}
 {"/rva":431072,"/size":96,"/vaddr":6442882016,"@id":"GetNumberOfConsoleFonts"}
 {"/procedure_size":36,"/rva":421510,"/size":36,"/vaddr":6442872454,"@id":"LocalFlags$fin$1"}
-{"/rva":460784,"/size":208,"/vaddr":6442911728,"@id":"QuirkGetData2Worker"}
+{"/rva":460800,"/size":208,"/vaddr":6442911744,"@id":"QuirkGetData2Worker"}
 {"/rva":133280,"/size":32,"/vaddr":6442584224,"@id":"WerRegisterCustomMetadataStub"}
 {"/rva":528312,"/size":0,"/vaddr":6442979256,"@id":"__imp_GetConsoleSelectionInfo"}
 {"/rva":527320,"/size":0,"/vaddr":6442978264,"@id":"__imp_LCIDToLocaleName"}
