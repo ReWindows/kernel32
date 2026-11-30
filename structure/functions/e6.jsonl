@@ -1,7 +1,2 @@
-{"@id":"CreateSymbolicLinkTransactedA","symbol_ids":["CreateSymbolicLinkTransactedA"]}
-{"@id":"CreateSymbolicLinkTransactedW","symbol_ids":["CreateSymbolicLinkTransactedW"]}
-{"@id":"GetConsoleFontSize","symbol_ids":["GetConsoleFontSize"]}
-{"@id":"GetConsoleHost","symbol_ids":["GetConsoleHost"]}
-{"@id":"GetDevicePowerState","symbol_ids":["GetDevicePowerState"]}
-{"@id":"LZInit","symbol_ids":["LZInit"]}
-{"@id":"VirtualAllocEx","symbol_ids":["VirtualAllocEx","VirtualAllocExStub"]}
+{"@id":"GetCurrentPackageId","symbol_ids":["GetCurrentPackageId","GetCurrentPackageId_Forwarder"]}
+{"@id":"__imp_load_WerRegisterFileWorker","symbol_ids":["__imp_load_WerRegisterFileWorker"]}

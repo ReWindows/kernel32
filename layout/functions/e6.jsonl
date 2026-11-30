@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373168,"/size":176,"@id":"CreateSymbolicLinkTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373344,"/size":144,"@id":"CreateSymbolicLinkTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400464,"/size":80,"@id":"GetConsoleFontSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69396,"/size":92,"@id":"GetConsoleHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221328,"/size":80,"@id":"GetDevicePowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230560,"/size":400,"@id":"LZInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228624,"/size":16,"@id":"VirtualAllocEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":288,"@id":"GetCurrentPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17475,"/size":12,"@id":"__imp_load_WerRegisterFileWorker"}

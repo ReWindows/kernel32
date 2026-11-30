@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73680,"/size":56,"@id":"BaseThreadInitThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70672,"/size":48,"@id":"BasepAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373520,"/size":80,"@id":"DeleteFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284432,"/size":112,"@id":"EnumTimeFormatsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383221,"/size":60,"@id":"GetVolumePathNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376864,"/size":224,"@id":"Heap32ListNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226912,"/size":16,"@id":"ReadDirectoryChangesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":32,"@id":"TermsrvDeleteValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":8,"@id":"WerSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418419,"/size":22,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138952,"/size":40,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":288,"@id":"PackageFullNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":64,"@id":"__raise_securityfailure"}

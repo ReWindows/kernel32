@@ -1,14 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305852,"/size":84,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441684,"/size":268,"@id":"AslpFileMakeBinVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249728,"/size":112,"@id":"BuildCommDCBAndTimeoutsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80400,"/size":92,"@id":"ConvertSystemTimeToCalDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232848,"/size":110,"@id":"GetDefaultCommConfigA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139984,"/size":16,"@id":"GetProcessInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38964,"/size":148,"@id":"LUAIsElevatedToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403716,"/size":304,"@id":"MakeExpandedName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70576,"/size":29,"@id":"OOBECompleteWnfQueryCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140352,"/size":16,"@id":"OpenEventW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":92,"@id":"QuirkIsEnabled3Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139824,"/size":6,"@id":"RtlCreateEnvironmentEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72784,"/size":16,"@id":"SetNamedPipeHandleState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228448,"/size":16,"@id":"SetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17109,"/size":15,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16603,"/size":133,"@id":"__imp_load_OpenPackageInfoByFullNameForUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17049,"/size":12,"@id":"__imp_load_VerifyPackageId"}

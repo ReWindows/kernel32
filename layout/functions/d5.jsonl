@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369435,"/size":24,"@id":"CopyFileTransactedA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279136,"/size":16,"@id":"EndUpdateResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365328,"/size":80,"@id":"GetBinaryType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220784,"/size":48,"@id":"GetNumaProximityNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64320,"/size":8,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225712,"/size":16,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219008,"/size":16,"@id":"GlobalWire"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398576,"/size":80,"@id":"SetConsoleCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399936,"/size":192,"@id":"SetConsoleLocalEUDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70832,"/size":16,"@id":"SetPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6656,"/size":272,"@id":"VerifyPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15440,"/size":304,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16760,"/size":133,"@id":"__imp_load_AppPolicyGetClrCompat"}
