@@ -2,7 +2,6 @@
 {"@id":"CloseConsoleHandle","symbol_ids":["CloseConsoleHandle"]}
 {"@id":"CreateFileTransactedA","symbol_ids":["CreateFileTransactedA"]}
 {"@id":"CreateUmsCompletionList","symbol_ids":["CreateUmsCompletionList","CreateUmsThreadContext"]}
-{"@id":"Feature_Servicing_MergeStubPathLeak__private_IsEnabled","symbol_ids":["Feature_Servicing_MergeStubPathLeak__private_IsEnabled"]}
 {"@id":"GlobalAddAtomExA","symbol_ids":["GlobalAddAtomExA"]}
 {"@id":"NtVdm64CreateProcessInternalW","symbol_ids":["NtVdm64CreateProcessInternalW"]}
 {"@id":"RtlStringCopyWorkerW#1","symbol_ids":["RtlStringCopyWorkerW"]}
