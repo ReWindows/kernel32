@@ -1,12 +1,2 @@
-{"/rva":541592,"/size":0,"/vaddr":6442992536,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribut@"}
-{"/rva":498748,"/size":0,"/vaddr":6442949692,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
-{"/rva":468436,"/size":180,"/vaddr":6442919380,"@id":"AslpFileVerStringBlockGetValue"}
-{"/procedure_size":27,"/rva":242942,"/size":27,"/vaddr":6442693886,"@id":"CommConfigDialogA$fin$0"}
-{"/rva":149440,"/size":16,"/vaddr":6442600384,"@id":"CreateMutexW"}
-{"/rva":258864,"/size":48,"/vaddr":6442709808,"@id":"DeleteUmsCompletionList"}
-{"/rva":123488,"/size":16,"/vaddr":6442574432,"@id":"GetSystemInfoStub"}
-{"/rva":95008,"/size":0,"/vaddr":6442545952,"@id":"GetTickCount64"}
-{"/rva":486128,"/size":0,"/vaddr":6442937072,"@id":"__imp_RtlFindActivationContextSectionGuid"}
-{"/rva":483760,"/size":0,"/vaddr":6442934704,"@id":"__imp_SetThreadIdealProcessorEx"}
-{"/rva":482688,"/size":0,"/vaddr":6442933632,"@id":"__imp_VirtualAllocEx"}
-{"/rva":485648,"/size":0,"/vaddr":6442936592,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":28671,"/size":0,"/vaddr":6442479615,"@id":"CreateMutexW"}
+{"/rva":59629,"/size":0,"/vaddr":6442510573,"@id":"GetTickCount64"}
