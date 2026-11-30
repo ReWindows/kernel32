@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":503652,"/size":44,"@id":"AslStringHasWildcard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483088,"/size":496,"@id":"DosPathToSessionPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444144,"/size":32,"@id":"EnumSystemCodePagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408464,"/size":16,"@id":"FindNextVolumeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287488,"/size":208,"@id":"GetLogicalDriveStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274592,"/size":32,"@id":"GetModuleFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429584,"/size":408,"@id":"GetVDMCurrentDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105600,"/size":156,"@id":"IsValidCalendarType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422976,"/size":32,"@id":"K32EnumDeviceDrivers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290608,"/size":1200,"@id":"LoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92276,"/size":216,"@id":"UmAlQuraToGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411941,"/size":27,"@id":"__imp_load_ActivatePackageVirtualizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":128,"@id":"GetCurrentPackageFamilyName"}
