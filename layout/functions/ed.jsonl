@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16937,"/size":12,"@id":"__imp_load_GetStagedPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436328,"/size":80,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396432,"/size":16,"@id":"CloseConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368160,"/size":192,"@id":"CreateFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241280,"/size":48,"@id":"CreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338416,"/size":32,"@id":"GlobalAddAtomExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214736,"/size":496,"@id":"NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126384,"/size":16,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141957,"/size":22,"@id":"WerpRegisterRestart$fin$0"}
