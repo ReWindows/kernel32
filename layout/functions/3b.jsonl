@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":368300,"/size":164,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368188,"/size":164,"@id":"BaseRevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126576,"/size":16,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150576,"/size":16,"@id":"FreeConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148960,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150384,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148768,"/size":16,"@id":"GetFileInformationByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113888,"/size":16,"@id":"HeapValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140736,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140544,"/size":144,"@id":"IsBadWritePtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42320,"/size":32,"@id":"TermsrvConvertSysRootToUserDir"}

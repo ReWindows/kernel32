@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13540,"/size":232,"@id":"?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259440,"/size":48,"@id":"EnterUmsSchedulingMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230304,"/size":32,"@id":"GlobalUnfix"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241328,"/size":304,"@id":"LZCreateFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149264,"/size":16,"@id":"LocalFileTimeToFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":16,"@id":"SetHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259328,"/size":48,"@id":"EnterUmsSchedulingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230112,"/size":32,"@id":"GlobalUnfix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241104,"/size":304,"@id":"LZCreateFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149072,"/size":16,"@id":"LocalFileTimeToFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":16,"@id":"SetHandleCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113856,"/size":16,"@id":"SetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116448,"/size":16,"@id":"SizeofResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125616,"/size":48,"@id":"ULongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313340,"/size":80,"@id":"UmAlQuraToAbsolute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313228,"/size":80,"@id":"UmAlQuraToAbsolute"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50012,"/size":396,"@id":"BaseDllReadSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266448,"/size":48,"@id":"DisableThreadProfiling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266336,"/size":48,"@id":"DisableThreadProfiling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100828,"/size":64,"@id":"FreeImageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309688,"/size":108,"@id":"GetGregBasedDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237056,"/size":16,"@id":"GetThreadIdealProcessorEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309576,"/size":108,"@id":"GetGregBasedDaysInMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236832,"/size":16,"@id":"GetThreadIdealProcessorEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94336,"/size":96,"@id":"LCMapStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149504,"/size":16,"@id":"SetFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149312,"/size":16,"@id":"SetFileTime"}

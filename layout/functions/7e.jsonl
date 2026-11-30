@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":465216,"/size":508,"@id":"AslpFileMakeStringVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228432,"/size":205,"@id":"BasepCopyEncryption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377224,"/size":56,"@id":"BasepOfShareToWin32Share"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377024,"/size":112,"@id":"CreatePrivateNamespaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352336,"/size":224,"@id":"DnsHostnameToComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239024,"/size":16,"@id":"RegSaveKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407280,"/size":96,"@id":"SetConsoleMenuClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395792,"/size":192,"@id":"SetFirmwareEnvironmentVariableExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465408,"/size":508,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228208,"/size":205,"@id":"BasepCopyEncryption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377112,"/size":56,"@id":"BasepOfShareToWin32Share"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376912,"/size":112,"@id":"CreatePrivateNamespaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352224,"/size":224,"@id":"DnsHostnameToComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238800,"/size":16,"@id":"RegSaveKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407584,"/size":96,"@id":"SetConsoleMenuClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395680,"/size":192,"@id":"SetFirmwareEnvironmentVariableExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100892,"/size":608,"@id":"ThpProcessToSnap"}
