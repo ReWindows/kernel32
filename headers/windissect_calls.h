@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3509526858U || rva >= image_size) return nullptr;
+if (live_timestamp != 3503213584U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "e9970ae2080b9dbfb02e5f766c3212e3a6e5b828a2bf5c5b1f48a82f1916b38d"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "dc1bcae0a3dd5ed5c91c1a26c8dc9def93ca9926d3335226803479d27c3c0377"; }
 
 // RVA 0x2A14; ?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t COMPAT_CACHE_AUTO_EXE_Init(void* self, const void* p0, void* p1) {
