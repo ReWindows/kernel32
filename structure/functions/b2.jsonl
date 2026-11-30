@@ -1,8 +1,0 @@
-{"@id":"BackupWriteSecurityData","symbol_ids":["BackupWriteSecurityData"]}
-{"@id":"BaseIsNetBiosNameInUse","symbol_ids":["BaseIsNetBiosNameInUse"]}
-{"@id":"CreateProcessInternalW","symbol_ids":["CreateProcessInternalW","CreateProcessInternalWStub"]}
-{"@id":"GetLocaleInfoEx","symbol_ids":["GetLocaleInfoEx","GetLocaleInfoExStub"]}
-{"@id":"RegFlushKey","symbol_ids":["RegFlushKey","RegFlushKeyStub"]}
-{"@id":"SortGetSortKey","symbol_ids":["SortGetSortKey"]}
-{"@id":"TerminateThread","symbol_ids":["TerminateThread","TerminateThreadStub"]}
-{"@id":"lstrcmpiA","symbol_ids":["lstrcmpiA"]}
