@@ -9,9 +9,9 @@
 {"/rva":157184,"/size":32,"/vaddr":6442608128,"@id":"FoldStringWStub"}
 {"/procedure_size":72,"/rva":150482,"/size":72,"/vaddr":6442601426,"@id":"GetVolumePathNameA$fin$0"}
 {"/rva":415520,"/size":256,"/vaddr":6442866464,"@id":"Heap32ListNext"}
-{"/rva":689885,"/size":0,"/vaddr":6443140829,"@id":"IsProcessCritical"}
-{"/rva":693428,"/size":0,"/vaddr":6443144372,"@id":"PackageFullNameFromId"}
-{"/rva":694716,"/size":0,"/vaddr":6443145660,"@id":"QueryIoRingCapabilities"}
+{"/rva":689901,"/size":0,"/vaddr":6443140845,"@id":"IsProcessCritical"}
+{"/rva":693444,"/size":0,"/vaddr":6443144388,"@id":"PackageFullNameFromId"}
+{"/rva":694732,"/size":0,"/vaddr":6443145676,"@id":"QueryIoRingCapabilities"}
 {"/rva":245040,"/size":0,"/vaddr":6442695984,"@id":"ReadDirectoryChangesExW"}
 {"/rva":96000,"/size":48,"/vaddr":6442546944,"@id":"TermsrvDeleteValue"}
 {"/rva":756416,"/size":0,"/vaddr":6443207360,"@id":"TimerData"}

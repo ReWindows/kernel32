@@ -1,7 +1,7 @@
 {"/rva":590160,"/size":0,"/vaddr":6443041104,"@id":"??_C@_0BJ@DADJHEHA@TermsrvLogInstallIniFile@"}
 {"/rva":597376,"/size":0,"/vaddr":6443048320,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
 {"/rva":559696,"/size":0,"/vaddr":6443010640,"@id":"??_C@_17OAIDBDBP@?$AAc?$AA?3?$AA?2@"}
-{"/rva":568320,"/size":0,"/vaddr":6443019264,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":568336,"/size":0,"/vaddr":6443019280,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":563152,"/size":0,"/vaddr":6443014096,"@id":"??_C@_1BO@LHGDFNDP@?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP?$AAa?$AAt?$AAh?$AAM?$AAo?$AAd?$AAe@"}
 {"/rva":335008,"/size":52,"/vaddr":6442785952,"@id":"?AdjustMonth@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHH@Z"}
 {"/rva":7040,"/size":0,"/vaddr":6442457984,"@id":"?AicpImpersonatingCrossSession@@YAHXZ"}
@@ -12,7 +12,7 @@
 {"/rva":103296,"/size":32,"/vaddr":6442554240,"@id":"GetLocaleInfoWStub"}
 {"/rva":337556,"/size":156,"/vaddr":6442788500,"@id":"GetPersianDaysInMonth"}
 {"/rva":133824,"/size":16,"/vaddr":6442584768,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":689689,"/size":0,"/vaddr":6443140633,"@id":"IsEnclaveTypeSupported"}
+{"/rva":689705,"/size":0,"/vaddr":6443140649,"@id":"IsEnclaveTypeSupported"}
 {"/rva":244128,"/size":32,"/vaddr":6442695072,"@id":"LCMapStringAStub"}
 {"/rva":88320,"/size":0,"/vaddr":6442539264,"@id":"ProcessIdToSessionId"}
 {"/rva":61540,"/size":68,"/vaddr":6442512484,"@id":"SdbpFindLocalDatabaseByPDB"}
@@ -22,7 +22,7 @@
 {"/rva":543208,"/size":0,"/vaddr":6442994152,"@id":"__imp_GetCPInfo"}
 {"/rva":544920,"/size":0,"/vaddr":6442995864,"@id":"__imp_SetProcessInformation"}
 {"/rva":546936,"/size":0,"/vaddr":6442997880,"@id":"__imp_Wow64DisableWow64FsRedirection"}
-{"/rva":621696,"/size":0,"/vaddr":6443072640,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
-{"/rva":756264,"/size":0,"/vaddr":6443207208,"@id":"g_ExpectedAlgorithm"}
+{"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
+{"/rva":756252,"/size":0,"/vaddr":6443207196,"@id":"g_ExpectedAlgorithm"}
 {"/rva":756960,"/size":0,"/vaddr":6443207904,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
 {"/procedure_size":24,"/rva":161438,"/size":24,"/vaddr":6442612382,"@id":"lstrcatW$filt$0"}

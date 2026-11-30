@@ -14,8 +14,8 @@
 {"/rva":131984,"/size":12,"/vaddr":6442582928,"@id":"NtQueryValueKey"}
 {"/rva":141412,"/size":96,"/vaddr":6442592356,"@id":"SdbFindParentTagFromAncestors"}
 {"/rva":64224,"/size":144,"/vaddr":6442515168,"@id":"SdbGuestHostArchsToRuntimePlatformFlag"}
-{"/rva":708296,"/size":0,"/vaddr":6443159240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-2"}
-{"/rva":708816,"/size":0,"/vaddr":6443159760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":708312,"/size":0,"/vaddr":6443159256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-2"}
+{"/rva":708832,"/size":0,"/vaddr":6443159776,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":544584,"/size":0,"/vaddr":6442995528,"@id":"__imp_OpenProcessToken"}
-{"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__real@4062f9999999999a"}
+{"/rva":620752,"/size":0,"/vaddr":6443071696,"@id":"__real@4062f9999999999a"}
 {"/rva":158992,"/size":0,"/vaddr":6442609936,"@id":"lstrcpyn"}

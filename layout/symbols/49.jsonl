@@ -1,7 +1,7 @@
-{"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
+{"/rva":567288,"/size":0,"/vaddr":6443018232,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
 {"/rva":611680,"/size":0,"/vaddr":6443062624,"@id":"??_C@_0BP@DBMPHPCB@Can?8t?5convert?5tag?5ref?5trParent@"}
 {"/rva":602736,"/size":0,"/vaddr":6443053680,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
-{"/rva":615712,"/size":0,"/vaddr":6443066656,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":615632,"/size":0,"/vaddr":6443066576,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":470672,"/size":188,"/vaddr":6442921616,"@id":"CompatCacheRemoveExe"}
 {"/rva":90096,"/size":32,"/vaddr":6442541040,"@id":"CreateFileMappingWStub"}
 {"/rva":126160,"/size":32,"/vaddr":6442577104,"@id":"GetLocaleInfoAStub"}
@@ -11,11 +11,11 @@
 {"/rva":11376,"/size":132,"/vaddr":6442462320,"@id":"IsValidGregorianMonthAndDay"}
 {"/rva":244848,"/size":0,"/vaddr":6442695792,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/rva":135168,"/size":16,"/vaddr":6442586112,"@id":"SetConsoleMode"}
-{"/rva":706084,"/size":0,"/vaddr":6443157028,"@id":"WakeAllConditionVariable"}
+{"/rva":706100,"/size":0,"/vaddr":6443157044,"@id":"WakeAllConditionVariable"}
 {"/rva":758444,"/size":0,"/vaddr":6443209388,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
-{"/rva":708576,"/size":0,"/vaddr":6443159520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":708592,"/size":0,"/vaddr":6443159536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":550616,"/size":0,"/vaddr":6443001560,"@id":"__guard_fids_table"}
 {"/rva":539576,"/size":0,"/vaddr":6442990520,"@id":"__imp_GetTargetPlatformContext"}
 {"/rva":545448,"/size":0,"/vaddr":6442996392,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":548424,"/size":0,"/vaddr":6442999368,"@id":"__imp_RtlCompactHeap"}
-{"/rva":620448,"/size":0,"/vaddr":6443071392,"@id":"__real@403c000000000000"}
+{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"__real@403c000000000000"}

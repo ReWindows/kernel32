@@ -6,10 +6,10 @@
 {"/rva":91488,"/size":32,"/vaddr":6442542432,"@id":"MapViewOfFileStub"}
 {"/rva":68400,"/size":124,"/vaddr":6442519344,"@id":"RtlFileMapFree"}
 {"/procedure_size":92,"/rva":380132,"/size":92,"/vaddr":6442831076,"@id":"RtlUnicodeStringValidateSrcWorker"}
-{"/rva":702618,"/size":0,"/vaddr":6443153562,"@id":"SetThreadToken"}
+{"/rva":702634,"/size":0,"/vaddr":6443153578,"@id":"SetThreadToken"}
 {"/rva":57616,"/size":204,"/vaddr":6442508560,"@id":"TermsrvSyncUserIniFile"}
 {"/rva":158960,"/size":0,"/vaddr":6442609904,"@id":"Wow64RevertWow64FsRedirection"}
-{"/rva":708536,"/size":0,"/vaddr":6443159480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":708552,"/size":0,"/vaddr":6443159496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":756240,"/size":0,"/vaddr":6443207184,"@id":"__hmod__RPCRT4_dll"}
 {"/rva":544008,"/size":0,"/vaddr":6442994952,"@id":"__imp_CallNamedPipeW"}
 {"/rva":543088,"/size":0,"/vaddr":6442994032,"@id":"__imp_GetSystemPreferredUILanguages"}

@@ -1,14 +1,14 @@
 {"/rva":605720,"/size":0,"/vaddr":6443056664,"@id":"??_C@_0BF@CBLFNIKF@AslEnvExpandStrings2@"}
 {"/rva":606480,"/size":0,"/vaddr":6443057424,"@id":"??_C@_0CF@MHINMGAF@ZwQuerySystemInformation?5failed@"}
 {"/rva":566480,"/size":0,"/vaddr":6443017424,"@id":"??_C@_0CG@DKIEIIFI@Failed?5to?5get?5timestamp?5from?5?$CFS@"}
-{"/rva":568520,"/size":0,"/vaddr":6443019464,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":568536,"/size":0,"/vaddr":6443019480,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":578624,"/size":0,"/vaddr":6443029568,"@id":"??_C@_1CI@JAPAFNLG@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AA?4?$AAS@"}
 {"/rva":240000,"/size":0,"/vaddr":6442690944,"@id":"AllocateUserPhysicalPages"}
 {"/procedure_size":40,"/rva":493474,"/size":40,"/vaddr":6442944418,"@id":"AslpFileGetCrcChecksum$filt$0"}
 {"/procedure_size":40,"/rva":493908,"/size":40,"/vaddr":6442944852,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/rva":64700,"/size":228,"/vaddr":6442515644,"@id":"AslpFileMappingGetFileKind"}
 {"/rva":275376,"/size":176,"/vaddr":6442726320,"@id":"CreateHardLinkTransactedA"}
-{"/rva":674385,"/size":0,"/vaddr":6443125329,"@id":"EncodePointer"}
+{"/rva":674401,"/size":0,"/vaddr":6443125345,"@id":"EncodePointer"}
 {"/rva":133056,"/size":16,"/vaddr":6442584000,"@id":"FileTimeToLocalFileTime"}
 {"/rva":99024,"/size":20,"/vaddr":6442549968,"@id":"FindActCtxSectionGuidStub"}
 {"/rva":135392,"/size":16,"/vaddr":6442586336,"@id":"GetConsoleTitleA"}
@@ -23,7 +23,7 @@
 {"/rva":132272,"/size":16,"/vaddr":6442583216,"@id":"SetProcessInformation"}
 {"/rva":105968,"/size":0,"/vaddr":6442556912,"@id":"SuspendThread"}
 {"/rva":248128,"/size":0,"/vaddr":6442699072,"@id":"Wow64SetThreadContext"}
-{"/rva":708776,"/size":0,"/vaddr":6443159720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":708792,"/size":0,"/vaddr":6443159736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":540584,"/size":0,"/vaddr":6442991528,"@id":"__imp_FillConsoleOutputCharacterW"}
 {"/rva":546472,"/size":0,"/vaddr":6442997416,"@id":"__imp_GetPhysicallyInstalledSystemMemory"}
 {"/rva":544496,"/size":0,"/vaddr":6442995440,"@id":"__imp_GetProcessId"}

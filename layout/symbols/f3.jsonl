@@ -3,7 +3,7 @@
 {"/rva":563552,"/size":0,"/vaddr":6443014496,"@id":"??_C@_19NPKAFHFH@?$AA?4?$AA?$CF?$AAl?$AAu@"}
 {"/rva":581568,"/size":0,"/vaddr":6443032512,"@id":"??_C@_1O@KFLPANIN@?$AAW?$AAI?$AAN?$AAD?$AAI?$AAR@"}
 {"/rva":84576,"/size":64,"/vaddr":6442535520,"@id":"ActivateActCtxWorker"}
-{"/rva":665965,"/size":0,"/vaddr":6443116909,"@id":"AddVectoredContinueHandler"}
+{"/rva":665981,"/size":0,"/vaddr":6443116925,"@id":"AddVectoredContinueHandler"}
 {"/rva":503808,"/size":560,"/vaddr":6442954752,"@id":"AslpFileLargeMapCreate"}
 {"/procedure_size":40,"/rva":500388,"/size":40,"/vaddr":6442951332,"@id":"AslpFileQueryExportName$filt$0"}
 {"/procedure_size":215,"/rva":273080,"/size":215,"/vaddr":6442724024,"@id":"ConvertBaudRate"}
@@ -11,15 +11,15 @@
 {"/rva":242528,"/size":0,"/vaddr":6442693472,"@id":"GetEraNameCountedString"}
 {"/rva":242784,"/size":32,"/vaddr":6442693728,"@id":"GetNumaNodeProcessorMaskExStub"}
 {"/rva":504748,"/size":148,"/vaddr":6442955692,"@id":"SdbpCloseLocalDatabaseEx"}
-{"/rva":702858,"/size":0,"/vaddr":6443153802,"@id":"SetThreadpoolTimerEx"}
+{"/rva":702874,"/size":0,"/vaddr":6443153818,"@id":"SetThreadpoolTimerEx"}
 {"/rva":4448,"/size":80,"/vaddr":6442455392,"@id":"ThpCopyAnsiToUnicode"}
 {"/rva":543280,"/size":0,"/vaddr":6442994224,"@id":"__imp_GetLocaleInfoW"}
 {"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"__imp_GetVolumeInformationByHandleW"}
 {"/rva":542304,"/size":0,"/vaddr":6442993248,"@id":"__imp_OpenFileById"}
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"__imp_PostQueuedCompletionStatus"}
 {"/rva":548880,"/size":0,"/vaddr":6442999824,"@id":"__imp_RtlLeaveCriticalSection"}
-{"/rva":621184,"/size":0,"/vaddr":6443072128,"@id":"__real@40cc792624dd2f1b"}
-{"/rva":621416,"/size":0,"/vaddr":6443072360,"@id":"__real@40fa5dd67ae147ae"}
+{"/rva":621200,"/size":0,"/vaddr":6443072144,"@id":"__real@40cc792624dd2f1b"}
+{"/rva":621432,"/size":0,"/vaddr":6443072376,"@id":"__real@40fa5dd67ae147ae"}
 {"/rva":269988,"/size":172,"/vaddr":6442720932,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
 {"/procedure_size":16,"/rva":452049,"/size":16,"/vaddr":6442902993,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
 {"/rva":757152,"/size":0,"/vaddr":6443208096,"@id":"gApphelpGlobals"}

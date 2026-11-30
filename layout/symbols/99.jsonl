@@ -8,7 +8,7 @@
 {"/rva":129344,"/size":32,"/vaddr":6442580288,"@id":"DeleteBoundaryDescriptorStub"}
 {"/rva":243264,"/size":32,"/vaddr":6442694208,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":18756,"/size":368,"/vaddr":6442469700,"@id":"InternalFindAtom"}
-{"/rva":693051,"/size":0,"/vaddr":6443143995,"@id":"OpenState"}
+{"/rva":693067,"/size":0,"/vaddr":6443144011,"@id":"OpenState"}
 {"/rva":757052,"/size":0,"/vaddr":6443207996,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":144624,"/size":144,"/vaddr":6442595568,"@id":"SdbpBinarySearchFirst"}
 {"/rva":523536,"/size":68,"/vaddr":6442974480,"@id":"SdbpCheckUptoVersion"}
@@ -23,4 +23,4 @@
 {"/rva":547808,"/size":0,"/vaddr":6442998752,"@id":"__imp_RtlActivateActivationContext"}
 {"/rva":548312,"/size":0,"/vaddr":6442999256,"@id":"__imp_RtlInitAnsiStringEx"}
 {"/rva":541296,"/size":0,"/vaddr":6442992240,"@id":"__imp_SetErrorMode"}
-{"/rva":620272,"/size":0,"/vaddr":6443071216,"@id":"__real@4008000000000000"}
+{"/rva":620288,"/size":0,"/vaddr":6443071232,"@id":"__real@4008000000000000"}

@@ -14,7 +14,7 @@
 {"/rva":510440,"/size":168,"/vaddr":6442961384,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":426240,"/size":80,"/vaddr":6442877184,"@id":"SetProcessAffinityMask"}
 {"/rva":247344,"/size":32,"/vaddr":6442698288,"@id":"SetProcessPreferredUILanguagesStub"}
-{"/rva":708936,"/size":0,"/vaddr":6443159880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
+{"/rva":708952,"/size":0,"/vaddr":6443159896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}
 {"/rva":550272,"/size":0,"/vaddr":6443001216,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":541640,"/size":0,"/vaddr":6442992584,"@id":"__imp_FindFirstVolumeW"}
 {"/rva":549152,"/size":0,"/vaddr":6443000096,"@id":"__imp_NtReadFile"}
@@ -22,7 +22,7 @@
 {"/rva":539584,"/size":0,"/vaddr":6442990528,"@id":"__imp_OpenPackageInfoByFullNameForUser"}
 {"/rva":542344,"/size":0,"/vaddr":6442993288,"@id":"__imp_ReadDirectoryChangesExW"}
 {"/rva":544840,"/size":0,"/vaddr":6442995784,"@id":"__imp_SetProcessPriorityBoost"}
-{"/rva":573832,"/size":0,"/vaddr":6443024776,"@id":"__real@3f198867422e78b9"}
-{"/rva":620560,"/size":0,"/vaddr":6443071504,"@id":"__real@405179999999999a"}
+{"/rva":573848,"/size":0,"/vaddr":6443024792,"@id":"__real@3f198867422e78b9"}
+{"/rva":620576,"/size":0,"/vaddr":6443071520,"@id":"__real@405179999999999a"}
 {"/rva":587700,"/size":0,"/vaddr":6443038644,"@id":"pXWSeparator"}
 {"/rva":547160,"/size":0,"/vaddr":6442998104,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

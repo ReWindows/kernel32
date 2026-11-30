@@ -7,7 +7,7 @@
 {"/rva":105264,"/size":0,"/vaddr":6442556208,"@id":"CreateActCtxW"}
 {"/rva":132912,"/size":16,"/vaddr":6442583856,"@id":"CreateDirectoryA"}
 {"/rva":8864,"/size":0,"/vaddr":6442459808,"@id":"CreateProcessA"}
-{"/rva":647552,"/size":0,"/vaddr":6443098496,"@id":"Feature_Servicing_MergeStubPathLeak__private_descriptor"}
+{"/rva":647568,"/size":0,"/vaddr":6443098512,"@id":"Feature_Servicing_MergeStubPathLeak__private_descriptor"}
 {"/rva":133584,"/size":16,"/vaddr":6442584528,"@id":"GetFinalPathNameByHandleA"}
 {"/rva":104368,"/size":32,"/vaddr":6442555312,"@id":"GetVersionStub"}
 {"/rva":243584,"/size":0,"/vaddr":6442694528,"@id":"IsNLSDefinedString"}
@@ -17,7 +17,7 @@
 {"/rva":517700,"/size":596,"/vaddr":6442968644,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":227904,"/size":336,"/vaddr":6442678848,"@id":"SetFileShortNameW"}
 {"/rva":125472,"/size":0,"/vaddr":6442576416,"@id":"SetThreadIdealProcessor"}
-{"/rva":706009,"/size":0,"/vaddr":6443156953,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":706025,"/size":0,"/vaddr":6443156969,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":550296,"/size":0,"/vaddr":6443001240,"@id":"__guard_eh_cont_table"}
 {"/rva":540120,"/size":0,"/vaddr":6442991064,"@id":"__imp_BaseUpdateAppcompatCache"}
 {"/rva":548200,"/size":0,"/vaddr":6442999144,"@id":"__imp_LdrUnloadDll"}

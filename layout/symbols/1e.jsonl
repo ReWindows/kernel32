@@ -2,7 +2,7 @@
 {"/rva":611816,"/size":0,"/vaddr":6443062760,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
 {"/rva":593968,"/size":0,"/vaddr":6443044912,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
 {"/rva":608272,"/size":0,"/vaddr":6443059216,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
-{"/rva":569976,"/size":0,"/vaddr":6443020920,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
+{"/rva":569992,"/size":0,"/vaddr":6443020936,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
 {"/rva":336576,"/size":104,"/vaddr":6442787520,"@id":"AdjustPersianDays"}
 {"/rva":240000,"/size":32,"/vaddr":6442690944,"@id":"AllocateUserPhysicalPagesStub"}
 {"/rva":391144,"/size":152,"/vaddr":6442842088,"@id":"BackupWriteTxFsData"}
@@ -10,7 +10,7 @@
 {"/rva":135296,"/size":16,"/vaddr":6442586240,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":134656,"/size":16,"/vaddr":6442585600,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":270544,"/size":48,"/vaddr":6442721488,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":688090,"/size":0,"/vaddr":6443139034,"@id":"HeapReAlloc"}
+{"/rva":688106,"/size":0,"/vaddr":6443139050,"@id":"HeapReAlloc"}
 {"/rva":157872,"/size":0,"/vaddr":6442608816,"@id":"IsNormalizedString"}
 {"/rva":79264,"/size":32,"/vaddr":6442530208,"@id":"LCMapStringWStub"}
 {"/rva":250464,"/size":240,"/vaddr":6442701408,"@id":"LZOpenFileA"}
@@ -19,7 +19,7 @@
 {"/rva":244688,"/size":32,"/vaddr":6442695632,"@id":"PssWalkMarkerTell"}
 {"/rva":135488,"/size":16,"/vaddr":6442586432,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":132736,"/size":16,"/vaddr":6442583680,"@id":"ResetEvent"}
-{"/rva":697946,"/size":0,"/vaddr":6443148890,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":697962,"/size":0,"/vaddr":6443148906,"@id":"ResolveDelayLoadedAPI"}
 {"/procedure_size":22,"/rva":149876,"/size":22,"/vaddr":6442600820,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/rva":13648,"/size":64,"/vaddr":6442464592,"@id":"UnregisterWait"}
 {"/rva":158832,"/size":32,"/vaddr":6442609776,"@id":"VirtualFreeExStub"}

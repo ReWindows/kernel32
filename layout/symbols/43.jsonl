@@ -2,7 +2,7 @@
 {"/rva":587680,"/size":0,"/vaddr":6443038624,"@id":"??_C@_15BOEJIGNC@?$AAC?$AAS@"}
 {"/rva":608608,"/size":0,"/vaddr":6443059552,"@id":"??_C@_1DE@OJGPGHCL@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":587608,"/size":0,"/vaddr":6443038552,"@id":"??_C@_1O@FMMKHOD@?$AAN?$AAa?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":671596,"/size":0,"/vaddr":6443122540,"@id":"CreateFileMappingFromApp"}
+{"/rva":671612,"/size":0,"/vaddr":6443122556,"@id":"CreateFileMappingFromApp"}
 {"/rva":440804,"/size":156,"/vaddr":6442891748,"@id":"GetConsoleKeyboardLayoutNameWorker"}
 {"/rva":133552,"/size":16,"/vaddr":6442584496,"@id":"GetFileTime"}
 {"/rva":253412,"/size":1196,"/vaddr":6442704356,"@id":"GetFriendlyUi"}
@@ -15,5 +15,5 @@
 {"/rva":542784,"/size":0,"/vaddr":6442993728,"@id":"__imp_EnumResourceNamesExA"}
 {"/rva":540248,"/size":0,"/vaddr":6442991192,"@id":"__imp_GetCommConfig"}
 {"/rva":545296,"/size":0,"/vaddr":6442996240,"@id":"__imp_RegOpenCurrentUser"}
-{"/rva":621048,"/size":0,"/vaddr":6443071992,"@id":"__real@4075e00000000000"}
+{"/rva":621064,"/size":0,"/vaddr":6443072008,"@id":"__real@4075e00000000000"}
 {"/rva":98208,"/size":0,"/vaddr":6442549152,"@id":"lstrcmp"}

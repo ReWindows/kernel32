@@ -1,5 +1,5 @@
 {"/rva":83156,"/size":0,"/vaddr":6442534100,"@id":"??1COMPAT_CACHE_AUTO_EXE@@QEAA@XZ"}
-{"/rva":616648,"/size":0,"/vaddr":6443067592,"@id":"??_C@_0CH@ENLBMAPM@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":616736,"/size":0,"/vaddr":6443067680,"@id":"??_C@_0CH@ENLBMAPM@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
 {"/rva":581256,"/size":0,"/vaddr":6443032200,"@id":"??_C@_1BI@EOAOKDFG@?$AAw?$AAo?$AAw?$AAe?$AAx?$AAe?$AAc?$AA?4?$AAp?$AAi?$AAf@"}
 {"/rva":135248,"/size":16,"/vaddr":6442586192,"@id":"FillConsoleOutputCharacterA"}
 {"/rva":423904,"/size":160,"/vaddr":6442874848,"@id":"FindActCtxSectionStringA"}
@@ -15,7 +15,7 @@
 {"/rva":542536,"/size":0,"/vaddr":6442993480,"@id":"__imp_LocalFlags"}
 {"/rva":548160,"/size":0,"/vaddr":6442999104,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":545344,"/size":0,"/vaddr":6442996288,"@id":"__imp_RegDeleteKeyExA"}
-{"/rva":620304,"/size":0,"/vaddr":6443071248,"@id":"__real@40124fdf3b645a1d"}
-{"/rva":620624,"/size":0,"/vaddr":6443071568,"@id":"__real@4058a00000000000"}
-{"/rva":621792,"/size":0,"/vaddr":6443072736,"@id":"__xmm@bf8aa1edb45c4bea4037707561dba54e"}
+{"/rva":620320,"/size":0,"/vaddr":6443071264,"@id":"__real@40124fdf3b645a1d"}
+{"/rva":620640,"/size":0,"/vaddr":6443071584,"@id":"__real@4058a00000000000"}
+{"/rva":621808,"/size":0,"/vaddr":6443072752,"@id":"__xmm@bf8aa1edb45c4bea4037707561dba54e"}
 {"/rva":161392,"/size":46,"/vaddr":6442612336,"@id":"lstrcatW"}

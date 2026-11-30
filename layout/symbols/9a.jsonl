@@ -13,9 +13,9 @@
 {"/rva":105104,"/size":32,"/vaddr":6442556048,"@id":"GetDynamicTimeZoneInformationStub"}
 {"/rva":422320,"/size":448,"/vaddr":6442873264,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/rva":104624,"/size":0,"/vaddr":6442555568,"@id":"K32GetModuleFileNameExW"}
-{"/rva":692588,"/size":0,"/vaddr":6443143532,"@id":"OfferVirtualMemory"}
+{"/rva":692604,"/size":0,"/vaddr":6443143548,"@id":"OfferVirtualMemory"}
 {"/rva":158448,"/size":0,"/vaddr":6442609392,"@id":"RegQueryValueExW"}
-{"/rva":697737,"/size":0,"/vaddr":6443148681,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":697753,"/size":0,"/vaddr":6443148697,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":135536,"/size":16,"/vaddr":6442586480,"@id":"ScrollConsoleScreenBufferW"}
 {"/rva":521024,"/size":136,"/vaddr":6442971968,"@id":"ShimExceptionHandler"}
 {"/procedure_size":438,"/rva":448000,"/size":438,"/vaddr":6442898944,"@id":"WerpAddRuntimeDllToPEB"}

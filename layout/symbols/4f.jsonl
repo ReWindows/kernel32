@@ -10,7 +10,7 @@
 {"/rva":246544,"/size":16,"/vaddr":6442697488,"@id":"RtlCopyMemoryStub"}
 {"/rva":515136,"/size":784,"/vaddr":6442966080,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/rva":9264,"/size":0,"/vaddr":6442460208,"@id":"SystemTimeToTzSpecificLocalTime"}
-{"/rva":704493,"/size":0,"/vaddr":6443155437,"@id":"TryAcquireSRWLockShared"}
+{"/rva":704509,"/size":0,"/vaddr":6443155453,"@id":"TryAcquireSRWLockShared"}
 {"/rva":158800,"/size":32,"/vaddr":6442609744,"@id":"UnregisterApplicationRestartStub"}
 {"/rva":438208,"/size":16,"/vaddr":6442889152,"@id":"VerifyConsoleIoHandle"}
 {"/rva":580184,"/size":0,"/vaddr":6443031128,"@id":"WNF_PO_ENERGY_SAVER_STATE"}

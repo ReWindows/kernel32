@@ -1,7 +1,7 @@
 {"/rva":609672,"/size":0,"/vaddr":6443060616,"@id":"??_C@_0BO@CLFDFHEN@RtlStringCchCopyA?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":565208,"/size":0,"/vaddr":6443016152,"@id":"??_C@_0CD@NMKNANJ@Can?8t?5find?5DATABASE?5tag?5in?5main@"}
 {"/rva":602336,"/size":0,"/vaddr":6443053280,"@id":"??_C@_0CE@NBBPAGPJ@Long?5path?5conversion?5failed?5?$CFd?5@"}
-{"/rva":617760,"/size":0,"/vaddr":6443068704,"@id":"??_C@_0CF@DDPIMIDA@Failed?5to?5initialize?5SEARCHDBCO@"}
+{"/rva":617704,"/size":0,"/vaddr":6443068648,"@id":"??_C@_0CF@DDPIMIDA@Failed?5to?5initialize?5SEARCHDBCO@"}
 {"/rva":598064,"/size":0,"/vaddr":6443049008,"@id":"??_C@_0EJ@JKNLMONO@WER?1ReportFault?3?$CFu?3?5ERROR?5Initi@"}
 {"/rva":560952,"/size":0,"/vaddr":6443011896,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":587944,"/size":0,"/vaddr":6443038888,"@id":"??_C@_1BI@FPANNLBN@?$AAA?$AAm?$AAc?$AAa?$AAc?$AAh?$AAe?$AA?4?$AAh?$AAv?$AAe@"}
@@ -14,7 +14,7 @@
 {"/procedure_size":32,"/rva":423444,"/size":32,"/vaddr":6442874388,"@id":"DosPathToSessionPathA$filt$0"}
 {"/rva":411552,"/size":96,"/vaddr":6442862496,"@id":"GetCompressedFileSizeTransactedA"}
 {"/rva":132368,"/size":16,"/vaddr":6442583312,"@id":"GetHandleInformation"}
-{"/rva":688358,"/size":0,"/vaddr":6443139302,"@id":"InitOnceComplete"}
+{"/rva":688374,"/size":0,"/vaddr":6443139318,"@id":"InitOnceComplete"}
 {"/rva":243968,"/size":32,"/vaddr":6442694912,"@id":"K32GetMappedFileNameAStub"}
 {"/rva":84672,"/size":32,"/vaddr":6442535616,"@id":"PostQueuedCompletionStatusStub"}
 {"/rva":244496,"/size":32,"/vaddr":6442695440,"@id":"PssCaptureSnapshotStub"}
@@ -27,8 +27,8 @@
 {"/rva":544360,"/size":0,"/vaddr":6442995304,"@id":"__imp_PssWalkMarkerGetPosition"}
 {"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"__imp_RtlGetCurrentTransaction"}
 {"/rva":548376,"/size":0,"/vaddr":6442999320,"@id":"__imp_RtlLockHeap"}
-{"/rva":620400,"/size":0,"/vaddr":6443071344,"@id":"__real@4033f95182a9930c"}
-{"/rva":620552,"/size":0,"/vaddr":6443071496,"@id":"__real@4051000000000000"}
+{"/rva":620416,"/size":0,"/vaddr":6443071360,"@id":"__real@4033f95182a9930c"}
+{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__real@4051000000000000"}
 {"/rva":131924,"/size":12,"/vaddr":6442582868,"@id":"_wcsnicmp"}
 {"/rva":587704,"/size":0,"/vaddr":6443038648,"@id":"pXWDrop"}
 {"/rva":137644,"/size":120,"/vaddr":6442588588,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
