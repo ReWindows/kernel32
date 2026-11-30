@@ -1,10 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61256,"/size":320,"@id":"CompatCachepGetPackageAlias"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225179,"/size":29,"@id":"FindFirstFileNameTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302676,"/size":156,"@id":"GetFirstDayWeekOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229227,"/size":29,"@id":"FindFirstFileNameTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306724,"/size":156,"@id":"GetFirstDayWeekOfYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96512,"/size":112,"@id":"IsTSAppCompatEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495464,"/size":172,"@id":"SdbpReadStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500200,"/size":172,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":132,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266336,"/size":24,"@id":"VDMOperationStarted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270384,"/size":24,"@id":"VDMOperationStarted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":16,"@id":"WriteFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156491,"/size":12,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160539,"/size":12,"@id":"_local_unwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113680,"/size":96,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156872,"/size":56,"@id":"wil_details_GetNtDllModuleHandle"}

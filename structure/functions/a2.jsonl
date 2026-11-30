@@ -4,3 +4,5 @@
 {"@id":"GetStartupInfoA","symbol_ids":["GetStartupInfoA"]}
 {"@id":"LoadResource","symbol_ids":["LoadResource","LoadResourceStub"]}
 {"@id":"RemoveLocalAlternateComputerNameW","symbol_ids":["RemoveLocalAlternateComputerNameW"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}
