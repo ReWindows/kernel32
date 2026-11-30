@@ -19,8 +19,8 @@
 {"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"__imp_OpenWaitableTimerW"}
 {"/rva":547984,"/size":0,"/vaddr":6442998928,"@id":"__imp_RtlDestroyEnvironment"}
 {"/rva":550184,"/size":0,"/vaddr":6443001128,"@id":"__imp__local_unwind"}
-{"/rva":620672,"/size":0,"/vaddr":6443071616,"@id":"__real@405ccccccccccccd"}
-{"/rva":621232,"/size":0,"/vaddr":6443072176,"@id":"__real@40dd3a7f7ced9168"}
+{"/rva":620656,"/size":0,"/vaddr":6443071600,"@id":"__real@405ccccccccccccd"}
+{"/rva":621216,"/size":0,"/vaddr":6443072160,"@id":"__real@40dd3a7f7ced9168"}
 {"/rva":536608,"/size":0,"/vaddr":6442987552,"@id":"g_Methods"}
 {"/rva":158992,"/size":0,"/vaddr":6442609936,"@id":"lstrcpynAStub"}
 {"/rva":138764,"/size":208,"/vaddr":6442589708,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}

@@ -1,6 +1,6 @@
 {"/rva":601120,"/size":0,"/vaddr":6443052064,"@id":"??_C@_0BM@KEFFJNP@ZwCreateSection?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":583656,"/size":0,"/vaddr":6443034600,"@id":"??_C@_1CC@LPOCEHOH@?$AAs?$AAe?$AAt?$AAb?$AAc?$AAd?$AAl?$AAo?$AAc?$AAa?$AAl?$AAe?$AA?4?$AAd?$AAl@"}
-{"/rva":568568,"/size":0,"/vaddr":6443019512,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo@"}
+{"/rva":568552,"/size":0,"/vaddr":6443019496,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo@"}
 {"/rva":587440,"/size":0,"/vaddr":6443038384,"@id":"?DaysToMonth@PersianCalendar@Calendars@Globalization@Windows@@0QBHB"}
 {"/rva":487492,"/size":460,"/vaddr":6442938436,"@id":"AslEnvVarQuery"}
 {"/procedure_size":21,"/rva":273304,"/size":21,"/vaddr":6442724248,"@id":"ConvertDataBits"}
@@ -13,7 +13,7 @@
 {"/rva":441248,"/size":16,"/vaddr":6442892192,"@id":"SetConsoleMaximumWindowSize"}
 {"/rva":247376,"/size":0,"/vaddr":6442698320,"@id":"SetProcessPriorityBoost"}
 {"/rva":109648,"/size":2352,"/vaddr":6442560592,"@id":"SortCompareString"}
-{"/rva":709512,"/size":0,"/vaddr":6443160456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
+{"/rva":709496,"/size":0,"/vaddr":6443160440,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-comm-l1-1-0"}
 {"/rva":540024,"/size":0,"/vaddr":6442990968,"@id":"__imp_CreateProcessAsUserW"}
 {"/rva":542976,"/size":0,"/vaddr":6442993920,"@id":"__imp_EnumResourceNamesA"}
 {"/rva":541512,"/size":0,"/vaddr":6442992456,"@id":"__imp_GetFileSizeEx"}
@@ -21,6 +21,6 @@
 {"/rva":549016,"/size":0,"/vaddr":6442999960,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":545416,"/size":0,"/vaddr":6442996360,"@id":"__imp_RegSetValueExA"}
 {"/rva":136828,"/size":20,"/vaddr":6442587772,"@id":"__imp_load_GetCurrentPackageVirtualizationContext"}
-{"/rva":620328,"/size":0,"/vaddr":6443071272,"@id":"__real@4014cccccccccccd"}
+{"/rva":620312,"/size":0,"/vaddr":6443071256,"@id":"__real@4014cccccccccccd"}
 {"/rva":754232,"/size":0,"/vaddr":6443205176,"@id":"__security_cookie_complement"}
 {"/procedure_size":32,"/rva":451768,"/size":32,"/vaddr":6442902712,"@id":"`_FindFileByPath'::`1'::filt$0"}

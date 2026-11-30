@@ -1,5 +1,5 @@
 {"/rva":604056,"/size":0,"/vaddr":6443055000,"@id":"??_C@_0BH@FBHBCBNC@AslPathToSystemPathBuf@"}
-{"/rva":567568,"/size":0,"/vaddr":6443018512,"@id":"??_C@_0BH@KKKLMLGL@SdbMergeIsEntryUpdated@"}
+{"/rva":567672,"/size":0,"/vaddr":6443018616,"@id":"??_C@_0BH@KKKLMLGL@SdbMergeIsEntryUpdated@"}
 {"/rva":566392,"/size":0,"/vaddr":6443017336,"@id":"??_C@_0BJ@ENJCMEFN@NtQueryInformationByName@"}
 {"/rva":566176,"/size":0,"/vaddr":6443017120,"@id":"??_C@_0CG@JLOLAMCI@Buffer?5too?5small?5to?5query?5basic@"}
 {"/rva":563400,"/size":0,"/vaddr":6443014344,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
@@ -18,6 +18,6 @@
 {"/procedure_size":40,"/rva":269434,"/size":40,"/vaddr":6442720378,"@id":"SetVDMCurrentDirectories$fin$0"}
 {"/rva":545920,"/size":0,"/vaddr":6442996864,"@id":"__imp_EnterCriticalSection"}
 {"/rva":547048,"/size":0,"/vaddr":6442997992,"@id":"__imp_InitializeContext"}
-{"/rva":620200,"/size":0,"/vaddr":6443071144,"@id":"__real@3ed80816651a0203"}
-{"/rva":620584,"/size":0,"/vaddr":6443071528,"@id":"__real@4052000000000000"}
-{"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/rva":620184,"/size":0,"/vaddr":6443071128,"@id":"__real@3ed80816651a0203"}
+{"/rva":620568,"/size":0,"/vaddr":6443071512,"@id":"__real@4052000000000000"}
+{"/rva":573904,"/size":0,"/vaddr":6443024848,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}

@@ -1,4 +1,4 @@
-{"/rva":618504,"/size":0,"/vaddr":6443069448,"@id":"??_C@_0BL@IBJIFFMD@SdbpCheckPackageAttributes@"}
+{"/rva":618544,"/size":0,"/vaddr":6443069488,"@id":"??_C@_0BL@IBJIFFMD@SdbpCheckPackageAttributes@"}
 {"/rva":606088,"/size":0,"/vaddr":6443057032,"@id":"??_C@_0BN@IGBCHOAA@RtlStringCchCatW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":603744,"/size":0,"/vaddr":6443054688,"@id":"??_C@_0EB@LHOBINCJ@AslPathBuildSignatureForInterne@"}
 {"/rva":66132,"/size":144,"/vaddr":6442517076,"@id":"AslRegistryGetString"}
@@ -8,7 +8,7 @@
 {"/rva":326780,"/size":264,"/vaddr":6442777724,"@id":"GetEraOffsets"}
 {"/rva":16528,"/size":40,"/vaddr":6442467472,"@id":"GlobalGetAtomNameW"}
 {"/rva":243520,"/size":0,"/vaddr":6442694464,"@id":"InitializeContext"}
-{"/rva":691821,"/size":0,"/vaddr":6443142765,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/rva":691805,"/size":0,"/vaddr":6443142749,"@id":"LocalSystemTimeToLocalFileTime"}
 {"/rva":99136,"/size":32,"/vaddr":6442550080,"@id":"RaiseExceptionStub"}
 {"/rva":247152,"/size":0,"/vaddr":6442698096,"@id":"SetEnvironmentVariableA"}
 {"/rva":247664,"/size":16,"/vaddr":6442698608,"@id":"SetVolumeMountPointWStub"}
@@ -19,4 +19,4 @@
 {"/rva":546328,"/size":0,"/vaddr":6442997272,"@id":"__imp_GetVersionExW"}
 {"/rva":548456,"/size":0,"/vaddr":6442999400,"@id":"__imp_NtFsControlFile"}
 {"/rva":547496,"/size":0,"/vaddr":6442998440,"@id":"__imp_NtQueryInstallUILanguage"}
-{"/rva":621304,"/size":0,"/vaddr":6443072248,"@id":"__real@40e193e4680105b9"}
+{"/rva":621288,"/size":0,"/vaddr":6443072232,"@id":"__real@40e193e4680105b9"}

@@ -17,7 +17,7 @@
 {"/rva":5132,"/size":52,"/vaddr":6442456076,"@id":"SbGetProcessSwitchContext"}
 {"/rva":246928,"/size":32,"/vaddr":6442697872,"@id":"SetComputerNameEx2WStub"}
 {"/rva":101952,"/size":32,"/vaddr":6442552896,"@id":"SetUnhandledExceptionFilterStub"}
-{"/rva":708892,"/size":0,"/vaddr":6443159836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-3"}
+{"/rva":708876,"/size":0,"/vaddr":6443159820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-3"}
 {"/rva":543344,"/size":0,"/vaddr":6442994288,"@id":"__imp_EnumSystemLocalesA"}
 {"/rva":543168,"/size":0,"/vaddr":6442994112,"@id":"__imp_GetOEMCP"}
 {"/rva":539680,"/size":0,"/vaddr":6442990624,"@id":"__imp_GetPtrCalData"}
@@ -25,4 +25,4 @@
 {"/rva":549776,"/size":0,"/vaddr":6443000720,"@id":"__imp_RtlGetNtSystemRoot"}
 {"/rva":550048,"/size":0,"/vaddr":6443000992,"@id":"__imp_RtlSetThreadPoolStartFunc"}
 {"/rva":549960,"/size":0,"/vaddr":6443000904,"@id":"__imp_ZwUnmapViewOfSection"}
-{"/rva":620616,"/size":0,"/vaddr":6443071560,"@id":"__real@4055800000000000"}
+{"/rva":620600,"/size":0,"/vaddr":6443071544,"@id":"__real@4055800000000000"}

@@ -1,6 +1,6 @@
 {"/rva":590648,"/size":0,"/vaddr":6443041592,"@id":"??_C@_0BD@CFEEOJMC@TermsrvSetValueKey@"}
 {"/rva":608520,"/size":0,"/vaddr":6443059464,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock@"}
-{"/rva":618816,"/size":0,"/vaddr":6443069760,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
+{"/rva":618720,"/size":0,"/vaddr":6443069664,"@id":"??_C@_0BL@JHLABFDA@SdbpOpenCompressedDatabase@"}
 {"/rva":602568,"/size":0,"/vaddr":6443053512,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile@"}
 {"/rva":565288,"/size":0,"/vaddr":6443016232,"@id":"??_C@_0CA@IFEDNAHO@Can?8t?5find?5tag?5for?5tag?5ref?50x?$CFx@"}
 {"/rva":609312,"/size":0,"/vaddr":6443060256,"@id":"??_C@_0CE@GHMPLADB@AslpFileQueryExportName?5failed?5@"}
@@ -22,5 +22,5 @@
 {"/rva":547520,"/size":0,"/vaddr":6442998464,"@id":"__imp_EtwEventRegister"}
 {"/rva":545072,"/size":0,"/vaddr":6442996016,"@id":"__imp_K32EnumPageFilesW"}
 {"/rva":549336,"/size":0,"/vaddr":6443000280,"@id":"__imp_RtlCreateQueryDebugBuffer"}
-{"/rva":621272,"/size":0,"/vaddr":6443072216,"@id":"__real@40e0188ef837b4a2"}
-{"/rva":621424,"/size":0,"/vaddr":6443072368,"@id":"__real@40fa5dcb4bc6a7f0"}
+{"/rva":621256,"/size":0,"/vaddr":6443072200,"@id":"__real@40e0188ef837b4a2"}
+{"/rva":621408,"/size":0,"/vaddr":6443072352,"@id":"__real@40fa5dcb4bc6a7f0"}

@@ -18,7 +18,7 @@
 {"/rva":549112,"/size":0,"/vaddr":6443000056,"@id":"__imp_RtlEqualString"}
 {"/rva":546824,"/size":0,"/vaddr":6442997768,"@id":"__imp_WerUnregisterAdditionalProcess"}
 {"/rva":540696,"/size":0,"/vaddr":6442991640,"@id":"__imp_WriteConsoleOutputA"}
-{"/rva":621192,"/size":0,"/vaddr":6443072136,"@id":"__real@40c804c49ba5e354"}
+{"/rva":621176,"/size":0,"/vaddr":6443072120,"@id":"__real@40c804c49ba5e354"}
 {"/rva":137364,"/size":12,"/vaddr":6442588308,"@id":"_tlgDefineProvider_annotation__TlgghKernel32ProviderProv"}
 {"/rva":757432,"/size":0,"/vaddr":6443208376,"@id":"gpTermsrvCORIniFile"}
 {"/rva":436864,"/size":41,"/vaddr":6442887808,"@id":"lstrcatA"}

@@ -3,7 +3,7 @@
 {"/rva":566520,"/size":0,"/vaddr":6443017464,"@id":"??_C@_0BI@EEJPNKPO@SdbGetMergeRedirectPath@"}
 {"/rva":603480,"/size":0,"/vaddr":6443054424,"@id":"??_C@_0DD@HJABCJMM@AslPathGetLongFileNameLongpath?5@"}
 {"/rva":598224,"/size":0,"/vaddr":6443049168,"@id":"??_C@_0FA@FDAENFKF@WER?1ReportFault?3?$CFu?3?5ERROR?5Updat@"}
-{"/rva":570672,"/size":0,"/vaddr":6443021616,"@id":"??_C@_1JO@JBFLAGAJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":570656,"/size":0,"/vaddr":6443021600,"@id":"??_C@_1JO@JBFLAGAJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":365084,"/size":0,"/vaddr":6442816028,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":229744,"/size":64,"/vaddr":6442680688,"@id":"AddSecureMemoryCacheCallback"}
 {"/rva":480464,"/size":192,"/vaddr":6442931408,"@id":"AslRegWildcardFindClose"}
@@ -12,14 +12,14 @@
 {"/rva":270352,"/size":0,"/vaddr":6442721296,"@id":"ExecuteUmsThread"}
 {"/rva":140156,"/size":148,"/vaddr":6442591100,"@id":"IsSystemDrivePath"}
 {"/rva":132672,"/size":16,"/vaddr":6442583616,"@id":"OpenSemaphoreW"}
-{"/rva":693106,"/size":0,"/vaddr":6443144050,"@id":"OpenStateExplicit"}
+{"/rva":693090,"/size":0,"/vaddr":6443144034,"@id":"OpenStateExplicit"}
 {"/procedure_size":94,"/rva":414136,"/size":94,"/vaddr":6442865080,"@id":"PrivMoveFileIdentityW$fin$0"}
 {"/rva":88112,"/size":0,"/vaddr":6442539056,"@id":"QueryUnbiasedInterruptTime"}
 {"/rva":543784,"/size":0,"/vaddr":6442994728,"@id":"__imp_CreateFileMappingNumaW"}
 {"/rva":540912,"/size":0,"/vaddr":6442991856,"@id":"__imp_GetConsoleCommandHistoryLengthW"}
 {"/rva":545568,"/size":0,"/vaddr":6442996512,"@id":"__imp_RegFlushKey"}
 {"/rva":137151,"/size":18,"/vaddr":6442588095,"@id":"__imp_load_RpcBindingSetAuthInfoExW"}
-{"/rva":620208,"/size":0,"/vaddr":6443071152,"@id":"__real@3f33deda158aabc0"}
-{"/rva":621040,"/size":0,"/vaddr":6443071984,"@id":"__real@4075580000000000"}
+{"/rva":620192,"/size":0,"/vaddr":6443071136,"@id":"__real@3f33deda158aabc0"}
+{"/rva":621024,"/size":0,"/vaddr":6443071968,"@id":"__real@4075580000000000"}
 {"/rva":542968,"/size":0,"/vaddr":6442993912,"@id":"api-ms-win-core-libraryloader-l1-2-2_NULL_THUNK_DATA"}
 {"/rva":546216,"/size":0,"/vaddr":6442997160,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

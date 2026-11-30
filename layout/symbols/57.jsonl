@@ -19,6 +19,6 @@
 {"/rva":544560,"/size":0,"/vaddr":6442995504,"@id":"__imp_GetStartupInfoW"}
 {"/rva":545264,"/size":0,"/vaddr":6442996208,"@id":"__imp_QueryIdleProcessorCycleTime"}
 {"/rva":549992,"/size":0,"/vaddr":6443000936,"@id":"__imp_RtlGetVersion"}
-{"/rva":620392,"/size":0,"/vaddr":6443071336,"@id":"__real@4031000000000000"}
-{"/rva":620768,"/size":0,"/vaddr":6443071712,"@id":"__real@4063c00000000000"}
-{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__real@4070c00000000000"}
+{"/rva":620376,"/size":0,"/vaddr":6443071320,"@id":"__real@4031000000000000"}
+{"/rva":620752,"/size":0,"/vaddr":6443071696,"@id":"__real@4063c00000000000"}
+{"/rva":620928,"/size":0,"/vaddr":6443071872,"@id":"__real@4070c00000000000"}

@@ -10,12 +10,12 @@
 {"/rva":99136,"/size":0,"/vaddr":6442550080,"@id":"RaiseException"}
 {"/rva":158512,"/size":0,"/vaddr":6442609456,"@id":"RtlFillMemory"}
 {"/rva":246896,"/size":32,"/vaddr":6442697840,"@id":"SetComputerNameAStub"}
-{"/rva":699629,"/size":0,"/vaddr":6443150573,"@id":"SetCriticalSectionSpinCount"}
-{"/rva":702440,"/size":0,"/vaddr":6443153384,"@id":"SetThreadSelectedCpuSetMasks"}
-{"/rva":703491,"/size":0,"/vaddr":6443154435,"@id":"SleepConditionVariableSRW"}
+{"/rva":699613,"/size":0,"/vaddr":6443150557,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":702424,"/size":0,"/vaddr":6443153368,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/rva":703475,"/size":0,"/vaddr":6443154419,"@id":"SleepConditionVariableSRW"}
 {"/rva":277264,"/size":32,"/vaddr":6442728208,"@id":"UnregisterApplicationRecoveryCallback"}
 {"/rva":399856,"/size":16,"/vaddr":6442850800,"@id":"WriteProfileStringW"}
-{"/rva":710132,"/size":0,"/vaddr":6443161076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l2-1-0"}
+{"/rva":710116,"/size":0,"/vaddr":6443161060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l2-1-0"}
 {"/rva":546016,"/size":0,"/vaddr":6442996960,"@id":"__imp_CancelWaitableTimer"}
 {"/rva":541768,"/size":0,"/vaddr":6442992712,"@id":"__imp_CreateFileA"}
 {"/rva":541752,"/size":0,"/vaddr":6442992696,"@id":"__imp_DefineDosDeviceW"}
@@ -26,6 +26,6 @@
 {"/rva":545656,"/size":0,"/vaddr":6442996600,"@id":"__imp_RtlUnwindEx"}
 {"/rva":545984,"/size":0,"/vaddr":6442996928,"@id":"__imp_SetWaitableTimer"}
 {"/rva":543848,"/size":0,"/vaddr":6442994792,"@id":"__imp_VirtualAllocExNuma"}
-{"/rva":620800,"/size":0,"/vaddr":6443071744,"@id":"__real@4066c00000000000"}
-{"/rva":621080,"/size":0,"/vaddr":6443072024,"@id":"__real@4084a00000000000"}
+{"/rva":620784,"/size":0,"/vaddr":6443071728,"@id":"__real@4066c00000000000"}
+{"/rva":621064,"/size":0,"/vaddr":6443072008,"@id":"__real@4084a00000000000"}
 {"/rva":131344,"/size":28,"/vaddr":6442582288,"@id":"__report_rangecheckfailure"}

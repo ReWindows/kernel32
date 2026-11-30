@@ -12,7 +12,7 @@
 {"/rva":244752,"/size":0,"/vaddr":6442695696,"@id":"PssWalkMarkerSetPosition"}
 {"/rva":98512,"/size":0,"/vaddr":6442549456,"@id":"SetEnvironmentVariableW"}
 {"/rva":247216,"/size":0,"/vaddr":6442698160,"@id":"SetFileApisToOEM"}
-{"/rva":709672,"/size":0,"/vaddr":6443160616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
+{"/rva":709656,"/size":0,"/vaddr":6443160600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
 {"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"__imp_FlsFree"}
 {"/rva":786584,"/size":0,"/vaddr":6443237528,"@id":"__imp_GetProcessesInVirtualizationContext"}
 {"/rva":547608,"/size":0,"/vaddr":6442998552,"@id":"__imp_LdrFindResourceEx_U"}
@@ -20,6 +20,6 @@
 {"/rva":549008,"/size":0,"/vaddr":6442999952,"@id":"__imp_NtSetEaFile"}
 {"/rva":545664,"/size":0,"/vaddr":6442996608,"@id":"__imp_RtlInstallFunctionTableCallback"}
 {"/rva":545976,"/size":0,"/vaddr":6442996920,"@id":"__imp_SleepEx"}
-{"/rva":621504,"/size":0,"/vaddr":6443072448,"@id":"__real@be8096dd18f8b401"}
-{"/rva":621512,"/size":0,"/vaddr":6443072456,"@id":"__real@bf7392189bd8383b"}
+{"/rva":621488,"/size":0,"/vaddr":6443072432,"@id":"__real@be8096dd18f8b401"}
+{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__real@bf7392189bd8383b"}
 {"/rva":757520,"/size":0,"/vaddr":6443208464,"@id":"rghLZFileTable"}

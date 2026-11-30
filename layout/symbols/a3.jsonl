@@ -1,6 +1,6 @@
 {"/rva":579956,"/size":0,"/vaddr":6443030900,"@id":"??_C@_04KICJCOBC@DKNJ@"}
 {"/rva":578600,"/size":0,"/vaddr":6443029544,"@id":"??_C@_0BE@HFKKDFKL@InstallShield?4Setup@"}
-{"/rva":567320,"/size":0,"/vaddr":6443018264,"@id":"??_C@_0BM@OMOLFLGG@SdbMakeIndexKeyFromStringEx@"}
+{"/rva":567360,"/size":0,"/vaddr":6443018304,"@id":"??_C@_0BM@OMOLFLGG@SdbMakeIndexKeyFromStringEx@"}
 {"/rva":566328,"/size":0,"/vaddr":6443017272,"@id":"??_C@_0CD@CILKKMBD@Failed?5to?5get?5manifested?5stub?5?$FL@"}
 {"/rva":603376,"/size":0,"/vaddr":6443054320,"@id":"??_C@_1CA@HOFNBFLB@?$AAS?$AAI?$AAG?$AAN?$AA?4?$AAI?$AAE?$AA?$DN?$AA?$CF?$AAX?$AA?$CF?$AAX?$AA?5?$AA?$CF?$AAs@"}
 {"/rva":471104,"/size":60,"/vaddr":6442922048,"@id":"AslComputeCrc32"}
@@ -20,8 +20,8 @@
 {"/rva":546544,"/size":0,"/vaddr":6442997488,"@id":"__imp_GetNumaProximityNodeEx"}
 {"/rva":543216,"/size":0,"/vaddr":6442994160,"@id":"__imp_LCMapStringA"}
 {"/rva":539592,"/size":0,"/vaddr":6442990536,"@id":"__imp_lstrcpynW"}
-{"/rva":621216,"/size":0,"/vaddr":6443072160,"@id":"__real@40d5fd9c60aa64c3"}
-{"/rva":621472,"/size":0,"/vaddr":6443072416,"@id":"__real@41189f3800000000"}
+{"/rva":621200,"/size":0,"/vaddr":6443072144,"@id":"__real@40d5fd9c60aa64c3"}
+{"/rva":621456,"/size":0,"/vaddr":6443072400,"@id":"__real@41189f3800000000"}
 {"/procedure_size":32,"/rva":150444,"/size":32,"/vaddr":6442601388,"@id":"`WerpAcquirePebLock'::`1'::filt$0"}
 {"/rva":147227,"/size":12,"/vaddr":6442598171,"@id":"floor"}
 {"/rva":545912,"/size":0,"/vaddr":6442996856,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

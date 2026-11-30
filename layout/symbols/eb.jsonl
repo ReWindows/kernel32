@@ -5,9 +5,9 @@
 {"/rva":10596,"/size":168,"/vaddr":6442461540,"@id":"ConvertSystemTimeToGregorianDateTime"}
 {"/rva":350052,"/size":452,"/vaddr":6442800996,"@id":"FindLastIndexOfString"}
 {"/rva":103888,"/size":0,"/vaddr":6442554832,"@id":"LoadLibraryA"}
-{"/rva":697107,"/size":0,"/vaddr":6443148051,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":697091,"/size":0,"/vaddr":6443148035,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/rva":545512,"/size":0,"/vaddr":6442996456,"@id":"__imp_RegEnumValueA"}
 {"/rva":545720,"/size":0,"/vaddr":6442996664,"@id":"__imp_RtlCaptureContext"}
 {"/rva":549568,"/size":0,"/vaddr":6443000512,"@id":"__imp_RtlFreeSid"}
 {"/rva":548824,"/size":0,"/vaddr":6442999768,"@id":"__imp_RtlPrefixString"}
-{"/rva":567856,"/size":0,"/vaddr":6443018800,"@id":"_fltused"}
+{"/rva":567854,"/size":0,"/vaddr":6443018798,"@id":"_fltused"}

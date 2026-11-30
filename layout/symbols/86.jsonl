@@ -2,7 +2,7 @@
 {"/rva":594544,"/size":0,"/vaddr":6443045488,"@id":"??_C@_0EA@NHELPMHF@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
 {"/rva":593792,"/size":0,"/vaddr":6443044736,"@id":"??_C@_0EB@OFKMMGNM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
 {"/rva":559296,"/size":0,"/vaddr":6443010240,"@id":"??_C@_1GM@GJGCOJDE@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
-{"/rva":756304,"/size":0,"/vaddr":6443207248,"@id":"BaseAnsiStartupInfo"}
+{"/rva":756312,"/size":0,"/vaddr":6443207256,"@id":"BaseAnsiStartupInfo"}
 {"/rva":235808,"/size":0,"/vaddr":6442686752,"@id":"CancelDeviceWakeupRequest"}
 {"/rva":133776,"/size":16,"/vaddr":6442584720,"@id":"GetVolumeInformationByHandleW"}
 {"/rva":103600,"/size":0,"/vaddr":6442554544,"@id":"IsValidLocale"}
@@ -25,6 +25,6 @@
 {"/rva":542448,"/size":0,"/vaddr":6442993392,"@id":"__imp_HeapFree"}
 {"/rva":549088,"/size":0,"/vaddr":6443000032,"@id":"__imp_NtFreeVirtualMemory"}
 {"/rva":543968,"/size":0,"/vaddr":6442994912,"@id":"__imp_TransactNamedPipe"}
-{"/rva":620336,"/size":0,"/vaddr":6443071280,"@id":"__real@401921fb54442d18"}
+{"/rva":620320,"/size":0,"/vaddr":6443071264,"@id":"__real@401921fb54442d18"}
 {"/rva":540064,"/size":0,"/vaddr":6442991008,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":545232,"/size":0,"/vaddr":6442996176,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}
