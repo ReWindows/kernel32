@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":406304,"/size":16,"@id":"CloseConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378032,"/size":192,"@id":"CreateFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259168,"/size":48,"@id":"CreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348800,"/size":32,"@id":"GlobalAddAtomExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233920,"/size":496,"@id":"NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135360,"/size":16,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154486,"/size":22,"@id":"WerpRegisterRestart$fin$0"}

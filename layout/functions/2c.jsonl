@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":423800,"/size":320,"@id":"?GetModuleVersionFromFileNameNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEBGPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433848,"/size":360,"@id":"AslGuidToString_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232176,"/size":160,"@id":"CheckNameLegalDOS8Dot3A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240296,"/size":32,"@id":"ConvertDosFHToWin32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377808,"/size":180,"@id":"CopyFileTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148400,"/size":16,"@id":"CreateFile2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128992,"/size":16,"@id":"FlsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298376,"/size":360,"@id":"GetCalendarYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237136,"/size":16,"@id":"GetUILanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237376,"/size":16,"@id":"IsValidNLSVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313148,"/size":72,"@id":"IsValidUmAlQuraDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238048,"/size":16,"@id":"PssWalkMarkerCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149376,"/size":16,"@id":"RemoveDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55916,"/size":76,"@id":"SdbpGetTagHeadSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92720,"/size":32,"@id":"TermsrvOpenRegEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135680,"/size":16,"@id":"WriteProcessMemory"}

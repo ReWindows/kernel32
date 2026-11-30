@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":284468,"/size":148,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":136,"@id":"AdjustCalendarDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366604,"/size":148,"@id":"BackupWriteReparseData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134432,"/size":48,"@id":"CreateWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148448,"/size":16,"@id":"DefineDosDeviceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133056,"/size":16,"@id":"EnumTimeFormatsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117936,"/size":96,"@id":"GetActiveProcessorGroupCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":16,"@id":"GetCalendarInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293312,"/size":236,"@id":"GetCalendarWeekNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157192,"/size":24,"@id":"MoveFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114296,"/size":39,"@id":"ReadInterruptTick"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238944,"/size":16,"@id":"RegQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147260,"/size":12,"@id":"RtlLookupFunctionEntry#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55992,"/size":136,"@id":"SdbpGetNextTagId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245696,"/size":110,"@id":"SetDefaultCommConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34620,"/size":216,"@id":"_Kernel32LegacyLib_BaseDllInitialize"}
