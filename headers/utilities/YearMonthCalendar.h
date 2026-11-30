@@ -23,16 +23,16 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_Era() const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_FirstDayInThisMonth() const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_FirstEra() const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?get_FirstMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_FirstMonthInThisYear() const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?get_FirstYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_FirstYearInThisEra() const;
     // Category: Method | Source: PDB Internal
@@ -50,7 +50,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_Month() const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
     virtual int get_NumberOfEras() const;
     // Category: Method | Source: PDB Internal

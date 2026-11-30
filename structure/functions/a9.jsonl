@@ -1,4 +1,5 @@
 {"@id":"AslPathWildcardFindNext","symbol_ids":["AslPathWildcardFindNext"]}
+{"@id":"BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["BaseCleanupAppcompatCacheSupportWorker"]}
 {"@id":"GetGregBasedSupportedDateRange","symbol_ids":["GetGregBasedSupportedDateRange"]}
 {"@id":"GetUmsCompletionListEvent","symbol_ids":["GetUmsCompletionListEvent"]}
 {"@id":"OpenPrivateNamespaceA","symbol_ids":["OpenPrivateNamespaceA"]}
@@ -9,4 +10,3 @@
 {"@id":"SetFilePointerEx","symbol_ids":["SetFilePointerEx"]}
 {"@id":"UpdateResourceW","symbol_ids":["UpdateResourceW"]}
 {"@id":"WerpGetFlags","symbol_ids":["WerpGetFlags"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

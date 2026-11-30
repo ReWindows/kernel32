@@ -7,7 +7,6 @@
 {"@id":"GetDriveTypeW","symbol_ids":["GetDriveTypeW"]}
 {"@id":"GetThreadPriority","symbol_ids":["GetThreadPriority","GetThreadPriorityStub"]}
 {"@id":"GlobalLock$filt$0","symbol_ids":["GlobalLock$filt$0"]}
-{"@id":"Internal_AllowTestSign","symbol_ids":["Internal_AllowTestSign"]}
 {"@id":"RtlAllocateHeap","symbol_ids":["RtlAllocateHeap"]}
 {"@id":"SetCommTimeouts","symbol_ids":["SetCommTimeouts"]}
 {"@id":"SetFirmwareEnvironmentVariableW","symbol_ids":["SetFirmwareEnvironmentVariableW"]}

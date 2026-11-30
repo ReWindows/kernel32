@@ -1,4 +1,5 @@
 {"@id":"BackupTestRestartStream","symbol_ids":["BackupTestRestartStream"]}
+{"@id":"BasepRegGetValue","symbol_ids":["BasepRegGetValue"]}
 {"@id":"BasepSetFileEncryptionCompression","symbol_ids":["BasepSetFileEncryptionCompression"]}
 {"@id":"CreateActCtxW","symbol_ids":["CreateActCtxW","CreateActCtxWStub"]}
 {"@id":"CreateDirectoryA","symbol_ids":["CreateDirectoryA"]}
@@ -10,3 +11,4 @@
 {"@id":"SdbpGetMatchingTextAttributes","symbol_ids":["SdbpGetMatchingTextAttributes"]}
 {"@id":"SetFileShortNameW","symbol_ids":["SetFileShortNameW"]}
 {"@id":"SetThreadIdealProcessor","symbol_ids":["SetThreadIdealProcessor","SetThreadIdealProcessorStub"]}
+{"@id":"__imp_load_CreatePackageVirtualizationContext","symbol_ids":["__imp_load_CreatePackageVirtualizationContext"]}

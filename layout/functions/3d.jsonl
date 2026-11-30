@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":132528,"/size":20,"@id":"CreateNamedPipeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171824,"/size":72,"@id":"CreateThreadpoolIo$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88272,"/size":176,"@id":"DeviceIoControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249888,"/size":32,"@id":"K32GetPerformanceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112352,"/size":32,"@id":"PostQueuedCompletionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":32,"@id":"CreateNamedPipeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151653,"/size":72,"@id":"CreateThreadpoolIo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89872,"/size":176,"@id":"DeviceIoControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234128,"/size":32,"@id":"K32GetPerformanceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106688,"/size":32,"@id":"PostQueuedCompletionStatus"}

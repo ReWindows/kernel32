@@ -6,7 +6,6 @@
 {"@id":"GetThreadTimes","symbol_ids":["GetThreadTimes","GetThreadTimesStub"]}
 {"@id":"IsBadReadPtr","symbol_ids":["IsBadReadPtr"]}
 {"@id":"IsBadStringPtrA","symbol_ids":["IsBadStringPtrA"]}
-{"@id":"RtlCaptureStackBackTrace","symbol_ids":["RtlCaptureStackBackTrace","RtlCaptureStackBackTraceStub"]}
 {"@id":"SdbReadQWORDTag","symbol_ids":["SdbReadQWORDTag"]}
 {"@id":"SdbpGetStringTableItemFromStringRef","symbol_ids":["SdbpGetStringTableItemFromStringRef"]}
 {"@id":"SetUnhandledExceptionFilter","symbol_ids":["SetUnhandledExceptionFilter","SetUnhandledExceptionFilterStub"]}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451464,"/size":481,"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350656,"/size":80,"@id":"?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388028,"/size":308,"@id":"BackupReadEaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250304,"/size":32,"@id":"MapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520864,"/size":672,"@id":"SdbpGetProcessHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434492,"/size":140,"@id":"StringCbCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454064,"/size":327,"@id":"WerpGetRecoveryRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158348,"/size":188,"@id":"wil_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436020,"/size":472,"@id":"?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332512,"/size":96,"@id":"?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371712,"/size":308,"@id":"BackupReadEaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234448,"/size":32,"@id":"MapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507764,"/size":672,"@id":"SdbpGetProcessHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419200,"/size":140,"@id":"StringCbCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438608,"/size":327,"@id":"WerpGetRecoveryRoutine"}

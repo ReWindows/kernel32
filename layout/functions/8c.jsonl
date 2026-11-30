@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":350528,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150768,"/size":16,"@id":"CreateSemaphoreExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116260,"/size":412,"@id":"CsrBasepCreateActCtxCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314448,"/size":32,"@id":"EnumSystemLanguageGroupsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413472,"/size":112,"@id":"GetFileAttributesTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110912,"/size":12,"@id":"GetSystemDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127296,"/size":144,"@id":"PowerCreateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252880,"/size":32,"@id":"RtlCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332368,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225456,"/size":16,"@id":"BasepGetPackageActivationTokenForFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":16,"@id":"CreateSemaphoreExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106988,"/size":420,"@id":"CsrBasepCreateActCtxCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298128,"/size":32,"@id":"EnumSystemLanguageGroupsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397920,"/size":112,"@id":"GetFileAttributesTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103888,"/size":12,"@id":"GetSystemDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116416,"/size":144,"@id":"PowerCreateRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237056,"/size":32,"@id":"RtlCopyMemory"}

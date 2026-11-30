@@ -1,4 +1,4 @@
-{"@id":"CancelDeviceWakeupRequest","symbol_ids":["CancelDeviceWakeupRequest","RequestDeviceWakeup","RequestWakeupLatency","SetMessageWaitingIndicator"]}
+{"@id":"CancelDeviceWakeupRequest","symbol_ids":["CancelDeviceWakeupRequest","RequestDeviceWakeup"]}
 {"@id":"GetVolumeInformationByHandleW","symbol_ids":["GetVolumeInformationByHandleW"]}
 {"@id":"IsValidLocale","symbol_ids":["IsValidLocale","IsValidLocaleStub"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","LoadLibraryWStub"]}

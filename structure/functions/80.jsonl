@@ -10,4 +10,5 @@
 {"@id":"InternalAddAtom$fin$1","symbol_ids":["InternalAddAtom$fin$1"]}
 {"@id":"SetThreadContext","symbol_ids":["SetThreadContext","SetThreadContextStub"]}
 {"@id":"WaitForDebugEvent","symbol_ids":["WaitForDebugEvent","WaitForDebugEventStub"]}
+{"@id":"WerpNotifyUseStringResourceWorker","symbol_ids":["WerpNotifyUseStringResourceWorker"]}
 {"@id":"_hwrite","symbol_ids":["_hwrite","_lwrite"]}

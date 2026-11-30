@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501648,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258609,"/size":33,"@id":"CommConfigDialogA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150752,"/size":16,"@id":"CreateMutexW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276720,"/size":64,"@id":"DeleteUmsCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90224,"/size":48,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146672,"/size":133,"@id":"ActivatePackageVirtualizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488360,"/size":180,"@id":"AslpFileVerStringBlockGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242769,"/size":33,"@id":"CommConfigDialogA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142608,"/size":16,"@id":"CreateMutexW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260912,"/size":48,"@id":"DeleteUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89792,"/size":48,"@id":"GetTickCount64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146876,"/size":20,"@id":"__imp_load_DuplicatePackageVirtualizationContext"}

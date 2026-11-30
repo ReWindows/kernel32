@@ -10,77 +10,77 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "const Windows::Globalization::Calendars::YearMonthCalendar::`vftable'", rva: 0x826B0, first_slot: 0, slot_count: 33, confidence: "likely" },
-    VTableInfo { name: "const Windows::Globalization::Calendars::PersianCalendar::`vftable'", rva: 0x83870, first_slot: 33, slot_count: 33, confidence: "likely" },
+    VTableInfo { name: "const Windows::Globalization::Calendars::YearMonthCalendar::`vftable'", rva: 0x7E6B0, first_slot: 0, slot_count: 33, confidence: "likely" },
+    VTableInfo { name: "const Windows::Globalization::Calendars::PersianCalendar::`vftable'", rva: 0x7F5D0, first_slot: 33, slot_count: 33, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x826B0, slot: 0, byte_offset: 0, target_rva: 0x52630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 1, byte_offset: 8, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 2, byte_offset: 16, target_rva: 0x559A0, target_id: Some("?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastEra(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 3, byte_offset: 24, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 4, byte_offset: 32, target_rva: 0x21790, target_id: Some("?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Era(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 5, byte_offset: 40, target_rva: 0x55AB0, target_id: Some("?put_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Era(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 6, byte_offset: 48, target_rva: 0x55880, target_id: Some("?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddEras(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 7, byte_offset: 56, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 8, byte_offset: 64, target_rva: 0x55A10, target_id: Some("?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 9, byte_offset: 72, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 10, byte_offset: 80, target_rva: 0x217B0, target_id: Some("?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Year(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 11, byte_offset: 88, target_rva: 0x55B70, target_id: Some("?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Year(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 12, byte_offset: 96, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 13, byte_offset: 104, target_rva: 0x217A0, target_id: Some("?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Month(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 14, byte_offset: 112, target_rva: 0x55B10, target_id: Some("?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Month(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 15, byte_offset: 120, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 16, byte_offset: 128, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 17, byte_offset: 136, target_rva: 0x559C0, target_id: Some("?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 18, byte_offset: 144, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 19, byte_offset: 152, target_rva: 0x21780, target_id: Some("?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Day(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 20, byte_offset: 160, target_rva: 0x55A60, target_id: Some("?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Day(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 21, byte_offset: 168, target_rva: 0x55830, target_id: Some("?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddDays(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 22, byte_offset: 176, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 23, byte_offset: 184, target_rva: 0x55950, target_id: Some("?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 24, byte_offset: 192, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 25, byte_offset: 200, target_rva: 0x21770, target_id: Some("?IsLeapYear@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"), target_name: Some("protected: virtual bool __cdecl Windows::Globalization::Calendars::YearMonthCalendar::IsLeapYear(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 26, byte_offset: 208, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 27, byte_offset: 216, target_rva: 0x55940, target_id: Some("?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"), target_name: Some("protected: virtual bool __cdecl Windows::Globalization::Calendars::YearMonthCalendar::IsValidEra(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 28, byte_offset: 224, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 29, byte_offset: 232, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 30, byte_offset: 240, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 31, byte_offset: 248, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x826B0, slot: 32, byte_offset: 256, target_rva: 0x212A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 0, byte_offset: 0, target_rva: 0x52630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 1, byte_offset: 8, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 2, byte_offset: 16, target_rva: 0x559A0, target_id: Some("?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastEra(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 3, byte_offset: 24, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 4, byte_offset: 32, target_rva: 0x21790, target_id: Some("?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Era(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 5, byte_offset: 40, target_rva: 0x55AB0, target_id: Some("?put_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Era(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 6, byte_offset: 48, target_rva: 0x55880, target_id: Some("?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddEras(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 7, byte_offset: 56, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 8, byte_offset: 64, target_rva: 0x55A10, target_id: Some("?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 9, byte_offset: 72, target_rva: 0x21760, target_id: Some("?get_NumberOfYearsInThisEra@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfYearsInThisEra(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 10, byte_offset: 80, target_rva: 0x217B0, target_id: Some("?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Year(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 11, byte_offset: 88, target_rva: 0x55B70, target_id: Some("?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Year(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 12, byte_offset: 96, target_rva: 0x52750, target_id: Some("?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AddYears(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 13, byte_offset: 104, target_rva: 0x217A0, target_id: Some("?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Month(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 14, byte_offset: 112, target_rva: 0x55B10, target_id: Some("?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Month(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 15, byte_offset: 120, target_rva: 0x52680, target_id: Some("?AddMonths@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AddMonths(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 16, byte_offset: 128, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 17, byte_offset: 136, target_rva: 0x559C0, target_id: Some("?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 18, byte_offset: 144, target_rva: 0x52E10, target_id: Some("?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfMonthsInThisYear(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 19, byte_offset: 152, target_rva: 0x21780, target_id: Some("?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Day(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 20, byte_offset: 160, target_rva: 0x55A60, target_id: Some("?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Day(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 21, byte_offset: 168, target_rva: 0x55830, target_id: Some("?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddDays(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 22, byte_offset: 176, target_rva: 0x21720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 23, byte_offset: 184, target_rva: 0x55950, target_id: Some("?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 24, byte_offset: 192, target_rva: 0x52DC0, target_id: Some("?get_NumberOfDaysInThisMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfDaysInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 25, byte_offset: 200, target_rva: 0x529A0, target_id: Some("?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@EEBA_NH@Z"), target_name: Some("private: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsLeapYear(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 26, byte_offset: 208, target_rva: 0x52820, target_id: Some("?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AdjustDate(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 27, byte_offset: 216, target_rva: 0x52A80, target_id: Some("?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidEra(int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 28, byte_offset: 224, target_rva: 0x52AF0, target_id: Some("?IsValidYear@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidYear(int, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 29, byte_offset: 232, target_rva: 0x52A90, target_id: Some("?IsValidMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidMonth(int, int, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 30, byte_offset: 240, target_rva: 0x52A00, target_id: Some("?IsValidDay@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidDay(int, int, int, int) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 31, byte_offset: 248, target_rva: 0x52B80, target_id: Some("?Pack@PersianCalendar@Calendars@Globalization@Windows@@UEBA?AUFixedDate@234@XZ"), target_name: Some("public: virtual struct Windows::Globalization::Calendars::FixedDate __cdecl Windows::Globalization::Calendars::PersianCalendar::Pack(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x83870, slot: 32, byte_offset: 256, target_rva: 0x52CE0, target_id: Some("?Unpack@PersianCalendar@Calendars@Globalization@Windows@@UEAAXUFixedDate@234@@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::Unpack(struct Windows::Globalization::Calendars::FixedDate)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 0, byte_offset: 0, target_rva: 0x4DE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 1, byte_offset: 8, target_rva: 0x20340, target_id: Some("?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 2, byte_offset: 16, target_rva: 0x512C0, target_id: Some("?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 3, byte_offset: 24, target_rva: 0x20380, target_id: Some("?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_NumberOfEras(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 4, byte_offset: 32, target_rva: 0x20320, target_id: Some("?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Era(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 5, byte_offset: 40, target_rva: 0x51400, target_id: Some("?put_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Era(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 6, byte_offset: 48, target_rva: 0x51160, target_id: Some("?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddEras(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 7, byte_offset: 56, target_rva: 0x20360, target_id: Some("?get_FirstYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 8, byte_offset: 64, target_rva: 0x51340, target_id: Some("?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 9, byte_offset: 72, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 10, byte_offset: 80, target_rva: 0x20390, target_id: Some("?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Year(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 11, byte_offset: 88, target_rva: 0x514F0, target_id: Some("?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Year(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 12, byte_offset: 96, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 13, byte_offset: 104, target_rva: 0x20370, target_id: Some("?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Month(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 14, byte_offset: 112, target_rva: 0x51470, target_id: Some("?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Month(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 15, byte_offset: 120, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 16, byte_offset: 128, target_rva: 0x20350, target_id: Some("?get_FirstMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 17, byte_offset: 136, target_rva: 0x512E0, target_id: Some("?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 18, byte_offset: 144, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 19, byte_offset: 152, target_rva: 0x20310, target_id: Some("?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Day(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 20, byte_offset: 160, target_rva: 0x513A0, target_id: Some("?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Day(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 21, byte_offset: 168, target_rva: 0x51100, target_id: Some("?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddDays(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 22, byte_offset: 176, target_rva: 0x20330, target_id: Some("?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 23, byte_offset: 184, target_rva: 0x51260, target_id: Some("?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 24, byte_offset: 192, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 25, byte_offset: 200, target_rva: 0x20300, target_id: Some("?IsLeapYear@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"), target_name: Some("protected: virtual bool __cdecl Windows::Globalization::Calendars::YearMonthCalendar::IsLeapYear(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 26, byte_offset: 208, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 27, byte_offset: 216, target_rva: 0x51250, target_id: Some("?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"), target_name: Some("protected: virtual bool __cdecl Windows::Globalization::Calendars::YearMonthCalendar::IsValidEra(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 28, byte_offset: 224, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 29, byte_offset: 232, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 30, byte_offset: 240, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 31, byte_offset: 248, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7E6B0, slot: 32, byte_offset: 256, target_rva: 0x1FBD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 0, byte_offset: 0, target_rva: 0x4DE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 1, byte_offset: 8, target_rva: 0x20340, target_id: Some("?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 2, byte_offset: 16, target_rva: 0x512C0, target_id: Some("?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 3, byte_offset: 24, target_rva: 0x20380, target_id: Some("?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_NumberOfEras(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 4, byte_offset: 32, target_rva: 0x20320, target_id: Some("?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Era(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 5, byte_offset: 40, target_rva: 0x51400, target_id: Some("?put_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Era(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 6, byte_offset: 48, target_rva: 0x51160, target_id: Some("?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddEras(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 7, byte_offset: 56, target_rva: 0x20360, target_id: Some("?get_FirstYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 8, byte_offset: 64, target_rva: 0x51340, target_id: Some("?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastYearInThisEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 9, byte_offset: 72, target_rva: 0x202F0, target_id: Some("?get_NumberOfYearsInThisEra@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfYearsInThisEra(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 10, byte_offset: 80, target_rva: 0x20390, target_id: Some("?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Year(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 11, byte_offset: 88, target_rva: 0x514F0, target_id: Some("?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Year(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 12, byte_offset: 96, target_rva: 0x4DFB0, target_id: Some("?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AddYears(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 13, byte_offset: 104, target_rva: 0x20370, target_id: Some("?get_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Month(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 14, byte_offset: 112, target_rva: 0x51470, target_id: Some("?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Month(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 15, byte_offset: 120, target_rva: 0x4DED0, target_id: Some("?AddMonths@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AddMonths(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 16, byte_offset: 128, target_rva: 0x20350, target_id: Some("?get_FirstMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 17, byte_offset: 136, target_rva: 0x512E0, target_id: Some("?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastMonthInThisYear(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 18, byte_offset: 144, target_rva: 0x4E6D0, target_id: Some("?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfMonthsInThisYear(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 19, byte_offset: 152, target_rva: 0x20310, target_id: Some("?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_Day(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 20, byte_offset: 160, target_rva: 0x513A0, target_id: Some("?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::put_Day(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 21, byte_offset: 168, target_rva: 0x51100, target_id: Some("?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::YearMonthCalendar::AddDays(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 22, byte_offset: 176, target_rva: 0x20330, target_id: Some("?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 23, byte_offset: 184, target_rva: 0x51260, target_id: Some("?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastDayInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 24, byte_offset: 192, target_rva: 0x4E680, target_id: Some("?get_NumberOfDaysInThisMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl Windows::Globalization::Calendars::PersianCalendar::get_NumberOfDaysInThisMonth(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 25, byte_offset: 200, target_rva: 0x4E220, target_id: Some("?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@EEBA_NH@Z"), target_name: Some("private: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsLeapYear(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 26, byte_offset: 208, target_rva: 0x4E090, target_id: Some("?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::AdjustDate(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 27, byte_offset: 216, target_rva: 0x4E310, target_id: Some("?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidEra(int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 28, byte_offset: 224, target_rva: 0x4E390, target_id: Some("?IsValidYear@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidYear(int, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 29, byte_offset: 232, target_rva: 0x4E320, target_id: Some("?IsValidMonth@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidMonth(int, int, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 30, byte_offset: 240, target_rva: 0x4E280, target_id: Some("?IsValidDay@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NHHHH@Z"), target_name: Some("public: virtual bool __cdecl Windows::Globalization::Calendars::PersianCalendar::IsValidDay(int, int, int, int) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 31, byte_offset: 248, target_rva: 0x4E430, target_id: Some("?Pack@PersianCalendar@Calendars@Globalization@Windows@@UEBA?AUFixedDate@234@XZ"), target_name: Some("public: virtual struct Windows::Globalization::Calendars::FixedDate __cdecl Windows::Globalization::Calendars::PersianCalendar::Pack(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x7F5D0, slot: 32, byte_offset: 256, target_rva: 0x4E5A0, target_id: Some("?Unpack@PersianCalendar@Calendars@Globalization@Windows@@UEAAXUFixedDate@234@@Z"), target_name: Some("public: virtual void __cdecl Windows::Globalization::Calendars::PersianCalendar::Unpack(struct Windows::Globalization::Calendars::FixedDate)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -109,13 +109,13 @@ pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_0_abi_e
     unsafe { function(this, p0) }
 }
 
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 1: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstEra(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_1_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_1_get_FirstEra(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -133,13 +133,13 @@ pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_2_get_L
     unsafe { function(this) }
 }
 
-/// Slot 3: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 3: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_NumberOfEras(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_3_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_3_get_NumberOfEras(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -181,13 +181,13 @@ pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_6_AddEr
     unsafe { function(this, p0) }
 }
 
-/// Slot 7: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 7: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstYearInThisEra(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_7_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_7_get_FirstYearInThisEra(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -253,13 +253,13 @@ pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_14_put_
     unsafe { function(this, p0) }
 }
 
-/// Slot 16: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 16: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstMonthInThisYear(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_16_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_16_get_FirstMonthInThisYear(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -313,13 +313,13 @@ pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_21_AddD
     unsafe { function(this, p0) }
 }
 
-/// Slot 22: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 22: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstDayInThisMonth(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_22_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn Windows__Globalization__Calendars__YearMonthCalendar_vslot_22_get_FirstDayInThisMonth(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -373,6 +373,18 @@ pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_0_abi_equ
     unsafe { function(this, p0) }
 }
 
+/// Slot 1: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstEra(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_1_get_FirstEra(this: *const c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 2: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastEra(void) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -381,6 +393,18 @@ pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_0_abi_equ
 #[inline]
 pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_2_get_LastEra(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 3: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_NumberOfEras(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_3_get_NumberOfEras(this: *const c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
@@ -419,6 +443,18 @@ pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_6_AddEras
     let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
+}
+
+/// Slot 7: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstYearInThisEra(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_7_get_FirstYearInThisEra(this: *const c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
 }
 
 /// Slot 8: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastYearInThisEra(void) const
@@ -517,6 +553,18 @@ pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_15_AddMon
     unsafe { function(this, p0) }
 }
 
+/// Slot 16: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstMonthInThisYear(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_16_get_FirstMonthInThisYear(this: *const c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 17: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastMonthInThisYear(void) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -575,6 +623,18 @@ pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_21_AddDay
     let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
+}
+
+/// Slot 22: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_FirstDayInThisMonth(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn Windows__Globalization__Calendars__PersianCalendar_vslot_22_get_FirstDayInThisMonth(this: *const c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
 }
 
 /// Slot 23: public: virtual int __cdecl Windows::Globalization::Calendars::YearMonthCalendar::get_LastDayInThisMonth(void) const

@@ -1,6 +1,7 @@
 {"@id":"AdjustPersianYears","symbol_ids":["AdjustPersianYears"]}
 {"@id":"AslpFilePartialViewFree","symbol_ids":["AslpFilePartialViewFree"]}
 {"@id":"CreatePipe","symbol_ids":["CreatePipe","CreatePipeStub"]}
+{"@id":"DuplicatePackageVirtualizationContext","symbol_ids":["DuplicatePackageVirtualizationContext"]}
 {"@id":"GetComputerNameExA","symbol_ids":["GetComputerNameExA","GetComputerNameExAStub"]}
 {"@id":"GetNumberFormatA","symbol_ids":["GetNumberFormatA"]}
 {"@id":"GetSystemTimePreciseAsFileTime","symbol_ids":["GetSystemTimePreciseAsFileTime"]}

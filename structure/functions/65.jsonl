@@ -1,6 +1,6 @@
 {"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z","symbol_ids":["?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"]}
 {"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z","symbol_ids":["?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"]}
-{"@id":"BaseDumpAppcompatCacheWorker","symbol_ids":["BaseDumpAppcompatCacheWorker","LZDone","UTUnRegister"]}
+{"@id":"BaseDumpAppcompatCacheWorker","symbol_ids":["BaseDumpAppcompatCacheWorker","LZDone"]}
 {"@id":"ClosePseudoConsole","symbol_ids":["ClosePseudoConsole"]}
 {"@id":"ConvertCalDateTimeToSystemTime","symbol_ids":["ConvertCalDateTimeToSystemTime"]}
 {"@id":"IsProcessorFeaturePresent","symbol_ids":["IsProcessorFeaturePresent","IsProcessorFeaturePresentStub"]}
@@ -8,3 +8,4 @@
 {"@id":"TermsrvPutSyncTime","symbol_ids":["TermsrvPutSyncTime"]}
 {"@id":"TermsrvSyncUserIniFileExt","symbol_ids":["TermsrvSyncUserIniFileExt"]}
 {"@id":"UnlockFile","symbol_ids":["UnlockFile"]}
+{"@id":"strncmp","symbol_ids":["strncmp"]}

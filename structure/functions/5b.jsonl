@@ -5,6 +5,7 @@
 {"@id":"BaseDllReadApplicationNames","symbol_ids":["BaseDllReadApplicationNames"]}
 {"@id":"CreateHardLinkTransactedW","symbol_ids":["CreateHardLinkTransactedW"]}
 {"@id":"FindNextVolumeMountPointHelper","symbol_ids":["FindNextVolumeMountPointHelper"]}
+{"@id":"IsAllowedCallbackDll","symbol_ids":["IsAllowedCallbackDll"]}
 {"@id":"K32EnumProcesses","symbol_ids":["K32EnumProcesses","K32EnumProcessesStub"]}
 {"@id":"LoadImageMappings","symbol_ids":["LoadImageMappings"]}
 {"@id":"ReleaseActCtx","symbol_ids":["ReleaseActCtx","ReleaseActCtxStub"]}
