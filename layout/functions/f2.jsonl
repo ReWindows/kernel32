@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":457552,"/size":444,"@id":"AslpFileLargeGetCrcChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214928,"/size":1804,"@id":"BasepProcessInvalidImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":188,"@id":"ByteMatchGetSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"CopyLZFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90588,"/size":208,"@id":"CptpQuirkInitDebugMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372304,"/size":144,"@id":"CreateWaitableTimerExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280752,"/size":16,"@id":"EnumUILanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109200,"/size":16,"@id":"FindResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366800,"/size":64,"@id":"GetNamedPipeClientProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220928,"/size":16,"@id":"HeapCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223280,"/size":16,"@id":"RegisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476524,"/size":452,"@id":"SdbpCheckAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":16,"@id":"CopyLZFile"}
