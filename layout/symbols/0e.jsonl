@@ -2,14 +2,14 @@
 {"/rva":510592,"/size":0,"/vaddr":6442961536,"@id":"??_C@_0CD@NPCOLNFN@CryptCATAdminReleaseCatalogConte@"}
 {"/rva":539656,"/size":0,"/vaddr":6442990600,"@id":"??_C@_0DD@LMDIBKL@Failed?5to?5open?5SDB?5?9?5File?5size?5t@"}
 {"/rva":505928,"/size":0,"/vaddr":6442956872,"@id":"??_C@_1CM@MGBODBPC@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAp?$AAp?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":272976,"/size":48,"/vaddr":6442723920,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
+{"/rva":272992,"/size":48,"/vaddr":6442723936,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
 {"/rva":446380,"/size":322,"/vaddr":6442897324,"@id":"AslpFileGetNtHeaderAttributes"}
 {"/procedure_size":32,"/rva":384076,"/size":32,"/vaddr":6442835020,"@id":"DosPathToSessionPathW$filt$0"}
 {"/rva":404856,"/size":228,"/vaddr":6442855800,"@id":"GetCorruptDetectionState"}
 {"/rva":80256,"/size":0,"/vaddr":6442531200,"@id":"GetLastError"}
 {"/rva":514368,"/size":0,"/vaddr":6442965312,"@id":"HijriMonthDays"}
 {"/rva":140736,"/size":16,"/vaddr":6442591680,"@id":"ReleaseMutex"}
-{"/rva":231972,"/size":0,"/vaddr":6442682916,"@id":"RtlStringCbCopyA"}
+{"/rva":231988,"/size":0,"/vaddr":6442682932,"@id":"RtlStringCbCopyA"}
 {"/rva":461508,"/size":1228,"/vaddr":6442912452,"@id":"SdbpCheckMatchingRegistryEntry"}
 {"/rva":110416,"/size":16,"/vaddr":6442561360,"@id":"SetThreadUILanguageStub"}
 {"/rva":365840,"/size":16,"/vaddr":6442816784,"@id":"WriteProfileSectionW"}

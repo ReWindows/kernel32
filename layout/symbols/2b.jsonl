@@ -7,13 +7,13 @@
 {"/rva":112912,"/size":0,"/vaddr":6442563856,"@id":"GetEnvironmentVariableW"}
 {"/rva":220496,"/size":80,"/vaddr":6442671440,"@id":"GetNumaNodeNumberFromHandle"}
 {"/rva":130048,"/size":16,"/vaddr":6442580992,"@id":"IsDBCSLeadByteStub"}
-{"/rva":226400,"/size":16,"/vaddr":6442677344,"@id":"NormalizeStringStub"}
+{"/rva":226416,"/size":16,"/vaddr":6442677360,"@id":"NormalizeStringStub"}
 {"/rva":397584,"/size":80,"/vaddr":6442848528,"@id":"OpenConsoleW"}
 {"/procedure_size":33,"/rva":371646,"/size":33,"/vaddr":6442822590,"@id":"OpenFile$fin$0"}
 {"/rva":72240,"/size":368,"/vaddr":6442523184,"@id":"QueryActCtxSettingsWWorker"}
 {"/rva":674280,"/size":0,"/vaddr":6443125224,"@id":"SystemRangeStart"}
-{"/rva":228416,"/size":0,"/vaddr":6442679360,"@id":"UnregisterBadMemoryNotification"}
-{"/rva":228480,"/size":0,"/vaddr":6442679424,"@id":"VirtualProtectEx"}
+{"/rva":228432,"/size":0,"/vaddr":6442679376,"@id":"UnregisterBadMemoryNotification"}
+{"/rva":228496,"/size":0,"/vaddr":6442679440,"@id":"VirtualProtectEx"}
 {"/rva":487080,"/size":0,"/vaddr":6442938024,"@id":"__imp_CsrFreeCaptureBuffer"}
 {"/rva":482800,"/size":0,"/vaddr":6442933744,"@id":"__imp_EnumCalendarInfoExEx"}
 {"/rva":481592,"/size":0,"/vaddr":6442932536,"@id":"__imp_FindFirstStreamW"}

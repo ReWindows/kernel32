@@ -7,7 +7,7 @@
 {"/rva":501080,"/size":0,"/vaddr":6442952024,"@id":"??_C@_1CM@HDGAIJEN@?$AA?2?$AA?2?$AA?4?$AA?2?$AAM?$AAo?$AAu?$AAn?$AAt?$AAP?$AAo?$AAi?$AAn?$AAt?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":499280,"/size":0,"/vaddr":6442950224,"@id":"??_C@_1GM@KMBKPNGP@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
 {"/rva":49380,"/size":108,"/vaddr":6442500324,"@id":"BasepIsRemovableMedia"}
-{"/rva":248704,"/size":48,"/vaddr":6442699648,"@id":"BuildCommDCBAndTimeoutsA"}
+{"/rva":248720,"/size":48,"/vaddr":6442699664,"@id":"BuildCommDCBAndTimeoutsA"}
 {"/rva":124528,"/size":16,"/vaddr":6442575472,"@id":"CreateBoundaryDescriptorWStub"}
 {"/rva":103760,"/size":16,"/vaddr":6442554704,"@id":"FlushInstructionCacheStub"}
 {"/rva":224880,"/size":16,"/vaddr":6442675824,"@id":"GetAppContainerNamedObjectPathStub"}
@@ -16,9 +16,9 @@
 {"/rva":609057,"/size":0,"/vaddr":6443060001,"@id":"GetThreadDescription"}
 {"/rva":402436,"/size":80,"/vaddr":6442853380,"@id":"IsCompressed"}
 {"/rva":140062,"/size":6,"/vaddr":6442591006,"@id":"RtlInitUnicodeStringEx"}
-{"/rva":398224,"/size":96,"/vaddr":6442849168,"@id":"SetConsoleHardwareState"}
-{"/rva":228496,"/size":16,"/vaddr":6442679440,"@id":"WaitForDebugEventStub"}
-{"/rva":228608,"/size":16,"/vaddr":6442679552,"@id":"WerUnregisterRuntimeExceptionModuleStub"}
+{"/rva":398192,"/size":96,"/vaddr":6442849136,"@id":"SetConsoleHardwareState"}
+{"/rva":228512,"/size":16,"/vaddr":6442679456,"@id":"WaitForDebugEventStub"}
+{"/rva":228624,"/size":16,"/vaddr":6442679568,"@id":"WerUnregisterRuntimeExceptionModuleStub"}
 {"/rva":480904,"/size":0,"/vaddr":6442931848,"@id":"__imp_CreateFiberEx"}
 {"/rva":479360,"/size":0,"/vaddr":6442930304,"@id":"__imp_Internal_EnumTimeFormats"}
 {"/rva":483424,"/size":0,"/vaddr":6442934368,"@id":"__imp_NeedCurrentDirectoryForExePathA"}

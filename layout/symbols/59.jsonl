@@ -4,14 +4,14 @@
 {"/rva":508512,"/size":0,"/vaddr":6442959456,"@id":"??_C@_1DE@LHODKJEE@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5?$AA?9?$AAi?$AA?$CF?$AAl?$AAx?$AA?5?$AA?$CF?$AAs?$AA?$CF?$AAc?$AA?$AA@"}
 {"/rva":115904,"/size":16,"/vaddr":6442566848,"@id":"CreateTimerQueueTimerStub"}
 {"/rva":383312,"/size":388,"/vaddr":6442834256,"@id":"DosPathToSessionPathA"}
-{"/rva":283968,"/size":16,"/vaddr":6442734912,"@id":"EnumSystemCodePagesA"}
+{"/rva":283984,"/size":16,"/vaddr":6442734928,"@id":"EnumSystemCodePagesA"}
 {"/rva":141296,"/size":16,"/vaddr":6442592240,"@id":"FindNextVolumeW"}
 {"/rva":603099,"/size":0,"/vaddr":6443054043,"@id":"GetCurrentPackageFamilyName"}
 {"/rva":103120,"/size":192,"/vaddr":6442554064,"@id":"GetLogicalDriveStringsA"}
 {"/rva":116064,"/size":0,"/vaddr":6442567008,"@id":"GetModuleFileNameW"}
-{"/rva":246000,"/size":341,"/vaddr":6442696944,"@id":"GetVDMCurrentDirectories"}
+{"/rva":246016,"/size":341,"/vaddr":6442696960,"@id":"GetVDMCurrentDirectories"}
 {"/rva":39264,"/size":64,"/vaddr":6442490208,"@id":"IsValidCalendarType"}
-{"/rva":225904,"/size":0,"/vaddr":6442676848,"@id":"K32EnumDeviceDrivers"}
+{"/rva":225920,"/size":0,"/vaddr":6442676864,"@id":"K32EnumDeviceDrivers"}
 {"/rva":384656,"/size":1074,"/vaddr":6442835600,"@id":"LoadModule"}
 {"/rva":112896,"/size":16,"/vaddr":6442563840,"@id":"OpenThreadStub"}
 {"/rva":302216,"/size":208,"/vaddr":6442753160,"@id":"UmAlQuraToGregorian"}

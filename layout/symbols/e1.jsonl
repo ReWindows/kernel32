@@ -7,10 +7,10 @@
 {"/rva":595959,"/size":0,"/vaddr":6443046903,"@id":"CreateRemoteThreadEx"}
 {"/rva":128640,"/size":16,"/vaddr":6442579584,"@id":"GetSystemPreferredUILanguagesStub"}
 {"/rva":122160,"/size":0,"/vaddr":6442573104,"@id":"GetTimeZoneInformation"}
-{"/rva":225600,"/size":16,"/vaddr":6442676544,"@id":"GetUserDefaultLangIDStub"}
+{"/rva":225616,"/size":16,"/vaddr":6442676560,"@id":"GetUserDefaultLangIDStub"}
 {"/rva":311588,"/size":68,"/vaddr":6442762532,"@id":"IsValidHijriDay"}
 {"/rva":90528,"/size":0,"/vaddr":6442541472,"@id":"LCMapStringW"}
-{"/rva":226384,"/size":0,"/vaddr":6442677328,"@id":"NlsWriteEtwEvent"}
+{"/rva":226400,"/size":0,"/vaddr":6442677344,"@id":"NlsWriteEtwEvent"}
 {"/rva":132240,"/size":0,"/vaddr":6442583184,"@id":"VirtualAllocExNuma"}
 {"/rva":480536,"/size":0,"/vaddr":6442931480,"@id":"__imp_FreeConsole"}
 {"/rva":488664,"/size":0,"/vaddr":6442939608,"@id":"__imp_NtSetSystemEnvironmentValueEx"}

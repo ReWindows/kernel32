@@ -10,9 +10,9 @@
 {"/rva":514592,"/size":0,"/vaddr":6442965536,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":305788,"/size":84,"/vaddr":6442756732,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHHH@Z"}
 {"/rva":449136,"/size":268,"/vaddr":6442900080,"@id":"AslpFileMakeBinVersionAttributes"}
-{"/rva":248752,"/size":112,"/vaddr":6442699696,"@id":"BuildCommDCBAndTimeoutsW"}
+{"/rva":248768,"/size":112,"/vaddr":6442699712,"@id":"BuildCommDCBAndTimeoutsW"}
 {"/rva":25248,"/size":92,"/vaddr":6442476192,"@id":"ConvertSystemTimeToCalDateTime"}
-{"/rva":232752,"/size":110,"/vaddr":6442683696,"@id":"GetDefaultCommConfigA"}
+{"/rva":232768,"/size":110,"/vaddr":6442683712,"@id":"GetDefaultCommConfigA"}
 {"/rva":140240,"/size":16,"/vaddr":6442591184,"@id":"GetProcessInformation"}
 {"/rva":97384,"/size":148,"/vaddr":6442548328,"@id":"LUAIsElevatedToken"}
 {"/rva":403148,"/size":280,"/vaddr":6442854092,"@id":"MakeExpandedName"}
@@ -20,9 +20,9 @@
 {"/rva":140672,"/size":16,"/vaddr":6442591616,"@id":"OpenEventW"}
 {"/rva":614968,"/size":0,"/vaddr":6443065912,"@id":"OpenProcessToken"}
 {"/rva":99568,"/size":112,"/vaddr":6442550512,"@id":"QuirkIsEnabled3Worker"}
-{"/rva":226784,"/size":16,"/vaddr":6442677728,"@id":"RegCreateKeyExAStub"}
+{"/rva":226800,"/size":16,"/vaddr":6442677744,"@id":"RegCreateKeyExAStub"}
 {"/rva":140080,"/size":6,"/vaddr":6442591024,"@id":"RtlCreateEnvironmentEx"}
 {"/rva":128368,"/size":0,"/vaddr":6442579312,"@id":"SetNamedPipeHandleState"}
-{"/rva":228288,"/size":0,"/vaddr":6442679232,"@id":"SetThreadIdealProcessorEx"}
+{"/rva":228304,"/size":0,"/vaddr":6442679248,"@id":"SetThreadIdealProcessorEx"}
 {"/rva":43260,"/size":132,"/vaddr":6442494204,"@id":"StringCchCopyW#1"}
 {"/rva":488720,"/size":0,"/vaddr":6442939664,"@id":"__imp_RtlSetUserValueHeap"}

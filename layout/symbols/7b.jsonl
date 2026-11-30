@@ -9,8 +9,8 @@
 {"/rva":352736,"/size":288,"/vaddr":6442803680,"@id":"BackupReadEaData"}
 {"/rva":223616,"/size":48,"/vaddr":6442674560,"@id":"CallbackMayRunLongStub"}
 {"/rva":608145,"/size":0,"/vaddr":6443059089,"@id":"GetStateFolder"}
-{"/rva":226288,"/size":0,"/vaddr":6442677232,"@id":"MapUserPhysicalPages"}
-{"/rva":227296,"/size":16,"/vaddr":6442678240,"@id":"RegLoadKeyWStub"}
+{"/rva":226304,"/size":0,"/vaddr":6442677248,"@id":"MapUserPhysicalPages"}
+{"/rva":227312,"/size":16,"/vaddr":6442678256,"@id":"RegLoadKeyWStub"}
 {"/rva":468088,"/size":736,"/vaddr":6442919032,"@id":"SdbpGetProcessHistory"}
 {"/rva":391100,"/size":132,"/vaddr":6442842044,"@id":"StringCbCopyExW"}
 {"/rva":132240,"/size":8,"/vaddr":6442583184,"@id":"VirtualAllocExNumaStub"}

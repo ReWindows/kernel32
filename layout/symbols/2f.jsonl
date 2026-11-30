@@ -10,7 +10,7 @@
 {"/rva":606625,"/size":0,"/vaddr":6443057569,"@id":"GetPackageId"}
 {"/rva":24336,"/size":0,"/vaddr":6442475280,"@id":"HeapFree"}
 {"/rva":611293,"/size":0,"/vaddr":6443062237,"@id":"InitializeCriticalSection"}
-{"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"K32EnumPageFilesAStub"}
+{"/rva":225936,"/size":16,"/vaddr":6442676880,"@id":"K32EnumPageFilesAStub"}
 {"/rva":487504,"/size":0,"/vaddr":6442938448,"@id":"NlsMbCodePageTag"}
 {"/rva":216496,"/size":64,"/vaddr":6442667440,"@id":"SetFileShortNameA"}
 {"/rva":349780,"/size":156,"/vaddr":6442800724,"@id":"TraceLoggingRegisterEx"}

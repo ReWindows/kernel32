@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442560,"/size":220,"@id":"AslpFileGet16BitModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140976,"/size":16,"@id":"CreateFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84176,"/size":240,"@id":"GlobalLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225664,"/size":16,"@id":"HeapSummary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225680,"/size":16,"@id":"HeapSummary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311656,"/size":88,"@id":"IsValidHijriMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225856,"/size":16,"@id":"IsValidLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226000,"/size":16,"@id":"K32GetDeviceDriverFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225872,"/size":16,"@id":"IsValidLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226016,"/size":16,"@id":"K32GetDeviceDriverFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469280,"/size":772,"@id":"SdbpCheckAllAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320016,"/size":592,"@id":"SetUserGeoID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415240,"/size":176,"@id":"WerpRecoveryInProgress"}

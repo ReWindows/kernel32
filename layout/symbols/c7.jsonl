@@ -11,12 +11,12 @@
 {"/rva":140368,"/size":16,"/vaddr":6442591312,"@id":"CloseHandle"}
 {"/rva":224432,"/size":0,"/vaddr":6442675376,"@id":"EnumDateFormatsExEx"}
 {"/rva":388832,"/size":368,"/vaddr":6442839776,"@id":"RegisterWaitUntilOOBECompleted"}
-{"/rva":218768,"/size":16,"/vaddr":6442669712,"@id":"RegisterWowBaseHandlers"}
+{"/rva":218800,"/size":16,"/vaddr":6442669744,"@id":"RegisterWowBaseHandlers"}
 {"/rva":58436,"/size":60,"/vaddr":6442509380,"@id":"SdbReadWORDTagRef"}
-{"/rva":228048,"/size":16,"/vaddr":6442678992,"@id":"SetComputerNameExWStub"}
+{"/rva":228064,"/size":16,"/vaddr":6442679008,"@id":"SetComputerNameExWStub"}
 {"/rva":83856,"/size":144,"/vaddr":6442534800,"@id":"StringCchCopyNW"}
 {"/rva":139088,"/size":16,"/vaddr":6442590032,"@id":"WaitNamedPipeWStub"}
-{"/rva":228512,"/size":0,"/vaddr":6442679456,"@id":"WerRegisterAdditionalProcess"}
+{"/rva":228528,"/size":0,"/vaddr":6442679472,"@id":"WerRegisterAdditionalProcess"}
 {"/rva":129448,"/size":444,"/vaddr":6442580392,"@id":"WerpRegisterRecovery"}
 {"/rva":484040,"/size":0,"/vaddr":6442934984,"@id":"__imp_GetExitCodeProcess"}
 {"/rva":545472,"/size":0,"/vaddr":6442996416,"@id":"__real@40b1d18a3d70a3d7"}

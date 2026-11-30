@@ -22,7 +22,7 @@
 {"/rva":466476,"/size":336,"/vaddr":6442917420,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":126064,"/size":16,"/vaddr":6442577008,"@id":"SetPriorityClassStub"}
 {"/rva":126384,"/size":0,"/vaddr":6442577328,"@id":"SetProcessShutdownParameters"}
-{"/rva":252752,"/size":112,"/vaddr":6442703696,"@id":"SetTapePosition"}
+{"/rva":252768,"/size":112,"/vaddr":6442703712,"@id":"SetTapePosition"}
 {"/rva":675512,"/size":0,"/vaddr":6443126456,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUoryUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcache"}
 {"/rva":145744,"/size":16,"/vaddr":6442596688,"@id":"__guard_ss_verify_sp"}
 {"/rva":479680,"/size":0,"/vaddr":6442930624,"@id":"__imp_CreateProcessAsUserA"}

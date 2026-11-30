@@ -7,9 +7,9 @@
 {"/rva":324756,"/size":192,"/vaddr":6442775700,"@id":"GetOldHangulWeight"}
 {"/rva":128496,"/size":0,"/vaddr":6442579440,"@id":"GetProcessIdOfThread"}
 {"/rva":130688,"/size":0,"/vaddr":6442581632,"@id":"QueryProcessCycleTime"}
-{"/rva":227776,"/size":16,"/vaddr":6442678720,"@id":"ReplaceFileWStub"}
-{"/rva":398192,"/size":0,"/vaddr":6442849136,"@id":"SetConsoleDisplayMode"}
-{"/rva":228704,"/size":16,"/vaddr":6442679648,"@id":"ZombifyActCtxStub"}
+{"/rva":227792,"/size":16,"/vaddr":6442678736,"@id":"ReplaceFileWStub"}
+{"/rva":399792,"/size":0,"/vaddr":6442850736,"@id":"SetConsoleDisplayMode"}
+{"/rva":228720,"/size":16,"/vaddr":6442679664,"@id":"ZombifyActCtxStub"}
 {"/rva":482152,"/size":0,"/vaddr":6442933096,"@id":"__imp_GetModuleHandleA"}
 {"/rva":479376,"/size":0,"/vaddr":6442930320,"@id":"__imp_GetNamedLocaleHashNode"}
 {"/rva":479168,"/size":0,"/vaddr":6442930112,"@id":"__imp_GetStringTableEntry"}

@@ -4,13 +4,13 @@
 {"/rva":437192,"/size":104,"/vaddr":6442888136,"@id":"AslStringXmlSanitize"}
 {"/rva":142688,"/size":16,"/vaddr":6442593632,"@id":"CreateFiber"}
 {"/rva":507032,"/size":0,"/vaddr":6442957976,"@id":"FECLIENT_DLL_STRING"}
-{"/rva":225440,"/size":0,"/vaddr":6442676384,"@id":"GetSystemWindowsDirectoryA#1"}
+{"/rva":225456,"/size":0,"/vaddr":6442676400,"@id":"GetSystemWindowsDirectoryA#1"}
 {"/rva":80272,"/size":0,"/vaddr":6442531216,"@id":"GetTickCount"}
 {"/rva":43116,"/size":144,"/vaddr":6442494060,"@id":"OpenSortIdKey"}
-{"/rva":226992,"/size":0,"/vaddr":6442677936,"@id":"RegEnumKeyExW"}
+{"/rva":227008,"/size":0,"/vaddr":6442677952,"@id":"RegEnumKeyExW"}
 {"/rva":115968,"/size":0,"/vaddr":6442566912,"@id":"RtlUnwindEx"}
 {"/rva":57988,"/size":124,"/vaddr":6442508932,"@id":"SdbFindNextTag"}
-{"/rva":228464,"/size":0,"/vaddr":6442679408,"@id":"VirtualFreeEx"}
+{"/rva":228480,"/size":0,"/vaddr":6442679424,"@id":"VirtualFreeEx"}
 {"/rva":5216,"/size":2180,"/vaddr":6442456160,"@id":"WerpReportFaultInternal"}
 {"/rva":630752,"/size":0,"/vaddr":6443081696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-ansi-l1-1-0"}
 {"/rva":481488,"/size":0,"/vaddr":6442932432,"@id":"__imp_FindClose"}

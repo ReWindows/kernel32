@@ -9,12 +9,12 @@
 {"/rva":379712,"/size":304,"/vaddr":6442830656,"@id":"FindFirstVolumeA"}
 {"/rva":225232,"/size":0,"/vaddr":6442676176,"@id":"GetNumberFormatEx"}
 {"/rva":125504,"/size":16,"/vaddr":6442576448,"@id":"LocalReAllocStub"}
-{"/rva":226304,"/size":0,"/vaddr":6442677248,"@id":"MapViewOfFileExNuma"}
-{"/rva":226704,"/size":0,"/vaddr":6442677648,"@id":"QueryThreadpoolStackInformation"}
-{"/rva":226832,"/size":0,"/vaddr":6442677776,"@id":"RegDeleteTreeA"}
+{"/rva":226320,"/size":0,"/vaddr":6442677264,"@id":"MapViewOfFileExNuma"}
+{"/rva":226720,"/size":0,"/vaddr":6442677664,"@id":"QueryThreadpoolStackInformation"}
+{"/rva":226848,"/size":0,"/vaddr":6442677792,"@id":"RegDeleteTreeA"}
 {"/rva":406512,"/size":228,"/vaddr":6442857456,"@id":"SXSEnumProc"}
 {"/rva":397080,"/size":152,"/vaddr":6442848024,"@id":"SetConsoleNumberOfCommandsInternal"}
-{"/rva":248592,"/size":36,"/vaddr":6442699536,"@id":"UmsThreadYield"}
+{"/rva":248608,"/size":36,"/vaddr":6442699552,"@id":"UmsThreadYield"}
 {"/rva":412188,"/size":312,"/vaddr":6442863132,"@id":"WerpGetRestartCommandLine"}
 {"/rva":479632,"/size":0,"/vaddr":6442930576,"@id":"__imp_GetProcAddressForCaller"}
 {"/rva":487840,"/size":0,"/vaddr":6442938784,"@id":"__imp_RtlGetSuiteMask"}

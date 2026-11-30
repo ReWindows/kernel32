@@ -6,13 +6,13 @@
 {"/rva":507632,"/size":0,"/vaddr":6442958576,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$AA@"}
 {"/rva":499936,"/size":0,"/vaddr":6442950880,"@id":"??_C@_1GK@NIBGBKLB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":407684,"/size":504,"/vaddr":6442858628,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
-{"/rva":278080,"/size":96,"/vaddr":6442729024,"@id":"BeginUpdateResourceA"}
+{"/rva":278096,"/size":96,"/vaddr":6442729040,"@id":"BeginUpdateResourceA"}
 {"/rva":94516,"/size":2044,"/vaddr":6442545460,"@id":"CompatCacheLookupExe"}
 {"/rva":126736,"/size":32,"/vaddr":6442577680,"@id":"CreateWaitableTimerA"}
 {"/rva":128384,"/size":0,"/vaddr":6442579328,"@id":"DisconnectNamedPipe"}
 {"/rva":131312,"/size":16,"/vaddr":6442582256,"@id":"GetNLSVersionStub"}
 {"/rva":135728,"/size":0,"/vaddr":6442586672,"@id":"GetSystemTimes"}
-{"/rva":225536,"/size":16,"/vaddr":6442676480,"@id":"GetTimeFormatAStub"}
+{"/rva":225552,"/size":16,"/vaddr":6442676496,"@id":"GetTimeFormatAStub"}
 {"/rva":126896,"/size":16,"/vaddr":6442577840,"@id":"GetWindowsDirectoryWStub"}
 {"/rva":330264,"/size":328,"/vaddr":6442781208,"@id":"InitializeSortInfo"}
 {"/rva":40284,"/size":124,"/vaddr":6442491228,"@id":"LookupSortIdInfo"}
@@ -21,8 +21,8 @@
 {"/rva":457444,"/size":228,"/vaddr":6442908388,"@id":"SdbpOpenDatabaseInMemory"}
 {"/rva":620837,"/size":0,"/vaddr":6443071781,"@id":"SetConsoleInputExeNameW"}
 {"/rva":104144,"/size":160,"/vaddr":6442555088,"@id":"SetThreadAffinityMask"}
-{"/rva":228544,"/size":16,"/vaddr":6442679488,"@id":"WerRegisterExcludedMemoryBlockStub"}
-{"/rva":254768,"/size":16,"/vaddr":6442705712,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
+{"/rva":228560,"/size":16,"/vaddr":6442679504,"@id":"WerRegisterExcludedMemoryBlockStub"}
+{"/rva":254784,"/size":16,"/vaddr":6442705728,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}
 {"/rva":629972,"/size":0,"/vaddr":6443080916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-2"}
 {"/rva":486456,"/size":0,"/vaddr":6442937400,"@id":"__imp_RtlSetThreadPreferredUILanguages"}
 {"/rva":489200,"/size":0,"/vaddr":6442940144,"@id":"__imp_ZwQueryInformationProcess"}

@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":116496,"/size":48,"@id":"MoveFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28356,"/size":92,"@id":"NlsStrLenW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120960,"/size":16,"@id":"RtlLookupFunctionEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227984,"/size":16,"@id":"SetCalendarInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228608,"/size":16,"@id":"WerUnregisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254880,"/size":80,"@id":"WerpCleanupMessageMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228000,"/size":16,"@id":"SetCalendarInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228624,"/size":16,"@id":"WerUnregisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254896,"/size":80,"@id":"WerpCleanupMessageMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415108,"/size":132,"@id":"WerpRecoveryFinished"}

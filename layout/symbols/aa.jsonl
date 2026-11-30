@@ -8,7 +8,7 @@
 {"/rva":116368,"/size":32,"/vaddr":6442567312,"@id":"FatalExit"}
 {"/rva":108604,"/size":356,"/vaddr":6442559548,"@id":"GetNameFromValue"}
 {"/rva":225168,"/size":0,"/vaddr":6442676112,"@id":"GetNamedPipeAttribute"}
-{"/procedure_size":32,"/rva":245892,"/size":32,"/vaddr":6442696836,"@id":"GetNextVDMCommand$filt$0"}
+{"/procedure_size":32,"/rva":245908,"/size":32,"/vaddr":6442696852,"@id":"GetNextVDMCommand$filt$0"}
 {"/rva":607757,"/size":0,"/vaddr":6443058701,"@id":"GetProcessorSystemCycleTime"}
 {"/rva":619428,"/size":0,"/vaddr":6443070372,"@id":"RemoveVectoredContinueHandler"}
 {"/rva":482776,"/size":0,"/vaddr":6442933720,"@id":"__imp_EnumDateFormatsW"}

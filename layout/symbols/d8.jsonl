@@ -8,10 +8,10 @@
 {"/procedure_size":37,"/rva":149152,"/size":37,"/vaddr":6442600096,"@id":"BasepSetFileEncryptionCompression$fin$0"}
 {"/rva":136992,"/size":0,"/vaddr":6442587936,"@id":"GetNumaNodeProcessorMaskEx"}
 {"/rva":363856,"/size":48,"/vaddr":6442814800,"@id":"GetPrivateProfileSectionNamesW"}
-{"/rva":226112,"/size":16,"/vaddr":6442677056,"@id":"K32GetPerformanceInfoStub"}
-{"/rva":226752,"/size":0,"/vaddr":6442677696,"@id":"ReOpenFile"}
-{"/rva":227248,"/size":16,"/vaddr":6442678192,"@id":"RegGetKeySecurityStub"}
-{"/rva":227744,"/size":0,"/vaddr":6442678688,"@id":"RegUnLoadKeyW"}
+{"/rva":226128,"/size":16,"/vaddr":6442677072,"@id":"K32GetPerformanceInfoStub"}
+{"/rva":226768,"/size":0,"/vaddr":6442677712,"@id":"ReOpenFile"}
+{"/rva":227264,"/size":16,"/vaddr":6442678208,"@id":"RegGetKeySecurityStub"}
+{"/rva":227760,"/size":0,"/vaddr":6442678704,"@id":"RegUnLoadKeyW"}
 {"/rva":143456,"/size":16,"/vaddr":6442594400,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/rva":125664,"/size":208,"/vaddr":6442576608,"@id":"Thread32First"}
 {"/rva":629512,"/size":0,"/vaddr":6443080456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-3"}

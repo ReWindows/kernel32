@@ -1,4 +1,4 @@
-{"/rva":268936,"/size":480,"/vaddr":6442719880,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"}
+{"/rva":268952,"/size":480,"/vaddr":6442719896,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"}
 {"/rva":534848,"/size":0,"/vaddr":6442985792,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE?$AA@"}
 {"/rva":541024,"/size":0,"/vaddr":6442991968,"@id":"??_C@_0CK@BJCPMFIC@Insufficient?5buffer?5for?5the?5data@"}
 {"/rva":509040,"/size":0,"/vaddr":6442959984,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchitec@"}
@@ -14,11 +14,11 @@
 {"/rva":141648,"/size":16,"/vaddr":6442592592,"@id":"GetLogicalDriveStringsW"}
 {"/rva":339376,"/size":489,"/vaddr":6442790320,"@id":"GetLongPathNameA"}
 {"/rva":388400,"/size":32,"/vaddr":6442839344,"@id":"GetThreadSelectorEntry"}
-{"/rva":226144,"/size":0,"/vaddr":6442677088,"@id":"K32GetProcessMemoryInfo"}
+{"/rva":226160,"/size":0,"/vaddr":6442677104,"@id":"K32GetProcessMemoryInfo"}
 {"/rva":140656,"/size":16,"/vaddr":6442591600,"@id":"OpenEventA"}
-{"/rva":226608,"/size":0,"/vaddr":6442677552,"@id":"PssWalkMarkerSeek"}
-{"/rva":227696,"/size":0,"/vaddr":6442678640,"@id":"RegSetValueExA"}
-{"/rva":218784,"/size":32,"/vaddr":6442669728,"@id":"RemoveSecureMemoryCacheCallback"}
+{"/rva":226624,"/size":0,"/vaddr":6442677568,"@id":"PssWalkMarkerSeek"}
+{"/rva":227712,"/size":0,"/vaddr":6442678656,"@id":"RegSetValueExA"}
+{"/rva":218816,"/size":32,"/vaddr":6442669760,"@id":"RemoveSecureMemoryCacheCallback"}
 {"/rva":57176,"/size":708,"/vaddr":6442508120,"@id":"SdbGetItemFromItemRef"}
 {"/rva":385920,"/size":432,"/vaddr":6442836864,"@id":"WinExec"}
 {"/rva":76016,"/size":96,"/vaddr":6442526960,"@id":"WritePrivateProfileStringW"}

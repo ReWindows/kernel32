@@ -8,10 +8,10 @@
 {"/rva":40408,"/size":356,"/vaddr":6442491352,"@id":"FindSortId"}
 {"/rva":44272,"/size":192,"/vaddr":6442495216,"@id":"GetDefaultSortFileMapping"}
 {"/rva":128256,"/size":0,"/vaddr":6442579200,"@id":"GetDynamicTimeZoneInformation"}
-{"/rva":219040,"/size":0,"/vaddr":6442669984,"@id":"GlobalCompact"}
+{"/rva":218672,"/size":0,"/vaddr":6442669616,"@id":"GlobalCompact"}
 {"/rva":105800,"/size":104,"/vaddr":6442556744,"@id":"NlsGetACPFromLocale"}
 {"/rva":25584,"/size":352,"/vaddr":6442476528,"@id":"QuirkIsEnabledWorker"}
-{"/rva":226800,"/size":16,"/vaddr":6442677744,"@id":"RegDeleteKeyExAStub"}
+{"/rva":226816,"/size":16,"/vaddr":6442677760,"@id":"RegDeleteKeyExAStub"}
 {"/rva":140864,"/size":16,"/vaddr":6442591808,"@id":"WaitForSingleObject"}
 {"/rva":630772,"/size":0,"/vaddr":6443081716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":481496,"/size":0,"/vaddr":6442932440,"@id":"__imp_FileTimeToLocalFileTime"}

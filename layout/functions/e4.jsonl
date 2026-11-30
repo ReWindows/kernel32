@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141776,"/size":16,"@id":"GetVolumePathNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78448,"/size":64,"@id":"IsTerminalServerCompatible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141824,"/size":16,"@id":"LockFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226464,"/size":16,"@id":"PeekNamedPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226480,"/size":16,"@id":"PeekNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123568,"/size":153,"@id":"RegQueryDWordW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":288,"@id":"ReplaceFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102756,"/size":132,"@id":"RtlStringCbCatW"}

@@ -6,7 +6,7 @@
 {"/rva":590019,"/size":0,"/vaddr":6443040963,"@id":"AcquireSRWLockShared"}
 {"/rva":125248,"/size":0,"/vaddr":6442576192,"@id":"CancelIoEx"}
 {"/rva":44580,"/size":908,"/vaddr":6442495524,"@id":"CompatCacheLookupPackage"}
-{"/rva":254624,"/size":16,"/vaddr":6442705568,"@id":"GetApplicationRestartSettingsWorker"}
+{"/rva":254640,"/size":16,"/vaddr":6442705584,"@id":"GetApplicationRestartSettingsWorker"}
 {"/rva":123264,"/size":0,"/vaddr":6442574208,"@id":"GetEnvironmentStrings"}
 {"/rva":120976,"/size":0,"/vaddr":6442571920,"@id":"GetLocalTime"}
 {"/rva":122192,"/size":8,"/vaddr":6442573136,"@id":"GetModuleHandleExWStub"}

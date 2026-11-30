@@ -12,14 +12,14 @@
 {"/rva":401464,"/size":88,"/vaddr":6442852408,"@id":"FreeGlobalBuffers"}
 {"/rva":103392,"/size":16,"/vaddr":6442554336,"@id":"GetProcessTimesStub"}
 {"/rva":141712,"/size":16,"/vaddr":6442592656,"@id":"GetTempPathW"}
-{"/rva":225632,"/size":0,"/vaddr":6442676576,"@id":"HeapLock"}
+{"/rva":225648,"/size":0,"/vaddr":6442676592,"@id":"HeapLock"}
 {"/rva":299688,"/size":88,"/vaddr":6442750632,"@id":"IsGregBasedLeapYear"}
 {"/rva":126320,"/size":16,"/vaddr":6442577264,"@id":"IsProcessInJobStub"}
 {"/rva":432176,"/size":672,"/vaddr":6442883120,"@id":"QuirkIsEnabledForProcessWorker"}
 {"/rva":104368,"/size":0,"/vaddr":6442555312,"@id":"ResetWriteWatch"}
 {"/rva":467108,"/size":852,"/vaddr":6442918052,"@id":"SdbpResolveMatchingFile"}
 {"/rva":84624,"/size":360,"/vaddr":6442535568,"@id":"SortChangeCase"}
-{"/rva":228672,"/size":16,"/vaddr":6442679616,"@id":"Wow64RevertWow64FsRedirectionStub"}
+{"/rva":228688,"/size":16,"/vaddr":6442679632,"@id":"Wow64RevertWow64FsRedirectionStub"}
 {"/rva":630712,"/size":0,"/vaddr":6443081656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-1-0"}
 {"/rva":630112,"/size":0,"/vaddr":6443081056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":145650,"/size":0,"/vaddr":6442596594,"@id":"__guard_ss_verify_failure_r10"}

@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222032,"/size":64,"@id":"GetSystemDEPPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":116,"@id":"GetSystemWindowsDirectoryW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112896,"/size":16,"@id":"OpenThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227952,"/size":16,"@id":"RtlUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227968,"/size":16,"@id":"RtlUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464016,"/size":80,"@id":"SdbpCheckOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142480,"/size":16,"@id":"SetCommConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254752,"/size":16,"@id":"WerUnregisterMemoryBlockWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254768,"/size":16,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407224,"/size":22,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}

@@ -10,11 +10,11 @@
 {"/rva":39960,"/size":240,"/vaddr":6442490904,"@id":"GetSortTablesInfo"}
 {"/rva":610953,"/size":0,"/vaddr":6443061897,"@id":"InitOnceBeginInitialize"}
 {"/procedure_size":30,"/rva":148857,"/size":30,"/vaddr":6442599801,"@id":"LocalSize$fin$1"}
-{"/rva":226560,"/size":16,"/vaddr":6442677504,"@id":"PssWalkMarkerFreeStub"}
+{"/rva":226576,"/size":16,"/vaddr":6442677520,"@id":"PssWalkMarkerFreeStub"}
 {"/rva":376736,"/size":127,"/vaddr":6442827680,"@id":"SetFileAttributesTransactedW"}
 {"/rva":221232,"/size":80,"/vaddr":6442672176,"@id":"SetSystemPowerState"}
 {"/rva":116016,"/size":0,"/vaddr":6442566960,"@id":"SetThreadPreferredUILanguages"}
-{"/rva":228448,"/size":16,"/vaddr":6442679392,"@id":"VirtualAllocExStub"}
+{"/rva":228464,"/size":16,"/vaddr":6442679408,"@id":"VirtualAllocExStub"}
 {"/rva":629852,"/size":0,"/vaddr":6443080796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-2"}
 {"/rva":629812,"/size":0,"/vaddr":6443080756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-private-l1-1-0"}
 {"/rva":486256,"/size":0,"/vaddr":6442937200,"@id":"__imp_EventWriteTransfer"}

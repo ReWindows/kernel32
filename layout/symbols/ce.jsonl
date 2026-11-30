@@ -13,7 +13,7 @@
 {"/rva":217824,"/size":224,"/vaddr":6442668768,"@id":"GetEncryptedFileVersionExt"}
 {"/procedure_size":24,"/rva":374776,"/size":24,"/vaddr":6442825720,"@id":"GetFileAttributesTransactedW$fin$0"}
 {"/rva":309440,"/size":108,"/vaddr":6442760384,"@id":"IsValidPersianDateTime"}
-{"/procedure_size":32,"/rva":218961,"/size":32,"/vaddr":6442669905,"@id":"LocalHandle$filt$0"}
+{"/procedure_size":32,"/rva":218993,"/size":32,"/vaddr":6442669937,"@id":"LocalHandle$filt$0"}
 {"/rva":140086,"/size":6,"/vaddr":6442591030,"@id":"RtlDestroyEnvironment"}
 {"/rva":137200,"/size":0,"/vaddr":6442588144,"@id":"TzSpecificLocalTimeToSystemTime"}
 {"/rva":483344,"/size":0,"/vaddr":6442934288,"@id":"__imp_CreatePrivateNamespaceW"}

@@ -22,7 +22,7 @@
 {"/rva":98732,"/size":88,"/vaddr":6442549676,"@id":"LoadImageFile"}
 {"/rva":507872,"/size":0,"/vaddr":6442958816,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
 {"/rva":103776,"/size":16,"/vaddr":6442554720,"@id":"ReadProcessMemoryStub"}
-{"/rva":227904,"/size":16,"/vaddr":6442678848,"@id":"RtlInstallFunctionTableCallbackStub"}
+{"/rva":227920,"/size":16,"/vaddr":6442678864,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":390576,"/size":256,"/vaddr":6442841520,"@id":"SetTermsrvAppInstallMode"}
 {"/rva":624915,"/size":0,"/vaddr":6443075859,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
 {"/rva":479208,"/size":0,"/vaddr":6442930152,"@id":"__imp_GetPtrCalDataArray"}

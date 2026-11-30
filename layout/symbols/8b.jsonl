@@ -5,11 +5,11 @@
 {"/rva":224688,"/size":16,"/vaddr":6442675632,"@id":"EnumSystemCodePagesWStub"}
 {"/rva":100000,"/size":16,"/vaddr":6442550944,"@id":"GetSystemTimeAsFileTimeStub"}
 {"/rva":30552,"/size":52,"/vaddr":6442481496,"@id":"IsFusionFullySupported"}
-{"/rva":226208,"/size":16,"/vaddr":6442677152,"@id":"K32QueryWorkingSetExStub"}
+{"/rva":226224,"/size":16,"/vaddr":6442677168,"@id":"K32QueryWorkingSetExStub"}
 {"/rva":142784,"/size":16,"/vaddr":6442593728,"@id":"NlsUpdateLocale"}
 {"/rva":470520,"/size":60,"/vaddr":6442921464,"@id":"SdbpCheckFromVersion"}
-{"/rva":228144,"/size":0,"/vaddr":6442679088,"@id":"SetFileIoOverlappedRange"}
-{"/rva":252672,"/size":80,"/vaddr":6442703616,"@id":"SetTapeParameters"}
+{"/rva":228160,"/size":0,"/vaddr":6442679104,"@id":"SetFileIoOverlappedRange"}
+{"/rva":252688,"/size":80,"/vaddr":6442703632,"@id":"SetTapeParameters"}
 {"/rva":630572,"/size":0,"/vaddr":6443081516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":481976,"/size":0,"/vaddr":6442932920,"@id":"__imp_CreateIoCompletionPort"}
 {"/rva":482064,"/size":0,"/vaddr":6442933008,"@id":"__imp_FreeLibrary"}

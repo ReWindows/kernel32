@@ -14,10 +14,10 @@
 {"/rva":144020,"/size":48,"/vaddr":6442594964,"@id":"GetMaxJapanEras"}
 {"/rva":225216,"/size":0,"/vaddr":6442676160,"@id":"GetNumaProximityNodeEx"}
 {"/rva":122064,"/size":0,"/vaddr":6442573008,"@id":"GetSystemDefaultLCID"}
-{"/rva":227152,"/size":80,"/vaddr":6442678096,"@id":"RegEnumValueWStub"}
+{"/rva":227168,"/size":80,"/vaddr":6442678112,"@id":"RegEnumValueWStub"}
 {"/rva":136976,"/size":16,"/vaddr":6442587920,"@id":"SetCurrentDirectoryAStub"}
 {"/rva":139072,"/size":0,"/vaddr":6442590016,"@id":"SignalObjectAndWait"}
-{"/rva":398848,"/size":128,"/vaddr":6442849792,"@id":"WriteConsoleInputVDMW"}
+{"/rva":398816,"/size":128,"/vaddr":6442849760,"@id":"WriteConsoleInputVDMW"}
 {"/rva":481856,"/size":0,"/vaddr":6442932800,"@id":"__imp_HeapCompact"}
 {"/rva":488088,"/size":0,"/vaddr":6442939032,"@id":"__imp_NtFlushKey"}
 {"/rva":488016,"/size":0,"/vaddr":6442938960,"@id":"__imp_RtlAddAtomToAtomTable"}

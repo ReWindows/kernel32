@@ -10,14 +10,14 @@
 {"/rva":224768,"/size":0,"/vaddr":6442675712,"@id":"FatalAppExitA"}
 {"/rva":141136,"/size":16,"/vaddr":6442592080,"@id":"FindFirstFileA"}
 {"/rva":141200,"/size":16,"/vaddr":6442592144,"@id":"FindFirstFileW"}
-{"/rva":280980,"/size":236,"/vaddr":6442731924,"@id":"GetCalendarDayOfYear"}
+{"/rva":280996,"/size":236,"/vaddr":6442731940,"@id":"GetCalendarDayOfYear"}
 {"/rva":143216,"/size":16,"/vaddr":6442594160,"@id":"GetConsoleTitleW"}
 {"/rva":126048,"/size":16,"/vaddr":6442576992,"@id":"GetEnabledXStateFeaturesStub"}
 {"/rva":116064,"/size":16,"/vaddr":6442567008,"@id":"GetModuleFileNameWStub"}
 {"/rva":142944,"/size":16,"/vaddr":6442593888,"@id":"ReadConsoleInputW"}
 {"/rva":108992,"/size":20,"/vaddr":6442559936,"@id":"RegisterApplicationRestart"}
-{"/rva":227904,"/size":0,"/vaddr":6442678848,"@id":"RtlInstallFunctionTableCallback"}
-{"/rva":228096,"/size":0,"/vaddr":6442679040,"@id":"SetEnvironmentStringsW"}
+{"/rva":227920,"/size":0,"/vaddr":6442678864,"@id":"RtlInstallFunctionTableCallback"}
+{"/rva":228112,"/size":0,"/vaddr":6442679056,"@id":"SetEnvironmentStringsW"}
 {"/rva":621730,"/size":0,"/vaddr":6443072674,"@id":"SetEventWhenCallbackReturns"}
 {"/rva":124752,"/size":16,"/vaddr":6442575696,"@id":"WTSGetActiveConsoleSessionId"}
 {"/rva":485752,"/size":0,"/vaddr":6442936696,"@id":"__imp_GetNumaNodeProcessorMaskEx"}

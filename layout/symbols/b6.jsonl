@@ -12,8 +12,8 @@
 {"/rva":608285,"/size":0,"/vaddr":6443059229,"@id":"GetSystemAppDataKey"}
 {"/procedure_size":60,"/rva":382245,"/size":60,"/vaddr":6442833189,"@id":"GetVolumeNameForVolumeMountPointA$fin$0"}
 {"/rva":126464,"/size":16,"/vaddr":6442577408,"@id":"LCIDToLocaleNameStub"}
-{"/rva":226896,"/size":0,"/vaddr":6442677840,"@id":"RegDisablePredefinedCacheEx"}
-{"/rva":228144,"/size":16,"/vaddr":6442679088,"@id":"SetFileIoOverlappedRangeStub"}
+{"/rva":226912,"/size":0,"/vaddr":6442677856,"@id":"RegDisablePredefinedCacheEx"}
+{"/rva":228160,"/size":16,"/vaddr":6442679104,"@id":"SetFileIoOverlappedRangeStub"}
 {"/rva":481160,"/size":0,"/vaddr":6442932104,"@id":"__imp_GetFileSize"}
 {"/rva":481776,"/size":0,"/vaddr":6442932720,"@id":"__imp_GetHandleInformation"}
 {"/rva":479392,"/size":0,"/vaddr":6442930336,"@id":"__imp_GetLocaleInfoHelper"}

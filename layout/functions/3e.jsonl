@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128656,"/size":16,"@id":"GetProcessVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126496,"/size":16,"@id":"GetSystemDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125024,"/size":16,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229696,"/size":176,"@id":"LZClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229712,"/size":176,"@id":"LZClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139984,"/size":6,"@id":"RtlMoveMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":16,"@id":"UnlockFileEx"}

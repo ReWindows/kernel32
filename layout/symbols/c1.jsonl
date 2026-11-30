@@ -10,9 +10,9 @@
 {"/rva":400064,"/size":128,"/vaddr":6442851008,"@id":"GetConsoleHistoryInfo"}
 {"/rva":140208,"/size":16,"/vaddr":6442591152,"@id":"GetCurrentProcess"}
 {"/rva":142768,"/size":16,"/vaddr":6442593712,"@id":"NlsGetCacheUpdateCount"}
-{"/rva":226608,"/size":0,"/vaddr":6442677552,"@id":"PssWalkMarkerSetPosition"}
+{"/rva":226624,"/size":0,"/vaddr":6442677568,"@id":"PssWalkMarkerSetPosition"}
 {"/rva":126096,"/size":0,"/vaddr":6442577040,"@id":"SetEnvironmentVariableW"}
-{"/rva":228128,"/size":0,"/vaddr":6442679072,"@id":"SetFileApisToOEM"}
+{"/rva":228144,"/size":0,"/vaddr":6442679088,"@id":"SetFileApisToOEM"}
 {"/rva":630432,"/size":0,"/vaddr":6443081376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namespace-l1-1-0"}
 {"/rva":480864,"/size":0,"/vaddr":6442931808,"@id":"__imp_FlsFree"}
 {"/rva":487184,"/size":0,"/vaddr":6442938128,"@id":"__imp_LdrFindResourceEx_U"}

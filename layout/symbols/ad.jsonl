@@ -10,7 +10,7 @@
 {"/rva":72992,"/size":208,"/vaddr":6442523936,"@id":"FileTimeToDosDateTime"}
 {"/rva":224800,"/size":0,"/vaddr":6442675744,"@id":"FindNLSString"}
 {"/rva":400384,"/size":96,"/vaddr":6442851328,"@id":"GetConsoleSelectionInfo"}
-{"/procedure_size":32,"/rva":246341,"/size":32,"/vaddr":6442697285,"@id":"GetVDMCurrentDirectories$filt$0"}
+{"/procedure_size":32,"/rva":246357,"/size":32,"/vaddr":6442697301,"@id":"GetVDMCurrentDirectories$filt$0"}
 {"/rva":100024,"/size":72,"/vaddr":6442550968,"@id":"RtlStringCbCopyW"}
 {"/rva":78848,"/size":120,"/vaddr":6442529792,"@id":"StringCbPrintfW"}
 {"/rva":625940,"/size":0,"/vaddr":6443076884,"@id":"UnmapViewOfFileEx"}

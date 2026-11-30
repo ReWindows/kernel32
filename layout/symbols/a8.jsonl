@@ -4,7 +4,7 @@
 {"/rva":533344,"/size":0,"/vaddr":6442984288,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5?$FL@"}
 {"/rva":501352,"/size":0,"/vaddr":6442952296,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
 {"/rva":541840,"/size":0,"/vaddr":6442992784,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":275404,"/size":204,"/vaddr":6442726348,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
+{"/rva":275420,"/size":204,"/vaddr":6442726364,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/rva":423992,"/size":340,"/vaddr":6442874936,"@id":"?PopulateModuleInformation@CMessageMapper@FSPErrorMessages@@AEAAJPEBGKPEAUtagWerpMessageId@@@Z"}
 {"/rva":418164,"/size":620,"/vaddr":6442869108,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":446124,"/size":216,"/vaddr":6442897068,"@id":"AslpFileGetImageNtHeader"}
@@ -15,11 +15,11 @@
 {"/rva":141488,"/size":16,"/vaddr":6442592432,"@id":"GetFileAttributesW"}
 {"/rva":131888,"/size":32,"/vaddr":6442582832,"@id":"GetFirmwareEnvironmentVariableW"}
 {"/rva":363808,"/size":48,"/vaddr":6442814752,"@id":"GetPrivateProfileSectionNamesA"}
-{"/rva":286656,"/size":0,"/vaddr":6442737600,"@id":"GetStringTypeA"}
+{"/rva":225408,"/size":0,"/vaddr":6442676352,"@id":"GetStringTypeA"}
 {"/rva":311196,"/size":64,"/vaddr":6442762140,"@id":"HijriToAbsolute"}
 {"/rva":304680,"/size":92,"/vaddr":6442755624,"@id":"IsHebrewLeapMonth"}
-{"/rva":231008,"/size":160,"/vaddr":6442681952,"@id":"LZOpenFileW"}
-{"/rva":219040,"/size":32,"/vaddr":6442669984,"@id":"LocalShrink"}
+{"/rva":231024,"/size":160,"/vaddr":6442681968,"@id":"LZOpenFileW"}
+{"/rva":218672,"/size":32,"/vaddr":6442669616,"@id":"LocalShrink"}
 {"/rva":131008,"/size":16,"/vaddr":6442581952,"@id":"OutputDebugStringAStub"}
 {"/rva":630492,"/size":0,"/vaddr":6443081436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-0"}
 {"/rva":479480,"/size":0,"/vaddr":6442930424,"@id":"__imp_FatalAppExitW"}

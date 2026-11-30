@@ -9,11 +9,11 @@
 {"/rva":225392,"/size":16,"/vaddr":6442676336,"@id":"GetStringScriptsStub"}
 {"/rva":131328,"/size":16,"/vaddr":6442582272,"@id":"GetWindowsDirectoryAStub"}
 {"/rva":27768,"/size":128,"/vaddr":6442478712,"@id":"IsValidGregorianMonthAndDay"}
-{"/rva":226672,"/size":0,"/vaddr":6442677616,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/rva":226688,"/size":0,"/vaddr":6442677632,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/rva":142992,"/size":16,"/vaddr":6442593936,"@id":"SetConsoleMode"}
 {"/procedure_size":113,"/rva":391232,"/size":113,"/vaddr":6442842176,"@id":"StringCopyWorkerW#2"}
 {"/rva":627159,"/size":0,"/vaddr":6443078103,"@id":"WakeAllConditionVariable"}
-{"/rva":228624,"/size":0,"/vaddr":6442679568,"@id":"WerpNotifyLoadStringResource"}
+{"/rva":228640,"/size":0,"/vaddr":6442679584,"@id":"WerpNotifyLoadStringResource"}
 {"/rva":675488,"/size":0,"/vaddr":6443126432,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
 {"/rva":489480,"/size":0,"/vaddr":6442940424,"@id":"__guard_fids_table"}
 {"/rva":479336,"/size":0,"/vaddr":6442930280,"@id":"__imp_GetTargetPlatformContext"}

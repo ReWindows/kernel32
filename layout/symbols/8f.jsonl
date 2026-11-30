@@ -3,7 +3,7 @@
 {"/rva":425908,"/size":68,"/vaddr":6442876852,"@id":"?GetHeapSize@CConfig@FSPErrorMessages@@QEAAKXZ"}
 {"/rva":128832,"/size":16,"/vaddr":6442579776,"@id":"CheckRemoteDebuggerPresentStub"}
 {"/rva":111456,"/size":0,"/vaddr":6442562400,"@id":"FindActCtxSectionGuid"}
-{"/rva":284752,"/size":208,"/vaddr":6442735696,"@id":"GetCPInfoExA"}
+{"/rva":284768,"/size":208,"/vaddr":6442735712,"@id":"GetCPInfoExA"}
 {"/rva":142400,"/size":16,"/vaddr":6442593344,"@id":"GetCommProperties"}
 {"/rva":603426,"/size":0,"/vaddr":6443054370,"@id":"GetCurrentProcessorNumber"}
 {"/rva":125056,"/size":16,"/vaddr":6442576000,"@id":"GetLogicalProcessorInformationStub"}
@@ -11,7 +11,7 @@
 {"/rva":222256,"/size":16,"/vaddr":6442673200,"@id":"IsBadHugeWritePtr"}
 {"/rva":142800,"/size":16,"/vaddr":6442593744,"@id":"NlsUpdateSystemLocale"}
 {"/rva":142896,"/size":16,"/vaddr":6442593840,"@id":"PeekConsoleInputA"}
-{"/rva":227344,"/size":0,"/vaddr":6442678288,"@id":"RegQueryInfoKeyA"}
+{"/rva":227360,"/size":0,"/vaddr":6442678304,"@id":"RegQueryInfoKeyA"}
 {"/rva":104368,"/size":8,"/vaddr":6442555312,"@id":"ResetWriteWatchStub"}
 {"/rva":116336,"/size":0,"/vaddr":6442567280,"@id":"RtlPcToFileHeader"}
 {"/rva":11228,"/size":164,"/vaddr":6442462172,"@id":"SortNlsStrLenW"}

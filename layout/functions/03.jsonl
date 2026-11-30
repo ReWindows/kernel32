@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272416,"/size":512,"@id":"?EnumLangsFunc@@YAHPEAUHINSTANCE__@@PEBG1G_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272432,"/size":512,"@id":"?EnumLangsFunc@@YAHPEAUHINSTANCE__@@PEBG1G_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223728,"/size":16,"@id":"CopyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222224,"/size":16,"@id":"IsBadCodePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251844,"/size":400,"@id":"Match"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251860,"/size":400,"@id":"Match"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122448,"/size":16,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227856,"/size":48,"@id":"RtlFillMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254640,"/size":32,"@id":"UnregisterApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227872,"/size":48,"@id":"RtlFillMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254656,"/size":32,"@id":"UnregisterApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365872,"/size":16,"@id":"WriteProfileStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139576,"/size":20,"@id":"__report_rangecheckfailure"}

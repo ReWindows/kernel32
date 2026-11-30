@@ -8,14 +8,14 @@
 {"/rva":125024,"/size":16,"/vaddr":6442575968,"@id":"HeapCreateStub"}
 {"/rva":84416,"/size":144,"/vaddr":6442535360,"@id":"IsBadReadPtr"}
 {"/rva":222272,"/size":80,"/vaddr":6442673216,"@id":"IsBadStringPtrA"}
-{"/rva":226096,"/size":16,"/vaddr":6442677040,"@id":"K32GetModuleFileNameExWStub"}
-{"/rva":226544,"/size":16,"/vaddr":6442677488,"@id":"PssWalkMarkerCreateStub"}
+{"/rva":226112,"/size":16,"/vaddr":6442677056,"@id":"K32GetModuleFileNameExWStub"}
+{"/rva":226560,"/size":16,"/vaddr":6442677504,"@id":"PssWalkMarkerCreateStub"}
 {"/rva":116544,"/size":0,"/vaddr":6442567488,"@id":"RtlCaptureStackBackTrace"}
 {"/rva":456192,"/size":156,"/vaddr":6442907136,"@id":"SdbReadQWORDTag"}
 {"/rva":456572,"/size":360,"/vaddr":6442907516,"@id":"SdbpGetStringTableItemFromStringRef"}
 {"/rva":124784,"/size":0,"/vaddr":6442575728,"@id":"SetUnhandledExceptionFilter"}
 {"/rva":626753,"/size":0,"/vaddr":6443077697,"@id":"WaitForDebugEventEx"}
-{"/rva":228592,"/size":16,"/vaddr":6442679536,"@id":"WerUnregisterExcludedMemoryBlockStub"}
+{"/rva":228608,"/size":16,"/vaddr":6442679552,"@id":"WerUnregisterExcludedMemoryBlockStub"}
 {"/rva":124976,"/size":16,"/vaddr":6442575920,"@id":"WerUnregisterMemoryBlockStub"}
 {"/rva":413008,"/size":2100,"/vaddr":6442863952,"@id":"WerpLaunchAeDebug"}
 {"/rva":629732,"/size":0,"/vaddr":6443080676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}

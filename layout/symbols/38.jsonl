@@ -8,9 +8,9 @@
 {"/rva":298484,"/size":124,"/vaddr":6442749428,"@id":"ConvertSystemTimeToGregBasedDateTime"}
 {"/rva":141072,"/size":16,"/vaddr":6442592016,"@id":"FindClose"}
 {"/procedure_size":24,"/rva":386863,"/size":24,"/vaddr":6442837807,"@id":"GetFullPathNameTransactedW$fin$0"}
-{"/rva":228064,"/size":0,"/vaddr":6442679008,"@id":"SetComputerNameW"}
-{"/rva":279348,"/size":108,"/vaddr":6442730292,"@id":"StringCchLengthW"}
-{"/rva":254784,"/size":96,"/vaddr":6442705728,"@id":"WerpInitiateRemoteRecovery"}
+{"/rva":228080,"/size":0,"/vaddr":6442679024,"@id":"SetComputerNameW"}
+{"/rva":279364,"/size":108,"/vaddr":6442730308,"@id":"StringCchLengthW"}
+{"/rva":254800,"/size":96,"/vaddr":6442705744,"@id":"WerpInitiateRemoteRecovery"}
 {"/rva":416748,"/size":314,"/vaddr":6442867692,"@id":"WerpUnregisterFile"}
 {"/rva":483896,"/size":0,"/vaddr":6442934840,"@id":"__imp_GetProcessPriorityBoost"}
 {"/rva":485320,"/size":0,"/vaddr":6442936264,"@id":"__imp_OpenMutexW"}

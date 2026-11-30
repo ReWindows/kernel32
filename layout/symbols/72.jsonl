@@ -11,11 +11,11 @@
 {"/rva":359904,"/size":124,"/vaddr":6442810848,"@id":"GrowBuffer"}
 {"/procedure_size":377,"/rva":290000,"/size":377,"/vaddr":6442740944,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
 {"/rva":139120,"/size":0,"/vaddr":6442590064,"@id":"LZDone"}
-{"/rva":219040,"/size":0,"/vaddr":6442669984,"@id":"LocalCompact"}
-{"/rva":226448,"/size":16,"/vaddr":6442677392,"@id":"OpenFileByIdStub"}
+{"/rva":218672,"/size":0,"/vaddr":6442669616,"@id":"LocalCompact"}
+{"/rva":226464,"/size":16,"/vaddr":6442677408,"@id":"OpenFileByIdStub"}
 {"/rva":615861,"/size":0,"/vaddr":6443066805,"@id":"PrefetchVirtualMemory"}
 {"/rva":618953,"/size":0,"/vaddr":6443069897,"@id":"ReleaseSRWLockExclusive"}
-{"/rva":228928,"/size":116,"/vaddr":6442679872,"@id":"Toolhelp32ReadProcessMemory"}
+{"/rva":228944,"/size":116,"/vaddr":6442679888,"@id":"Toolhelp32ReadProcessMemory"}
 {"/rva":482504,"/size":0,"/vaddr":6442933448,"@id":"__imp_GetCalendarInfoEx"}
 {"/rva":485104,"/size":0,"/vaddr":6442936048,"@id":"__imp_GetStringTypeExW"}
 {"/rva":483888,"/size":0,"/vaddr":6442934832,"@id":"__imp_GetThreadIOPendingFlag"}

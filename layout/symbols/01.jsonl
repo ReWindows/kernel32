@@ -4,7 +4,7 @@
 {"/rva":537640,"/size":0,"/vaddr":6442988584,"@id":"??_C@_0CD@NMKNANJ@Can?8t?5find?5DATABASE?5tag?5in?5main?5@"}
 {"/rva":522384,"/size":0,"/vaddr":6442973328,"@id":"??_C@_0CH@KAIEIAOO@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5p@"}
 {"/rva":428604,"/size":252,"/vaddr":6442879548,"@id":"?Construct@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAHPEBGKPEAVCMessageHashVector@2@@Z"}
-{"/rva":253628,"/size":580,"/vaddr":6442704572,"@id":"BasepSxsCreateProcessCsrMessage"}
+{"/rva":253644,"/size":580,"/vaddr":6442704588,"@id":"BasepSxsCreateProcessCsrMessage"}
 {"/rva":381424,"/size":305,"/vaddr":6442832368,"@id":"FindNextVolumeMountPointA"}
 {"/rva":141568,"/size":16,"/vaddr":6442592512,"@id":"GetFileType"}
 {"/rva":126368,"/size":16,"/vaddr":6442577312,"@id":"GetPriorityClassStub"}
@@ -13,10 +13,10 @@
 {"/rva":611989,"/size":0,"/vaddr":6443062933,"@id":"InterlockedPushListSListEx"}
 {"/rva":301816,"/size":148,"/vaddr":6442752760,"@id":"IsValidUmAlQuraDateTime"}
 {"/rva":102992,"/size":0,"/vaddr":6442553936,"@id":"QueryPerformanceFrequency"}
-{"/rva":227680,"/size":0,"/vaddr":6442678624,"@id":"RegSetKeySecurity"}
+{"/rva":227696,"/size":0,"/vaddr":6442678640,"@id":"RegSetKeySecurity"}
 {"/rva":140008,"/size":6,"/vaddr":6442590952,"@id":"RtlFreeHeap"}
 {"/rva":470720,"/size":140,"/vaddr":6442921664,"@id":"SbpGetShimData"}
-{"/rva":227968,"/size":0,"/vaddr":6442678912,"@id":"SearchPathA"}
+{"/rva":227984,"/size":0,"/vaddr":6442678928,"@id":"SearchPathA"}
 {"/rva":481736,"/size":0,"/vaddr":6442932680,"@id":"__imp_CreateDirectoryExW"}
 {"/rva":483288,"/size":0,"/vaddr":6442934232,"@id":"__imp_GetNamedPipeHandleStateW"}
 {"/rva":481672,"/size":0,"/vaddr":6442932616,"@id":"__imp_MoveFileExW"}

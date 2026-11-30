@@ -1,7 +1,7 @@
 {"/rva":508796,"/size":0,"/vaddr":6442959740,"@id":"??_C@_06DPFHIDB@TO?$DNOFF?$AA@"}
 {"/rva":497248,"/size":0,"/vaddr":6442948192,"@id":"??_C@_0EF@MDECKOHB@WER?1ReportFault?3?$CFu?3?5WARNING?5Snap@"}
 {"/rva":507416,"/size":0,"/vaddr":6442958360,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":275608,"/size":516,"/vaddr":6442726552,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
+{"/rva":275624,"/size":516,"/vaddr":6442726568,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
 {"/rva":471720,"/size":152,"/vaddr":6442922664,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/rva":214016,"/size":144,"/vaddr":6442664960,"@id":"BeepImplementation"}
 {"/rva":369472,"/size":144,"/vaddr":6442820416,"@id":"CopyFileA"}
@@ -9,7 +9,7 @@
 {"/rva":141232,"/size":16,"/vaddr":6442592176,"@id":"FindNextChangeNotification"}
 {"/rva":395488,"/size":64,"/vaddr":6442846432,"@id":"GetConsoleAliasA"}
 {"/rva":382320,"/size":341,"/vaddr":6442833264,"@id":"GetVolumePathNameA"}
-{"/rva":227344,"/size":128,"/vaddr":6442678288,"@id":"RegQueryInfoKeyAStub"}
+{"/rva":227360,"/size":128,"/vaddr":6442678304,"@id":"RegQueryInfoKeyAStub"}
 {"/procedure_size":32,"/rva":149096,"/size":32,"/vaddr":6442600040,"@id":"ThpCreateRawSnap$filt$0"}
 {"/rva":629552,"/size":0,"/vaddr":6443080496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":630212,"/size":0,"/vaddr":6443081156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}

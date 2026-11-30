@@ -10,9 +10,9 @@
 {"/rva":70224,"/size":48,"/vaddr":6442521168,"@id":"GetAtomNameW"}
 {"/rva":340656,"/size":48,"/vaddr":6442791600,"@id":"GlobalGetAtomNameA"}
 {"/rva":123012,"/size":188,"/vaddr":6442573956,"@id":"QueryRegValue"}
-{"/rva":226704,"/size":48,"/vaddr":6442677648,"@id":"QueryThreadpoolStackInformationStub"}
+{"/rva":226720,"/size":48,"/vaddr":6442677664,"@id":"QueryThreadpoolStackInformationStub"}
 {"/rva":143264,"/size":16,"/vaddr":6442594208,"@id":"ReadConsoleOutputA"}
-{"/rva":399280,"/size":96,"/vaddr":6442850224,"@id":"RegisterConsoleOS2"}
+{"/rva":399248,"/size":96,"/vaddr":6442850192,"@id":"RegisterConsoleOS2"}
 {"/rva":130736,"/size":64,"/vaddr":6442581680,"@id":"SetProcessDEPPolicy"}
 {"/rva":630032,"/size":0,"/vaddr":6443080976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":479296,"/size":0,"/vaddr":6442930240,"@id":"__imp_GetPackageFullName"}

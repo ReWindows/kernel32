@@ -8,10 +8,10 @@
 {"/rva":122752,"/size":260,"/vaddr":6442573696,"@id":"GetUserGeoID"}
 {"/rva":88864,"/size":0,"/vaddr":6442539808,"@id":"GetWriteWatch"}
 {"/rva":403428,"/size":772,"/vaddr":6442854372,"@id":"LZDecode"}
-{"/rva":226400,"/size":0,"/vaddr":6442677344,"@id":"NormalizeString"}
+{"/rva":226416,"/size":0,"/vaddr":6442677360,"@id":"NormalizeString"}
 {"/rva":372880,"/size":112,"/vaddr":6442823824,"@id":"OpenSemaphoreA"}
 {"/rva":337344,"/size":84,"/vaddr":6442788288,"@id":"SortIsDefinedString"}
-{"/rva":228576,"/size":0,"/vaddr":6442679520,"@id":"WerUnregisterCustomMetadata"}
+{"/rva":228592,"/size":0,"/vaddr":6442679536,"@id":"WerUnregisterCustomMetadata"}
 {"/rva":479424,"/size":0,"/vaddr":6442930368,"@id":"__imp_CheckAllowDecryptedRemoteDestinationPolicy"}
 {"/rva":484712,"/size":0,"/vaddr":6442935656,"@id":"__imp_RegGetKeySecurity"}
 {"/rva":481008,"/size":0,"/vaddr":6442931952,"@id":"__imp_RemoveDirectoryW"}

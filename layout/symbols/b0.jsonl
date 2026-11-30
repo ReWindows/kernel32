@@ -7,13 +7,13 @@
 {"/rva":124768,"/size":16,"/vaddr":6442575712,"@id":"FlsAllocStub"}
 {"/rva":225008,"/size":0,"/vaddr":6442675952,"@id":"GetCurrencyFormatW#1"}
 {"/rva":123968,"/size":16,"/vaddr":6442574912,"@id":"GetExitCodeThreadStub"}
-{"/procedure_size":42,"/rva":234384,"/size":42,"/vaddr":6442685328,"@id":"GetFriendlyUi$fin$0"}
+{"/procedure_size":42,"/rva":234400,"/size":42,"/vaddr":6442685344,"@id":"GetFriendlyUi$fin$0"}
 {"/rva":401552,"/size":192,"/vaddr":6442852496,"@id":"InitGlobalBuffers"}
-{"/rva":226816,"/size":0,"/vaddr":6442677760,"@id":"RegDeleteKeyExW"}
+{"/rva":226832,"/size":0,"/vaddr":6442677776,"@id":"RegDeleteKeyExW"}
 {"/rva":457672,"/size":452,"/vaddr":6442908616,"@id":"RtlStringCchPrintfExW"}
 {"/rva":470692,"/size":28,"/vaddr":6442921636,"@id":"SbGetProcessSwitchContext"}
 {"/rva":458620,"/size":996,"/vaddr":6442909564,"@id":"SdbResolveDatabase"}
-{"/rva":228016,"/size":16,"/vaddr":6442678960,"@id":"SetComputerNameEx2WStub"}
+{"/rva":228032,"/size":16,"/vaddr":6442678976,"@id":"SetComputerNameEx2WStub"}
 {"/rva":124784,"/size":16,"/vaddr":6442575728,"@id":"SetUnhandledExceptionFilterStub"}
 {"/rva":482528,"/size":0,"/vaddr":6442933472,"@id":"__imp_EnumSystemLocalesA"}
 {"/rva":482488,"/size":0,"/vaddr":6442933432,"@id":"__imp_GetOEMCP"}

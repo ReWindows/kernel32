@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26120,"/size":100,"@id":"CptpGetEnvironmentVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396640,"/size":8,"@id":"GetConsoleCommandHistoryLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308156,"/size":72,"@id":"GetMinSupportedPersianYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255488,"/size":48,"@id":"QueryThreadProfiling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227152,"/size":80,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255504,"/size":48,"@id":"QueryThreadProfiling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227168,"/size":80,"@id":"RegEnumValueW"}

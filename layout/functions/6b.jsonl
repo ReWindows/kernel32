@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52912,"/size":308,"@id":"CompatCachepGetPackageAlias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215596,"/size":24,"@id":"FindFirstFileNameTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282308,"/size":148,"@id":"GetFirstDayWeekOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282324,"/size":148,"@id":"GetFirstDayWeekOfYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79464,"/size":100,"@id":"IsTSAppCompatEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456932,"/size":164,"@id":"SdbpReadStringRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43260,"/size":132,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247824,"/size":32,"@id":"VDMOperationStarted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247840,"/size":32,"@id":"VDMOperationStarted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142128,"/size":16,"@id":"WriteFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145378,"/size":6,"@id":"_local_unwind"}

@@ -7,9 +7,9 @@
 {"/rva":126688,"/size":16,"/vaddr":6442577632,"@id":"GetUserDefaultUILanguageStub"}
 {"/rva":140192,"/size":16,"/vaddr":6442591136,"@id":"GetVolumeNameForVolumeMountPointW"}
 {"/rva":116592,"/size":16,"/vaddr":6442567536,"@id":"IsWow64ProcessStub"}
-{"/rva":225952,"/size":0,"/vaddr":6442676896,"@id":"K32EnumProcessModulesEx"}
+{"/rva":225968,"/size":0,"/vaddr":6442676912,"@id":"K32EnumProcessModulesEx"}
 {"/rva":143672,"/size":140,"/vaddr":6442594616,"@id":"MachinePrefersNumericFirstYear"}
-{"/rva":226416,"/size":16,"/vaddr":6442677360,"@id":"NotifyMountMgrStub"}
+{"/rva":226432,"/size":16,"/vaddr":6442677376,"@id":"NotifyMountMgrStub"}
 {"/procedure_size":77,"/rva":110124,"/size":77,"/vaddr":6442561068,"@id":"StringCopyWorkerW#1"}
 {"/rva":99680,"/size":16,"/vaddr":6442550624,"@id":"SwitchToThreadStub"}
 {"/rva":481552,"/size":0,"/vaddr":6442932496,"@id":"__imp_CompareFileTime"}

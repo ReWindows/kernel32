@@ -9,7 +9,7 @@
 {"/rva":27896,"/size":104,"/vaddr":6442478840,"@id":"IsGregorianLeapYear"}
 {"/rva":140352,"/size":16,"/vaddr":6442591296,"@id":"LoadEnclaveData"}
 {"/rva":507936,"/size":0,"/vaddr":6442958880,"@id":"MUI_ETW_PROVIDER"}
-{"/rva":226320,"/size":16,"/vaddr":6442677264,"@id":"MoveFileWithProgressWStub"}
+{"/rva":226336,"/size":16,"/vaddr":6442677280,"@id":"MoveFileWithProgressWStub"}
 {"/rva":674748,"/size":0,"/vaddr":6443125692,"@id":"QuirksDebugMode"}
 {"/rva":617503,"/size":0,"/vaddr":6443068447,"@id":"ReadConsoleInputExW"}
 {"/rva":60580,"/size":452,"/vaddr":6442511524,"@id":"SdbInitDatabaseEx"}

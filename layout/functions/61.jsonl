@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369792,"/size":171,"@id":"CopyFileTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":16,"@id":"CreatePrivateNamespaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142336,"/size":16,"@id":"EscapeCommFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285520,"/size":944,"@id":"GetCurrencyFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285536,"/size":944,"@id":"GetCurrencyFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126336,"/size":16,"@id":"GetThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246373,"/size":32,"@id":"GetVDMCurrentDirectories$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246389,"/size":32,"@id":"GetVDMCurrentDirectories$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381904,"/size":341,"@id":"GetVolumeNameForVolumeMountPointA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140092,"/size":6,"@id":"NtUnmapViewOfSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116560,"/size":16,"@id":"PrivCopyFileExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431664,"/size":192,"@id":"QuirkGetDataWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140146,"/size":6,"@id":"RtlUnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399728,"/size":96,"@id":"SetConsoleOS2OemFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399696,"/size":96,"@id":"SetConsoleOS2OemFormat"}

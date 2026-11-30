@@ -12,9 +12,9 @@
 {"/rva":336900,"/size":444,"/vaddr":6442787844,"@id":"IsSortingCodePointDefined"}
 {"/rva":144140,"/size":740,"/vaddr":6442595084,"@id":"MapOldHangulSortKey"}
 {"/rva":616423,"/size":0,"/vaddr":6443067367,"@id":"QueryDepthSList"}
-{"/rva":398656,"/size":64,"/vaddr":6442849600,"@id":"ShowConsoleCursor"}
+{"/rva":398624,"/size":64,"/vaddr":6442849568,"@id":"ShowConsoleCursor"}
 {"/rva":365856,"/size":16,"/vaddr":6442816800,"@id":"WriteProfileStringA"}
-{"/rva":252864,"/size":96,"/vaddr":6442703808,"@id":"WriteTapemark"}
+{"/rva":252880,"/size":96,"/vaddr":6442703824,"@id":"WriteTapemark"}
 {"/rva":486896,"/size":0,"/vaddr":6442937840,"@id":"__imp_WinSqmEndSession"}
 {"/rva":675048,"/size":0,"/vaddr":6443125992,"@id":"g_TimeInitOnce"}
 {"/rva":514288,"/size":0,"/vaddr":6442965232,"@id":"wszAddHijriRegValue"}

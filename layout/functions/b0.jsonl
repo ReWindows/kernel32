@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125968,"/size":16,"@id":"CreateIoCompletionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":48,"@id":"DeleteTimerQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288948,"/size":108,"@id":"GetCurrencyFormatW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234384,"/size":42,"@id":"GetFriendlyUi$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234400,"/size":42,"@id":"GetFriendlyUi$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401552,"/size":192,"@id":"InitGlobalBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226816,"/size":16,"@id":"RegDeleteKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226832,"/size":16,"@id":"RegDeleteKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457672,"/size":452,"@id":"RtlStringCchPrintfExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470692,"/size":28,"@id":"SbGetProcessSwitchContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458620,"/size":996,"@id":"SdbResolveDatabase"}

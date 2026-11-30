@@ -12,8 +12,8 @@
 {"/rva":675016,"/size":0,"/vaddr":6443125960,"@id":"QuirksTableCS"}
 {"/rva":620163,"/size":0,"/vaddr":6443071107,"@id":"RtlZeroMemory"}
 {"/rva":59904,"/size":224,"/vaddr":6442510848,"@id":"SdbGetTagDataSize"}
-{"/rva":228016,"/size":0,"/vaddr":6442678960,"@id":"SetComputerNameEx2W"}
-{"/rva":398320,"/size":144,"/vaddr":6442849264,"@id":"SetConsoleKeyShortcuts"}
+{"/rva":228032,"/size":0,"/vaddr":6442678976,"@id":"SetComputerNameEx2W"}
+{"/rva":398288,"/size":144,"/vaddr":6442849232,"@id":"SetConsoleKeyShortcuts"}
 {"/rva":481656,"/size":0,"/vaddr":6442932600,"@id":"__imp_CopyFileExW"}
 {"/rva":482400,"/size":0,"/vaddr":6442933344,"@id":"__imp_GetUserDefaultLangID"}
 {"/rva":487392,"/size":0,"/vaddr":6442938336,"@id":"__imp_RtlFormatCurrentUserKeyPath"}

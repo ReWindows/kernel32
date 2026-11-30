@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":423268,"/size":540,"@id":"?LazyInitialize@CMessageMapper@FSPErrorMessages@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242720,"/size":204,"@id":"BaseGetVdmLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242736,"/size":204,"@id":"BaseGetVdmLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431088,"/size":48,"@id":"BaseUpdateAppcompatCacheWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106560,"/size":384,"@id":"BasepGetComputerNameFromNtPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127536,"/size":64,"@id":"CreateThreadpool"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288056,"/size":88,"@id":"GetHebrewDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302092,"/size":52,"@id":"IsValidUmAlQuraYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397952,"/size":160,"@id":"RegisterConsoleVDM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228432,"/size":16,"@id":"VerifyScripts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228448,"/size":16,"@id":"VerifyScripts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143632,"/size":16,"@id":"WriteConsoleOutputW"}

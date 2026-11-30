@@ -4,7 +4,7 @@
 {"/rva":404760,"/size":96,"/vaddr":6442855704,"@id":"ConsoleCallServerWithBuffers"}
 {"/rva":215200,"/size":160,"/vaddr":6442666144,"@id":"CreateDirectoryTransactedA"}
 {"/rva":131920,"/size":192,"/vaddr":6442582864,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/rva":225696,"/size":0,"/vaddr":6442676640,"@id":"HeapWalk"}
+{"/rva":225712,"/size":0,"/vaddr":6442676656,"@id":"HeapWalk"}
 {"/rva":90880,"/size":16,"/vaddr":6442541824,"@id":"LocalFreeStub"}
 {"/rva":131120,"/size":0,"/vaddr":6442582064,"@id":"QueryIdleProcessorCycleTime"}
 {"/rva":130800,"/size":16,"/vaddr":6442581744,"@id":"QueryThreadCycleTimeStub"}

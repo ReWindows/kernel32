@@ -2,14 +2,14 @@
 {"/rva":514656,"/size":0,"/vaddr":6442965600,"@id":"??_C@_0CO@NCCCEOJD@BasepAllocateActivationContextAc@"}
 {"/rva":515584,"/size":0,"/vaddr":6442966528,"@id":"??_C@_17EEOGHOKP@?$AA?$CF?$AAw?$AAs?$AA?$AA@"}
 {"/rva":306568,"/size":88,"/vaddr":6442757512,"@id":"?MiddayAtPersianObservationSite@PersianCalendar@Calendars@Globalization@Windows@@CA?AVMomentInUniversalTime@CalendricalCalculations@234@N@Z"}
-{"/rva":248864,"/size":92,"/vaddr":6442699808,"@id":"BuildCommDCBW"}
+{"/rva":248880,"/size":92,"/vaddr":6442699824,"@id":"BuildCommDCBW"}
 {"/rva":142176,"/size":16,"/vaddr":6442593120,"@id":"EnumResourceNamesW"}
 {"/procedure_size":32,"/rva":149237,"/size":32,"/vaddr":6442600181,"@id":"GlobalHandle$filt$0"}
-{"/rva":225680,"/size":0,"/vaddr":6442676624,"@id":"HeapUnlock"}
+{"/rva":225696,"/size":0,"/vaddr":6442676640,"@id":"HeapUnlock"}
 {"/rva":128696,"/size":56,"/vaddr":6442579640,"@id":"NlsCompareRgWChar"}
 {"/rva":422132,"/size":108,"/vaddr":6442873076,"@id":"RealWerpNotifyLoadStringResource"}
 {"/rva":128272,"/size":0,"/vaddr":6442579216,"@id":"RegOpenKeyExW"}
-{"/rva":228032,"/size":16,"/vaddr":6442678976,"@id":"SetComputerNameExAStub"}
+{"/rva":228048,"/size":16,"/vaddr":6442678992,"@id":"SetComputerNameExAStub"}
 {"/rva":136400,"/size":0,"/vaddr":6442587344,"@id":"SetProcessAffinityUpdateMode"}
 {"/rva":365824,"/size":16,"/vaddr":6442816768,"@id":"WriteProfileSectionA"}
 {"/rva":145626,"/size":0,"/vaddr":6442596570,"@id":"__guard_ss_verify_failure_rcx"}

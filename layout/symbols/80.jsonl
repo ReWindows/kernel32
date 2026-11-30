@@ -15,8 +15,8 @@
 {"/procedure_size":45,"/rva":148084,"/size":45,"/vaddr":6442599028,"@id":"InternalAddAtom$fin$1"}
 {"/rva":113568,"/size":16,"/vaddr":6442564512,"@id":"LockResourceStub"}
 {"/rva":7680,"/size":0,"/vaddr":6442458624,"@id":"SetThreadContext"}
-{"/rva":228496,"/size":0,"/vaddr":6442679440,"@id":"WaitForDebugEvent"}
-{"/rva":254992,"/size":80,"/vaddr":6442705936,"@id":"WerpNotifyUseStringResourceWorker"}
+{"/rva":228512,"/size":0,"/vaddr":6442679456,"@id":"WaitForDebugEvent"}
+{"/rva":255008,"/size":80,"/vaddr":6442705952,"@id":"WerpNotifyUseStringResourceWorker"}
 {"/rva":483880,"/size":0,"/vaddr":6442934824,"@id":"__imp_CreateRemoteThread"}
 {"/rva":482392,"/size":0,"/vaddr":6442933336,"@id":"__imp_GetSystemDefaultLangID"}
 {"/rva":483400,"/size":0,"/vaddr":6442934344,"@id":"__imp_IdnToNameprepUnicode"}

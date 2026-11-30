@@ -10,7 +10,7 @@
 {"/rva":71532,"/size":116,"/vaddr":6442522476,"@id":"InternalDeleteAtom"}
 {"/rva":128152,"/size":104,"/vaddr":6442579096,"@id":"NlsCountOfWCharsWithinRange"}
 {"/rva":133776,"/size":16,"/vaddr":6442584720,"@id":"OpenPrivateNamespaceWStub"}
-{"/rva":226576,"/size":0,"/vaddr":6442677520,"@id":"PssWalkMarkerGetPosition"}
+{"/rva":226592,"/size":0,"/vaddr":6442677536,"@id":"PssWalkMarkerGetPosition"}
 {"/rva":128320,"/size":0,"/vaddr":6442579264,"@id":"TrySubmitThreadpoolCallback"}
 {"/rva":404356,"/size":120,"/vaddr":6442855300,"@id":"WriteOutBuf"}
 {"/rva":630152,"/size":0,"/vaddr":6443081096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}

@@ -10,7 +10,7 @@
 {"/rva":308652,"/size":128,"/vaddr":6442759596,"@id":"GetPersianMonthsInYear"}
 {"/rva":364288,"/size":432,"/vaddr":6442815232,"@id":"GetPrivateProfileStructW"}
 {"/rva":126464,"/size":0,"/vaddr":6442577408,"@id":"LCIDToLocaleName"}
-{"/rva":226656,"/size":0,"/vaddr":6442677600,"@id":"QueryFullProcessImageNameA"}
+{"/rva":226672,"/size":0,"/vaddr":6442677616,"@id":"QueryFullProcessImageNameA"}
 {"/rva":136960,"/size":16,"/vaddr":6442587904,"@id":"RegQueryValueExAStub"}
 {"/procedure_size":22,"/rva":147994,"/size":22,"/vaddr":6442598938,"@id":"SdbReleaseDatabase$filt$0"}
 {"/procedure_size":289,"/rva":109520,"/size":289,"/vaddr":6442560464,"@id":"WerpInitPEBStore"}

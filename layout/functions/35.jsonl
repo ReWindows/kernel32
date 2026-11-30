@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130848,"/size":16,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104560,"/size":288,"@id":"LocalSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":16,"@id":"OutputDebugStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227312,"/size":16,"@id":"RegLoadMUIStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227840,"/size":16,"@id":"RtlDeleteFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227328,"/size":16,"@id":"RegLoadMUIStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227856,"/size":16,"@id":"RtlDeleteFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97936,"/size":128,"@id":"StringTable"}

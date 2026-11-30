@@ -4,7 +4,7 @@
 {"/rva":590466,"/size":0,"/vaddr":6443041410,"@id":"AddVectoredContinueHandler"}
 {"/rva":454244,"/size":532,"/vaddr":6442905188,"@id":"AslpFileLargeMapCreate"}
 {"/procedure_size":40,"/rva":450990,"/size":40,"/vaddr":6442901934,"@id":"AslpFileQueryExportName$filt$0"}
-{"/procedure_size":206,"/rva":250932,"/size":206,"/vaddr":6442701876,"@id":"ConvertBaudRate"}
+{"/procedure_size":206,"/rva":250948,"/size":206,"/vaddr":6442701892,"@id":"ConvertBaudRate"}
 {"/rva":396892,"/size":116,"/vaddr":6442847836,"@id":"GetConsoleTitleInternal"}
 {"/rva":225072,"/size":0,"/vaddr":6442676016,"@id":"GetEraNameCountedString"}
 {"/rva":136992,"/size":16,"/vaddr":6442587936,"@id":"GetNumaNodeProcessorMaskExStub"}

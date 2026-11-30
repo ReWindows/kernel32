@@ -9,7 +9,7 @@
 {"/rva":224960,"/size":0,"/vaddr":6442675904,"@id":"GetCompressedFileSizeA"}
 {"/rva":225216,"/size":16,"/vaddr":6442676160,"@id":"GetNumaProximityNodeExStub"}
 {"/rva":39124,"/size":140,"/vaddr":6442490068,"@id":"IsValidDate"}
-{"/rva":226160,"/size":0,"/vaddr":6442677104,"@id":"K32GetWsChangesEx"}
+{"/rva":226176,"/size":0,"/vaddr":6442677120,"@id":"K32GetWsChangesEx"}
 {"/rva":348480,"/size":236,"/vaddr":6442799424,"@id":"QueryIoRateControlInformationJobObject"}
 {"/procedure_size":59,"/rva":387897,"/size":59,"/vaddr":6442838841,"@id":"SetVolumeLabelW$fin$0"}
 {"/rva":390832,"/size":268,"/vaddr":6442841776,"@id":"StringCbCatExW"}

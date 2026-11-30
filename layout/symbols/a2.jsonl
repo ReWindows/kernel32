@@ -7,7 +7,7 @@
 {"/rva":120304,"/size":544,"/vaddr":6442571248,"@id":"GetStartupInfoA"}
 {"/rva":85216,"/size":48,"/vaddr":6442536160,"@id":"GlobalFreeStub"}
 {"/rva":113472,"/size":0,"/vaddr":6442564416,"@id":"LoadResource"}
-{"/rva":226288,"/size":16,"/vaddr":6442677232,"@id":"MapUserPhysicalPagesStub"}
+{"/rva":226304,"/size":16,"/vaddr":6442677248,"@id":"MapUserPhysicalPagesStub"}
 {"/rva":345184,"/size":544,"/vaddr":6442796128,"@id":"RemoveLocalAlternateComputerNameW"}
 {"/rva":477808,"/size":0,"/vaddr":6442928752,"@id":"SXSManifestInstallers"}
 {"/rva":350052,"/size":48,"/vaddr":6442800996,"@id":"_TlgKeywordOn"}
@@ -19,4 +19,4 @@
 {"/rva":544976,"/size":0,"/vaddr":6442995920,"@id":"__real@405ccccccccccccd"}
 {"/rva":545536,"/size":0,"/vaddr":6442996480,"@id":"__real@40dd3a7f7ced9168"}
 {"/rva":477248,"/size":0,"/vaddr":6442928192,"@id":"g_Methods"}
-{"/rva":228720,"/size":0,"/vaddr":6442679664,"@id":"lstrcpynAStub"}
+{"/rva":228736,"/size":0,"/vaddr":6442679680,"@id":"lstrcpynAStub"}

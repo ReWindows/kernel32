@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":128,"@id":"GetSystemRegistryQuota"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148084,"/size":45,"@id":"InternalAddAtom$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":16,"@id":"SetThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228496,"/size":16,"@id":"WaitForDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254992,"/size":80,"@id":"WerpNotifyUseStringResourceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228512,"/size":16,"@id":"WaitForDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255008,"/size":80,"@id":"WerpNotifyUseStringResourceWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394736,"/size":80,"@id":"_hwrite"}

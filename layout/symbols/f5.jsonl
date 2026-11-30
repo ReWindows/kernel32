@@ -9,7 +9,7 @@
 {"/rva":128864,"/size":16,"/vaddr":6442579808,"@id":"GetErrorModeStub"}
 {"/rva":624041,"/size":0,"/vaddr":6443074985,"@id":"SetThreadpoolWait"}
 {"/rva":126480,"/size":0,"/vaddr":6442577424,"@id":"UnregisterWaitEx"}
-{"/rva":254688,"/size":16,"/vaddr":6442705632,"@id":"WerRegisterFileWorker"}
+{"/rva":254704,"/size":16,"/vaddr":6442705648,"@id":"WerRegisterFileWorker"}
 {"/rva":480024,"/size":0,"/vaddr":6442930968,"@id":"__imp_ClearCommBreak"}
 {"/rva":486248,"/size":0,"/vaddr":6442937192,"@id":"__imp_EventUnregister"}
 {"/rva":486736,"/size":0,"/vaddr":6442937680,"@id":"__imp_RtlEnterUmsSchedulingMode"}

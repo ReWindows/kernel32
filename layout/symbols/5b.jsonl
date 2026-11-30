@@ -1,6 +1,6 @@
 {"/rva":534408,"/size":0,"/vaddr":6442985352,"@id":"??_C@_0BG@IJCNELEP@AslpFileVerQueryBlock?$AA@"}
 {"/rva":503672,"/size":0,"/vaddr":6442954616,"@id":"??_C@_1BM@PBAMHJKG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAv?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
-{"/rva":273024,"/size":64,"/vaddr":6442723968,"@id":"?FindSection@@YAPEAU_IMAGE_SECTION_HEADER@@PEAU1@0PEAD@Z"}
+{"/rva":273040,"/size":64,"/vaddr":6442723984,"@id":"?FindSection@@YAPEAU_IMAGE_SECTION_HEADER@@PEAU1@0PEAD@Z"}
 {"/rva":314496,"/size":88,"/vaddr":6442765440,"@id":"?Midday@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@SA?AVMomentInUniversalTime@2345@NVLongitude@2345@@Z"}
 {"/rva":449012,"/size":124,"/vaddr":6442899956,"@id":"AslpFileHasSecuromWrapper"}
 {"/rva":354068,"/size":360,"/vaddr":6442805012,"@id":"BackupReadSecurityData"}
@@ -11,8 +11,8 @@
 {"/rva":98888,"/size":148,"/vaddr":6442549832,"@id":"LoadImageMappings"}
 {"/rva":128512,"/size":0,"/vaddr":6442579456,"@id":"ReleaseActCtx"}
 {"/rva":397248,"/size":144,"/vaddr":6442848192,"@id":"SetConsoleTitleA"}
-{"/rva":228384,"/size":0,"/vaddr":6442679328,"@id":"TransactNamedPipe"}
-{"/rva":228576,"/size":16,"/vaddr":6442679520,"@id":"WerUnregisterCustomMetadataStub"}
+{"/rva":228400,"/size":0,"/vaddr":6442679344,"@id":"TransactNamedPipe"}
+{"/rva":228592,"/size":16,"/vaddr":6442679536,"@id":"WerUnregisterCustomMetadataStub"}
 {"/rva":142112,"/size":16,"/vaddr":6442593056,"@id":"WriteFile"}
 {"/rva":629932,"/size":0,"/vaddr":6443080876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
 {"/rva":485128,"/size":0,"/vaddr":6442936072,"@id":"__imp_FoldStringW"}

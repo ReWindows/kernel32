@@ -9,7 +9,7 @@
 {"/rva":122096,"/size":64,"/vaddr":6442573040,"@id":"CheckElevationEnabled"}
 {"/rva":224656,"/size":0,"/vaddr":6442675600,"@id":"EnumResourceTypesExW"}
 {"/rva":126720,"/size":16,"/vaddr":6442577664,"@id":"EnumTimeFormatsExStub"}
-{"/rva":281872,"/size":208,"/vaddr":6442732816,"@id":"GetCalendarMonthsInYear"}
+{"/rva":281888,"/size":208,"/vaddr":6442732832,"@id":"GetCalendarMonthsInYear"}
 {"/rva":225280,"/size":16,"/vaddr":6442676224,"@id":"GetProcessHandleCountStub"}
 {"/rva":113276,"/size":180,"/vaddr":6442564220,"@id":"GetProcessorGroupInformation"}
 {"/rva":88816,"/size":16,"/vaddr":6442539760,"@id":"GetQueuedCompletionStatusStub"}
@@ -19,7 +19,7 @@
 {"/rva":127616,"/size":0,"/vaddr":6442578560,"@id":"RegisterWaitForSingleObjectEx"}
 {"/rva":460480,"/size":736,"/vaddr":6442911424,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":142464,"/size":16,"/vaddr":6442593408,"@id":"SetCommBreak"}
-{"/rva":254720,"/size":16,"/vaddr":6442705664,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
+{"/rva":254736,"/size":16,"/vaddr":6442705680,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/procedure_size":24,"/rva":147886,"/size":24,"/vaddr":6442598830,"@id":"WerpReportExceptionInProcessContext$filt$0"}
 {"/rva":139184,"/size":24,"/vaddr":6442590128,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":629452,"/size":0,"/vaddr":6443080396,"@id":"__IMPORT_DESCRIPTOR_ntdll"}

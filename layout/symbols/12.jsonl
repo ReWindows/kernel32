@@ -9,7 +9,7 @@
 {"/rva":141360,"/size":16,"/vaddr":6442592304,"@id":"GetDiskFreeSpaceExA"}
 {"/rva":128464,"/size":16,"/vaddr":6442579408,"@id":"InitializeContextStub"}
 {"/rva":71088,"/size":384,"/vaddr":6442522032,"@id":"InternalGetAtomName"}
-{"/rva":226512,"/size":0,"/vaddr":6442677456,"@id":"PssFreeSnapshot"}
+{"/rva":226528,"/size":0,"/vaddr":6442677472,"@id":"PssFreeSnapshot"}
 {"/rva":497512,"/size":0,"/vaddr":6442948456,"@id":"QUIRKS_DEBUG_EVENT"}
 {"/rva":128752,"/size":16,"/vaddr":6442579696,"@id":"RegNotifyChangeKeyValueStub"}
 {"/rva":482840,"/size":0,"/vaddr":6442933784,"@id":"__imp_EnumCalendarInfoW"}

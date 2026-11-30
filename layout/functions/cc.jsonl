@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355120,"/size":472,"@id":"BackupSeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68752,"/size":1160,"@id":"BaseDllAdvanceTextPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112384,"/size":80,"@id":"Basep8BitStringToDynamicUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251448,"/size":250,"@id":"ConvertRtsControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251464,"/size":250,"@id":"ConvertRtsControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140480,"/size":16,"@id":"CreateEventExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124960,"/size":16,"@id":"GetLocaleInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133792,"/size":80,"@id":"GetNumaProcessorNode"}

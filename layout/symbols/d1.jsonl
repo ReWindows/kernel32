@@ -9,8 +9,8 @@
 {"/rva":113568,"/size":0,"/vaddr":6442564512,"@id":"LockResource"}
 {"/rva":24544,"/size":48,"/vaddr":6442475488,"@id":"QuirkIsEnabledForPackage2Worker"}
 {"/rva":133760,"/size":16,"/vaddr":6442584704,"@id":"RegGetValueWStub"}
-{"/rva":227920,"/size":0,"/vaddr":6442678864,"@id":"RtlRaiseException"}
-{"/rva":228304,"/size":48,"/vaddr":6442679248,"@id":"SetThreadpoolStackInformationStub"}
+{"/rva":227936,"/size":0,"/vaddr":6442678880,"@id":"RtlRaiseException"}
+{"/rva":228320,"/size":48,"/vaddr":6442679264,"@id":"SetThreadpoolStackInformationStub"}
 {"/rva":108976,"/size":16,"/vaddr":6442559920,"@id":"UnregisterApplicationRestart"}
 {"/rva":674160,"/size":0,"/vaddr":6443125104,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhszivwUoryfUlyquivUznwGEUxlnkzghszivwxlivkOlyq@compatsharedcore"}
 {"/rva":145638,"/size":0,"/vaddr":6442596582,"@id":"__guard_ss_verify_failure_r8"}

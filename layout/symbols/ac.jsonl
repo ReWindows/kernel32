@@ -9,11 +9,11 @@
 {"/rva":599974,"/size":0,"/vaddr":6443050918,"@id":"FindNextStreamW"}
 {"/rva":121504,"/size":68,"/vaddr":6442572448,"@id":"GetConsoleWindow"}
 {"/rva":66464,"/size":336,"/vaddr":6442517408,"@id":"GetPrivateProfileStringW"}
-{"/rva":225664,"/size":16,"/vaddr":6442676608,"@id":"HeapSummaryStub"}
-{"/rva":225744,"/size":0,"/vaddr":6442676688,"@id":"IdnToUnicode"}
-{"/rva":255216,"/size":48,"/vaddr":6442706160,"@id":"MapUserPhysicalPagesScatter"}
+{"/rva":225680,"/size":16,"/vaddr":6442676624,"@id":"HeapSummaryStub"}
+{"/rva":225760,"/size":0,"/vaddr":6442676704,"@id":"IdnToUnicode"}
+{"/rva":255232,"/size":48,"/vaddr":6442706176,"@id":"MapUserPhysicalPagesScatter"}
 {"/rva":338368,"/size":208,"/vaddr":6442789312,"@id":"NlsConvertIntegerToString"}
-{"/rva":226848,"/size":0,"/vaddr":6442677792,"@id":"RegDeleteTreeW"}
+{"/rva":226864,"/size":0,"/vaddr":6442677808,"@id":"RegDeleteTreeW"}
 {"/rva":456448,"/size":124,"/vaddr":6442907392,"@id":"SdbpGetMappedTagData"}
 {"/rva":219696,"/size":48,"/vaddr":6442670640,"@id":"SetSearchPathMode"}
 {"/rva":115168,"/size":0,"/vaddr":6442566112,"@id":"VirtualQuery"}

@@ -3,12 +3,12 @@
 {"/rva":521680,"/size":0,"/vaddr":6442972624,"@id":"??_C@_0EG@BHOBEKDL@WER?1CrashAPI?3?$CFu?3?5TRACE?5Faulting?5@"}
 {"/rva":500208,"/size":0,"/vaddr":6442951152,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$AA@"}
 {"/procedure_size":40,"/rva":450181,"/size":40,"/vaddr":6442901125,"@id":"AslpFileQuery16BitDescription$filt$0"}
-{"/procedure_size":356,"/rva":240379,"/size":356,"/vaddr":6442691323,"@id":"BaseCheckVDMp$fin$0"}
-{"/rva":284960,"/size":560,"/vaddr":6442735904,"@id":"GetCalendarInfoA"}
+{"/procedure_size":356,"/rva":240395,"/size":356,"/vaddr":6442691339,"@id":"BaseCheckVDMp$fin$0"}
+{"/rva":284976,"/size":560,"/vaddr":6442735920,"@id":"GetCalendarInfoA"}
 {"/rva":605194,"/size":0,"/vaddr":6443056138,"@id":"GetLogicalProcessorInformationEx"}
 {"/rva":126608,"/size":0,"/vaddr":6442577552,"@id":"GetSystemFirmwareTable"}
-{"/rva":225728,"/size":0,"/vaddr":6442676672,"@id":"IdnToNameprepUnicode"}
-{"/rva":282816,"/size":224,"/vaddr":6442733760,"@id":"IsCalendarLeapDay"}
+{"/rva":225744,"/size":0,"/vaddr":6442676688,"@id":"IdnToNameprepUnicode"}
+{"/rva":282832,"/size":224,"/vaddr":6442733776,"@id":"IsCalendarLeapDay"}
 {"/rva":404476,"/size":56,"/vaddr":6442855420,"@id":"LZCharNextA"}
 {"/rva":214864,"/size":64,"/vaddr":6442665808,"@id":"SetSystemTimeAdjustment"}
 {"/rva":484448,"/size":0,"/vaddr":6442935392,"@id":"__imp_K32GetModuleFileNameExW"}

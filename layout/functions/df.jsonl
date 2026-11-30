@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74128,"/size":192,"@id":"BaseDllFindAppNameMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128992,"/size":16,"@id":"BasepAccumulateIoRateControlInformationBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337744,"/size":88,"@id":"BasepTpIoFinalizationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225456,"/size":16,"@id":"GetThreadErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225472,"/size":16,"@id":"GetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378784,"/size":240,"@id":"Process32Next"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226496,"/size":16,"@id":"PssDuplicateSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226512,"/size":16,"@id":"PssDuplicateSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142928,"/size":16,"@id":"ReadConsoleInputA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102888,"/size":77,"@id":"RtlStringCopyWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459616,"/size":656,"@id":"SdbpGetStandardDatabasePath"}

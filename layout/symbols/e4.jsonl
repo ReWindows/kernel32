@@ -7,10 +7,10 @@
 {"/rva":123296,"/size":0,"/vaddr":6442574240,"@id":"GetCommandLineW"}
 {"/rva":142864,"/size":16,"/vaddr":6442593808,"@id":"GetConsoleOutputCP"}
 {"/rva":141776,"/size":16,"/vaddr":6442592720,"@id":"GetVolumePathNameW"}
-{"/rva":225632,"/size":16,"/vaddr":6442676576,"@id":"HeapLockStub"}
+{"/rva":225648,"/size":16,"/vaddr":6442676592,"@id":"HeapLockStub"}
 {"/rva":78448,"/size":64,"/vaddr":6442529392,"@id":"IsTerminalServerCompatible"}
 {"/rva":141824,"/size":16,"/vaddr":6442592768,"@id":"LockFile"}
-{"/rva":226464,"/size":0,"/vaddr":6442677408,"@id":"PeekNamedPipe"}
+{"/rva":226480,"/size":0,"/vaddr":6442677424,"@id":"PeekNamedPipe"}
 {"/procedure_size":153,"/rva":123568,"/size":153,"/vaddr":6442574512,"@id":"RegQueryDWordW"}
 {"/rva":371696,"/size":288,"/vaddr":6442822640,"@id":"ReplaceFileA"}
 {"/rva":102756,"/size":132,"/vaddr":6442553700,"@id":"RtlStringCbCatW"}

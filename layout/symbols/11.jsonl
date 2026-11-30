@@ -5,11 +5,11 @@
 {"/rva":500344,"/size":0,"/vaddr":6442951288,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR?$AAK?$AA_?$AAN?$AAA?$AAM?$AAE?$AA_?$AA?$AA@"}
 {"/rva":306696,"/size":312,"/vaddr":6442757640,"@id":"?PersianNewYearOnOrBefore@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@U5234@@Z"}
 {"/procedure_size":40,"/rva":454204,"/size":40,"/vaddr":6442905148,"@id":"AslpFileLargeGetCrcChecksum$filt$0"}
-{"/rva":229424,"/size":272,"/vaddr":6442680368,"@id":"GetExpandedNameW"}
+{"/rva":229440,"/size":272,"/vaddr":6442680384,"@id":"GetExpandedNameW"}
 {"/rva":363904,"/size":384,"/vaddr":6442814848,"@id":"GetPrivateProfileStructA"}
 {"/rva":88864,"/size":16,"/vaddr":6442539808,"@id":"GetWriteWatchStub"}
 {"/rva":85216,"/size":0,"/vaddr":6442536160,"@id":"GlobalFree"}
-{"/rva":225968,"/size":0,"/vaddr":6442676912,"@id":"K32GetDeviceDriverBaseNameA"}
+{"/rva":225984,"/size":0,"/vaddr":6442676928,"@id":"K32GetDeviceDriverBaseNameA"}
 {"/rva":142192,"/size":16,"/vaddr":6442593136,"@id":"LoadPackagedLibrary"}
 {"/rva":113664,"/size":0,"/vaddr":6442564608,"@id":"MapViewOfFileEx"}
 {"/rva":128800,"/size":0,"/vaddr":6442579744,"@id":"OpenProfileUserMapping"}

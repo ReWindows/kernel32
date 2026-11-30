@@ -7,9 +7,9 @@
 {"/rva":105708,"/size":92,"/vaddr":6442556652,"@id":"GetNumberFormatW"}
 {"/rva":507792,"/size":0,"/vaddr":6442958736,"@id":"MUI_ETW_EVENT_NOTIFY_END"}
 {"/rva":103584,"/size":0,"/vaddr":6442554528,"@id":"OutputDebugStringW"}
-{"/rva":227760,"/size":16,"/vaddr":6442678704,"@id":"RegisterBadMemoryNotificationStub"}
+{"/rva":227776,"/size":16,"/vaddr":6442678720,"@id":"RegisterBadMemoryNotificationStub"}
 {"/rva":126384,"/size":16,"/vaddr":6442577328,"@id":"SetProcessShutdownParametersStub"}
-{"/rva":228352,"/size":0,"/vaddr":6442679296,"@id":"SetTimeZoneInformation"}
+{"/rva":228368,"/size":0,"/vaddr":6442679312,"@id":"SetTimeZoneInformation"}
 {"/rva":389200,"/size":64,"/vaddr":6442840144,"@id":"UnregisterWaitUntilOOBECompleted"}
 {"/rva":480496,"/size":0,"/vaddr":6442931440,"@id":"__imp_CreateConsoleScreenBuffer"}
 {"/rva":488256,"/size":0,"/vaddr":6442939200,"@id":"__imp_NtCreateJobSet"}

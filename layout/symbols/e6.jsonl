@@ -10,10 +10,10 @@
 {"/rva":399984,"/size":80,"/vaddr":6442850928,"@id":"GetConsoleFontSize"}
 {"/rva":124660,"/size":92,"/vaddr":6442575604,"@id":"GetConsoleHost"}
 {"/rva":603221,"/size":0,"/vaddr":6443054165,"@id":"GetCurrentPackageId"}
-{"/rva":221120,"/size":80,"/vaddr":6442672064,"@id":"GetDevicePowerState"}
-{"/rva":230368,"/size":400,"/vaddr":6442681312,"@id":"LZInit"}
+{"/rva":221088,"/size":80,"/vaddr":6442672032,"@id":"GetDevicePowerState"}
+{"/rva":230384,"/size":400,"/vaddr":6442681328,"@id":"LZInit"}
 {"/rva":111168,"/size":16,"/vaddr":6442562112,"@id":"PulseEventStub"}
-{"/rva":228448,"/size":0,"/vaddr":6442679392,"@id":"VirtualAllocEx"}
+{"/rva":228464,"/size":0,"/vaddr":6442679408,"@id":"VirtualAllocEx"}
 {"/rva":486376,"/size":0,"/vaddr":6442937320,"@id":"__imp_DuplicateToken"}
 {"/rva":482888,"/size":0,"/vaddr":6442933832,"@id":"__imp_NlsWriteEtwEvent"}
 {"/rva":483640,"/size":0,"/vaddr":6442934584,"@id":"__imp_PssQuerySnapshot"}

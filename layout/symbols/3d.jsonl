@@ -4,7 +4,7 @@
 {"/procedure_size":66,"/rva":338301,"/size":66,"/vaddr":6442789245,"@id":"CreateThreadpoolIo$fin$0"}
 {"/rva":127440,"/size":16,"/vaddr":6442578384,"@id":"CreateTimerQueueStub"}
 {"/rva":80096,"/size":0,"/vaddr":6442531040,"@id":"DeviceIoControl"}
-{"/rva":226112,"/size":0,"/vaddr":6442677056,"@id":"K32GetPerformanceInfo"}
+{"/rva":226128,"/size":0,"/vaddr":6442677072,"@id":"K32GetPerformanceInfo"}
 {"/rva":115840,"/size":0,"/vaddr":6442566784,"@id":"PostQueuedCompletionStatus"}
 {"/rva":80352,"/size":16,"/vaddr":6442531296,"@id":"SetLastErrorStub"}
 {"/rva":126304,"/size":16,"/vaddr":6442577248,"@id":"WerRegisterRuntimeExceptionModuleStub"}

@@ -11,9 +11,9 @@
 {"/rva":112640,"/size":16,"/vaddr":6442563584,"@id":"GetThreadLocaleStub"}
 {"/rva":115440,"/size":16,"/vaddr":6442566384,"@id":"GetThreadPreferredUILanguagesStub"}
 {"/rva":29728,"/size":132,"/vaddr":6442480672,"@id":"QuirkIsEnabledForPackage4Worker"}
-{"/rva":226912,"/size":80,"/vaddr":6442677856,"@id":"RegEnumKeyExAStub"}
+{"/rva":226928,"/size":80,"/vaddr":6442677872,"@id":"RegEnumKeyExAStub"}
 {"/rva":619242,"/size":0,"/vaddr":6443070186,"@id":"RemoveDllDirectory"}
-{"/rva":227952,"/size":16,"/vaddr":6442678896,"@id":"RtlUnwindStub"}
+{"/rva":227968,"/size":16,"/vaddr":6442678912,"@id":"RtlUnwindStub"}
 {"/rva":486144,"/size":0,"/vaddr":6442937088,"@id":"__imp_GetSystemWow64DirectoryA"}
 {"/rva":481720,"/size":0,"/vaddr":6442932664,"@id":"__imp_MoveFileWithProgressW"}
 {"/rva":488824,"/size":0,"/vaddr":6442939768,"@id":"__imp_NtQueryAttributesFile"}

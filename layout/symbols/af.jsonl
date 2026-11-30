@@ -9,7 +9,7 @@
 {"/rva":308228,"/size":152,"/vaddr":6442759172,"@id":"GetPersianDaysInMonth"}
 {"/rva":141792,"/size":16,"/vaddr":6442592736,"@id":"GetVolumePathNamesForVolumeNameW"}
 {"/rva":140336,"/size":16,"/vaddr":6442591280,"@id":"IsEnclaveTypeSupported"}
-{"/rva":226240,"/size":16,"/vaddr":6442677184,"@id":"LCMapStringAStub"}
+{"/rva":226256,"/size":16,"/vaddr":6442677200,"@id":"LCMapStringAStub"}
 {"/rva":111424,"/size":0,"/vaddr":6442562368,"@id":"ProcessIdToSessionId"}
 {"/rva":60516,"/size":64,"/vaddr":6442511460,"@id":"SdbpFindLocalDatabaseByPDB"}
 {"/rva":674704,"/size":0,"/vaddr":6443125648,"@id":"UserWaitForInputIdleRoutine"}

@@ -6,8 +6,8 @@
 {"/rva":369232,"/size":112,"/vaddr":6442820176,"@id":"CreatePrivateNamespaceA"}
 {"/rva":344096,"/size":224,"/vaddr":6442795040,"@id":"DnsHostnameToComputerNameA"}
 {"/rva":115808,"/size":16,"/vaddr":6442566752,"@id":"GetCPInfoStub"}
-{"/rva":227664,"/size":0,"/vaddr":6442678608,"@id":"RegSaveKeyExW"}
-{"/rva":398464,"/size":96,"/vaddr":6442849408,"@id":"SetConsoleMenuClose"}
+{"/rva":227680,"/size":0,"/vaddr":6442678624,"@id":"RegSaveKeyExW"}
+{"/rva":398432,"/size":96,"/vaddr":6442849376,"@id":"SetConsoleMenuClose"}
 {"/rva":386352,"/size":192,"/vaddr":6442837296,"@id":"SetFirmwareEnvironmentVariableExW"}
 {"/rva":89844,"/size":684,"/vaddr":6442540788,"@id":"ThpProcessToSnap"}
 {"/rva":481712,"/size":0,"/vaddr":6442932656,"@id":"__imp_CreateHardLinkW"}

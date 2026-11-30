@@ -13,9 +13,9 @@
 {"/rva":143120,"/size":16,"/vaddr":6442594064,"@id":"FlushConsoleInputBuffer"}
 {"/rva":130720,"/size":16,"/vaddr":6442581664,"@id":"FormatMessageAStub"}
 {"/rva":224912,"/size":0,"/vaddr":6442675856,"@id":"GetApplicationRestartSettings"}
-{"/rva":225536,"/size":0,"/vaddr":6442676480,"@id":"GetTimeFormatA"}
+{"/rva":225552,"/size":0,"/vaddr":6442676496,"@id":"GetTimeFormatA"}
 {"/rva":90880,"/size":0,"/vaddr":6442541824,"@id":"LocalFree"}
-{"/rva":227936,"/size":0,"/vaddr":6442678880,"@id":"RtlRestoreContext"}
+{"/rva":227952,"/size":0,"/vaddr":6442678896,"@id":"RtlRestoreContext"}
 {"/rva":621447,"/size":0,"/vaddr":6443072391,"@id":"SetDefaultDllDirectories"}
 {"/rva":479944,"/size":0,"/vaddr":6442930888,"@id":"__imp_BaseReadAppCompatDataForProcess"}
 {"/rva":489304,"/size":0,"/vaddr":6442940248,"@id":"__imp_RtlCreateAcl"}

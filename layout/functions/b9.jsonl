@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":76704,"/size":28,"@id":"BasepMapModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126112,"/size":64,"@id":"CreateThreadpoolWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113120,"/size":156,"@id":"GetActiveProcessorCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254448,"/size":176,"@id":"GetApplicationRecoveryCallbackWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254464,"/size":176,"@id":"GetApplicationRecoveryCallbackWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374624,"/size":152,"@id":"GetFileAttributesTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113024,"/size":96,"@id":"GetMaximumProcessorGroupCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140032,"/size":6,"@id":"NtOpenFile"}

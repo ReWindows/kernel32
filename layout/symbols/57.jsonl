@@ -11,7 +11,7 @@
 {"/rva":674440,"/size":0,"/vaddr":6443125384,"@id":"BaseDllIniFileMapping"}
 {"/rva":214976,"/size":112,"/vaddr":6442665920,"@id":"DebugSetProcessKillOnExit"}
 {"/rva":74544,"/size":8,"/vaddr":6442525488,"@id":"GetProfileIntW"}
-{"/rva":252416,"/size":144,"/vaddr":6442703360,"@id":"GetTapePosition"}
+{"/rva":252432,"/size":144,"/vaddr":6442703376,"@id":"GetTapePosition"}
 {"/procedure_size":32,"/rva":148576,"/size":32,"/vaddr":6442599520,"@id":"GlobalUnlock$filt$0"}
 {"/rva":304564,"/size":116,"/vaddr":6442755508,"@id":"IsHebrewLeapDay"}
 {"/rva":79092,"/size":372,"/vaddr":6442530036,"@id":"IsRegTSAppCompatEnabled"}

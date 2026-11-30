@@ -12,11 +12,11 @@
 {"/procedure_size":32,"/rva":148258,"/size":32,"/vaddr":6442599202,"@id":"FindResourceExA$filt$1"}
 {"/rva":142832,"/size":16,"/vaddr":6442593776,"@id":"GetConsoleCP"}
 {"/rva":142880,"/size":16,"/vaddr":6442593824,"@id":"GetNumberOfConsoleInputEvents"}
-{"/rva":225728,"/size":16,"/vaddr":6442676672,"@id":"IdnToNameprepUnicodeStub"}
+{"/rva":225744,"/size":16,"/vaddr":6442676688,"@id":"IdnToNameprepUnicodeStub"}
 {"/rva":378256,"/size":288,"/vaddr":6442829200,"@id":"Module32Next"}
 {"/rva":133776,"/size":0,"/vaddr":6442584720,"@id":"OpenPrivateNamespaceW"}
 {"/rva":456024,"/size":168,"/vaddr":6442906968,"@id":"SdbGetStringTagPtr"}
-{"/rva":279456,"/size":334,"/vaddr":6442730400,"@id":"UpdateResourceA"}
+{"/rva":279472,"/size":334,"/vaddr":6442730416,"@id":"UpdateResourceA"}
 {"/rva":302424,"/size":76,"/vaddr":6442753368,"@id":"UpdateUmAlQuraDayOfWeek"}
 {"/rva":675496,"/size":0,"/vaddr":6443126440,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUuvvwyzxpUdrmwldhUdniUlyquivUznwGEUkivxlnkOlyq@WinMsgRepCore"}
 {"/rva":482792,"/size":0,"/vaddr":6442933736,"@id":"__imp_EnumTimeFormatsW"}

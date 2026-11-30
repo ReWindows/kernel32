@@ -8,12 +8,12 @@
 {"/rva":224864,"/size":16,"/vaddr":6442675808,"@id":"GetAppContainerAceStub"}
 {"/rva":397840,"/size":112,"/vaddr":6442848784,"@id":"GetConsoleHardwareState"}
 {"/rva":219312,"/size":384,"/vaddr":6442670256,"@id":"GetDllDirectoryA"}
-{"/rva":229184,"/size":240,"/vaddr":6442680128,"@id":"GetExpandedNameA"}
+{"/rva":229200,"/size":240,"/vaddr":6442680144,"@id":"GetExpandedNameA"}
 {"/rva":80320,"/size":0,"/vaddr":6442531264,"@id":"QueryPerformanceCounter"}
-{"/rva":227792,"/size":0,"/vaddr":6442678736,"@id":"RtlCompareMemory"}
+{"/rva":227808,"/size":0,"/vaddr":6442678752,"@id":"RtlCompareMemory"}
 {"/rva":400960,"/size":80,"/vaddr":6442851904,"@id":"SetConsoleIcon"}
-{"/rva":228160,"/size":0,"/vaddr":6442679104,"@id":"SetLocalTime"}
-{"/rva":398192,"/size":32,"/vaddr":6442849136,"@id":"UnregisterConsoleIME"}
+{"/rva":228176,"/size":0,"/vaddr":6442679120,"@id":"SetLocalTime"}
+{"/rva":399792,"/size":32,"/vaddr":6442850736,"@id":"UnregisterConsoleIME"}
 {"/rva":126480,"/size":16,"/vaddr":6442577424,"@id":"UnregisterWaitExStub"}
 {"/rva":630372,"/size":0,"/vaddr":6443081316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
 {"/rva":483728,"/size":0,"/vaddr":6442934672,"@id":"__imp_FlushInstructionCache"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":317776,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":16,"@id":"CreateSemaphoreExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283984,"/size":16,"@id":"EnumSystemLanguageGroupsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284000,"/size":16,"@id":"EnumSystemLanguageGroupsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374528,"/size":96,"@id":"GetFileAttributesTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103008,"/size":112,"@id":"GetSystemDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119552,"/size":120,"@id":"PowerCreateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":32,"@id":"RtlCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227824,"/size":32,"@id":"RtlCopyMemory"}

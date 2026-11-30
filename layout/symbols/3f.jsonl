@@ -15,6 +15,6 @@
 {"/rva":324948,"/size":3796,"/vaddr":6442775892,"@id":"SkipUnsortable"}
 {"/rva":100096,"/size":2660,"/vaddr":6442551040,"@id":"TokenExtCreateEnvironment"}
 {"/rva":109304,"/size":148,"/vaddr":6442560248,"@id":"WerpSetFlags"}
-{"/rva":228880,"/size":48,"/vaddr":6442679824,"@id":"Wow64SuspendThread"}
+{"/rva":228896,"/size":48,"/vaddr":6442679840,"@id":"Wow64SuspendThread"}
 {"/rva":484464,"/size":0,"/vaddr":6442935408,"@id":"__imp_K32EnumProcessModulesEx"}
 {"/rva":480848,"/size":0,"/vaddr":6442931792,"@id":"__imp_SetThreadErrorMode"}
