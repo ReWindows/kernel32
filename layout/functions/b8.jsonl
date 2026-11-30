@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268148,"/size":468,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317344,"/size":32,"@id":"?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215040,"/size":48,"@id":"EnumResourceLanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383759,"/size":49,"@id":"FindNextVolumeA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142592,"/size":16,"@id":"GetCurrentConsoleFontEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125888,"/size":16,"@id":"GetCurrentDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242176,"/size":2277,"@id":"GetNextVDMCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90368,"/size":16,"@id":"GetProcessHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223984,"/size":16,"@id":"K32QueryWorkingSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224000,"/size":16,"@id":"LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214961,"/size":30,"@id":"LocalHandle$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115696,"/size":304,"@id":"Module32FirstW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20896,"/size":48,"@id":"EnumResourceLanguagesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29487,"/size":18,"@id":"__imp_load_GetApplicationRestartSettingsWorker"}
