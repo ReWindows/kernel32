@@ -1,14 +1,1 @@
-{"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma","AllocateUserPhysicalPagesNumaStub"]}
-{"@id":"AslFileMappingDelete","symbol_ids":["AslFileMappingDelete"]}
-{"@id":"AslFileMappingEnsureMappedAs","symbol_ids":["AslFileMappingEnsureMappedAs"]}
-{"@id":"BaseElevationPostProcessing","symbol_ids":["BaseElevationPostProcessing"]}
-{"@id":"BasePrepareReasonContext","symbol_ids":["BasePrepareReasonContext"]}
-{"@id":"BasepIterateOverVolumeDeviceNames","symbol_ids":["BasepIterateOverVolumeDeviceNames"]}
-{"@id":"GetFileMUIPath","symbol_ids":["GetFileMUIPath","GetFileMUIPathStub"]}
-{"@id":"GetProductInfo","symbol_ids":["GetProductInfo","GetProductInfoStub"]}
-{"@id":"GetShortPathNameA","symbol_ids":["GetShortPathNameA"]}
-{"@id":"GetSystemDefaultLocaleName","symbol_ids":["GetSystemDefaultLocaleName","GetSystemDefaultLocaleNameStub"]}
-{"@id":"IdnToAscii","symbol_ids":["IdnToAscii","IdnToAsciiStub"]}
-{"@id":"ResourceDataMatch","symbol_ids":["ResourceDataMatch"]}
-{"@id":"SetFileBandwidthReservation","symbol_ids":["SetFileBandwidthReservation"]}
-{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
+{"@id":"__imp_load_GetApplicationRecoveryCallbackWorker","symbol_ids":["__imp_load_GetApplicationRecoveryCallbackWorker"]}
