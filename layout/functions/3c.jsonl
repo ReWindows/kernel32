@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459736,"/size":292,"@id":"BaseSetMultiNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471824,"/size":112,"@id":"CreateBoundaryDescriptorA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":7136,"@id":"FindFirstIndexOfString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153344,"/size":16,"@id":"GetCurrentThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238784,"/size":640,"@id":"GetTimeFormatAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265888,"/size":192,"@id":"LocalHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154304,"/size":160,"@id":"ReadInBuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388608,"/size":32,"@id":"SetStdHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422736,"/size":32,"@id":"ZombifyActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13936,"/size":48,"@id":"LocalHandle"}
