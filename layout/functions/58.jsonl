@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6070,"/size":18,"@id":"__imp_load_GetPackageApplicationIds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6299,"/size":21,"@id":"__imp_load_NotifyUILanguageChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354184,"/size":252,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277504,"/size":680,"@id":"BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":104,"@id":"ExtractFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286992,"/size":32,"@id":"K32GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172268,"/size":100,"@id":"MapIsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368544,"/size":32,"@id":"RegNotifyChangeKeyValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523732,"/size":140,"@id":"SdbpGetCustomSdbFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254672,"/size":128,"@id":"SetFileCompletionNotificationModes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194980,"/size":196,"@id":"StringCchCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474496,"/size":112,"@id":"WritePrivateProfileSectionA"}

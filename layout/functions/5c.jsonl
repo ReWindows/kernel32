@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":161436,"/size":520,"@id":"AslRegistryGetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433904,"/size":16,"@id":"BasepGetPackageActivationTokenForSxS3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397888,"/size":72,"@id":"GetComPlusPackageInstallStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93160,"/size":272,"@id":"GetEraOffsets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61552,"/size":40,"@id":"GlobalGetAtomNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325216,"/size":20,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306640,"/size":32,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426096,"/size":16,"@id":"SetVolumeMountPointWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82992,"/size":6752,"@id":"SortGetHashCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365376,"/size":62,"@id":"WerpHeapLock"}
