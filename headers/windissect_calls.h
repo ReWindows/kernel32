@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3026056468U || rva >= image_size) return nullptr;
+if (live_timestamp != 2586449804U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "291d359d4c2276801f63f643662052855ef455cf6a856916e76c22fc58f023c4"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8f45b19925abbb93699e74dbd55ce735a08ac87fb49cf78e9bfab00b9257ae72"; }
 
 // RVA 0x1B80; ?AicpImpersonatingCrossSession@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_AicpImpersonatingCrossSession() {
