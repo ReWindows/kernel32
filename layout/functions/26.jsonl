@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":407648,"/size":6,"@id":"CancelWaitableTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312976,"/size":7,"@id":"FindActCtxSectionStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":414,"@id":"FindActCtxSectionStringWWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173536,"/size":10,"@id":"GetCurrentProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408736,"/size":6,"@id":"GetDriveTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229776,"/size":7,"@id":"QueryMemoryResourceNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409392,"/size":6,"@id":"SetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409456,"/size":6,"@id":"SetFileValidData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148444,"/size":207,"@id":"sub_000243DC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473356,"/size":489,"@id":"sub_0007390C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546219,"/size":32,"@id":"sub_000855AB"}

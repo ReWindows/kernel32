@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":128,"@id":"GetCurrentPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483488,"/size":482,"@id":"DosPathToSessionPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444304,"/size":10,"@id":"EnumSystemCodePagesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408624,"/size":6,"@id":"FindNextVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287520,"/size":188,"@id":"GetLogicalDriveStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274624,"/size":7,"@id":"GetModuleFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429744,"/size":399,"@id":"GetVDMCurrentDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423136,"/size":7,"@id":"K32EnumDeviceDrivers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290640,"/size":1182,"@id":"LoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94396,"/size":77,"@id":"sub_000170BC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116316,"/size":125,"@id":"sub_0001C65C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250928,"/size":182,"@id":"sub_0003D430"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362012,"/size":173,"@id":"sub_0005861C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468004,"/size":85,"@id":"sub_00072424"}

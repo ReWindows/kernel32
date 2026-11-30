@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":420144,"/size":7,"@id":"AddResourceAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420176,"/size":7,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475920,"/size":480,"@id":"CheckForReadOnlyResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268464,"/size":107,"@id":"CreateProcessAsUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231536,"/size":11,"@id":"GetProcAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424944,"/size":7,"@id":"RegSaveKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309040,"/size":7,"@id":"SetThreadGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205268,"/size":7242,"@id":"sub_000321D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345620,"/size":1023,"@id":"sub_00054614"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347464,"/size":94,"@id":"sub_00054D48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356536,"/size":115,"@id":"sub_000570B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366828,"/size":31,"@id":"sub_000598EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463836,"/size":210,"@id":"sub_000713DC"}

@@ -1,4 +1,6 @@
-{"/rva":46339,"/size":0,"/vaddr":6442497283,"@id":"AddVectoredExceptionHandler"}
-{"/rva":8272,"/size":128,"/vaddr":6442459216,"@id":"ClosePackageInfo_Forwarder"}
-{"/rva":92826,"/size":0,"/vaddr":6442543770,"@id":"GlobalFindAtomW"}
-{"/rva":124970,"/size":0,"/vaddr":6442575914,"@id":"SetVolumeLabelW"}
+{"/rva":696797,"/size":0,"/vaddr":6443147741,"@id":"AddVectoredExceptionHandler"}
+{"/rva":60848,"/size":12,"/vaddr":6442511792,"@id":"GlobalFindAtomW"}
+{"/rva":730582,"/size":0,"/vaddr":6443181526,"@id":"SetConsoleInputExeNameA"}
+{"/procedure_size":932,"/rva":301456,"/size":932,"/vaddr":6442752400,"@id":"SetVolumeLabelW"}
+{"/procedure_size":406,"/rva":150544,"/size":406,"/vaddr":6442601488,"@id":"sub_00024C10"}
+{"/procedure_size":197,"/rva":364064,"/size":197,"/vaddr":6442815008,"@id":"sub_00058E20"}

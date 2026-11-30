@@ -1,4 +1,10 @@
-{"/rva":134040,"/size":0,"/vaddr":6442584984,"@id":"WriteFileEx"}
-{"/rva":4336,"/size":68,"/vaddr":6442455280,"@id":"_DllMainCRTStartup"}
-{"/rva":5818,"/size":18,"/vaddr":6442456762,"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic"}
-{"/rva":5553,"/size":18,"/vaddr":6442456497,"@id":"__imp_load_GetPackagePath"}
+{"/rva":412288,"/size":6,"/vaddr":6442863232,"@id":"ReleasePackageVirtualizationContext"}
+{"/rva":431632,"/size":16,"/vaddr":6442882576,"@id":"VDMOperationStarted"}
+{"/rva":409520,"/size":6,"/vaddr":6442860464,"@id":"WriteFileEx"}
+{"/rva":739400,"/size":0,"/vaddr":6443190344,"@id":"_local_unwind"}
+{"/procedure_size":516,"/rva":125416,"/size":516,"/vaddr":6442576360,"@id":"sub_0001E9E8"}
+{"/procedure_size":747,"/rva":221700,"/size":747,"/vaddr":6442672644,"@id":"sub_00036204"}
+{"/procedure_size":423,"/rva":374388,"/size":423,"/vaddr":6442825332,"@id":"sub_0005B674"}
+{"/procedure_size":85,"/rva":445900,"/size":85,"/vaddr":6442896844,"@id":"sub_0006CDCC"}
+{"/procedure_size":688,"/rva":528928,"/size":688,"/vaddr":6442979872,"@id":"sub_00081220"}
+{"/procedure_size":32,"/rva":545060,"/size":32,"/vaddr":6442996004,"@id":"sub_00085124"}

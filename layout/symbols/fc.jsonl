@@ -1,6 +1,7 @@
-{"/rva":57850,"/size":0,"/vaddr":6442508794,"@id":"DeleteTimerQueueTimer"}
-{"/rva":106463,"/size":0,"/vaddr":6442557407,"@id":"PssWalkMarkerGetPosition"}
-{"/rva":127453,"/size":0,"/vaddr":6442578397,"@id":"TrySubmitThreadpoolCallback"}
-{"/rva":147840,"/size":0,"/vaddr":6442598784,"@id":"__imp_WerRegisterMemoryBlockWorker"}
-{"/rva":5944,"/size":18,"/vaddr":6442456888,"@id":"__imp_load_GetPackagesByPackageFamily"}
-{"/rva":29440,"/size":0,"/vaddr":6442480384,"@id":"ext-ms-win-kernel32-updateresource-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":391008,"/size":6,"/vaddr":6442841952,"@id":"BaseInitAppcompatCacheSupportWorker"}
+{"/rva":295504,"/size":7,"/vaddr":6442746448,"@id":"DeleteTimerQueueTimer"}
+{"/rva":423888,"/size":7,"/vaddr":6442874832,"@id":"PssWalkMarkerGetPosition"}
+{"/procedure_size":54,"/rva":281968,"/size":54,"/vaddr":6442732912,"@id":"TrySubmitThreadpoolCallback"}
+{"/procedure_size":261,"/rva":250176,"/size":261,"/vaddr":6442701120,"@id":"sub_0003D140"}
+{"/procedure_size":380,"/rva":543980,"/size":380,"/vaddr":6442994924,"@id":"sub_00084CEC"}
+{"/procedure_size":29,"/rva":546680,"/size":29,"/vaddr":6442997624,"@id":"sub_00085778"}

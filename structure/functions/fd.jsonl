@@ -1,2 +1,14 @@
-{"@id":"GetCurrentPackagePath","symbol_ids":["GetCurrentPackagePath","GetCurrentPackagePath_Forwarder"]}
-{"@id":"GetPackageApplicationIds","symbol_ids":["GetPackageApplicationIds","GetPackageApplicationIds_Forwarder"]}
+{"@id":"CreateMemoryResourceNotification","symbol_ids":["CreateMemoryResourceNotification"]}
+{"@id":"GetFirmwareType","symbol_ids":["GetFirmwareType"]}
+{"@id":"GetNamedPipeClientComputerNameA","symbol_ids":["GetNamedPipeClientComputerNameA"]}
+{"@id":"GetProfileIntA","symbol_ids":["GetProfileIntA"]}
+{"@id":"GetThreadIOPendingFlag","symbol_ids":["GetThreadIOPendingFlag"]}
+{"@id":"IsThreadAFiber","symbol_ids":["IsThreadAFiber"]}
+{"@id":"OpenFileById","symbol_ids":["OpenFileById"]}
+{"@id":"SetConsoleCursorPosition","symbol_ids":["SetConsoleCursorPosition"]}
+{"@id":"SetConsoleHistoryInfo","symbol_ids":["SetConsoleHistoryInfo"]}
+{"@id":"SetConsoleScreenBufferSize","symbol_ids":["SetConsoleScreenBufferSize"]}
+{"@id":"sub_00023CA8","symbol_ids":["sub_00023CA8"]}
+{"@id":"sub_0006DCD0","symbol_ids":["sub_0006DCD0"]}
+{"@id":"sub_0006E120","symbol_ids":["sub_0006E120"]}
+{"@id":"sub_000840B4","symbol_ids":["sub_000840B4"]}

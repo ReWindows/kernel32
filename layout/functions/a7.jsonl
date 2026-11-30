@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":57424,"/size":1626,"@id":"BasepSetFileEncryptionCompression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311776,"/size":7,"@id":"CreateActCtxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408192,"/size":6,"@id":"CreateDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313120,"/size":95,"@id":"CreateProcessA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408912,"/size":6,"@id":"GetFinalPathNameByHandleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359408,"/size":7,"@id":"IsNLSDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313072,"/size":38,"@id":"RegisterApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414832,"/size":316,"@id":"SetFileShortNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286944,"/size":7,"@id":"SetThreadIdealProcessor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65616,"/size":113,"@id":"sub_00010050"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354676,"/size":447,"@id":"sub_00056974"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362364,"/size":143,"@id":"sub_0005877C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391232,"/size":346,"@id":"sub_0005F840"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543920,"/size":5,"@id":"sub_00084CB0"}

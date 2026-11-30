@@ -1,6 +1,9 @@
-{"/rva":81246,"/size":0,"/vaddr":6442532190,"@id":"GetNumaNodeProcessorMask2"}
-{"/rva":81735,"/size":0,"/vaddr":6442532679,"@id":"GetNumberFormatW"}
-{"/rva":104770,"/size":0,"/vaddr":6442555714,"@id":"OutputDebugStringW"}
-{"/rva":124578,"/size":0,"/vaddr":6442575522,"@id":"SetTimeZoneInformation"}
-{"/rva":128419,"/size":0,"/vaddr":6442579363,"@id":"UnregisterWaitUntilOOBECompleted"}
-{"/rva":147488,"/size":0,"/vaddr":6442598432,"@id":"__imp_GetPackagePath"}
+{"/rva":714416,"/size":0,"/vaddr":6443165360,"@id":"GetNumaNodeProcessorMask2"}
+{"/rva":228608,"/size":5,"/vaddr":6442679552,"@id":"GetNumberFormatW"}
+{"/rva":289024,"/size":7,"/vaddr":6442739968,"@id":"OutputDebugStringW"}
+{"/rva":426064,"/size":7,"/vaddr":6442877008,"@id":"SetTimeZoneInformation"}
+{"/procedure_size":104,"/rva":486272,"/size":104,"/vaddr":6442937216,"@id":"UnregisterWaitUntilOOBECompleted"}
+{"/rva":407064,"/size":6,"/vaddr":6442858008,"@id":"sub_00063618"}
+{"/procedure_size":186,"/rva":471132,"/size":186,"/vaddr":6442922076,"@id":"sub_0007305C"}
+{"/rva":543595,"/size":6,"/vaddr":6442994539,"@id":"sub_00084B6B"}
+{"/procedure_size":24,"/rva":546995,"/size":24,"/vaddr":6442997939,"@id":"sub_000858B3"}

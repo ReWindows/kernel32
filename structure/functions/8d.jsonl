@@ -1,2 +1,11 @@
-{"@id":"GetPackageFamilyName","symbol_ids":["GetPackageFamilyName","GetPackageFamilyName_Forwarder"]}
-{"@id":"_encoded_null","symbol_ids":["_encoded_null"]}
+{"@id":"GetAtomNameA","symbol_ids":["GetAtomNameA"]}
+{"@id":"GlobalAddAtomW","symbol_ids":["GlobalAddAtomW"]}
+{"@id":"RegisterWowExec","symbol_ids":["RegisterWowExec"]}
+{"@id":"WritePrivateProfileStringA","symbol_ids":["WritePrivateProfileStringA"]}
+{"@id":"lstrcmpW","symbol_ids":["lstrcmpW","uaw_lstrcmpW"]}
+{"@id":"sub_0002C644","symbol_ids":["sub_0002C644"]}
+{"@id":"sub_0003CE64","symbol_ids":["sub_0003CE64"]}
+{"@id":"sub_0003FE3C","symbol_ids":["sub_0003FE3C"]}
+{"@id":"sub_000417EC","symbol_ids":["sub_000417EC"]}
+{"@id":"sub_00082790","symbol_ids":["sub_00082790"]}
+{"@id":"sub_00084AA4","symbol_ids":["sub_00084AA4"]}

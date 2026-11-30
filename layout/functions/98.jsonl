@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":498624,"/size":599,"@id":"BasepQueryModuleChpeSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287728,"/size":7,"@id":"GetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303056,"/size":7,"@id":"GetLocaleInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240944,"/size":7,"@id":"GetThreadTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90784,"/size":103,"@id":"IsBadReadPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218912,"/size":68,"@id":"IsBadStringPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307008,"/size":7,"@id":"SetUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279408,"/size":2385,"@id":"WerpLaunchAeDebug"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74844,"/size":433,"@id":"sub_0001245C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218988,"/size":507,"@id":"sub_0003576C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282440,"/size":183,"@id":"sub_00044F48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434516,"/size":27,"@id":"sub_0006A154"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519840,"/size":591,"@id":"sub_0007EEA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543619,"/size":6,"@id":"sub_00084B83"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545354,"/size":36,"@id":"sub_0008524A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547750,"/size":32,"@id":"sub_00085BA6"}

@@ -1,8 +1,9 @@
-{"/rva":47442,"/size":0,"/vaddr":6442498386,"@id":"BaseSetLastNTError"}
-{"/rva":59421,"/size":0,"/vaddr":6442510365,"@id":"EnumCalendarInfoA"}
-{"/rva":14064,"/size":64,"/vaddr":6442465008,"@id":"EnumResourceLanguagesW"}
-{"/rva":10304,"/size":176,"/vaddr":6442461248,"@id":"GetPackageInfo_Forwarder"}
-{"/rva":4104,"/size":232,"/vaddr":6442455048,"@id":"_CRT_INIT"}
-{"/procedure_size":16,"/rva":17798,"/size":16,"/vaddr":6442468742,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":27360,"/size":0,"/vaddr":6442478304,"@id":"__pfnDliFailureHook2"}
-{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"api-ms-win-core-privateprofile-l1-1-1_NULL_THUNK_DATA"}
+{"/procedure_size":43,"/rva":65472,"/size":43,"/vaddr":6442516416,"@id":"BaseSetLastNTError"}
+{"/procedure_size":146,"/rva":443728,"/size":146,"/vaddr":6442894672,"@id":"EnumCalendarInfoA"}
+{"/procedure_size":47,"/rva":304144,"/size":47,"/vaddr":6442755088,"@id":"EnumResourceLanguagesW"}
+{"/rva":413328,"/size":3,"/vaddr":6442864272,"@id":"UTUnRegister"}
+{"/procedure_size":922,"/rva":173568,"/size":922,"/vaddr":6442624512,"@id":"sub_0002A600"}
+{"/procedure_size":61,"/rva":312304,"/size":61,"/vaddr":6442763248,"@id":"sub_0004C3F0"}
+{"/procedure_size":75,"/rva":337612,"/size":75,"/vaddr":6442788556,"@id":"sub_000526CC"}
+{"/rva":341492,"/size":84,"/vaddr":6442792436,"@id":"sub_000535F4"}
+{"/rva":454912,"/size":64,"/vaddr":6442905856,"@id":"sub_0006F100"}

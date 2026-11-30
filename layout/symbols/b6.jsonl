@@ -1,4 +1,9 @@
-{"/rva":48285,"/size":0,"/vaddr":6442499229,"@id":"ChangeTimerQueueTimer"}
-{"/rva":59659,"/size":0,"/vaddr":6442510603,"@id":"EnumCalendarInfoExW"}
-{"/rva":86283,"/size":0,"/vaddr":6442537227,"@id":"GetSystemAppDataKey"}
-{"/rva":5535,"/size":18,"/vaddr":6442456479,"@id":"__imp_load_GetPackageFamilyName"}
+{"/rva":316784,"/size":7,"/vaddr":6442767728,"@id":"ChangeTimerQueueTimer"}
+{"/rva":421456,"/size":7,"/vaddr":6442872400,"@id":"EnumCalendarInfoExW"}
+{"/rva":716799,"/size":0,"/vaddr":6443167743,"@id":"GetSystemAppDataKey"}
+{"/rva":406096,"/size":7,"/vaddr":6442857040,"@id":"RegDisablePredefinedCacheEx"}
+{"/rva":732168,"/size":0,"/vaddr":6443183112,"@id":"SetIoRingCompletionEvent"}
+{"/procedure_size":140,"/rva":149396,"/size":140,"/vaddr":6442600340,"@id":"sub_00024794"}
+{"/procedure_size":594,"/rva":190548,"/size":594,"/vaddr":6442641492,"@id":"sub_0002E854"}
+{"/procedure_size":315,"/rva":231040,"/size":315,"/vaddr":6442681984,"@id":"sub_00038680"}
+{"/rva":332692,"/size":27,"/vaddr":6442783636,"@id":"sub_00051394"}

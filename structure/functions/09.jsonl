@@ -1,1 +1,6 @@
-{"@id":"AppPolicyGetClrCompat","symbol_ids":["AppPolicyGetClrCompat","AppPolicyGetClrCompat_Forwarder"]}
+{"@id":"GetCurrentDirectoryA","symbol_ids":["GetCurrentDirectoryA"]}
+{"@id":"GetProcessWorkingSetSizeEx","symbol_ids":["GetProcessWorkingSetSizeEx"]}
+{"@id":"LocaleNameToLCID","symbol_ids":["LocaleNameToLCID"]}
+{"@id":"OpenJobObjectW","symbol_ids":["OpenJobObjectW"]}
+{"@id":"Wow64EnableWow64FsRedirection","symbol_ids":["Wow64EnableWow64FsRedirection"]}
+{"@id":"sub_0003D54C","symbol_ids":["sub_0003D54C"]}

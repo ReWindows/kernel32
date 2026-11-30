@@ -1,3 +1,9 @@
-{"@id":"GetUmsCompletionListEvent","symbol_ids":["GetUmsCompletionListEvent","GetUmsCompletionListEvent_Forwarder"]}
-{"@id":"UpdateResourceW","symbol_ids":["UpdateResourceW","UpdateResourceW_Forwarder"]}
-{"@id":"WerSetFlagsWorker","symbol_ids":["WerSetFlagsWorker","WerSetFlagsWorker_Forwarder"]}
+{"@id":"BaseCleanupAppcompatCacheSupportWorker","symbol_ids":["BaseCleanupAppcompatCacheSupportWorker","BaseInitAppcompatCacheSupportWorker","CloseProfileUserMapping","LZStart","OpenProfileUserMapping","SetConsoleMaximumWindowSize"]}
+{"@id":"OpenPrivateNamespaceA","symbol_ids":["OpenPrivateNamespaceA"]}
+{"@id":"SetComputerNameExW","symbol_ids":["SetComputerNameExW"]}
+{"@id":"SetConsoleOutputCP","symbol_ids":["SetConsoleOutputCP"]}
+{"@id":"SetFilePointerEx","symbol_ids":["SetFilePointerEx"]}
+{"@id":"UpdateResourceW","symbol_ids":["UpdateResourceW"]}
+{"@id":"sub_0001DDFC","symbol_ids":["sub_0001DDFC"]}
+{"@id":"sub_00049484","symbol_ids":["sub_00049484"]}
+{"@id":"sub_000506A8","symbol_ids":["sub_000506A8"]}

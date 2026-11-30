@@ -1,4 +1,7 @@
-{"/rva":87484,"/size":0,"/vaddr":6442538428,"@id":"GetSystemTimeAdjustment"}
-{"/rva":4980,"/size":205,"/vaddr":6442455924,"@id":"IsWinExecPresent"}
-{"/rva":130492,"/size":0,"/vaddr":6442581436,"@id":"WaitForThreadpoolWaitCallbacks"}
-{"/rva":20496,"/size":4080,"/vaddr":6442471440,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/procedure_size":286,"/rva":464928,"/size":286,"/vaddr":6442915872,"@id":"EnumerateLocalComputerNamesA"}
+{"/rva":313232,"/size":7,"/vaddr":6442764176,"@id":"GetSystemTimeAdjustment"}
+{"/rva":737461,"/size":0,"/vaddr":6443188405,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/procedure_size":156,"/rva":187824,"/size":156,"/vaddr":6442638768,"@id":"sub_0002DDB0"}
+{"/procedure_size":795,"/rva":258052,"/size":795,"/vaddr":6442708996,"@id":"sub_0003F004"}
+{"/procedure_size":122,"/rva":451912,"/size":122,"/vaddr":6442902856,"@id":"sub_0006E548"}
+{"/procedure_size":40,"/rva":545098,"/size":40,"/vaddr":6442996042,"@id":"sub_0008514A"}

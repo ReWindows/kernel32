@@ -1,6 +1,8 @@
-{"/rva":64657,"/size":0,"/vaddr":6442515601,"@id":"FindFirstVolumeA"}
-{"/rva":81664,"/size":0,"/vaddr":6442532608,"@id":"GetNumberFormatEx"}
-{"/rva":108374,"/size":0,"/vaddr":6442559318,"@id":"QueryThreadpoolStackInformation"}
-{"/rva":17280,"/size":0,"/vaddr":6442468224,"@id":"UmsThreadYield"}
-{"/rva":6124,"/size":18,"/vaddr":6442457068,"@id":"__imp_load_PackageFamilyNameFromId"}
-{"/rva":25048,"/size":0,"/vaddr":6442475992,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":332,"/rva":316816,"/size":332,"/vaddr":6442767760,"@id":"FindFirstVolumeA"}
+{"/rva":366912,"/size":7,"/vaddr":6442817856,"@id":"GetNumberFormatEx"}
+{"/rva":423520,"/size":7,"/vaddr":6442874464,"@id":"MapViewOfFileExNuma"}
+{"/procedure_size":54,"/rva":424080,"/size":54,"/vaddr":6442875024,"@id":"QueryThreadpoolStackInformation"}
+{"/rva":424272,"/size":7,"/vaddr":6442875216,"@id":"RegDeleteTreeA"}
+{"/rva":431712,"/size":28,"/vaddr":6442882656,"@id":"UmsThreadYield"}
+{"/procedure_size":68,"/rva":406808,"/size":68,"/vaddr":6442857752,"@id":"sub_00063518"}
+{"/rva":519764,"/size":47,"/vaddr":6442970708,"@id":"sub_0007EE54"}

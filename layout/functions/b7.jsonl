@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5854,"/size":18,"@id":"__imp_load_GetApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274880,"/size":95,"@id":"CreateProcessW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422368,"/size":7,"@id":"GetFileInformationByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277760,"/size":7,"@id":"QueryFullProcessImageNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425968,"/size":7,"@id":"SetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73800,"/size":390,"@id":"sub_00012048"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129496,"/size":655,"@id":"sub_0001F9D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374820,"/size":12,"@id":"sub_0005B824"}

@@ -1,1 +1,16 @@
-{"@id":"AppPolicyGetProcessTerminationMethod","symbol_ids":["AppPolicyGetProcessTerminationMethod","AppPolicyGetProcessTerminationMethod_Forwarder"]}
+{"@id":"BaseCheckAppcompatCacheExWorker","symbol_ids":["BaseCheckAppcompatCacheExWorker","BaseCheckAppcompatCacheWorker","BaseIsAppcompatInfrastructureDisabled","BaseIsAppcompatInfrastructureDisabledWorker","VerifyConsoleIoHandle"]}
+{"@id":"DuplicateEncryptionInfoFileExt","symbol_ids":["DuplicateEncryptionInfoFileExt"]}
+{"@id":"EnumSystemFirmwareTables","symbol_ids":["EnumSystemFirmwareTables"]}
+{"@id":"GetConsoleNlsMode","symbol_ids":["GetConsoleNlsMode"]}
+{"@id":"GetNamedPipeHandleStateA","symbol_ids":["GetNamedPipeHandleStateA"]}
+{"@id":"GetPrivateProfileSectionW","symbol_ids":["GetPrivateProfileSectionW"]}
+{"@id":"GetVolumeInformationA","symbol_ids":["GetVolumeInformationA"]}
+{"@id":"LocalLock","symbol_ids":["LocalLock"]}
+{"@id":"WerRegisterRuntimeExceptionModule","symbol_ids":["WerRegisterRuntimeExceptionModule"]}
+{"@id":"sub_0001C364","symbol_ids":["sub_0001C364"]}
+{"@id":"sub_0003B88C","symbol_ids":["sub_0003B88C"]}
+{"@id":"sub_000439E0","symbol_ids":["sub_000439E0"]}
+{"@id":"sub_00044184","symbol_ids":["sub_00044184"]}
+{"@id":"sub_00048A40","symbol_ids":["sub_00048A40"]}
+{"@id":"sub_00078490","symbol_ids":["sub_00078490"]}
+{"@id":"timeEndPeriod","symbol_ids":["timeEndPeriod"]}

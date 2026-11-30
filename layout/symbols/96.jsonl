@@ -1,6 +1,7 @@
-{"/rva":62489,"/size":0,"/vaddr":6442513433,"@id":"ExitThread"}
-{"/rva":64456,"/size":0,"/vaddr":6442515400,"@id":"FindFirstFileTransactedW"}
-{"/rva":76102,"/size":0,"/vaddr":6442527046,"@id":"GetFileAttributesExW"}
-{"/rva":120246,"/size":0,"/vaddr":6442571190,"@id":"SetLocaleInfoA"}
-{"/rva":125917,"/size":0,"/vaddr":6442576861,"@id":"SubmitThreadpoolWork"}
-{"/rva":25328,"/size":0,"/vaddr":6442476272,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":706813,"/size":0,"/vaddr":6443157757,"@id":"ExitThread"}
+{"/procedure_size":205,"/rva":484144,"/size":205,"/vaddr":6442935088,"@id":"FindFirstFileTransactedW"}
+{"/rva":408800,"/size":6,"/vaddr":6442859744,"@id":"GetFileAttributesExW"}
+{"/procedure_size":243,"/rva":445648,"/size":243,"/vaddr":6442896592,"@id":"SetLocaleInfoA"}
+{"/rva":735159,"/size":0,"/vaddr":6443186103,"@id":"SubmitThreadpoolWork"}
+{"/procedure_size":585,"/rva":143744,"/size":585,"/vaddr":6442594688,"@id":"sub_00023180"}
+{"/rva":504176,"/size":14,"/vaddr":6442955120,"@id":"sub_0007B170"}

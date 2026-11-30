@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11104,"/size":144,"@id":"OpenPackageInfoByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97184,"/size":666,"@id":"AdjustCalendarDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249376,"/size":28,"@id":"CreateWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408288,"/size":6,"@id":"DefineDosDeviceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316560,"/size":7,"@id":"EnumTimeFormatsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254304,"/size":83,"@id":"GetActiveProcessorGroupCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":6,"@id":"GetCalendarInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311488,"/size":243,"@id":"GetCalendarWeekNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321536,"/size":7,"@id":"RegQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428880,"/size":144,"@id":"SetDefaultCommConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314116,"/size":702,"@id":"sub_0004CB04"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365032,"/size":354,"@id":"sub_000591E8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450384,"/size":51,"@id":"sub_0006DF50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549107,"/size":57,"@id":"sub_000860F3"}

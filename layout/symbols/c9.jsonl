@@ -1,3 +1,8 @@
-{"/rva":59804,"/size":0,"/vaddr":6442510748,"@id":"EnumDateFormatsA"}
-{"/rva":83270,"/size":0,"/vaddr":6442534214,"@id":"GetProcessDefaultCpuSetMasks"}
-{"/rva":102854,"/size":0,"/vaddr":6442553798,"@id":"MoveFileWithProgressW"}
+{"/procedure_size":90,"/rva":444048,"/size":90,"/vaddr":6442894992,"@id":"EnumDateFormatsA"}
+{"/rva":715636,"/size":0,"/vaddr":6443166580,"@id":"GetProcessDefaultCpuSetMasks"}
+{"/rva":423552,"/size":7,"/vaddr":6442874496,"@id":"MoveFileWithProgressW"}
+{"/procedure_size":585,"/rva":80268,"/size":585,"/vaddr":6442531212,"@id":"sub_0001398C"}
+{"/procedure_size":340,"/rva":189540,"/size":340,"/vaddr":6442640484,"@id":"sub_0002E464"}
+{"/procedure_size":30,"/rva":373084,"/size":30,"/vaddr":6442824028,"@id":"sub_0005B15C"}
+{"/procedure_size":88,"/rva":432336,"/size":88,"/vaddr":6442883280,"@id":"sub_000698D0"}
+{"/procedure_size":53,"/rva":547492,"/size":53,"/vaddr":6442998436,"@id":"sub_00085AA4"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":322112,"/size":7,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408160,"/size":6,"@id":"CreateDirectory2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409712,"/size":6,"@id":"GetEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50544,"/size":1339,"@id":"GetShortPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410032,"/size":6,"@id":"GetSystemWow64DirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287072,"/size":148,"@id":"PowerClearRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271232,"/size":151,"@id":"SetDllDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15616,"/size":7332,"@id":"sub_00003D00"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101456,"/size":2490,"@id":"sub_00018C50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548440,"/size":49,"@id":"sub_00085E58"}

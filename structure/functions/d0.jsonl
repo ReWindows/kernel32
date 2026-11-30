@@ -1,1 +1,7 @@
-{"@id":"ExecuteUmsThread","symbol_ids":["ExecuteUmsThread","ExecuteUmsThread_Forwarder"]}
+{"@id":"AddSecureMemoryCacheCallback","symbol_ids":["AddSecureMemoryCacheCallback"]}
+{"@id":"ExecuteUmsThread","symbol_ids":["ExecuteUmsThread","UmsThreadYield"]}
+{"@id":"OpenSemaphoreW","symbol_ids":["OpenSemaphoreW"]}
+{"@id":"QueryUnbiasedInterruptTime","symbol_ids":["QueryUnbiasedInterruptTime"]}
+{"@id":"sub_00027954","symbol_ids":["sub_00027954"]}
+{"@id":"sub_000636FC","symbol_ids":["sub_000636FC"]}
+{"@id":"sub_000827FC","symbol_ids":["sub_000827FC"]}

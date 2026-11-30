@@ -1,7 +1,10 @@
-{"/rva":27144,"/size":0,"/vaddr":6442478088,"@id":"??_C@_0BB@DHABPDKF@ExecuteUmsThread@"}
-{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"??_C@_1EG@KAMDCBCC@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":8768,"/size":0,"/vaddr":6442459712,"@id":"GetApplicationUserModelId"}
-{"/rva":72947,"/size":0,"/vaddr":6442523891,"@id":"GetCurrencyFormatW"}
-{"/rva":92703,"/size":0,"/vaddr":6442543647,"@id":"GlobalDeleteAtom"}
-{"/rva":93768,"/size":0,"/vaddr":6442544712,"@id":"Heap32Next"}
-{"/rva":25152,"/size":0,"/vaddr":6442476096,"@id":"__imp_GetProcAddress"}
+{"/rva":420432,"/size":7,"/vaddr":6442871376,"@id":"BaseDumpAppcompatCache"}
+{"/rva":709019,"/size":0,"/vaddr":6443159963,"@id":"GetApplicationUserModelId"}
+{"/rva":422256,"/size":5,"/vaddr":6442873200,"@id":"GetCurrencyFormatW"}
+{"/procedure_size":53,"/rva":249968,"/size":53,"/vaddr":6442700912,"@id":"GlobalDeleteAtom"}
+{"/procedure_size":711,"/rva":269728,"/size":711,"/vaddr":6442720672,"@id":"Heap32Next"}
+{"/procedure_size":83,"/rva":435536,"/size":83,"/vaddr":6442886480,"@id":"SetTimerQueueTimer"}
+{"/procedure_size":678,"/rva":284804,"/size":678,"/vaddr":6442735748,"@id":"sub_00045884"}
+{"/procedure_size":216,"/rva":348500,"/size":216,"/vaddr":6442799444,"@id":"sub_00055154"}
+{"/rva":361352,"/size":73,"/vaddr":6442812296,"@id":"sub_00058388"}
+{"/procedure_size":82,"/rva":404992,"/size":82,"/vaddr":6442855936,"@id":"sub_00062E00"}

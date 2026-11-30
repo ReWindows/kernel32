@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4966,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7376,"/size":128,"@id":"AppPolicyGetCreateFileAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":80,"@id":"EndUpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473248,"/size":99,"@id":"BaseWriteErrorElevationRequiredEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312608,"/size":48,"@id":"ConvertNLSDayOfWeekToWin32DayOfWeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228336,"/size":75,"@id":"CreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440144,"/size":623,"@id":"EndUpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423392,"/size":7,"@id":"LocalFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131832,"/size":283,"@id":"sub_000202F8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347376,"/size":79,"@id":"sub_00054CF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374284,"/size":27,"@id":"sub_0005B60C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406216,"/size":27,"@id":"sub_000632C8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448476,"/size":169,"@id":"sub_0006D7DC"}

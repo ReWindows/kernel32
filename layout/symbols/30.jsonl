@@ -1,4 +1,9 @@
-{"/rva":89217,"/size":0,"/vaddr":6442540161,"@id":"GetThreadInformation"}
-{"/rva":95584,"/size":0,"/vaddr":6442546528,"@id":"InitializeSListHead"}
-{"/rva":96346,"/size":0,"/vaddr":6442547290,"@id":"IsDBCSLeadByte"}
-{"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"LZSeek"}
+{"/rva":407504,"/size":6,"/vaddr":6442858448,"@id":"GetThreadInformation"}
+{"/rva":720297,"/size":0,"/vaddr":6443171241,"@id":"InitializeSListHead"}
+{"/rva":274688,"/size":7,"/vaddr":6442725632,"@id":"IsDBCSLeadByte"}
+{"/procedure_size":204,"/rva":428336,"/size":204,"/vaddr":6442879280,"@id":"LZSeek"}
+{"/rva":284688,"/size":19,"/vaddr":6442735632,"@id":"TermsrvAppInstallMode"}
+{"/rva":130404,"/size":38,"/vaddr":6442581348,"@id":"sub_0001FD64"}
+{"/procedure_size":322,"/rva":298844,"/size":322,"/vaddr":6442749788,"@id":"sub_00048F5C"}
+{"/procedure_size":393,"/rva":334096,"/size":393,"/vaddr":6442785040,"@id":"sub_00051910"}
+{"/procedure_size":49,"/rva":172368,"/size":49,"/vaddr":6442623312,"@id":"timeGetSystemTime"}

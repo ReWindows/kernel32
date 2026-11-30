@@ -1,6 +1,9 @@
-{"/rva":45932,"/size":0,"/vaddr":6442496876,"@id":"AddRefActCtx"}
-{"/rva":48900,"/size":0,"/vaddr":6442499844,"@id":"ClearCommError"}
-{"/rva":12560,"/size":80,"/vaddr":6442463504,"@id":"EndUpdateResourceW_Forwarder"}
-{"/rva":69597,"/size":0,"/vaddr":6442520541,"@id":"GetCommModemStatus"}
-{"/rva":74492,"/size":0,"/vaddr":6442525436,"@id":"GetDiskFreeSpaceExA"}
-{"/rva":106156,"/size":0,"/vaddr":6442557100,"@id":"PssFreeSnapshot"}
+{"/rva":420112,"/size":7,"/vaddr":6442871056,"@id":"AddRefActCtx"}
+{"/rva":409744,"/size":6,"/vaddr":6442860688,"@id":"ClearCommError"}
+{"/rva":409808,"/size":6,"/vaddr":6442860752,"@id":"GetCommModemStatus"}
+{"/rva":408688,"/size":6,"/vaddr":6442859632,"@id":"GetDiskFreeSpaceExA"}
+{"/rva":423760,"/size":7,"/vaddr":6442874704,"@id":"PssFreeSnapshot"}
+{"/procedure_size":176,"/rva":54160,"/size":176,"/vaddr":6442505104,"@id":"sub_0000D390"}
+{"/procedure_size":513,"/rva":161436,"/size":513,"/vaddr":6442612380,"@id":"sub_0002769C"}
+{"/procedure_size":27,"/rva":546879,"/size":27,"/vaddr":6442997823,"@id":"sub_0008583F"}
+{"/procedure_size":33,"/rva":548247,"/size":33,"/vaddr":6442999191,"@id":"sub_00085D97"}

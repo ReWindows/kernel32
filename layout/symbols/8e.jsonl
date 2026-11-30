@@ -1,7 +1,6 @@
-{"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"CreateUmsThreadContext"}
-{"/rva":61314,"/size":0,"/vaddr":6442512258,"@id":"EnumSystemGeoID"}
-{"/rva":13328,"/size":80,"/vaddr":6442464272,"@id":"WerRegisterMemoryBlockWorker_Forwarder"}
-{"/rva":136400,"/size":0,"/vaddr":6442587344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":6961,"/size":18,"/vaddr":6442457905,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
-{"/rva":7015,"/size":18,"/vaddr":6442457959,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}
-{"/rva":134821,"/size":0,"/vaddr":6442585765,"@id":"_lclose"}
+{"/rva":431664,"/size":28,"/vaddr":6442882608,"@id":"CreateUmsThreadContext"}
+{"/procedure_size":246,"/rva":261104,"/size":246,"/vaddr":6442712048,"@id":"EnumSystemGeoID"}
+{"/procedure_size":188,"/rva":480016,"/size":188,"/vaddr":6442930960,"@id":"MoveFileTransactedA"}
+{"/procedure_size":33,"/rva":253840,"/size":33,"/vaddr":6442704784,"@id":"_lclose"}
+{"/procedure_size":517,"/rva":514824,"/size":517,"/vaddr":6442965768,"@id":"sub_0007DB08"}
+{"/rva":525460,"/size":72,"/vaddr":6442976404,"@id":"sub_00080494"}

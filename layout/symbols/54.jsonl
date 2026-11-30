@@ -1,8 +1,8 @@
-{"/rva":12320,"/size":80,"/vaddr":6442463264,"@id":"BeginUpdateResourceA_Forwarder"}
-{"/rva":71336,"/size":0,"/vaddr":6442522280,"@id":"GetConsoleCommandHistoryA"}
-{"/rva":97386,"/size":0,"/vaddr":6442548330,"@id":"IsValidLanguageGroup"}
-{"/rva":124501,"/size":0,"/vaddr":6442575445,"@id":"SetThreadpoolWaitEx"}
-{"/rva":129236,"/size":0,"/vaddr":6442580180,"@id":"VirtualFree"}
-{"/rva":134096,"/size":0,"/vaddr":6442585040,"@id":"WriteFileGather"}
-{"/rva":5571,"/size":139,"/vaddr":6442456515,"@id":"__imp_load_FormatApplicationUserModelId"}
-{"/rva":139264,"/size":0,"/vaddr":6442590208,"@id":"__security_cookie"}
+{"/rva":411456,"/size":6,"/vaddr":6442862400,"@id":"GetConsoleCommandHistoryA"}
+{"/rva":423040,"/size":7,"/vaddr":6442873984,"@id":"IsValidLanguageGroup"}
+{"/rva":734397,"/size":0,"/vaddr":6443185341,"@id":"SetThreadpoolWaitEx"}
+{"/rva":249344,"/size":7,"/vaddr":6442700288,"@id":"VirtualFree"}
+{"/rva":409536,"/size":6,"/vaddr":6442860480,"@id":"WriteFileGather"}
+{"/procedure_size":57,"/rva":181764,"/size":57,"/vaddr":6442632708,"@id":"sub_0002C604"}
+{"/procedure_size":320,"/rva":257556,"/size":320,"/vaddr":6442708500,"@id":"sub_0003EE14"}
+{"/rva":348724,"/size":76,"/vaddr":6442799668,"@id":"sub_00055234"}

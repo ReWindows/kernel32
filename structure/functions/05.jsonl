@@ -1,2 +1,10 @@
-{"@id":"DllMain","symbol_ids":["DllMain"]}
-{"@id":"WerUnregisterFileWorker","symbol_ids":["WerUnregisterFileWorker","WerUnregisterFileWorker_Forwarder"]}
+{"@id":"DeactivateActCtx","symbol_ids":["DeactivateActCtx"]}
+{"@id":"EnableThreadProfiling","symbol_ids":["EnableThreadProfiling"]}
+{"@id":"FlushFileBuffers","symbol_ids":["FlushFileBuffers"]}
+{"@id":"GetPrivateProfileIntA","symbol_ids":["GetPrivateProfileIntA"]}
+{"@id":"IsBadStringPtrW","symbol_ids":["IsBadStringPtrW"]}
+{"@id":"LoadLibraryExA","symbol_ids":["LoadLibraryExA"]}
+{"@id":"WerUnregisterFileWorker","symbol_ids":["WerUnregisterFileWorker"]}
+{"@id":"sub_00039364","symbol_ids":["sub_00039364"]}
+{"@id":"sub_000523C4","symbol_ids":["sub_000523C4"]}
+{"@id":"sub_0005386C","symbol_ids":["sub_0005386C"]}

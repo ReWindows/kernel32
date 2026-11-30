@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":128,"@id":"GetCurrentApplicationUserModelId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5481,"/size":18,"@id":"__imp_load_GetPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420368,"/size":7,"@id":"BaseCheckAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426528,"/size":82,"@id":"CheckForReadOnlyResourceFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408336,"/size":6,"@id":"DeleteFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408512,"/size":6,"@id":"FindFirstFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288048,"/size":7,"@id":"IsProcessInJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252176,"/size":7,"@id":"SetThreadLocale"}

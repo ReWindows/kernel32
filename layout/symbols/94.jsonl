@@ -1,5 +1,7 @@
-{"/rva":49309,"/size":0,"/vaddr":6442500253,"@id":"CloseThreadpoolCleanupGroup"}
-{"/rva":140928,"/size":0,"/vaddr":6442591872,"@id":"HotPatchSpareGlobals"}
-{"/rva":126714,"/size":0,"/vaddr":6442577658,"@id":"Thread32Next"}
-{"/rva":27352,"/size":0,"/vaddr":6442478296,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":6106,"/size":18,"/vaddr":6442457050,"@id":"__imp_load_GetCurrentPackageInfo"}
+{"/rva":701574,"/size":0,"/vaddr":6443152518,"@id":"CloseThreadpoolCleanupGroup"}
+{"/procedure_size":263,"/rva":63680,"/size":263,"/vaddr":6442514624,"@id":"Thread32Next"}
+{"/procedure_size":122,"/rva":96252,"/size":122,"/vaddr":6442547196,"@id":"sub_000177FC"}
+{"/procedure_size":230,"/rva":350912,"/size":230,"/vaddr":6442801856,"@id":"sub_00055AC0"}
+{"/rva":412320,"/size":6,"/vaddr":6442863264,"@id":"sub_00064AA0"}
+{"/procedure_size":66,"/rva":450720,"/size":66,"/vaddr":6442901664,"@id":"sub_0006E0A0"}
+{"/procedure_size":39,"/rva":547025,"/size":39,"/vaddr":6442997969,"@id":"sub_000858D1"}

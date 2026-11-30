@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11392,"/size":144,"@id":"PackageFamilyNameFromId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304528,"/size":7,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410336,"/size":6,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408832,"/size":6,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295440,"/size":7,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255152,"/size":103,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77024,"/size":22,"@id":"TermsrvConvertSysRootToUserDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147664,"/size":201,"@id":"sub_000240D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224200,"/size":270,"@id":"sub_00036BC8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230476,"/size":229,"@id":"sub_0003844C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336752,"/size":75,"@id":"sub_00052370"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392776,"/size":658,"@id":"sub_0005FE48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537336,"/size":448,"@id":"sub_000832F8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547070,"/size":36,"@id":"sub_000858FE"}

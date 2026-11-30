@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7141,"/size":27,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407808,"/size":6,"@id":"CreateSemaphoreW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":8,"@id":"GetProfileSectionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288512,"/size":7,"@id":"GetStdHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306016,"/size":7,"@id":"HeapDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423616,"/size":7,"@id":"NeedCurrentDirectoryForExePathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98380,"/size":120,"@id":"sub_0001804C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218788,"/size":73,"@id":"sub_000356A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315700,"/size":354,"@id":"sub_0004D134"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322932,"/size":1105,"@id":"sub_0004ED74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347564,"/size":53,"@id":"sub_00054DAC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372364,"/size":61,"@id":"sub_0005AE8C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377588,"/size":55,"@id":"sub_0005C2F4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548495,"/size":33,"@id":"sub_00085E8F"}

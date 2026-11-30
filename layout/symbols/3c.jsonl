@@ -1,6 +1,11 @@
-{"/rva":51175,"/size":0,"/vaddr":6442502119,"@id":"CreateBoundaryDescriptorA"}
-{"/rva":73896,"/size":0,"/vaddr":6442524840,"@id":"GetCurrentThread"}
-{"/rva":14240,"/size":48,"/vaddr":6442465184,"@id":"LocalHandle"}
-{"/rva":121937,"/size":0,"/vaddr":6442572881,"@id":"SetStdHandle"}
-{"/rva":134717,"/size":0,"/vaddr":6442585661,"@id":"ZombifyActCtx"}
-{"/rva":29544,"/size":0,"/vaddr":6442480488,"@id":"ext-ms-win-kernel32-windowserrorreporting-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":701325,"/size":0,"/vaddr":6443152269,"@id":"CloseIoRing"}
+{"/procedure_size":101,"/rva":476416,"/size":101,"/vaddr":6442927360,"@id":"CreateBoundaryDescriptorA"}
+{"/rva":173520,"/size":8,"/vaddr":6442624464,"@id":"GetCurrentThread"}
+{"/procedure_size":621,"/rva":259440,"/size":621,"/vaddr":6442710384,"@id":"GetTimeFormatAWorker"}
+{"/procedure_size":184,"/rva":287792,"/size":184,"/vaddr":6442738736,"@id":"LocalHandle"}
+{"/rva":395104,"/size":7,"/vaddr":6442846048,"@id":"SetStdHandle"}
+{"/rva":426496,"/size":7,"/vaddr":6442877440,"@id":"ZombifyActCtx"}
+{"/rva":80152,"/size":59,"/vaddr":6442531096,"@id":"sub_00013918"}
+{"/procedure_size":85,"/rva":188208,"/size":85,"/vaddr":6442639152,"@id":"sub_0002DF30"}
+{"/procedure_size":264,"/rva":385684,"/size":264,"/vaddr":6442836628,"@id":"sub_0005E294"}
+{"/rva":455536,"/size":4,"/vaddr":6442906480,"@id":"sub_0006F370"}

@@ -1,3 +1,5 @@
-{"/rva":45530,"/size":0,"/vaddr":6442496474,"@id":"AddConsoleAliasA"}
-{"/rva":133935,"/size":0,"/vaddr":6442584879,"@id":"WriteConsoleW"}
-{"/rva":147456,"/size":0,"/vaddr":6442598400,"@id":"__imp_PackageNameAndPublisherIdFromFamilyName"}
+{"/rva":411232,"/size":6,"/vaddr":6442862176,"@id":"AddConsoleAliasA"}
+{"/rva":410592,"/size":6,"/vaddr":6442861536,"@id":"WriteConsoleW"}
+{"/procedure_size":924,"/rva":171336,"/size":924,"/vaddr":6442622280,"@id":"sub_00029D48"}
+{"/procedure_size":138,"/rva":367540,"/size":138,"/vaddr":6442818484,"@id":"sub_00059BB4"}
+{"/procedure_size":70,"/rva":547853,"/size":70,"/vaddr":6442998797,"@id":"sub_00085C0D"}

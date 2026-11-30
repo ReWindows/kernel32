@@ -1,5 +1,11 @@
-{"/rva":47193,"/size":0,"/vaddr":6442498137,"@id":"AttachConsole"}
-{"/rva":85725,"/size":0,"/vaddr":6442536669,"@id":"GetStartupInfoA"}
-{"/rva":100932,"/size":0,"/vaddr":6442551876,"@id":"LoadResource"}
-{"/rva":112373,"/size":0,"/vaddr":6442563317,"@id":"RemoveLocalAlternateComputerNameW"}
-{"/rva":7105,"/size":18,"/vaddr":6442458049,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}
+{"/rva":410288,"/size":6,"/vaddr":6442861232,"@id":"AttachConsole"}
+{"/rva":412128,"/size":6,"/vaddr":6442863072,"@id":"CreatePackageVirtualizationContext"}
+{"/procedure_size":797,"/rva":283872,"/size":797,"/vaddr":6442734816,"@id":"GetStartupInfoA"}
+{"/rva":278896,"/size":7,"/vaddr":6442729840,"@id":"LoadResource"}
+{"/procedure_size":333,"/rva":465328,"/size":333,"/vaddr":6442916272,"@id":"RemoveLocalAlternateComputerNameW"}
+{"/rva":90720,"/size":25,"/vaddr":6442541664,"@id":"sub_00016260"}
+{"/rva":130160,"/size":46,"/vaddr":6442581104,"@id":"sub_0001FC70"}
+{"/procedure_size":52,"/rva":220468,"/size":52,"/vaddr":6442671412,"@id":"sub_00035D34"}
+{"/procedure_size":577,"/rva":351304,"/size":577,"/vaddr":6442802248,"@id":"sub_00055C48"}
+{"/procedure_size":157,"/rva":363712,"/size":157,"/vaddr":6442814656,"@id":"sub_00058CC0"}
+{"/procedure_size":148,"/rva":439384,"/size":148,"/vaddr":6442890328,"@id":"sub_0006B458"}

@@ -1,6 +1,10 @@
-{"/rva":77396,"/size":0,"/vaddr":6442528340,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/rva":94452,"/size":0,"/vaddr":6442545396,"@id":"HeapWalk"}
-{"/rva":107420,"/size":0,"/vaddr":6442558364,"@id":"QueryIdleProcessorCycleTime"}
-{"/rva":119786,"/size":0,"/vaddr":6442570730,"@id":"SetHandleInformation"}
-{"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"__imp_DecodePointer"}
-{"/rva":147536,"/size":0,"/vaddr":6442598480,"@id":"__imp_GetApplicationUserModelId"}
+{"/procedure_size":168,"/rva":413840,"/size":168,"/vaddr":6442864784,"@id":"CreateDirectoryTransactedA"}
+{"/procedure_size":235,"/rva":59680,"/size":235,"/vaddr":6442510624,"@id":"GetFirmwareEnvironmentVariableExW"}
+{"/rva":254960,"/size":7,"/vaddr":6442705904,"@id":"HeapWalk"}
+{"/rva":403328,"/size":7,"/vaddr":6442854272,"@id":"QueryIdleProcessorCycleTime"}
+{"/rva":407632,"/size":6,"/vaddr":6442858576,"@id":"SetHandleInformation"}
+{"/procedure_size":152,"/rva":100088,"/size":152,"/vaddr":6442551032,"@id":"sub_000186F8"}
+{"/procedure_size":718,"/rva":314948,"/size":718,"/vaddr":6442765892,"@id":"sub_0004CE44"}
+{"/rva":407304,"/size":6,"/vaddr":6442858248,"@id":"sub_00063708"}
+{"/procedure_size":84,"/rva":448120,"/size":84,"/vaddr":6442899064,"@id":"sub_0006D678"}
+{"/procedure_size":55,"/rva":546934,"/size":55,"/vaddr":6442997878,"@id":"sub_00085876"}
