@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":240468,"/size":304,"@id":"BaseGetVdmConfigInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":400,"@id":"ByteMatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221408,"/size":16,"@id":"CreateHardLinkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250704,"/size":114,"@id":"DeviceNameCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94400,"/size":16,"@id":"FlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139008,"/size":16,"@id":"GetFileAttributesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231216,"/size":89,"@id":"GetFriendlyMatchComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224176,"/size":16,"@id":"PssWalkMarkerRewind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136160,"/size":16,"@id":"ReadDirectoryChangesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20548,"/size":136,"@id":"SdbFindFirstTagRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146133,"/size":22,"@id":"WerpSetFlags$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408961,"/size":22,"@id":"`WerpAddRuntimeDllToPEB'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11136,"/size":288,"@id":"PackageFamilyNameFromFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27830,"/size":18,"@id":"__imp_load_ClosePackageInfo"}
