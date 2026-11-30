@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464224,"/size":692,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366536,"/size":80,"@id":"BaseSetAltNetBiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464416,"/size":692,"@id":"AslPathBuildSignatureForDirectoryFileLongpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366728,"/size":80,"@id":"BaseSetAltNetBiosName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":304,"@id":"BasepGetExeArchType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147216,"/size":16,"@id":"CreateConsoleScreenBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131040,"/size":32,"@id":"GetTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330252,"/size":80,"@id":"IsValidHijriDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104976,"/size":32,"@id":"LCMapStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141920,"/size":32,"@id":"VirtualAllocExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147248,"/size":16,"@id":"CreateConsoleScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131072,"/size":32,"@id":"GetTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330444,"/size":80,"@id":"IsValidHijriDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105008,"/size":32,"@id":"LCMapStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":32,"@id":"VirtualAllocExNuma"}
