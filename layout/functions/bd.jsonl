@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":341112,"/size":384,"@id":"BaseAddMultiNameInReg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342044,"/size":208,"@id":"BaseIsAltDnsFQHostname"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65668,"/size":172,"@id":"BasepGetPebFromProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253344,"/size":64,"@id":"EraseTape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4352,"/size":880,"@id":"GetParentAppContainerMoniker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43044,"/size":68,"@id":"Load32BitPEHeaders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294816,"/size":400,"@id":"MuiEtwGetStringFromMultiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139860,"/size":6,"@id":"NtCreateSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407140,"/size":156,"@id":"ReadFileSync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117472,"/size":224,"@id":"RtlFileMapInitializeByNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119440,"/size":112,"@id":"SdbReadWORDTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110032,"/size":20,"@id":"TermsrvGetWindowsDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50132,"/size":284,"@id":"WerpRegisterRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16748,"/size":12,"@id":"__imp_load_GetStagedPackageOrigin"}
