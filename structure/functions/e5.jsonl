@@ -1,12 +1,1 @@
-{"@id":"AdjustHebrewYears","symbol_ids":["AdjustHebrewYears"]}
-{"@id":"ByteMatchGetEOFData","symbol_ids":["ByteMatchGetEOFData"]}
-{"@id":"ConsoleMenuControl","symbol_ids":["ConsoleMenuControl"]}
-{"@id":"ConvertFiberToThread","symbol_ids":["ConvertFiberToThread"]}
-{"@id":"Feature_FileInfo_Improved_Error_Checking__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_FileInfo_Improved_Error_Checking__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"GetFullPathNameA","symbol_ids":["GetFullPathNameA"]}
-{"@id":"GetPrivateProfileIntW","symbol_ids":["GetPrivateProfileIntW"]}
-{"@id":"IsGregorianLeapYear","symbol_ids":["IsGregorianLeapYear"]}
-{"@id":"SdbInitDatabaseEx","symbol_ids":["SdbInitDatabaseEx"]}
-{"@id":"SdbpGetMergeSdbsSupported","symbol_ids":["SdbpGetMergeSdbsSupported"]}
-{"@id":"SdbpGetPathCustomSdb","symbol_ids":["SdbpGetPathCustomSdb"]}
-{"@id":"SetLastError","symbol_ids":["SetLastError","SetLastErrorStub"]}
+{"@id":"__imp_load_BeginUpdateResourceA","symbol_ids":["__imp_load_BeginUpdateResourceA"]}
