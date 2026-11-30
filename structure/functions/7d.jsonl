@@ -1,12 +1,2 @@
-{"@id":"BaseUpdateAppcompatCache","symbol_ids":["BaseUpdateAppcompatCache","BaseUpdateAppcompatCacheStub"]}
-{"@id":"CopyFileExW","symbol_ids":["CopyFileExW","CopyFileExWStub"]}
-{"@id":"DeleteUmsThreadContext","symbol_ids":["DeleteUmsThreadContext"]}
-{"@id":"FreeMemoryJobObject","symbol_ids":["FreeMemoryJobObject"]}
-{"@id":"GetCommTimeouts","symbol_ids":["GetCommTimeouts"]}
-{"@id":"GetDateFormatW","symbol_ids":["GetDateFormatW","GetDateFormatWStub"]}
-{"@id":"GetGeoInfoA","symbol_ids":["GetGeoInfoA"]}
-{"@id":"GetVersionExA","symbol_ids":["GetVersionExA","GetVersionExAStub"]}
-{"@id":"QueryDosDeviceW","symbol_ids":["QueryDosDeviceW"]}
-{"@id":"SXSManifest","symbol_ids":["SXSManifest"]}
-{"@id":"SystemTimeToFileTime","symbol_ids":["SystemTimeToFileTime","SystemTimeToFileTimeStub"]}
-{"@id":"lstrcat","symbol_ids":["lstrcat","lstrcatA"]}
+{"@id":"DeleteUmsThreadContext","symbol_ids":["DeleteUmsThreadContext","DeleteUmsThreadContext_Forwarder"]}
+{"@id":"__imp_load_AppPolicyGetProcessTerminationMethod","symbol_ids":["__imp_load_AppPolicyGetProcessTerminationMethod"]}
