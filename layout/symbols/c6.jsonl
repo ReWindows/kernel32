@@ -1,5 +1,5 @@
-{"/rva":512108,"/size":0,"/vaddr":6442963052,"@id":"??_C@_01IPJKGB@?$CD?$AA@"}
-{"/rva":537504,"/size":0,"/vaddr":6442988448,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribute@"}
+{"/rva":512620,"/size":0,"/vaddr":6442963564,"@id":"??_C@_01IPJKGB@?$CD?$AA@"}
+{"/rva":537968,"/size":0,"/vaddr":6442988912,"@id":"??_C@_0CC@CENPHDLK@SdbpGetRegistryMatchingAttribute@"}
 {"/rva":447208,"/size":84,"/vaddr":6442898152,"@id":"AslStringUpper"}
 {"/rva":247212,"/size":200,"/vaddr":6442698156,"@id":"BackupWriteHeader"}
 {"/rva":257636,"/size":192,"/vaddr":6442708580,"@id":"BaseDllCheckKeyNotEmpty"}
@@ -28,4 +28,4 @@
 {"/rva":488968,"/size":0,"/vaddr":6442939912,"@id":"__imp_NtAccessCheck"}
 {"/rva":484776,"/size":0,"/vaddr":6442935720,"@id":"__imp_RegDeleteTreeA"}
 {"/rva":545048,"/size":0,"/vaddr":6442995992,"@id":"__real@40c1a6e000000000"}
-{"/rva":507496,"/size":0,"/vaddr":6442958440,"@id":"g_CompatCacheServiceApi"}
+{"/rva":508008,"/size":0,"/vaddr":6442958952,"@id":"g_CompatCacheServiceApi"}

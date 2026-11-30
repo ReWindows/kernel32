@@ -1,13 +1,13 @@
-{"/rva":529056,"/size":0,"/vaddr":6442980000,"@id":"??_C@_1BA@HAMDGKFL@?$AAc?$AAd?$AAb?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":529536,"/size":0,"/vaddr":6442980480,"@id":"??_C@_1BA@HAMDGKFL@?$AAc?$AAd?$AAb?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":499624,"/size":0,"/vaddr":6442950568,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
-{"/rva":507512,"/size":0,"/vaddr":6442958456,"@id":"??_C@_1BK@IMCFOCEA@?$AA?2?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":508024,"/size":0,"/vaddr":6442958968,"@id":"??_C@_1BK@IMCFOCEA@?$AA?2?$AAA?$AAp?$AAp?$AAl?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":399212,"/size":88,"/vaddr":6442850156,"@id":"AreFlagsValid"}
 {"/rva":596760,"/size":0,"/vaddr":6443047704,"@id":"EncodeSystemPointer"}
 {"/rva":182432,"/size":16,"/vaddr":6442633376,"@id":"GetComputerNameExAStub"}
 {"/rva":188640,"/size":16,"/vaddr":6442639584,"@id":"GetConsoleCursorInfo"}
 {"/rva":188672,"/size":16,"/vaddr":6442639616,"@id":"GetConsoleScreenBufferInfoEx"}
 {"/rva":610261,"/size":0,"/vaddr":6443061205,"@id":"InitializeProcThreadAttributeList"}
-{"/rva":509136,"/size":0,"/vaddr":6442960080,"@id":"MUI_ETW_EVENT_NOTIFY_CALLBACK_RETURN_INFO"}
+{"/rva":509648,"/size":0,"/vaddr":6442960592,"@id":"MUI_ETW_EVENT_NOTIFY_CALLBACK_RETURN_INFO"}
 {"/rva":268752,"/size":80,"/vaddr":6442719696,"@id":"SetFileAttributesTransactedA"}
 {"/rva":628808,"/size":0,"/vaddr":6443079752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":479768,"/size":0,"/vaddr":6442930712,"@id":"__imp_GetAdjustObjectAttributesForPrivateNamespaceRoutine"}
