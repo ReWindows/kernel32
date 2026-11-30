@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":470152,"/size":756,"@id":"AslPathCleanUstr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494568,"/size":251,"@id":"AslpFileQuery16BitModuleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406925,"/size":29,"@id":"CreateHardLinkTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242976,"/size":32,"@id":"FatalAppExitA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152448,"/size":16,"@id":"FindFirstFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152512,"/size":16,"@id":"FindFirstFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306992,"/size":248,"@id":"GetCalendarDayOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154640,"/size":16,"@id":"GetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154336,"/size":16,"@id":"ReadConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137888,"/size":32,"@id":"RegisterApplicationRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248736,"/size":32,"@id":"RtlInstallFunctionTableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249184,"/size":32,"@id":"SetEnvironmentStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134176,"/size":32,"@id":"WTSGetActiveConsoleSessionId"}

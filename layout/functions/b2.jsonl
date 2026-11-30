@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8304,"/size":304,"@id":"PackageIdFromFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390328,"/size":408,"@id":"BackupWriteSecurityData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372740,"/size":584,"@id":"BaseIsNetBiosNameInUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241936,"/size":128,"@id":"CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119488,"/size":32,"@id":"GetLocaleInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247600,"/size":32,"@id":"RegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":4976,"@id":"SortGetSortKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249776,"/size":32,"@id":"TerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113308,"/size":84,"@id":"lstrcmpiA"}
