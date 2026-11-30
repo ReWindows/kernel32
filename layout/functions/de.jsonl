@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":304688,"/size":116,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302104,"/size":92,"@id":"ConvertSystemTimeToHebrewDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141104,"/size":16,"@id":"ConvertThreadToFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15444,"/size":108,"@id":"CptpGetEnvironmentVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307268,"/size":80,"@id":"GetMinSupportedPersianYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254432,"/size":48,"@id":"QueryThreadProfiling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224960,"/size":80,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304448,"/size":116,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301856,"/size":92,"@id":"ConvertSystemTimeToHebrewDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141728,"/size":16,"@id":"ConvertThreadToFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14404,"/size":108,"@id":"CptpGetEnvironmentVariable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143056,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307028,"/size":80,"@id":"GetMinSupportedPersianYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254448,"/size":48,"@id":"QueryThreadProfiling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":80,"@id":"RegEnumValueW"}

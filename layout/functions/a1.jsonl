@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121348,"/size":94,"@id":"CheckSetupOrOobeSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296804,"/size":76,"@id":"ConvertGregBasedToGregDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371361,"/size":53,"@id":"CreateFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221600,"/size":112,"@id":"CreateProcessAsUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123344,"/size":16,"@id":"FlsAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142464,"/size":16,"@id":"GetConsoleCommandHistoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286508,"/size":92,"@id":"GetUmAlQuraDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121972,"/size":94,"@id":"CheckSetupOrOobeSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296836,"/size":76,"@id":"ConvertGregBasedToGregDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371121,"/size":53,"@id":"CreateFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221616,"/size":112,"@id":"CreateProcessAsUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123968,"/size":16,"@id":"FlsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143088,"/size":16,"@id":"GetConsoleCommandHistoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286540,"/size":92,"@id":"GetUmAlQuraDate"}

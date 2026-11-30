@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":254520,"/size":5948,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112740,"/size":93,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25064,"/size":116,"@id":"AslPackageAliasGetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94096,"/size":128,"@id":"BasepTpIoCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129232,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254536,"/size":5948,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113364,"/size":93,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24024,"/size":116,"@id":"AslPackageAliasGetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91920,"/size":128,"@id":"BasepTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129856,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215216,"/size":32,"@id":"EnumResourceTypesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300160,"/size":52,"@id":"GetUmAlQuraDaysInYearHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139024,"/size":16,"@id":"InitializeCriticalSectionAndSpinCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131888,"/size":304,"@id":"Process32NextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299912,"/size":52,"@id":"GetUmAlQuraDaysInYearHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139648,"/size":16,"@id":"InitializeCriticalSectionAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132512,"/size":304,"@id":"Process32NextW"}
