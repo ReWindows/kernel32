@@ -1,1 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16128,"/size":240,"@id":"WerpNotifyUseStringResourceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119812,"/size":72,"@id":"?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479240,"/size":220,"@id":"AslGuidToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370233,"/size":33,"@id":"BaseCreateThreadPoolThread$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136428,"/size":468,"@id":"CreateThreadpoolIo#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153552,"/size":16,"@id":"FileTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":16,"@id":"FindFirstVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391612,"/size":64,"@id":"FreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140688,"/size":32,"@id":"FreeResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239328,"/size":144,"@id":"GetSystemRegistryQuota"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166778,"/size":51,"@id":"InternalAddAtom$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249536,"/size":32,"@id":"SetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250096,"/size":32,"@id":"WaitForDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434080,"/size":80,"@id":"_hwrite"}

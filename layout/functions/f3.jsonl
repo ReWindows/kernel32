@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114320,"/size":64,"@id":"ActivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498672,"/size":560,"@id":"AslpFileLargeMapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495316,"/size":40,"@id":"AslpFileQueryExportName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275864,"/size":215,"@id":"ConvertBaudRate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243632,"/size":32,"@id":"GetEraNameCountedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499608,"/size":140,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111840,"/size":80,"@id":"ThpCopyAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272164,"/size":172,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448497,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136944,"/size":32,"@id":"lstrcpynW"}
