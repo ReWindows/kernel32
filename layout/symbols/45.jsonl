@@ -11,6 +11,7 @@
 {"/rva":70320,"/size":224,"/vaddr":6442521264,"@id":"SdbGetTagDataSize"}
 {"/rva":247344,"/size":0,"/vaddr":6442698288,"@id":"SetComputerNameEx2W"}
 {"/rva":433808,"/size":144,"/vaddr":6442884752,"@id":"SetConsoleKeyShortcuts"}
+{"/procedure_size":85,"/rva":345272,"/size":85,"/vaddr":6442796216,"@id":"Windows::Globalization::Calendars::GregorianCalendar::IsGregorianLeapYear"}
 {"/rva":689024,"/size":0,"/vaddr":6443139968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
 {"/rva":533240,"/size":0,"/vaddr":6442984184,"@id":"__imp_CopyFileExW"}
 {"/rva":534112,"/size":0,"/vaddr":6442985056,"@id":"__imp_GetUserDefaultLangID"}
