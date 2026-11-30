@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":302968,"/size":168,"@id":"?UpdrGetTempPath@@YAKKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242176,"/size":32,"@id":"DebugActiveProcessStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227872,"/size":205,"@id":"FindFirstFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151806,"/size":49,"@id":"FindResourceExA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302904,"/size":168,"@id":"?UpdrGetTempPath@@YAKKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242112,"/size":32,"@id":"DebugActiveProcessStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227808,"/size":205,"@id":"FindFirstFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151742,"/size":49,"@id":"FindResourceExA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136288,"/size":16,"@id":"GetConsoleAliasW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":32,"@id":"GetUserDefaultLangID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244816,"/size":32,"@id":"K32EnumPageFilesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":32,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160656,"/size":32,"@id":"Wow64DisableWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244752,"/size":32,"@id":"K32EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160048,"/size":32,"@id":"RegLoadMUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160592,"/size":32,"@id":"Wow64DisableWow64FsRedirection"}

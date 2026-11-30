@@ -1,11 +1,11 @@
-{"/rva":569408,"/size":0,"/vaddr":6443020352,"@id":"??_C@_0BL@MGAJOICL@SdbpMergeAreTagValuesEqual@"}
-{"/rva":617720,"/size":0,"/vaddr":6443068664,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
-{"/rva":446732,"/size":100,"/vaddr":6442897676,"@id":"ConsoleCallServerWithBuffers"}
-{"/rva":227392,"/size":176,"/vaddr":6442678336,"@id":"CreateDirectoryTransactedA"}
+{"/rva":569296,"/size":0,"/vaddr":6443020240,"@id":"??_C@_0BL@MGAJOICL@SdbpMergeAreTagValuesEqual@"}
+{"/rva":617800,"/size":0,"/vaddr":6443068744,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":446668,"/size":100,"/vaddr":6442897612,"@id":"ConsoleCallServerWithBuffers"}
+{"/rva":227328,"/size":176,"/vaddr":6442678272,"@id":"CreateDirectoryTransactedA"}
 {"/rva":10832,"/size":224,"/vaddr":6442461776,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/rva":159504,"/size":0,"/vaddr":6442610448,"@id":"HeapWalk"}
+{"/rva":159440,"/size":0,"/vaddr":6442610384,"@id":"HeapWalk"}
 {"/rva":79280,"/size":32,"/vaddr":6442530224,"@id":"LocalFreeStub"}
-{"/rva":245920,"/size":0,"/vaddr":6442696864,"@id":"QueryIdleProcessorCycleTime"}
+{"/rva":245856,"/size":0,"/vaddr":6442696800,"@id":"QueryIdleProcessorCycleTime"}
 {"/rva":103776,"/size":32,"/vaddr":6442554720,"@id":"QueryThreadCycleTimeStub"}
 {"/rva":132688,"/size":16,"/vaddr":6442583632,"@id":"SetHandleInformation"}
 {"/rva":101968,"/size":32,"/vaddr":6442552912,"@id":"WerUnregisterFileStub"}

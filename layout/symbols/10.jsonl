@@ -1,13 +1,13 @@
 {"/rva":19776,"/size":52,"/vaddr":6442470720,"@id":"BaseSetLastNTError"}
-{"/rva":365152,"/size":32,"/vaddr":6442816096,"@id":"CompareSortIdInfo"}
-{"/rva":311536,"/size":160,"/vaddr":6442762480,"@id":"EnumCalendarInfoA"}
-{"/rva":234608,"/size":64,"/vaddr":6442685552,"@id":"EnumResourceLanguagesW"}
-{"/rva":529256,"/size":300,"/vaddr":6442980200,"@id":"IsVolumeOnCluster"}
+{"/rva":365088,"/size":32,"/vaddr":6442816032,"@id":"CompareSortIdInfo"}
+{"/rva":311472,"/size":160,"/vaddr":6442762416,"@id":"EnumCalendarInfoA"}
+{"/rva":234544,"/size":64,"/vaddr":6442685488,"@id":"EnumResourceLanguagesW"}
+{"/rva":529128,"/size":300,"/vaddr":6442980072,"@id":"IsVolumeOnCluster"}
 {"/rva":37396,"/size":84,"/vaddr":6442488340,"@id":"RtlStringCchLengthW"}
 {"/rva":81504,"/size":0,"/vaddr":6442532448,"@id":"RtlVirtualUnwind#1"}
-{"/rva":160400,"/size":32,"/vaddr":6442611344,"@id":"SetThreadGroupAffinityStub"}
-{"/rva":235440,"/size":16,"/vaddr":6442686384,"@id":"UTUnRegister"}
-{"/rva":760416,"/size":0,"/vaddr":6443211360,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkkxlnkzgUdrmDCUoryUlyquivUznwGEUkivxlnkOlyq@Win32AppCompat"}
+{"/rva":160336,"/size":32,"/vaddr":6442611280,"@id":"SetThreadGroupAffinityStub"}
+{"/rva":235376,"/size":16,"/vaddr":6442686320,"@id":"UTUnRegister"}
+{"/rva":760408,"/size":0,"/vaddr":6443211352,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUyzhvUzkkxlnkzgUdrmDCUoryUlyquivUznwGEUkivxlnkOlyq@Win32AppCompat"}
 {"/rva":548184,"/size":0,"/vaddr":6442999128,"@id":"__imp_DbgPrintEx"}
 {"/rva":540848,"/size":0,"/vaddr":6442991792,"@id":"__imp_FlushConsoleInputBuffer"}
 {"/rva":544056,"/size":0,"/vaddr":6442995000,"@id":"__imp_GetWriteWatch"}
@@ -16,5 +16,5 @@
 {"/rva":549488,"/size":0,"/vaddr":6443000432,"@id":"__imp_RtlIsTextUnicode"}
 {"/rva":547096,"/size":0,"/vaddr":6442998040,"@id":"__imp_WerUnregisterMemoryBlock"}
 {"/rva":548232,"/size":0,"/vaddr":6442999176,"@id":"__imp_isdigit"}
-{"/rva":619624,"/size":0,"/vaddr":6443070568,"@id":"__pfnDliFailureHook2"}
+{"/rva":619616,"/size":0,"/vaddr":6443070560,"@id":"__pfnDliFailureHook2"}
 {"/rva":541520,"/size":0,"/vaddr":6442992464,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
