@@ -7,3 +7,4 @@
 {"@id":"IsSystemLUID","symbol_ids":["IsSystemLUID"]}
 {"@id":"NtQueryInformationFile","symbol_ids":["NtQueryInformationFile"]}
 {"@id":"SdbGetTagFromTagID","symbol_ids":["SdbGetTagFromTagID"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}
