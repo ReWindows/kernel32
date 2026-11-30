@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491208,"/size":180,"@id":"AslpFileGetVersionAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236768,"/size":32,"@id":"BasepConfigureAppCertDlls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485048,"/size":180,"@id":"AslpFileGetVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231072,"/size":32,"@id":"BasepConfigureAppCertDlls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30148,"/size":60,"@id":"CopyCalDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89616,"/size":112,"@id":"FindNLSStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243360,"/size":32,"@id":"GetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152656,"/size":16,"@id":"GetDiskFreeSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151428,"/size":12,"@id":"NtMapViewOfSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240224,"/size":288,"@id":"RaiseInvalid16BitExeError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140752,"/size":48,"@id":"lstrcpyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88112,"/size":112,"@id":"FindNLSStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237664,"/size":32,"@id":"GetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150736,"/size":16,"@id":"GetDiskFreeSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149508,"/size":12,"@id":"NtMapViewOfSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234528,"/size":288,"@id":"RaiseInvalid16BitExeError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":48,"@id":"lstrcpyW"}
