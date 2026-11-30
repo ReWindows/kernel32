@@ -1,2 +1,10 @@
-{"@id":"__imp_load_PackageFamilyNameFromFullName","symbol_ids":["__imp_load_PackageFamilyNameFromFullName"]}
-{"@id":"__imp_load_VerifyPackageRelativeApplicationId","symbol_ids":["__imp_load_VerifyPackageRelativeApplicationId"]}
+{"@id":"AslpFileLargeMapDelete","symbol_ids":["AslpFileLargeMapDelete"]}
+{"@id":"AssignProcessToJobObject","symbol_ids":["AssignProcessToJobObject"]}
+{"@id":"BasepCheckAppCompat","symbol_ids":["BasepCheckAppCompat"]}
+{"@id":"CheckUTCLimit","symbol_ids":["CheckUTCLimit"]}
+{"@id":"CreateMutexA","symbol_ids":["CreateMutexA"]}
+{"@id":"MakeCompressedNameW","symbol_ids":["MakeCompressedNameW"]}
+{"@id":"RtlSizeHeap","symbol_ids":["RtlSizeHeap"]}
+{"@id":"SetComputerNameExA","symbol_ids":["SetComputerNameExA","SetComputerNameExAStub"]}
+{"@id":"SetVolumeMountPointW","symbol_ids":["SetVolumeMountPointW"]}
+{"@id":"timeGetDevCaps","symbol_ids":["timeGetDevCaps"]}
