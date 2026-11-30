@@ -1,15 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":264048,"/size":56,"@id":"?StringCchCopyW@@YAJPEA_W_KPEB_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422748,"/size":88,"@id":"AdjustHijriDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121032,"/size":220,"@id":"AslPackageAliasEncode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372784,"/size":32,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474108,"/size":112,"@id":"CopyDateTimeStamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357628,"/size":12,"@id":"DbgPrintEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358720,"/size":16,"@id":"FindFirstFileExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52864,"/size":1608,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217292,"/size":132,"@id":"GrowBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414940,"/size":391,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520784,"/size":384,"@id":"SdbpGetPathCustomSdbPreRS3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426972,"/size":564,"@id":"SetUserGeoNameAndIdHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378816,"/size":140,"@id":"Toolhelp32ReadProcessMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362787,"/size":18,"@id":"__imp_load_RpcAsyncCancelCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235184,"/size":32,"@id":"lstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":20,"@id":"__imp_load_EndUpdateResourceA"}
