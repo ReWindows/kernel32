@@ -1,1 +1,9 @@
-{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
+{"@id":"ComputeRequestSize","symbol_ids":["ComputeRequestSize"]}
+{"@id":"GetBinaryTypeW","symbol_ids":["GetBinaryTypeW"]}
+{"@id":"GetUserGeoID","symbol_ids":["GetUserGeoID"]}
+{"@id":"GetWriteWatch","symbol_ids":["GetWriteWatch","GetWriteWatchStub"]}
+{"@id":"LZDecode","symbol_ids":["LZDecode"]}
+{"@id":"NormalizeString","symbol_ids":["NormalizeString","NormalizeStringStub"]}
+{"@id":"OpenSemaphoreA","symbol_ids":["OpenSemaphoreA"]}
+{"@id":"SortIsDefinedString","symbol_ids":["SortIsDefinedString"]}
+{"@id":"WerUnregisterCustomMetadata","symbol_ids":["WerUnregisterCustomMetadata","WerUnregisterCustomMetadataStub"]}
