@@ -1,1 +1,13 @@
-{"@id":"__imp_load_GetPackageInfo","symbol_ids":["__imp_load_GetPackageInfo"]}
+{"@id":"CreateDirectoryTransactedW$fin$0","symbol_ids":["CreateDirectoryTransactedW$fin$0"]}
+{"@id":"EnumResourceNamesA","symbol_ids":["EnumResourceNamesA"]}
+{"@id":"FindFirstFileNameTransactedW","symbol_ids":["FindFirstFileNameTransactedW"]}
+{"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
+{"@id":"GetPrivateProfileStringW","symbol_ids":["GetPrivateProfileStringW"]}
+{"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode","IdnToUnicodeStub"]}
+{"@id":"MapUserPhysicalPagesScatter","symbol_ids":["MapUserPhysicalPagesScatter"]}
+{"@id":"NlsConvertIntegerToString","symbol_ids":["NlsConvertIntegerToString"]}
+{"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW","RegDeleteTreeWStub"]}
+{"@id":"SdbpGetMappedTagData","symbol_ids":["SdbpGetMappedTagData"]}
+{"@id":"SdbpGetPathAppPatch","symbol_ids":["SdbpGetPathAppPatch"]}
+{"@id":"SetSearchPathMode","symbol_ids":["SetSearchPathMode"]}
+{"@id":"VirtualQuery","symbol_ids":["VirtualQuery","VirtualQueryStub"]}
