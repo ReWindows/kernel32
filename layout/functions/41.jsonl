@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":488476,"/size":460,"@id":"AslEnvVarQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273992,"/size":21,"@id":"ConvertDataBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488524,"/size":460,"@id":"AslEnvVarQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274040,"/size":21,"@id":"ConvertDataBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126912,"/size":48,"@id":"GetProfileStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158768,"/size":32,"@id":"K32GetProcessImageFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158816,"/size":32,"@id":"K32GetProcessImageFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131760,"/size":12,"@id":"NtTerminateProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133568,"/size":16,"@id":"ReadFileScatter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442288,"/size":16,"@id":"SetConsoleMaximumWindowSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248064,"/size":32,"@id":"SetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442336,"/size":16,"@id":"SetConsoleMaximumWindowSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248112,"/size":32,"@id":"SetProcessPriorityBoost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109280,"/size":2352,"@id":"SortCompareString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136460,"/size":20,"@id":"__imp_load_GetCurrentPackageVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452808,"/size":32,"@id":"`_FindFileByPath'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452856,"/size":32,"@id":"`_FindFileByPath'::`1'::filt$0"}

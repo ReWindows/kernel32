@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14004,"/size":124,"@id":"BasepFindActCtxSection_FillOutReturnData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225616,"/size":64,"@id":"BasepJobObjectHeapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225664,"/size":64,"@id":"BasepJobObjectHeapFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105344,"/size":128,"@id":"GetDllDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83280,"/size":32,"@id":"GetEnvironmentVariableW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235728,"/size":96,"@id":"GetNumaNodeNumberFromHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235776,"/size":96,"@id":"GetNumaNodeNumberFromHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89508,"/size":284,"@id":"GetUserDefaultGeoInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439152,"/size":96,"@id":"OpenConsoleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407906,"/size":39,"@id":"OpenFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439200,"/size":96,"@id":"OpenConsoleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407954,"/size":39,"@id":"OpenFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":416,"@id":"QueryActCtxSettingsWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248432,"/size":32,"@id":"UnregisterBadMemoryNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248480,"/size":32,"@id":"UnregisterBadMemoryNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":32,"@id":"VirtualProtectEx"}

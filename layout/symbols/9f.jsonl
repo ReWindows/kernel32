@@ -1,11 +1,11 @@
 {"/rva":568192,"/size":0,"/vaddr":6443019136,"@id":"??_C@_0BL@MGAJOICL@SdbpMergeAreTagValuesEqual@"}
-{"/rva":617752,"/size":0,"/vaddr":6443068696,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
-{"/rva":446380,"/size":100,"/vaddr":6442897324,"@id":"ConsoleCallServerWithBuffers"}
-{"/rva":227040,"/size":176,"/vaddr":6442677984,"@id":"CreateDirectoryTransactedA"}
+{"/rva":617624,"/size":0,"/vaddr":6443068568,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":446428,"/size":100,"/vaddr":6442897372,"@id":"ConsoleCallServerWithBuffers"}
+{"/rva":227088,"/size":176,"/vaddr":6442678032,"@id":"CreateDirectoryTransactedA"}
 {"/rva":10832,"/size":224,"/vaddr":6442461776,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/rva":158480,"/size":0,"/vaddr":6442609424,"@id":"HeapWalk"}
+{"/rva":158528,"/size":0,"/vaddr":6442609472,"@id":"HeapWalk"}
 {"/rva":78608,"/size":32,"/vaddr":6442529552,"@id":"LocalFreeStub"}
-{"/rva":245568,"/size":0,"/vaddr":6442696512,"@id":"QueryIdleProcessorCycleTime"}
+{"/rva":245616,"/size":0,"/vaddr":6442696560,"@id":"QueryIdleProcessorCycleTime"}
 {"/rva":103104,"/size":32,"/vaddr":6442554048,"@id":"QueryThreadCycleTimeStub"}
 {"/rva":132016,"/size":16,"/vaddr":6442582960,"@id":"SetHandleInformation"}
 {"/rva":101296,"/size":32,"/vaddr":6442552240,"@id":"WerUnregisterFileStub"}
@@ -14,4 +14,4 @@
 {"/rva":550392,"/size":0,"/vaddr":6443001336,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
 {"/rva":542264,"/size":0,"/vaddr":6442993208,"@id":"__imp_WriteFileGather"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"__imp_lstrcmpW"}
-{"/rva":620440,"/size":0,"/vaddr":6443071384,"@id":"__real@3fe0000000000000"}
+{"/rva":620408,"/size":0,"/vaddr":6443071352,"@id":"__real@3fe0000000000000"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7120,"/size":92,"@id":"?AicpAsyncInitializeHandle@@YAKPEAU_RPC_ASYNC_STATE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":312,"@id":"BasepGetPreferExternalManifestConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418912,"/size":360,"@id":"FindFirstVolumeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418960,"/size":360,"@id":"FindFirstVolumeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12600,"/size":116,"@id":"GetGeoInfoFromGeoId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158112,"/size":32,"@id":"GetNumberFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244976,"/size":32,"@id":"MapViewOfFileExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245632,"/size":64,"@id":"QueryThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245888,"/size":32,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232560,"/size":272,"@id":"SXSEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455140,"/size":384,"@id":"WerpGetRestartCommandLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158160,"/size":32,"@id":"GetNumberFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245024,"/size":32,"@id":"MapViewOfFileExNuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245680,"/size":64,"@id":"QueryThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245936,"/size":32,"@id":"RegDeleteTreeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232608,"/size":272,"@id":"SXSEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455188,"/size":384,"@id":"WerpGetRestartCommandLine"}
