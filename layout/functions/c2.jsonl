@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79824,"/size":56,"@id":"BaseThreadInitThunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128496,"/size":48,"@id":"BasepAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373424,"/size":80,"@id":"DeleteFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284320,"/size":112,"@id":"EnumTimeFormatsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383125,"/size":60,"@id":"GetVolumePathNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376768,"/size":224,"@id":"Heap32ListNext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226704,"/size":16,"@id":"ReadDirectoryChangesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373408,"/size":80,"@id":"DeleteFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284576,"/size":112,"@id":"EnumTimeFormatsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383109,"/size":60,"@id":"GetVolumePathNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376752,"/size":224,"@id":"Heap32ListNext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227056,"/size":16,"@id":"ReadDirectoryChangesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118144,"/size":32,"@id":"TermsrvDeleteValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108272,"/size":8,"@id":"WerSetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418227,"/size":22,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418307,"/size":22,"@id":"WerpUnregisterRuntimeExceptionModule$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140376,"/size":40,"@id":"__raise_securityfailure"}

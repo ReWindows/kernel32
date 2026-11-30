@@ -1,12 +1,12 @@
 {"/rva":519208,"/size":0,"/vaddr":6442970152,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitUn@"}
 {"/rva":506216,"/size":0,"/vaddr":6442957160,"@id":"??_C@_1BG@MHMNFMEJ@?$AAS?$AAE?$AAR?$AAI?$AAA?$AAL?$AAC?$AAO?$AAM?$AAM?$AA?$AA@"}
-{"/rva":235584,"/size":4828,"/vaddr":6442686528,"@id":"BaseCheckVDMp"}
-{"/procedure_size":82,"/rva":362758,"/size":82,"/vaddr":6442813702,"@id":"BaseDllWriteApplicationVariables$fin$1"}
+{"/rva":235840,"/size":4828,"/vaddr":6442686784,"@id":"BaseCheckVDMp"}
+{"/procedure_size":82,"/rva":362742,"/size":82,"/vaddr":6442813686,"@id":"BaseDllWriteApplicationVariables$fin$1"}
 {"/rva":116368,"/size":0,"/vaddr":6442567312,"@id":"CreateProcessW"}
-{"/rva":226000,"/size":16,"/vaddr":6442676944,"@id":"K32GetModuleBaseNameWStub"}
+{"/rva":226352,"/size":16,"/vaddr":6442677296,"@id":"K32GetModuleBaseNameWStub"}
 {"/rva":126176,"/size":0,"/vaddr":6442577120,"@id":"QueryFullProcessImageNameW"}
-{"/rva":228208,"/size":0,"/vaddr":6442679152,"@id":"SetSystemTime"}
-{"/rva":300340,"/size":188,"/vaddr":6442751284,"@id":"UpdateGregBasedYearAndEra"}
+{"/rva":228560,"/size":0,"/vaddr":6442679504,"@id":"SetSystemTime"}
+{"/rva":300324,"/size":188,"/vaddr":6442751268,"@id":"UpdateGregBasedYearAndEra"}
 {"/rva":482648,"/size":0,"/vaddr":6442933592,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":484120,"/size":0,"/vaddr":6442935064,"@id":"__imp_DbgUiGetThreadDebugObject"}
 {"/rva":477008,"/size":0,"/vaddr":6442927952,"@id":"__imp_RaiseException"}

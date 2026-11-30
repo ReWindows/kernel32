@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96204,"/size":55,"@id":"??1COMPAT_CACHE_AUTO_EXE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144208,"/size":16,"@id":"FillConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384576,"/size":160,"@id":"FindActCtxSectionStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404932,"/size":116,"@id":"LZIsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384560,"/size":160,"@id":"FindActCtxSectionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405012,"/size":116,"@id":"LZIsCharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":192,"@id":"NlsPadIntToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457632,"/size":40,"@id":"SdbpCheckRuntimePlatformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457712,"/size":40,"@id":"SdbpCheckRuntimePlatformImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101116,"/size":136,"@id":"TestByteMatchEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118096,"/size":16,"@id":"TlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336628,"/size":108,"@id":"UpdateJamoState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228560,"/size":16,"@id":"WerUnregisterAdditionalProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336612,"/size":108,"@id":"UpdateJamoState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228912,"/size":16,"@id":"WerUnregisterAdditionalProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":64,"@id":"lstrcatW"}

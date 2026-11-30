@@ -1,7 +1,7 @@
 {"/rva":497560,"/size":0,"/vaddr":6442948504,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams?$CI@"}
 {"/rva":497488,"/size":0,"/vaddr":6442948432,"@id":"??_C@_0DE@EGOAMOEI@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
-{"/rva":340720,"/size":280,"/vaddr":6442791664,"@id":"AddLocalAlternateComputerNameW"}
-{"/rva":223552,"/size":0,"/vaddr":6442674496,"@id":"CallbackMayRunLong"}
+{"/rva":340704,"/size":280,"/vaddr":6442791648,"@id":"AddLocalAlternateComputerNameW"}
+{"/rva":223888,"/size":0,"/vaddr":6442674832,"@id":"CallbackMayRunLong"}
 {"/rva":115280,"/size":96,"/vaddr":6442566224,"@id":"CreateProcessAStub"}
 {"/rva":128256,"/size":16,"/vaddr":6442579200,"@id":"DeactivateActCtxStub"}
 {"/rva":87376,"/size":16,"/vaddr":6442538320,"@id":"FlsGetValueStub"}
@@ -9,7 +9,7 @@
 {"/rva":142640,"/size":16,"/vaddr":6442593584,"@id":"GetFileSize"}
 {"/rva":4336,"/size":0,"/vaddr":6442455280,"@id":"GetNumberFormatW#1"}
 {"/rva":127888,"/size":0,"/vaddr":6442578832,"@id":"HeapSetInformation"}
-{"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"K32GetDeviceDriverFileNameAStub"}
+{"/rva":226272,"/size":16,"/vaddr":6442677216,"@id":"K32GetDeviceDriverFileNameAStub"}
 {"/rva":144096,"/size":16,"/vaddr":6442595040,"@id":"SetConsoleCtrlHandler"}
 {"/rva":121696,"/size":224,"/vaddr":6442572640,"@id":"SetInformationJobObject"}
 {"/rva":476352,"/size":0,"/vaddr":6442927296,"@id":"__imp_AllocConsole"}

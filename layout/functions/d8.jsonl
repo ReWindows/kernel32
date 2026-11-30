@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427216,"/size":528,"@id":"AslPathClean"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464236,"/size":152,"@id":"BaseValidateFQDnsName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150678,"/size":37,"@id":"BasepSetFileEncryptionCompression$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427296,"/size":528,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464316,"/size":152,"@id":"BaseValidateFQDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151014,"/size":37,"@id":"BasepSetFileEncryptionCompression$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139872,"/size":16,"@id":"GetNumaNodeProcessorMaskEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363312,"/size":48,"@id":"GetPrivateProfileSectionNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226688,"/size":16,"@id":"ReOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227696,"/size":16,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363296,"/size":48,"@id":"GetPrivateProfileSectionNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227040,"/size":16,"@id":"ReOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228048,"/size":16,"@id":"RegUnLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144576,"/size":16,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7360,"/size":208,"@id":"Thread32First"}

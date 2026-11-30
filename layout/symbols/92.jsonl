@@ -4,13 +4,13 @@
 {"/rva":503560,"/size":0,"/vaddr":6442954504,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AA?$AA@"}
 {"/rva":530200,"/size":0,"/vaddr":6442981144,"@id":"??_C@_1DE@NNMFAEGC@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAE?$AA4?$AA?2?$AA?$AA@"}
 {"/rva":50864,"/size":1220,"/vaddr":6442501808,"@id":"BasepConstructSxsCreateProcessMessage"}
-{"/rva":378688,"/size":144,"/vaddr":6442829632,"@id":"DefineDosDeviceA"}
-{"/rva":595209,"/size":0,"/vaddr":6443046153,"@id":"FindFirstStreamW"}
+{"/rva":378672,"/size":144,"/vaddr":6442829616,"@id":"DefineDosDeviceA"}
+{"/rva":595241,"/size":0,"/vaddr":6443046185,"@id":"FindFirstStreamW"}
 {"/rva":30560,"/size":480,"/vaddr":6442481504,"@id":"GetCalendarDateFormatEx"}
-{"/rva":398128,"/size":80,"/vaddr":6442849072,"@id":"GetConsoleDisplayMode"}
+{"/rva":398112,"/size":80,"/vaddr":6442849056,"@id":"GetConsoleDisplayMode"}
 {"/rva":143104,"/size":16,"/vaddr":6442594048,"@id":"SetFileAttributesW"}
 {"/rva":144128,"/size":16,"/vaddr":6442595072,"@id":"WriteConsoleA"}
-{"/rva":625888,"/size":0,"/vaddr":6443076832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-1"}
+{"/rva":625920,"/size":0,"/vaddr":6443076864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-1"}
 {"/rva":478864,"/size":0,"/vaddr":6442929808,"@id":"__imp_GetCalendarInfoW"}
 {"/rva":479152,"/size":0,"/vaddr":6442930096,"@id":"__imp_NlsCheckPolicy"}
 {"/rva":477152,"/size":0,"/vaddr":6442928096,"@id":"api-ms-win-core-fibers-l2-1-0_NULL_THUNK_DATA"}

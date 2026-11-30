@@ -3,14 +3,14 @@
 {"/rva":533544,"/size":0,"/vaddr":6442984488,"@id":"??_C@_0P@FPAMPNAO@SdbFindNextTag?$AA@"}
 {"/rva":522024,"/size":0,"/vaddr":6442972968,"@id":"??_C@_1CK@CKBPLODJ@?$AA?$CF?$AAs?$AA?5?$AA?9?$AAu?$AA?5?$AA?9?$AAp?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?9?$AAs?$AA?5?$AA?$CF?$AAI?$AA6?$AA4?$AAd?$AA?$AA@"}
 {"/rva":496736,"/size":0,"/vaddr":6442947680,"@id":"??_C@_1CM@DHJDDPJO@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAS?$AAe?$AAt?$AAu?$AAp?$AAI?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAe?$AAs?$AAs?$AA?$AA@"}
-{"/rva":360292,"/size":496,"/vaddr":6442811236,"@id":"BaseDllDeleteApplicationVariables"}
-{"/rva":223632,"/size":0,"/vaddr":6442674576,"@id":"CheckTokenMembershipEx"}
-{"/rva":224528,"/size":0,"/vaddr":6442675472,"@id":"EnumResourceNamesExW"}
+{"/rva":360276,"/size":496,"/vaddr":6442811220,"@id":"BaseDllDeleteApplicationVariables"}
+{"/rva":223968,"/size":0,"/vaddr":6442674912,"@id":"CheckTokenMembershipEx"}
+{"/rva":224864,"/size":0,"/vaddr":6442675808,"@id":"EnumResourceNamesExW"}
 {"/rva":116544,"/size":0,"/vaddr":6442567488,"@id":"FlsSetValue"}
 {"/rva":130832,"/size":16,"/vaddr":6442581776,"@id":"GetErrorModeStub"}
-{"/rva":619885,"/size":0,"/vaddr":6443070829,"@id":"SetThreadpoolWait"}
+{"/rva":619917,"/size":0,"/vaddr":6443070861,"@id":"SetThreadpoolWait"}
 {"/rva":129360,"/size":0,"/vaddr":6442580304,"@id":"UnregisterWaitEx"}
-{"/rva":255552,"/size":16,"/vaddr":6442706496,"@id":"WerRegisterFileWorker"}
+{"/rva":255808,"/size":16,"/vaddr":6442706752,"@id":"WerRegisterFileWorker"}
 {"/rva":476248,"/size":0,"/vaddr":6442927192,"@id":"__imp_ClearCommBreak"}
 {"/rva":482608,"/size":0,"/vaddr":6442933552,"@id":"__imp_EventUnregister"}
 {"/rva":483104,"/size":0,"/vaddr":6442934048,"@id":"__imp_RtlEnterUmsSchedulingMode"}
@@ -18,5 +18,5 @@
 {"/rva":477016,"/size":0,"/vaddr":6442927960,"@id":"__imp_SetUnhandledExceptionFilter"}
 {"/rva":540176,"/size":0,"/vaddr":6442991120,"@id":"__real@4000000000000000"}
 {"/rva":540376,"/size":0,"/vaddr":6442991320,"@id":"__real@403d000000000000"}
-{"/rva":394896,"/size":96,"/vaddr":6442845840,"@id":"_lcreat"}
+{"/rva":394880,"/size":96,"/vaddr":6442845824,"@id":"_lcreat"}
 {"/rva":478064,"/size":0,"/vaddr":6442929008,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":221104,"/size":32,"@id":"CancelDeviceWakeupRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221552,"/size":32,"@id":"CancelDeviceWakeupRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142864,"/size":16,"@id":"GetVolumeInformationByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128480,"/size":16,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126208,"/size":16,"@id":"LoadLibraryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":160,"@id":"MoveFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":60,"@id":"QuirkIsEnabledForPackage3Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223168,"/size":112,"@id":"ReplacePartitionUnit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401424,"/size":160,"@id":"SetCurrentConsoleFontEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223504,"/size":112,"@id":"ReplacePartitionUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401504,"/size":160,"@id":"SetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118544,"/size":16,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128064,"/size":16,"@id":"WerUnregisterFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417498,"/size":22,"@id":"WerpUnregisterFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417578,"/size":22,"@id":"WerpUnregisterFile$fin$0"}
