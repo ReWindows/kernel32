@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359744,"/size":16,"@id":"AttachConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430696,"/size":212,"@id":"BaseMultiByteToWideCharWithAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361584,"/size":12,"@id":"CreatePackageVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264416,"/size":800,"@id":"GetStartupInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259408,"/size":20,"@id":"LoadResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433248,"/size":336,"@id":"RemoveLocalAlternateComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497056,"/size":172,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497404,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7905,"/size":18,"@id":"__imp_load_WerUnregisterMemoryBlockWorker"}

@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354816,"/size":64,"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":48,"@id":"BasepMapModuleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265552,"/size":80,"@id":"CreateThreadpoolWait"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237968,"/size":188,"@id":"GetActiveProcessorCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399792,"/size":192,"@id":"GetApplicationRecoveryCallbackWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448592,"/size":208,"@id":"GetFileAttributesTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237872,"/size":96,"@id":"GetMaximumProcessorGroupCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356732,"/size":12,"@id":"NtOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249936,"/size":32,"@id":"QueueUserAPC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514424,"/size":96,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115648,"/size":52,"@id":"SbGetTargetPlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523184,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520416,"/size":272,"@id":"SdbpGetPathMergeSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":288,"@id":"GetApplicationRecoveryCallbackWorker"}
