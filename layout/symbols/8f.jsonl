@@ -15,7 +15,7 @@
 {"/rva":244640,"/size":0,"/vaddr":6442695584,"@id":"RegQueryInfoKeyA"}
 {"/rva":89040,"/size":32,"/vaddr":6442539984,"@id":"ResetWriteWatchStub"}
 {"/rva":101808,"/size":0,"/vaddr":6442552752,"@id":"RtlPcToFileHeader"}
-{"/rva":138624,"/size":228,"/vaddr":6442589568,"@id":"SdbpGetMergeSdbsDisabled"}
+{"/rva":141008,"/size":228,"/vaddr":6442591952,"@id":"SdbpGetMergeSdbsDisabled"}
 {"/rva":120156,"/size":164,"/vaddr":6442571100,"@id":"SortNlsStrLenW"}
 {"/rva":459316,"/size":339,"/vaddr":6442910260,"@id":"WerpUnregisterMemoryBlock"}
 {"/rva":545040,"/size":0,"/vaddr":6442995984,"@id":"__imp_CsrCaptureMessageString"}

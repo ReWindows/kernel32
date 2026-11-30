@@ -1,4 +1,4 @@
-{"/rva":565320,"/size":0,"/vaddr":6443016264,"@id":"??_C@_0BA@EJOHPCHF@SdbQueryContext@"}
+{"/rva":565304,"/size":0,"/vaddr":6443016248,"@id":"??_C@_0BA@EJOHPCHF@SdbQueryContext@"}
 {"/rva":583640,"/size":0,"/vaddr":6443034584,"@id":"??_C@_1DK@MFCKCIIB@?$AAN?$AAt?$AAf?$AAs?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AA8?$AAd?$AAo?$AAt@"}
 {"/rva":388924,"/size":176,"/vaddr":6442839868,"@id":"BackupWriteObjectId"}
 {"/rva":133264,"/size":16,"/vaddr":6442584208,"@id":"CreateFiberEx"}
@@ -12,7 +12,7 @@
 {"/rva":244096,"/size":80,"/vaddr":6442695040,"@id":"RegEnumKeyExAStub"}
 {"/rva":692937,"/size":0,"/vaddr":6443143881,"@id":"RemoveDllDirectory"}
 {"/rva":155744,"/size":32,"/vaddr":6442606688,"@id":"RtlUnwindStub"}
-{"/rva":136872,"/size":64,"/vaddr":6442587816,"@id":"SdbPdbIsRedirected"}
+{"/rva":139256,"/size":64,"/vaddr":6442590200,"@id":"SdbPdbIsRedirected"}
 {"/rva":515132,"/size":244,"/vaddr":6442966076,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":536848,"/size":0,"/vaddr":6442987792,"@id":"__imp_AddConsoleAliasW"}
 {"/rva":542864,"/size":0,"/vaddr":6442993808,"@id":"__imp_GetSystemWow64DirectoryA"}

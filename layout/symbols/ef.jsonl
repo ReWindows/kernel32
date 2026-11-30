@@ -22,7 +22,7 @@
 {"/rva":535504,"/size":0,"/vaddr":6442986448,"@id":"__imp_OpenPackageInfoByFullNameForUser"}
 {"/rva":538248,"/size":0,"/vaddr":6442989192,"@id":"__imp_ReadDirectoryChangesExW"}
 {"/rva":540776,"/size":0,"/vaddr":6442991720,"@id":"__imp_SetProcessPriorityBoost"}
-{"/rva":569160,"/size":0,"/vaddr":6443020104,"@id":"__real@3f198867422e78b9"}
+{"/rva":569144,"/size":0,"/vaddr":6443020088,"@id":"__real@3f198867422e78b9"}
 {"/rva":616064,"/size":0,"/vaddr":6443067008,"@id":"__real@405179999999999a"}
 {"/rva":583060,"/size":0,"/vaddr":6443034004,"@id":"pXWSeparator"}
 {"/rva":543064,"/size":0,"/vaddr":6442994008,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

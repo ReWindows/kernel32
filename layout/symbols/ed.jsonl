@@ -1,6 +1,6 @@
 {"/rva":576820,"/size":0,"/vaddr":6443027764,"@id":"??_C@_06DPFHIDB@TO?$DNOFF@"}
 {"/rva":599360,"/size":0,"/vaddr":6443050304,"@id":"??_C@_0BB@KLMGJDCP@AslPathCleanUstr@"}
-{"/rva":612056,"/size":0,"/vaddr":6443063000,"@id":"??_C@_0CE@KBJLHDOO@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":612112,"/size":0,"/vaddr":6443063056,"@id":"??_C@_0CE@KBJLHDOO@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
 {"/rva":558000,"/size":0,"/vaddr":6443008944,"@id":"??_C@_1BK@HGNHJGKH@?$AAL?$AAO?$AAC?$AAA?$AAL?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA@"}
 {"/rva":481068,"/size":100,"/vaddr":6442932012,"@id":"AslpPathWildcardFreeMatchNode"}
 {"/rva":436976,"/size":32,"/vaddr":6442887920,"@id":"CloseConsoleHandle"}
@@ -12,7 +12,7 @@
 {"/rva":237440,"/size":544,"/vaddr":6442688384,"@id":"NtVdm64CreateProcessInternalW"}
 {"/procedure_size":83,"/rva":482112,"/size":83,"/vaddr":6442933056,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"SetCurrentDirectoryW"}
-{"/rva":566488,"/size":0,"/vaddr":6443017432,"@id":"WNF_DEP_OOBE_COMPLETE"}
+{"/rva":566472,"/size":0,"/vaddr":6443017416,"@id":"WNF_DEP_OOBE_COMPLETE"}
 {"/rva":705172,"/size":0,"/vaddr":6443156116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
 {"/rva":535464,"/size":0,"/vaddr":6442986408,"@id":"__imp_CheckIsMSIXPackage"}
 {"/rva":540728,"/size":0,"/vaddr":6442991672,"@id":"__imp_GetThreadIdealProcessorEx"}
