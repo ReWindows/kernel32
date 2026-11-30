@@ -16,7 +16,7 @@
 {"/rva":129168,"/size":64,"/vaddr":6442580112,"@id":"SetThreadpoolThreadMinimumStub"}
 {"/rva":248720,"/size":32,"/vaddr":6442699664,"@id":"WerRegisterAppLocalDumpStub"}
 {"/procedure_size":50,"/rva":455274,"/size":50,"/vaddr":6442906218,"@id":"WerpGetRecoveryRoutine$fin$0"}
-{"/rva":141004,"/size":108,"/vaddr":6442591948,"@id":"__SdbpFindTagFromAncestors"}
+{"/rva":141016,"/size":108,"/vaddr":6442591960,"@id":"__SdbpFindTagFromAncestors"}
 {"/rva":542192,"/size":0,"/vaddr":6442993136,"@id":"__imp_FindCloseChangeNotification"}
 {"/rva":540888,"/size":0,"/vaddr":6442991832,"@id":"__imp_GenerateConsoleCtrlEvent"}
 {"/rva":545392,"/size":0,"/vaddr":6442996336,"@id":"__imp_K32GetModuleBaseNameA"}

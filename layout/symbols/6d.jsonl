@@ -1,5 +1,5 @@
 {"/rva":591864,"/size":0,"/vaddr":6443042808,"@id":"??_C@_02PEOAMJM@?4_@"}
-{"/rva":601432,"/size":0,"/vaddr":6443052376,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
+{"/rva":601448,"/size":0,"/vaddr":6443052392,"@id":"??_C@_0BO@KHIHGBEI@NtOpenKey?5failed?5for?5?$CFws?5?$FL?$CFx?$FN@"}
 {"/rva":571440,"/size":0,"/vaddr":6443022384,"@id":"??_C@_0CG@CIGACODF@ApphelpChpeModSettingsFromQuery@"}
 {"/rva":581576,"/size":0,"/vaddr":6443032520,"@id":"??_C@_1BI@JEJOPFDI@?$AAN?$AAt?$AAV?$AAd?$AAm?$AA6?$AA4?$AA?4?$AAD?$AAl?$AAl@"}
 {"/procedure_size":43,"/rva":499143,"/size":43,"/vaddr":6442950087,"@id":"AslpFileGetVersionBlock$filt$0"}
@@ -22,4 +22,4 @@
 {"/rva":540632,"/size":0,"/vaddr":6442991576,"@id":"__imp_TransmitCommChar"}
 {"/rva":548768,"/size":0,"/vaddr":6442999712,"@id":"__imp__wcsnicmp"}
 {"/rva":621024,"/size":0,"/vaddr":6443071968,"@id":"__real@4069b66666666666"}
-{"/rva":139120,"/size":84,"/vaddr":6442590064,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/rva":139132,"/size":84,"/vaddr":6442590076,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

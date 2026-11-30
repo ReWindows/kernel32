@@ -12,7 +12,7 @@
 {"/rva":246208,"/size":80,"/vaddr":6442697152,"@id":"RegEnumKeyExAStub"}
 {"/rva":697801,"/size":0,"/vaddr":6443148745,"@id":"RemoveDllDirectory"}
 {"/rva":159440,"/size":32,"/vaddr":6442610384,"@id":"RtlUnwindStub"}
-{"/rva":141420,"/size":64,"/vaddr":6442592364,"@id":"SdbPdbIsRedirected"}
+{"/rva":141432,"/size":64,"/vaddr":6442592376,"@id":"SdbPdbIsRedirected"}
 {"/rva":517388,"/size":244,"/vaddr":6442968332,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":541296,"/size":0,"/vaddr":6442992240,"@id":"__imp_AddConsoleAliasW"}
 {"/rva":547336,"/size":0,"/vaddr":6442998280,"@id":"__imp_GetSystemWow64DirectoryA"}

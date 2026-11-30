@@ -1,6 +1,6 @@
 {"/rva":581040,"/size":0,"/vaddr":6443031984,"@id":"??_C@_04HEOBMJEH@?$AE?$AB?$AA?$AA@"}
 {"/rva":609528,"/size":0,"/vaddr":6443060472,"@id":"??_C@_0BL@DJFBCJDP@AslpFileQueryVersionString@"}
-{"/rva":603056,"/size":0,"/vaddr":6443054000,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":603104,"/size":0,"/vaddr":6443054048,"@id":"??_C@_0BO@LFCDCAJH@RtlStringCchCopyW?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":566880,"/size":0,"/vaddr":6443017824,"@id":"??_C@_0CB@FKBBCIKN@Failed?5to?5allocate?5partial?5info@"}
 {"/rva":608944,"/size":0,"/vaddr":6443059888,"@id":"??_C@_0CC@NIKDGGIJ@AslpFileVerQueryBlock?5failed?5?$FL?$CF@"}
 {"/rva":583024,"/size":0,"/vaddr":6443033968,"@id":"??_C@_0CL@DJPCDGDC@SXS?3?5?$CFs?$CI?$CJ?5Null?5?$CFp?5or?5size?50x?$CFlx@"}
@@ -33,4 +33,4 @@
 {"/rva":545928,"/size":0,"/vaddr":6442996872,"@id":"__imp_RegEnumKeyExA"}
 {"/rva":548776,"/size":0,"/vaddr":6442999720,"@id":"__imp_strncmp"}
 {"/rva":761536,"/size":0,"/vaddr":6443212480,"@id":"gpTermsrvBuildIniFileName"}
-{"/rva":138452,"/size":144,"/vaddr":6442589396,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/rva":138464,"/size":144,"/vaddr":6442589408,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

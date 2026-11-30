@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":231984,"/size":232,"@id":"InstallDetectInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158896,"/size":32,"@id":"K32GetModuleFileNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245344,"/size":32,"@id":"PssCaptureSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141112,"/size":308,"@id":"SdbGetMergeStubPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141124,"/size":308,"@id":"SdbGetMergeStubPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133616,"/size":16,"@id":"SetEndOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131448,"/size":12,"@id":"_wcsicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463853,"/size":24,"@id":"`WerpHeapFree'::`1'::fin$0"}
