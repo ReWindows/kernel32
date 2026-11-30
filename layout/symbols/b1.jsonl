@@ -7,7 +7,7 @@
 {"/rva":469984,"/size":320,"/vaddr":6442920928,"@id":"AslDoesDirectoryExistNtPath"}
 {"/rva":471272,"/size":40,"/vaddr":6442922216,"@id":"AslFree"}
 {"/rva":484612,"/size":264,"/vaddr":6442935556,"@id":"AslStringPatternMatchW"}
-{"/procedure_size":40,"/rva":495721,"/size":40,"/vaddr":6442946665,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/procedure_size":40,"/rva":495725,"/size":40,"/vaddr":6442946669,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/rva":118432,"/size":112,"/vaddr":6442569376,"@id":"CreateProcessWStub"}
 {"/rva":571216,"/size":0,"/vaddr":6443022160,"@id":"Feature_CompatBuildInVb_logged_traits"}
 {"/rva":144576,"/size":156,"/vaddr":6442595520,"@id":"GetPrivateProfileSectionA"}

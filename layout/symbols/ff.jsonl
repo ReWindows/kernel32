@@ -9,7 +9,7 @@
 {"/rva":140592,"/size":0,"/vaddr":6442591536,"@id":"GetErrorMode"}
 {"/rva":249408,"/size":32,"/vaddr":6442700352,"@id":"K32EmptyWorkingSetStub"}
 {"/rva":140816,"/size":32,"/vaddr":6442591760,"@id":"RegOpenCurrentUserStub"}
-{"/rva":504684,"/size":444,"/vaddr":6442955628,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/rva":504688,"/size":444,"/vaddr":6442955632,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/rva":483620,"/size":40,"/vaddr":6442934564,"@id":"ULongLongMult"}
 {"/rva":107632,"/size":32,"/vaddr":6442558576,"@id":"VirtualFreeStub"}
 {"/rva":254736,"/size":32,"/vaddr":6442705680,"@id":"Wow64GetThreadContextStub"}

@@ -5,7 +5,7 @@
 {"/rva":461148,"/size":648,"/vaddr":6442912092,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/rva":486712,"/size":336,"/vaddr":6442937656,"@id":"AslEnvGetSystem32DirPathBuf"}
 {"/rva":471592,"/size":188,"/vaddr":6442922536,"@id":"AslRegistryEnumKey"}
-{"/rva":495516,"/size":205,"/vaddr":6442946460,"@id":"AslpFileGetImageNtHeader"}
+{"/rva":495520,"/size":205,"/vaddr":6442946464,"@id":"AslpFileGetImageNtHeader"}
 {"/rva":78688,"/size":208,"/vaddr":6442529632,"@id":"BasepFindActCtxSectionString"}
 {"/rva":373504,"/size":96,"/vaddr":6442824448,"@id":"BasepFreeActivationContextActivationBlock"}
 {"/rva":151152,"/size":16,"/vaddr":6442602096,"@id":"CreateDirectoryW"}
