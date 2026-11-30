@@ -10,7 +10,7 @@
 {"/rva":154768,"/size":16,"/vaddr":6442605712,"@id":"GetFileSize"}
 {"/rva":4352,"/size":0,"/vaddr":6442455296,"@id":"GetNumberFormatW#1"}
 {"/rva":135808,"/size":0,"/vaddr":6442586752,"@id":"HeapSetInformation"}
-{"/rva":273760,"/size":16,"/vaddr":6442724704,"@id":"K32GetDeviceDriverFileNameAStub"}
+{"/rva":273776,"/size":16,"/vaddr":6442724720,"@id":"K32GetDeviceDriverFileNameAStub"}
 {"/rva":156208,"/size":16,"/vaddr":6442607152,"@id":"SetConsoleCtrlHandler"}
 {"/rva":134864,"/size":224,"/vaddr":6442585808,"@id":"SetInformationJobObject"}
 {"/rva":476216,"/size":0,"/vaddr":6442927160,"@id":"__imp_AllocConsole"}
@@ -22,7 +22,7 @@
 {"/rva":480840,"/size":0,"/vaddr":6442931784,"@id":"__imp_RtlRaiseException"}
 {"/rva":476376,"/size":0,"/vaddr":6442927320,"@id":"__imp_ScrollConsoleScreenBufferW"}
 {"/rva":479936,"/size":0,"/vaddr":6442930880,"@id":"__imp_TlsFree"}
-{"/rva":504168,"/size":0,"/vaddr":6442955112,"@id":"__real@3ff0000000000000"}
+{"/rva":504184,"/size":0,"/vaddr":6442955128,"@id":"__real@3ff0000000000000"}
 {"/rva":540496,"/size":0,"/vaddr":6442991440,"@id":"__real@404aa66666666666"}
 {"/rva":541440,"/size":0,"/vaddr":6442992384,"@id":"__real@411b2d4c72617c1c"}
 {"/rva":476224,"/size":0,"/vaddr":6442927168,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

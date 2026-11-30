@@ -1,10 +1,10 @@
 {"/rva":530440,"/size":0,"/vaddr":6442981384,"@id":"??_C@_0BA@FCOGLIBF@Bad?5index?50x?$CFlx?$AA@"}
 {"/rva":529616,"/size":0,"/vaddr":6442980560,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN?$AA@"}
 {"/rva":511272,"/size":0,"/vaddr":6442962216,"@id":"??_C@_0BO@OEKMNOJM@WTHelperProvDataFromStateData?$AA@"}
-{"/rva":368872,"/size":72,"/vaddr":6442819816,"@id":"?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@QEBA_NXZ"}
+{"/rva":368888,"/size":72,"/vaddr":6442819832,"@id":"?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@QEBA_NXZ"}
 {"/rva":90960,"/size":0,"/vaddr":6442541904,"@id":"CompareStringEx"}
 {"/rva":154464,"/size":16,"/vaddr":6442605408,"@id":"FindFirstFileExW"}
-{"/rva":356704,"/size":120,"/vaddr":6442807648,"@id":"GetDurationFormat"}
+{"/rva":356720,"/size":120,"/vaddr":6442807664,"@id":"GetDurationFormat"}
 {"/rva":142976,"/size":0,"/vaddr":6442593920,"@id":"GetTimeFormatW"}
 {"/rva":625908,"/size":0,"/vaddr":6443076852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l2-1-0"}
 {"/rva":476304,"/size":0,"/vaddr":6442927248,"@id":"__imp_GetConsoleTitleW"}
@@ -13,5 +13,5 @@
 {"/rva":475288,"/size":0,"/vaddr":6442926232,"@id":"__imp_PackageIdFromFullName"}
 {"/rva":540448,"/size":0,"/vaddr":6442991392,"@id":"__real@4040000000000000"}
 {"/rva":540664,"/size":0,"/vaddr":6442991608,"@id":"__real@4060800000000000"}
-{"/rva":504184,"/size":0,"/vaddr":6442955128,"@id":"__real@40663428f5c28f5c"}
+{"/rva":504200,"/size":0,"/vaddr":6442955144,"@id":"__real@40663428f5c28f5c"}
 {"/rva":540936,"/size":0,"/vaddr":6442991880,"@id":"__real@407239999999999a"}

@@ -1,7 +1,7 @@
 {"/rva":507672,"/size":0,"/vaddr":6442958616,"@id":"??_C@_0BF@KEDGKLKA@CheckTokenMembership?$AA@"}
 {"/rva":515904,"/size":0,"/vaddr":6442966848,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5active@"}
 {"/rva":507136,"/size":0,"/vaddr":6442958080,"@id":"??_C@_1CK@KMOMFDB@?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?2?$AA?$AA@"}
-{"/rva":369120,"/size":16,"/vaddr":6442820064,"@id":"?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"}
+{"/rva":369136,"/size":16,"/vaddr":6442820080,"@id":"?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"}
 {"/rva":120784,"/size":176,"/vaddr":6442571728,"@id":"BaseFormatObjectAttributes"}
 {"/rva":119504,"/size":112,"/vaddr":6442570448,"@id":"BasepFreeAppCompatData"}
 {"/rva":589968,"/size":0,"/vaddr":6443040912,"@id":"CloseThreadpoolCleanupGroupMembers"}
@@ -10,9 +10,9 @@
 {"/rva":73948,"/size":240,"/vaddr":6442524892,"@id":"GetSortTablesInfo"}
 {"/rva":606704,"/size":0,"/vaddr":6443057648,"@id":"InitOnceBeginInitialize"}
 {"/procedure_size":30,"/rva":162516,"/size":30,"/vaddr":6442613460,"@id":"LocalSize$fin$1"}
-{"/rva":274304,"/size":16,"/vaddr":6442725248,"@id":"PssWalkMarkerFreeStub"}
+{"/rva":274320,"/size":16,"/vaddr":6442725264,"@id":"PssWalkMarkerFreeStub"}
 {"/rva":254608,"/size":127,"/vaddr":6442705552,"@id":"SetFileAttributesTransactedW"}
-{"/rva":266384,"/size":80,"/vaddr":6442717328,"@id":"SetSystemPowerState"}
+{"/rva":266400,"/size":80,"/vaddr":6442717344,"@id":"SetSystemPowerState"}
 {"/rva":127104,"/size":0,"/vaddr":6442578048,"@id":"SetThreadPreferredUILanguages"}
 {"/rva":144592,"/size":16,"/vaddr":6442595536,"@id":"VirtualAllocExStub"}
 {"/rva":625228,"/size":0,"/vaddr":6443076172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-private-l1-1-0"}

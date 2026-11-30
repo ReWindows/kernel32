@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62732,"/size":424,"@id":"CompatCachepUserPermLayerExists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":108,"@id":"DeleteFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113520,"/size":192,"@id":"GetSystemPowerStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323328,"/size":40,"@id":"ReadThreadProfilingData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323344,"/size":40,"@id":"ReadThreadProfilingData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":16,"@id":"ReleaseActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269724,"/size":132,"@id":"RtlStringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290400,"/size":315,"@id":"SetDefaultCommConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269740,"/size":132,"@id":"RtlStringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290416,"/size":315,"@id":"SetDefaultCommConfigW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73296,"/size":156,"@id":"SortGetHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374908,"/size":96,"@id":"UpdateGregBasedDayOfWeek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374924,"/size":96,"@id":"UpdateGregBasedDayOfWeek"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127280,"/size":48,"@id":"lstrcpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153360,"/size":12,"@id":"wcsstr"}

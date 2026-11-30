@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":229872,"/size":316,"@id":"BackupReadStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":100,"@id":"BaseDllReadKeywordNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154544,"/size":16,"@id":"FindNextFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272912,"/size":16,"@id":"GetDurationFormatEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272928,"/size":16,"@id":"GetDurationFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141680,"/size":16,"@id":"GetNativeSystemInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149888,"/size":176,"@id":"GetNumaProcessorNodeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273136,"/size":16,"@id":"GetProcessPriorityBoost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367212,"/size":84,"@id":"IsHijriLeapYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381184,"/size":96,"@id":"IsValidHebrewMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273152,"/size":16,"@id":"GetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367228,"/size":84,"@id":"IsHijriLeapYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381200,"/size":96,"@id":"IsValidHebrewMonth"}

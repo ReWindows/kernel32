@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156368,"/size":16,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154752,"/size":16,"@id":"GetFileInformationByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121056,"/size":16,"@id":"HeapValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267600,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267616,"/size":144,"@id":"IsBadWritePtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":64,"@id":"TermsrvConvertSysRootToUserDir"}

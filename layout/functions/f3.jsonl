@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79584,"/size":171,"@id":"?IsDisabled@CConfig@FSPErrorMessages@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94912,"/size":64,"@id":"ActivateActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471733,"/size":40,"@id":"AslpFileQueryExportName$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315448,"/size":206,"@id":"ConvertBaudRate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412644,"/size":120,"@id":"GetConsoleTitleInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272928,"/size":16,"@id":"GetEraNameCountedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459108,"/size":32,"@id":"SbGetProcessOsMaxVersionTested"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445180,"/size":144,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471749,"/size":40,"@id":"AslpFileQueryExportName$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315464,"/size":206,"@id":"ConvertBaudRate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412660,"/size":120,"@id":"GetConsoleTitleInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272944,"/size":16,"@id":"GetEraNameCountedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459124,"/size":32,"@id":"SbGetProcessOsMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445196,"/size":144,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94732,"/size":68,"@id":"ThpCopyAnsiToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161402,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143936,"/size":16,"@id":"lstrcpynW"}

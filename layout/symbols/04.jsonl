@@ -3,10 +3,10 @@
 {"/rva":521440,"/size":0,"/vaddr":6442972384,"@id":"??_C@_0EH@CHDODLCJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Initializ@"}
 {"/rva":512248,"/size":0,"/vaddr":6442963192,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":537672,"/size":0,"/vaddr":6442988616,"@id":"??_C@_1BI@KBKGFMKH@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAn?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":436008,"/size":384,"/vaddr":6442886952,"@id":"?GetPrintfFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z"}
+{"/rva":436024,"/size":384,"/vaddr":6442886968,"@id":"?GetPrintfFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z"}
 {"/rva":152164,"/size":0,"/vaddr":6442603108,"@id":"?NotifyUseStringResource@CMessageMapper@FSPErrorMessages@@QEAAJPEAUtagWerStringResourceData@@@Z"}
-{"/rva":423168,"/size":132,"/vaddr":6442874112,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
-{"/rva":272080,"/size":80,"/vaddr":6442723024,"@id":"CreateRemoteThreadStub"}
+{"/rva":423184,"/size":132,"/vaddr":6442874128,"@id":"?WerpIsProtectedProcess@@YAHPEAX@Z"}
+{"/rva":272096,"/size":80,"/vaddr":6442723040,"@id":"CreateRemoteThreadStub"}
 {"/rva":154848,"/size":16,"/vaddr":6442605792,"@id":"GetFinalPathNameByHandleW"}
 {"/rva":144320,"/size":16,"/vaddr":6442595264,"@id":"GetProcessIdOfThreadStub"}
 {"/rva":240208,"/size":96,"/vaddr":6442691152,"@id":"RemoveLocalAlternateComputerNameA"}

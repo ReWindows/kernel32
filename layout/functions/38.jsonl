@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61676,"/size":140,"@id":"AslPathGetLongFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237980,"/size":240,"@id":"BaseParseDnsName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105772,"/size":308,"@id":"CompatCachepGetFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372760,"/size":128,"@id":"ConvertSystemTimeToGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372776,"/size":128,"@id":"ConvertSystemTimeToGregBasedDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":16,"@id":"FindClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242127,"/size":24,"@id":"GetFullPathNameTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275584,"/size":16,"@id":"SetComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347364,"/size":108,"@id":"StringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322448,"/size":96,"@id":"WerpInitiateRemoteRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275600,"/size":16,"@id":"SetComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347380,"/size":108,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322464,"/size":96,"@id":"WerpInitiateRemoteRecovery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50148,"/size":216,"@id":"WerpUnregisterFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162746,"/size":24,"@id":"lstrcpyW$filt$0"}
