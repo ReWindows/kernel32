@@ -8,6 +8,7 @@
 {"@id":"K32GetModuleFileNameExA","symbol_ids":["K32GetModuleFileNameExA","K32GetModuleFileNameExAStub"]}
 {"@id":"PssCaptureSnapshot","symbol_ids":["PssCaptureSnapshot","PssCaptureSnapshotStub"]}
 {"@id":"SdbGetMergeStubPath","symbol_ids":["SdbGetMergeStubPath"]}
+{"@id":"SetConsolePaletteInternal","symbol_ids":["SetConsolePaletteInternal"]}
 {"@id":"SetEndOfFile","symbol_ids":["SetEndOfFile"]}
 {"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}
 {"@id":"`WerpHeapFree'::`1'::fin$0","symbol_ids":["`WerpHeapFree'::`1'::fin$0"]}

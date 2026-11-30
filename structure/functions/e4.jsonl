@@ -5,11 +5,12 @@
 {"@id":"GetCommandLineW","symbol_ids":["GetCommandLineW","GetCommandLineWStub"]}
 {"@id":"GetConsoleOutputCP","symbol_ids":["GetConsoleOutputCP"]}
 {"@id":"GetVolumePathNameW","symbol_ids":["GetVolumePathNameW"]}
+{"@id":"HaveEraRanges","symbol_ids":["HaveEraRanges"]}
 {"@id":"IsTerminalServerCompatible","symbol_ids":["IsTerminalServerCompatible"]}
 {"@id":"LockFile","symbol_ids":["LockFile"]}
 {"@id":"PeekNamedPipe","symbol_ids":["PeekNamedPipe","PeekNamedPipeStub"]}
 {"@id":"RegQueryDWordW","symbol_ids":["RegQueryDWordW"]}
 {"@id":"ReplaceFileA","symbol_ids":["ReplaceFileA"]}
 {"@id":"RtlStringCbCatW","symbol_ids":["RtlStringCbCatW"]}
-{"@id":"SetFileAttributesTransactedW$fin$0","symbol_ids":["SetFileAttributesTransactedW$fin$0"]}
-{"@id":"TlsGetValue","symbol_ids":["TlsGetValue","TlsGetValueStub"]}
+{"@id":"TlsGetValue","symbol_ids":["TlsGetValue"]}
+{"@id":"wil_details_GetNtDllProcedureAddress","symbol_ids":["wil_details_GetNtDllProcedureAddress"]}

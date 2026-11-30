@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25536,"/size":80,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419120,"/size":80,"@id":"DeleteVolumeMountPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98496,"/size":32,"@id":"GetCPInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328020,"/size":80,"@id":"GetGregBasedDayOfYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106400,"/size":32,"@id":"GetModuleHandleExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334768,"/size":160,"@id":"IsValidHebrewDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84560,"/size":32,"@id":"LocalAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":32,"@id":"WaitNamedPipeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176216,"/size":84,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453712,"/size":96,"@id":"DeleteVolumeMountPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278928,"/size":32,"@id":"GetCPInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416220,"/size":92,"@id":"GetGregBasedDayOfYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279760,"/size":32,"@id":"GetModuleHandleExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326820,"/size":172,"@id":"IsValidHebrewDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236384,"/size":32,"@id":"LocalAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245760,"/size":32,"@id":"WaitNamedPipeW"}

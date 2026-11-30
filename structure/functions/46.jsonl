@@ -1,4 +1,4 @@
-{"@id":"BaseCheckAppcompatCacheExWorker","symbol_ids":["BaseCheckAppcompatCacheExWorker"]}
+{"@id":"BaseCheckAppcompatCacheExWorker","symbol_ids":["BaseCheckAppcompatCacheExWorker","BaseCheckAppcompatCacheWorker","BaseIsAppcompatInfrastructureDisabled","BaseIsAppcompatInfrastructureDisabledStub","BaseIsAppcompatInfrastructureDisabledWorker","VerifyConsoleIoHandle","_purecall"]}
 {"@id":"DuplicateEncryptionInfoFileExt","symbol_ids":["DuplicateEncryptionInfoFileExt"]}
 {"@id":"EnumSystemFirmwareTables","symbol_ids":["EnumSystemFirmwareTables","EnumSystemFirmwareTablesStub"]}
 {"@id":"GetConsoleNlsMode","symbol_ids":["GetConsoleNlsMode"]}

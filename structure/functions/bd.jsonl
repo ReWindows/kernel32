@@ -6,7 +6,6 @@
 {"@id":"Load32BitPEHeaders","symbol_ids":["Load32BitPEHeaders"]}
 {"@id":"MuiEtwGetStringFromMultiString","symbol_ids":["MuiEtwGetStringFromMultiString"]}
 {"@id":"NtCreateSection","symbol_ids":["NtCreateSection"]}
-{"@id":"ReadFileSync","symbol_ids":["ReadFileSync"]}
 {"@id":"RtlFileMapInitializeByNtPath","symbol_ids":["RtlFileMapInitializeByNtPath"]}
 {"@id":"SdbReadWORDTag","symbol_ids":["SdbReadWORDTag"]}
 {"@id":"TermsrvGetWindowsDirectoryW","symbol_ids":["TermsrvGetWindowsDirectoryW"]}

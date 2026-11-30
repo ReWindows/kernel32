@@ -1,5 +1,5 @@
 {"@id":"CheckServer","symbol_ids":["CheckServer"]}
-{"@id":"CommConfigDialogW$fin$0","symbol_ids":["CommConfigDialogW$fin$0"]}
+{"@id":"CommConfigDialogW$fin$0","symbol_ids":["CommConfigDialogW$fin$0","GetDefaultCommConfigW$fin$0","SetDefaultCommConfigW$fin$0"]}
 {"@id":"ConvertDtrControl","symbol_ids":["ConvertDtrControl"]}
 {"@id":"DoFormatTime","symbol_ids":["DoFormatTime"]}
 {"@id":"ReadProcessMemory","symbol_ids":["ReadProcessMemory","ReadProcessMemoryStub"]}

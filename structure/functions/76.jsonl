@@ -1,7 +1,7 @@
 {"@id":"AslStringXmlSanitize","symbol_ids":["AslStringXmlSanitize"]}
 {"@id":"CreateFiber","symbol_ids":["CreateFiber"]}
 {"@id":"GetSystemWindowsDirectoryA#1","symbol_ids":["GetSystemWindowsDirectoryA"]}
-{"@id":"GetTickCount","symbol_ids":["GetTickCount","GetTickCountKernel32"]}
+{"@id":"GetTickCount","symbol_ids":["GetTickCount"]}
 {"@id":"OpenSortIdKey","symbol_ids":["OpenSortIdKey"]}
 {"@id":"RegEnumKeyExW","symbol_ids":["RegEnumKeyExW","RegEnumKeyExWStub"]}
 {"@id":"RtlUnwindEx","symbol_ids":["RtlUnwindEx","RtlUnwindExStub"]}

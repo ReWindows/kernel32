@@ -1,6 +1,5 @@
 {"@id":"AllocateUserPhysicalPages","symbol_ids":["AllocateUserPhysicalPages","AllocateUserPhysicalPagesStub"]}
-{"@id":"AslpFileGetCrcChecksum$filt$0","symbol_ids":["AslpFileGetCrcChecksum$filt$0"]}
-{"@id":"AslpFileGetExeWrapper$filt$0","symbol_ids":["AslpFileGetExeWrapper$filt$0"]}
+{"@id":"AslpFileGetCrcChecksum$filt$0","symbol_ids":["AslpFileGetCrcChecksum$filt$0","AslpFileGetExeWrapper$filt$0","AslpFileGetImageNtHeader$filt$0","AslpFileQuery16BitDescription$filt$0","AslpFileQuery16BitModuleName$filt$0","AslpFileQueryExportName$filt$0"]}
 {"@id":"AslpFileMappingGetFileKind","symbol_ids":["AslpFileMappingGetFileKind"]}
 {"@id":"CreateHardLinkTransactedA","symbol_ids":["CreateHardLinkTransactedA"]}
 {"@id":"FileTimeToLocalFileTime","symbol_ids":["FileTimeToLocalFileTime"]}
@@ -10,6 +9,7 @@
 {"@id":"GetSystemDirectoryA#1","symbol_ids":["GetSystemDirectoryA"]}
 {"@id":"NlsCheckPolicy","symbol_ids":["NlsCheckPolicy"]}
 {"@id":"ReadConsoleW","symbol_ids":["ReadConsoleW"]}
+{"@id":"RtlStringCchCopyNW","symbol_ids":["RtlStringCchCopyNW"]}
 {"@id":"SdbReadDWORDTag","symbol_ids":["SdbReadDWORDTag"]}
 {"@id":"SetConsoleActiveScreenBuffer","symbol_ids":["SetConsoleActiveScreenBuffer"]}
 {"@id":"SetProcessInformation","symbol_ids":["SetProcessInformation"]}

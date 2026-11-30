@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":96,"@id":"CompareStringEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133472,"/size":16,"@id":"FindFirstFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319728,"/size":140,"@id":"GetDurationFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105728,"/size":32,"@id":"GetTimeFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247632,"/size":144,"@id":"RtlVirtualUnwind2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159616,"/size":96,"@id":"CompareStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358736,"/size":16,"@id":"FindFirstFileExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413968,"/size":140,"@id":"GetDurationFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285408,"/size":32,"@id":"GetTimeFormatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377408,"/size":144,"@id":"RtlVirtualUnwind2"}

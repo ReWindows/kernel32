@@ -1,4 +1,4 @@
-{"@id":"CancelDeviceWakeupRequest","symbol_ids":["CancelDeviceWakeupRequest","RequestDeviceWakeup"]}
+{"@id":"CancelDeviceWakeupRequest","symbol_ids":["CancelDeviceWakeupRequest","RequestDeviceWakeup","RequestWakeupLatency","SetMessageWaitingIndicator"]}
 {"@id":"GetVolumeInformationByHandleW","symbol_ids":["GetVolumeInformationByHandleW"]}
 {"@id":"IsValidLocale","symbol_ids":["IsValidLocale","IsValidLocaleStub"]}
 {"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","LoadLibraryWStub"]}
@@ -8,4 +8,3 @@
 {"@id":"SetCurrentConsoleFontEx","symbol_ids":["SetCurrentConsoleFontEx"]}
 {"@id":"SetThreadPriority","symbol_ids":["SetThreadPriority","SetThreadPriorityStub"]}
 {"@id":"WerUnregisterFile","symbol_ids":["WerUnregisterFile","WerUnregisterFileStub"]}
-{"@id":"WerpUnregisterFile$fin$0","symbol_ids":["WerpUnregisterFile$fin$0"]}

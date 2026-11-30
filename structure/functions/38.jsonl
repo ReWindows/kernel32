@@ -2,7 +2,6 @@
 {"@id":"CompatCachepGetFlags","symbol_ids":["CompatCachepGetFlags"]}
 {"@id":"ConvertSystemTimeToGregBasedDateTime","symbol_ids":["ConvertSystemTimeToGregBasedDateTime"]}
 {"@id":"FindClose","symbol_ids":["FindClose"]}
-{"@id":"GetFullPathNameTransactedW$fin$0","symbol_ids":["GetFullPathNameTransactedW$fin$0"]}
 {"@id":"SdbpGetSystemSdbFilePath","symbol_ids":["SdbpGetSystemSdbFilePath"]}
 {"@id":"SetComputerNameW","symbol_ids":["SetComputerNameW","SetComputerNameWStub"]}
 {"@id":"StringCchLengthW","symbol_ids":["StringCchLengthW"]}

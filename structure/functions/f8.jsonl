@@ -3,9 +3,7 @@
 {"@id":"BaseDllIniFileNameLength","symbol_ids":["BaseDllIniFileNameLength"]}
 {"@id":"ConvertDefaultLocale","symbol_ids":["ConvertDefaultLocale","ConvertDefaultLocaleStub"]}
 {"@id":"GetDateFormatEx","symbol_ids":["GetDateFormatEx","GetDateFormatExStub"]}
-{"@id":"GetGregBasedDifferenceInDays","symbol_ids":["GetGregBasedDifferenceInDays"]}
 {"@id":"GetLunarMonthDay","symbol_ids":["GetLunarMonthDay"]}
-{"@id":"GetNextUmsListItem","symbol_ids":["GetNextUmsListItem"]}
 {"@id":"GetUserDefaultUILanguage","symbol_ids":["GetUserDefaultUILanguage","GetUserDefaultUILanguageStub"]}
 {"@id":"IsQueryOOBESupportPresent","symbol_ids":["IsQueryOOBESupportPresent"]}
 {"@id":"LeaveCriticalSection","symbol_ids":["LeaveCriticalSection"]}

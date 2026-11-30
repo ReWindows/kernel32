@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355784,"/size":100,"@id":"AreFlagsValid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":792,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135616,"/size":16,"@id":"GetConsoleCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135680,"/size":16,"@id":"GetConsoleScreenBufferInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415568,"/size":96,"@id":"SetFileAttributesTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87552,"/size":96,"@id":"AreFlagsValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292916,"/size":748,"@id":"AslPathBuildSignatureForInternetFileLongpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360912,"/size":16,"@id":"GetConsoleCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360976,"/size":16,"@id":"GetConsoleScreenBufferInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148648,"/size":280,"@id":"SdbpResolveInitSdbPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451264,"/size":96,"@id":"SetFileAttributesTransactedA"}

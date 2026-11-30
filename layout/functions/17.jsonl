@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348672,"/size":96,"@id":"?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276528,"/size":568,"@id":"BasepRegenerateActCtxWithLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446232,"/size":72,"@id":"ConsoleCallServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150896,"/size":288,"@id":"CreateToolhelp32Snapshot$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243136,"/size":32,"@id":"GetApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425808,"/size":80,"@id":"?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399792,"/size":576,"@id":"BasepRegenerateActCtxWithLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475600,"/size":72,"@id":"ConsoleCallServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540142,"/size":288,"@id":"CreateToolhelp32Snapshot$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374320,"/size":32,"@id":"GetApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515272,"/size":65,"@id":"RtlStringLengthWorkerW"}

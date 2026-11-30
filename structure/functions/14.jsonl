@@ -1,5 +1,4 @@
 {"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
-{"@id":"EnterUmsSchedulingMode","symbol_ids":["EnterUmsSchedulingMode"]}
 {"@id":"GlobalUnfix","symbol_ids":["GlobalUnfix"]}
 {"@id":"LZCreateFileW","symbol_ids":["LZCreateFileW"]}
 {"@id":"LocalFileTimeToFileTime","symbol_ids":["LocalFileTimeToFileTime"]}
@@ -8,3 +7,4 @@
 {"@id":"SizeofResource","symbol_ids":["SizeofResource","SizeofResourceStub"]}
 {"@id":"ULongMult","symbol_ids":["ULongMult"]}
 {"@id":"UmAlQuraToAbsolute","symbol_ids":["UmAlQuraToAbsolute"]}
+{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}

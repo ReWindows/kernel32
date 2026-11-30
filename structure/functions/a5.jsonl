@@ -1,7 +1,7 @@
 {"@id":"AslFileMappingGetImageTypeEx$filt$0","symbol_ids":["AslFileMappingGetImageTypeEx$filt$0"]}
 {"@id":"BaseCheckDetectionMethods","symbol_ids":["BaseCheckDetectionMethods"]}
 {"@id":"BaseCreateMultiValue","symbol_ids":["BaseCreateMultiValue"]}
-{"@id":"BasepNotifyLoadStringResource","symbol_ids":["BasepNotifyLoadStringResource"]}
+{"@id":"BasepNotifyLoadStringResource","symbol_ids":["BasepNotifyLoadStringResource","WerpNotifyLoadStringResourceWorker","WerpNotifyUseStringResourceWorker"]}
 {"@id":"BasepReportFault","symbol_ids":["BasepReportFault"]}
 {"@id":"EnterSynchronizationBarrier","symbol_ids":["EnterSynchronizationBarrier","EnterSynchronizationBarrierStub"]}
 {"@id":"FindStringOrdinal","symbol_ids":["FindStringOrdinal","FindStringOrdinalStub"]}

@@ -8,4 +8,6 @@
 {"@id":"NtOpenFile","symbol_ids":["NtOpenFile"]}
 {"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC","QueueUserAPCStub"]}
 {"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
+{"@id":"SbGetTargetPlatform","symbol_ids":["SbGetTargetPlatform"]}
 {"@id":"SdbpCheckMatchingRegistry","symbol_ids":["SdbpCheckMatchingRegistry"]}
+{"@id":"SdbpGetPathMergeSource","symbol_ids":["SdbpGetPathMergeSource"]}

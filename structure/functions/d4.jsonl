@@ -5,10 +5,9 @@
 {"@id":"GetThreadLocale","symbol_ids":["GetThreadLocale","GetThreadLocaleStub"]}
 {"@id":"OpenFile","symbol_ids":["OpenFile"]}
 {"@id":"PssQuerySnapshot","symbol_ids":["PssQuerySnapshot","PssQuerySnapshotStub"]}
-{"@id":"SbGetContextDetailsByVersion","symbol_ids":["SbGetContextDetailsByVersion"]}
 {"@id":"SetStdHandleEx","symbol_ids":["SetStdHandleEx","SetStdHandleExStub"]}
 {"@id":"SetSystemFileCacheSize","symbol_ids":["SetSystemFileCacheSize","SetSystemFileCacheSizeStub"]}
 {"@id":"Sleep","symbol_ids":["Sleep","SleepStub"]}
 {"@id":"ThpCreateRawSnap","symbol_ids":["ThpCreateRawSnap"]}
 {"@id":"TimeInit","symbol_ids":["TimeInit"]}
-{"@id":"WerpGetFlags$filt$0","symbol_ids":["WerpGetFlags$filt$0"]}
+{"@id":"WerpGetFlags$filt$0","symbol_ids":["WerpGetFlags$filt$0","`WerpCurrentPeb'::`1'::filt$0","`WerpInitiateRecovery'::`1'::filt$0","`WerpValidateHeapSignature'::`1'::filt$0","`WerpValidatePebHeader'::`1'::filt$0","`_FindFileByPath'::`1'::filt$0"]}

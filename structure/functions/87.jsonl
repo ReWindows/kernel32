@@ -2,7 +2,6 @@
 {"@id":"GetConsoleMode","symbol_ids":["GetConsoleMode"]}
 {"@id":"GetNumberOfConsoleMouseButtons","symbol_ids":["GetNumberOfConsoleMouseButtons"]}
 {"@id":"GetProcessPreferredUILanguages","symbol_ids":["GetProcessPreferredUILanguages","GetProcessPreferredUILanguagesStub"]}
-{"@id":"IsGregBasedLeapDay","symbol_ids":["IsGregBasedLeapDay"]}
 {"@id":"MakeSortNode","symbol_ids":["MakeSortNode"]}
 {"@id":"MapViewOfFile","symbol_ids":["MapViewOfFile","MapViewOfFileStub"]}
 {"@id":"ReplaceFile","symbol_ids":["ReplaceFile","ReplaceFileW","ReplaceFileWStub"]}

@@ -3,8 +3,9 @@
 {"@id":"BackupAlloc","symbol_ids":["BackupAlloc"]}
 {"@id":"BackupReadObjectId","symbol_ids":["BackupReadObjectId"]}
 {"@id":"BaseDllWriteApplicationVariables$filt$0","symbol_ids":["BaseDllWriteApplicationVariables$filt$0"]}
+{"@id":"BasepFreeActivationTokenInfo","symbol_ids":["BasepFreeActivationTokenInfo"]}
 {"@id":"BasepQueryIoRateControlInformationForVolume","symbol_ids":["BasepQueryIoRateControlInformationForVolume"]}
-{"@id":"ExitProcess","symbol_ids":["ExitProcess","ExitProcessImplementation"]}
+{"@id":"ExitProcess","symbol_ids":["ExitProcess","ExitProcessImplementation","FatalExit"]}
 {"@id":"OpenProcess","symbol_ids":["OpenProcess","OpenProcessStub"]}
 {"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity","RegGetKeySecurityStub"]}
 {"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}

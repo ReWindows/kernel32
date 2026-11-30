@@ -1,5 +1,6 @@
 {"@id":"AslRegWildcardFindFirst","symbol_ids":["AslRegWildcardFindFirst"]}
 {"@id":"AslpFileGetChecksumAttributes","symbol_ids":["AslpFileGetChecksumAttributes"]}
+{"@id":"AslpFileGetImageCodeSectionHeader","symbol_ids":["AslpFileGetImageCodeSectionHeader"]}
 {"@id":"CptpQuirkSendEtwEvent","symbol_ids":["CptpQuirkSendEtwEvent"]}
 {"@id":"GetCommandLineA","symbol_ids":["GetCommandLineA","GetCommandLineAStub"]}
 {"@id":"GetFileBandwidthReservation","symbol_ids":["GetFileBandwidthReservation"]}

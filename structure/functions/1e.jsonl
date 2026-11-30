@@ -2,7 +2,6 @@
 {"@id":"BackupWriteTxFsData","symbol_ids":["BackupWriteTxFsData"]}
 {"@id":"GenerateConsoleCtrlEvent","symbol_ids":["GenerateConsoleCtrlEvent"]}
 {"@id":"GetSystemWow64DirectoryA","symbol_ids":["GetSystemWow64DirectoryA"]}
-{"@id":"GetUmsSystemThreadInformation","symbol_ids":["GetUmsSystemThreadInformation"]}
 {"@id":"IsNormalizedString","symbol_ids":["IsNormalizedString","IsNormalizedStringStub"]}
 {"@id":"LZOpenFileA","symbol_ids":["LZOpenFileA"]}
 {"@id":"LongCompareString","symbol_ids":["LongCompareString"]}

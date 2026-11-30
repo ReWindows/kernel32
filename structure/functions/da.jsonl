@@ -11,5 +11,5 @@
 {"@id":"SdbpGetNextIndexedRecord","symbol_ids":["SdbpGetNextIndexedRecord"]}
 {"@id":"SetCommBreak","symbol_ids":["SetCommBreak"]}
 {"@id":"WerRegisterRuntimeExceptionModuleWorker","symbol_ids":["WerRegisterRuntimeExceptionModuleWorker"]}
-{"@id":"WerpReportExceptionInProcessContext$filt$0","symbol_ids":["WerpReportExceptionInProcessContext$filt$0"]}
+{"@id":"WerpReportExceptionInProcessContext$filt$0","symbol_ids":["WerpReportExceptionInProcessContext$filt$0","`WerpGetLastError'::`1'::filt$0"]}
 {"@id":"_DllMainCRTStartupForGS2","symbol_ids":["_DllMainCRTStartupForGS2"]}
