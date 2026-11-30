@@ -1,10 +1,10 @@
-{"/rva":65038,"/size":0,"/vaddr":6442515982,"@id":"CloseThreadpoolCleanupGroupMembers"}
-{"/rva":90016,"/size":0,"/vaddr":6442540960,"@id":"GetDiskFreeSpaceW"}
+{"/rva":65058,"/size":0,"/vaddr":6442516002,"@id":"CloseThreadpoolCleanupGroupMembers"}
+{"/rva":90036,"/size":0,"/vaddr":6442540980,"@id":"GetDiskFreeSpaceW"}
 {"/rva":6368,"/size":0,"/vaddr":6442457312,"@id":"GetPackageFullNameFromToken"}
-{"/rva":105701,"/size":0,"/vaddr":6442556645,"@id":"GetUserDefaultGeoName"}
-{"/rva":109833,"/size":0,"/vaddr":6442560777,"@id":"InitOnceBeginInitialize"}
+{"/rva":105833,"/size":0,"/vaddr":6442556777,"@id":"GetUserDefaultGeoName"}
+{"/rva":109965,"/size":0,"/vaddr":6442560909,"@id":"InitOnceBeginInitialize"}
 {"/rva":28988,"/size":84,"/vaddr":6442479932,"@id":"IsNotifyUILanguageChangePresent"}
-{"/rva":133114,"/size":0,"/vaddr":6442584058,"@id":"SetFileAttributesTransactedW"}
+{"/rva":133246,"/size":0,"/vaddr":6442584190,"@id":"SetFileAttributesTransactedW"}
 {"/rva":21184,"/size":80,"/vaddr":6442472128,"@id":"SetSystemPowerState"}
-{"/rva":137411,"/size":0,"/vaddr":6442588355,"@id":"SetThreadPreferredUILanguages"}
+{"/rva":137543,"/size":0,"/vaddr":6442588487,"@id":"SetThreadPreferredUILanguages"}
 {"/rva":33568,"/size":0,"/vaddr":6442484512,"@id":"__imp_EventWriteTransfer"}

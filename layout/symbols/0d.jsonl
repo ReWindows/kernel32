@@ -1,8 +1,8 @@
-{"/rva":72919,"/size":0,"/vaddr":6442523863,"@id":"DeleteFileTransactedW"}
-{"/rva":102354,"/size":0,"/vaddr":6442553298,"@id":"GetSystemPowerStatus"}
-{"/rva":138174,"/size":0,"/vaddr":6442589118,"@id":"SetThreadpoolTimer"}
-{"/rva":150632,"/size":0,"/vaddr":6442601576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":72939,"/size":0,"/vaddr":6442523883,"@id":"DeleteFileTransactedW"}
+{"/rva":102374,"/size":0,"/vaddr":6442553318,"@id":"GetSystemPowerStatus"}
+{"/rva":138306,"/size":0,"/vaddr":6442589250,"@id":"SetThreadpoolTimer"}
+{"/rva":150764,"/size":0,"/vaddr":6442601708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":157560,"/size":0,"/vaddr":6442608504,"@id":"__hmod__ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}
 {"/rva":33600,"/size":0,"/vaddr":6442484544,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":27564,"/size":0,"/vaddr":6442478508,"@id":"__tailMerge_ext_ms_win_kernel32_process_l1_1_0_dll"}
-{"/rva":149902,"/size":0,"/vaddr":6442600846,"@id":"lstrcpy"}
+{"/rva":150034,"/size":0,"/vaddr":6442600978,"@id":"lstrcpy"}

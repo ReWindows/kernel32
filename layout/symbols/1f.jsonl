@@ -1,7 +1,7 @@
-{"/rva":74150,"/size":0,"/vaddr":6442525094,"@id":"DnsHostnameToComputerNameW"}
-{"/rva":79483,"/size":0,"/vaddr":6442530427,"@id":"FindFirstChangeNotificationW"}
+{"/rva":74170,"/size":0,"/vaddr":6442525114,"@id":"DnsHostnameToComputerNameW"}
+{"/rva":79503,"/size":0,"/vaddr":6442530447,"@id":"FindFirstChangeNotificationW"}
 {"/rva":6944,"/size":288,"/vaddr":6442457888,"@id":"GetPackageFamilyNameFromToken_Forwarder"}
 {"/rva":6080,"/size":0,"/vaddr":6442457024,"@id":"GetPackageFullName"}
-{"/rva":125320,"/size":0,"/vaddr":6442576264,"@id":"RegCloseKey"}
+{"/rva":125452,"/size":0,"/vaddr":6442576396,"@id":"RegCloseKey"}
 {"/rva":33400,"/size":0,"/vaddr":6442484344,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":164328,"/size":0,"/vaddr":6442615272,"@id":"__imp_WerUnregisterRuntimeExceptionModuleWorker"}

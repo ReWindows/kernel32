@@ -1,7 +1,7 @@
-{"/rva":90361,"/size":0,"/vaddr":6442541305,"@id":"GetDriveTypeW"}
-{"/rva":104618,"/size":0,"/vaddr":6442555562,"@id":"GetThreadPriority"}
-{"/rva":129948,"/size":0,"/vaddr":6442580892,"@id":"SetCommTimeouts"}
-{"/rva":134079,"/size":0,"/vaddr":6442585023,"@id":"SetFirmwareEnvironmentVariableW"}
+{"/rva":90381,"/size":0,"/vaddr":6442541325,"@id":"GetDriveTypeW"}
+{"/rva":104750,"/size":0,"/vaddr":6442555694,"@id":"GetThreadPriority"}
+{"/rva":130080,"/size":0,"/vaddr":6442581024,"@id":"SetCommTimeouts"}
+{"/rva":134211,"/size":0,"/vaddr":6442585155,"@id":"SetFirmwareEnvironmentVariableW"}
 {"/rva":163856,"/size":0,"/vaddr":6442614800,"@id":"__imp_GetCurrentPackageId"}
 {"/rva":29577,"/size":139,"/vaddr":6442480521,"@id":"__imp_load_RegisterApplicationRestart"}
 {"/rva":29589,"/size":0,"/vaddr":6442480533,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_1_dll"}

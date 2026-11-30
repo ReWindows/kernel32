@@ -1,5 +1,5 @@
-{"/rva":103979,"/size":0,"/vaddr":6442554923,"@id":"GetThreadErrorMode"}
-{"/rva":121022,"/size":0,"/vaddr":6442571966,"@id":"Process32Next"}
-{"/rva":121315,"/size":0,"/vaddr":6442572259,"@id":"PssDuplicateSnapshot"}
-{"/rva":124296,"/size":0,"/vaddr":6442575240,"@id":"ReadConsoleInputA"}
-{"/rva":147690,"/size":0,"/vaddr":6442598634,"@id":"WriteConsoleInputA"}
+{"/rva":104111,"/size":0,"/vaddr":6442555055,"@id":"GetThreadErrorMode"}
+{"/rva":121154,"/size":0,"/vaddr":6442572098,"@id":"Process32Next"}
+{"/rva":121447,"/size":0,"/vaddr":6442572391,"@id":"PssDuplicateSnapshot"}
+{"/rva":124428,"/size":0,"/vaddr":6442575372,"@id":"ReadConsoleInputA"}
+{"/rva":147822,"/size":0,"/vaddr":6442598766,"@id":"WriteConsoleInputA"}

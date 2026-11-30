@@ -1,6 +1,6 @@
-{"/rva":78015,"/size":0,"/vaddr":6442528959,"@id":"ExpandEnvironmentStringsW"}
-{"/rva":89445,"/size":0,"/vaddr":6442540389,"@id":"GetCurrentThreadStackLimits"}
-{"/rva":102524,"/size":0,"/vaddr":6442553468,"@id":"GetSystemTime"}
-{"/rva":144675,"/size":0,"/vaddr":6442595619,"@id":"WaitNamedPipeA"}
+{"/rva":78035,"/size":0,"/vaddr":6442528979,"@id":"ExpandEnvironmentStringsW"}
+{"/rva":89465,"/size":0,"/vaddr":6442540409,"@id":"GetCurrentThreadStackLimits"}
+{"/rva":102544,"/size":0,"/vaddr":6442553488,"@id":"GetSystemTime"}
+{"/rva":144807,"/size":0,"/vaddr":6442595751,"@id":"WaitNamedPipeA"}
 {"/rva":33624,"/size":0,"/vaddr":6442484568,"@id":"__guard_check_icall_fptr"}
 {"/rva":164336,"/size":0,"/vaddr":6442615280,"@id":"__imp_WerUnregisterMemoryBlockWorker"}

@@ -1,10 +1,10 @@
-{"/rva":63097,"/size":0,"/vaddr":6442514041,"@id":"Beep"}
-{"/rva":66675,"/size":0,"/vaddr":6442517619,"@id":"CopyFileW"}
-{"/rva":83493,"/size":0,"/vaddr":6442534437,"@id":"GetAppContainerAce"}
-{"/rva":96461,"/size":0,"/vaddr":6442547405,"@id":"GetNumaNodeProcessorMask"}
-{"/rva":109190,"/size":0,"/vaddr":6442560134,"@id":"HeapQueryInformation"}
+{"/rva":63117,"/size":0,"/vaddr":6442514061,"@id":"Beep"}
+{"/rva":66695,"/size":0,"/vaddr":6442517639,"@id":"CopyFileW"}
+{"/rva":83513,"/size":0,"/vaddr":6442534457,"@id":"GetAppContainerAce"}
+{"/rva":96481,"/size":0,"/vaddr":6442547425,"@id":"GetNumaNodeProcessorMask"}
+{"/rva":109322,"/size":0,"/vaddr":6442560266,"@id":"HeapQueryInformation"}
 {"/rva":21152,"/size":32,"/vaddr":6442472096,"@id":"IsSystemResumeAutomatic"}
-{"/rva":129220,"/size":0,"/vaddr":6442580164,"@id":"ScrollConsoleScreenBufferA"}
+{"/rva":129352,"/size":0,"/vaddr":6442580296,"@id":"ScrollConsoleScreenBufferA"}
 {"/rva":4104,"/size":168,"/vaddr":6442455048,"@id":"_TlgWrite"}
 {"/rva":163976,"/size":0,"/vaddr":6442614920,"@id":"__imp_GetCurrentPackageFamilyName"}
 {"/rva":33144,"/size":0,"/vaddr":6442484088,"@id":"__imp__initterm_e"}

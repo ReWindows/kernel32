@@ -1,7 +1,7 @@
 {"/rva":23296,"/size":0,"/vaddr":6442474240,"@id":"ExecuteUmsThread"}
-{"/rva":119607,"/size":0,"/vaddr":6442570551,"@id":"OpenSemaphoreW"}
-{"/rva":119669,"/size":0,"/vaddr":6442570613,"@id":"OpenStateExplicit"}
+{"/rva":119739,"/size":0,"/vaddr":6442570683,"@id":"OpenSemaphoreW"}
+{"/rva":119801,"/size":0,"/vaddr":6442570745,"@id":"OpenStateExplicit"}
 {"/rva":10560,"/size":288,"/vaddr":6442461504,"@id":"PackageFullNameFromId_Forwarder"}
-{"/rva":123821,"/size":0,"/vaddr":6442574765,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":123953,"/size":0,"/vaddr":6442574897,"@id":"QueryUnbiasedInterruptTime"}
 {"/rva":164008,"/size":0,"/vaddr":6442614952,"@id":"__imp_GetPackageFullNameFromToken"}
 {"/rva":163968,"/size":0,"/vaddr":6442614912,"@id":"__imp_GetPackageInfo"}

@@ -1,7 +1,7 @@
-{"/rva":81968,"/size":0,"/vaddr":6442532912,"@id":"FlushInstructionCache"}
-{"/rva":105271,"/size":0,"/vaddr":6442556215,"@id":"GetTimeFormatEx"}
-{"/rva":115498,"/size":0,"/vaddr":6442566442,"@id":"LoadAppInitDlls"}
-{"/rva":124234,"/size":0,"/vaddr":6442575178,"@id":"ReadConsoleA"}
+{"/rva":81988,"/size":0,"/vaddr":6442532932,"@id":"FlushInstructionCache"}
+{"/rva":105403,"/size":0,"/vaddr":6442556347,"@id":"GetTimeFormatEx"}
+{"/rva":115630,"/size":0,"/vaddr":6442566574,"@id":"LoadAppInitDlls"}
+{"/rva":124366,"/size":0,"/vaddr":6442575310,"@id":"ReadConsoleA"}
 {"/rva":9744,"/size":272,"/vaddr":6442460688,"@id":"VerifyApplicationUserModelId_Forwarder"}
 {"/rva":27691,"/size":139,"/vaddr":6442478635,"@id":"__imp_load_GetCurrentPackageId"}
 {"/rva":29252,"/size":0,"/vaddr":6442480196,"@id":"__tailMerge_ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}

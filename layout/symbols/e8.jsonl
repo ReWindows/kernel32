@@ -1,8 +1,8 @@
-{"/rva":62374,"/size":0,"/vaddr":6442513318,"@id":"AllocateUserPhysicalPagesNuma"}
-{"/rva":92055,"/size":0,"/vaddr":6442542999,"@id":"GetFileMUIPath"}
-{"/rva":100076,"/size":0,"/vaddr":6442551020,"@id":"GetProductInfo"}
-{"/rva":100736,"/size":0,"/vaddr":6442551680,"@id":"GetShortPathNameA"}
-{"/rva":101817,"/size":0,"/vaddr":6442552761,"@id":"GetSystemDefaultLocaleName"}
-{"/rva":109564,"/size":0,"/vaddr":6442560508,"@id":"IdnToAscii"}
+{"/rva":62394,"/size":0,"/vaddr":6442513338,"@id":"AllocateUserPhysicalPagesNuma"}
+{"/rva":92075,"/size":0,"/vaddr":6442543019,"@id":"GetFileMUIPath"}
+{"/rva":100096,"/size":0,"/vaddr":6442551040,"@id":"GetProductInfo"}
+{"/rva":100756,"/size":0,"/vaddr":6442551700,"@id":"GetShortPathNameA"}
+{"/rva":101837,"/size":0,"/vaddr":6442552781,"@id":"GetSystemDefaultLocaleName"}
+{"/rva":109696,"/size":0,"/vaddr":6442560640,"@id":"IdnToAscii"}
 {"/rva":9472,"/size":272,"/vaddr":6442460416,"@id":"VerifyPackageId_Forwarder"}
 {"/rva":29415,"/size":18,"/vaddr":6442480359,"@id":"__imp_load_GetApplicationRecoveryCallbackWorker"}

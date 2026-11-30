@@ -1,6 +1,6 @@
 {"/rva":20832,"/size":0,"/vaddr":6442471776,"@id":"CreateTapePartition"}
-{"/rva":74677,"/size":0,"/vaddr":6442525621,"@id":"EnterCriticalSection"}
-{"/rva":94617,"/size":0,"/vaddr":6442545561,"@id":"GetMailslotInfo"}
-{"/rva":97205,"/size":0,"/vaddr":6442548149,"@id":"GetOEMCP"}
-{"/rva":124508,"/size":0,"/vaddr":6442575452,"@id":"ReadConsoleOutputAttribute"}
+{"/rva":74697,"/size":0,"/vaddr":6442525641,"@id":"EnterCriticalSection"}
+{"/rva":94637,"/size":0,"/vaddr":6442545581,"@id":"GetMailslotInfo"}
+{"/rva":97225,"/size":0,"/vaddr":6442548169,"@id":"GetOEMCP"}
+{"/rva":124640,"/size":0,"/vaddr":6442575584,"@id":"ReadConsoleOutputAttribute"}
 {"/rva":28684,"/size":18,"/vaddr":6442479628,"@id":"__imp_load_OpenPackageInfoByFullName"}
