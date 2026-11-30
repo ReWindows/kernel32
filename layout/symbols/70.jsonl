@@ -1,0 +1,11 @@
+{"/rva":415200,"/size":92,"/vaddr":6442866144,"@id":"AddConsoleAliasA"}
+{"/rva":64236,"/size":1268,"/vaddr":6442515180,"@id":"BaseDllOpenIniFileOnDisk"}
+{"/rva":157520,"/size":48,"/vaddr":6442608464,"@id":"BasepSxsActivationContextNotification"}
+{"/rva":516928,"/size":0,"/vaddr":6442967872,"@id":"HebrewTable"}
+{"/rva":287776,"/size":16,"/vaddr":6442738720,"@id":"QueryIdleProcessorCycleTimeExStub"}
+{"/rva":288832,"/size":16,"/vaddr":6442739776,"@id":"RtlRestoreContextStub"}
+{"/rva":188496,"/size":16,"/vaddr":6442639440,"@id":"WriteConsoleW"}
+{"/rva":481168,"/size":0,"/vaddr":6442932112,"@id":"__imp_GetDiskFreeSpaceA"}
+{"/rva":483504,"/size":0,"/vaddr":6442934448,"@id":"__imp_SetCurrentDirectoryA"}
+{"/rva":486576,"/size":0,"/vaddr":6442937520,"@id":"__imp_TpAllocCleanupGroup"}
+{"/rva":480856,"/size":0,"/vaddr":6442931800,"@id":"__imp_UnhandledExceptionFilter"}
