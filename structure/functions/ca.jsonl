@@ -1,10 +1,1 @@
-{"@id":"AslFileAllocAndGetAttributes","symbol_ids":["AslFileAllocAndGetAttributes"]}
-{"@id":"DeleteTimerQueueEx","symbol_ids":["DeleteTimerQueueEx","DeleteTimerQueueExStub"]}
-{"@id":"FreeLibraryAndExitThread","symbol_ids":["FreeLibraryAndExitThread","FreeLibraryAndExitThreadStub"]}
-{"@id":"GetAbsoluteDateFromGregorian","symbol_ids":["GetAbsoluteDateFromGregorian"]}
-{"@id":"GetConsoleInputWaitHandle","symbol_ids":["GetConsoleInputWaitHandle"]}
-{"@id":"GetLongPathNameTransactedA","symbol_ids":["GetLongPathNameTransactedA"]}
-{"@id":"GetLongPathNameTransactedW","symbol_ids":["GetLongPathNameTransactedW"]}
-{"@id":"GetModuleHandleExW","symbol_ids":["GetModuleHandleExW","GetModuleHandleExWStub"]}
-{"@id":"GetNLSVersionEx","symbol_ids":["GetNLSVersionEx","GetNLSVersionExStub"]}
-{"@id":"ReturnMem16Data","symbol_ids":["ReturnMem16Data"]}
+{"@id":"__DllMainCRTStartup$filt$4","symbol_ids":["__DllMainCRTStartup$filt$4"]}
