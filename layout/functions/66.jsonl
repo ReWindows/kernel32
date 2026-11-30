@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":293052,"/size":608,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367824,"/size":292,"@id":"AreShortNamesEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292732,"/size":608,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367504,"/size":292,"@id":"AreShortNamesEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68388,"/size":272,"@id":"BaseDllAppendBufferToResultBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428464,"/size":304,"@id":"GetFirmwareEnvironmentVariableExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428144,"/size":304,"@id":"GetFirmwareEnvironmentVariableExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134640,"/size":16,"@id":"GetLargestConsoleWindowSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333732,"/size":440,"@id":"GregorianToHebrew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333412,"/size":440,"@id":"GregorianToHebrew"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101552,"/size":304,"@id":"Process32FirstW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248720,"/size":32,"@id":"SetXStateFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248400,"/size":32,"@id":"SetXStateFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97436,"/size":100,"@id":"lstrcmpA"}

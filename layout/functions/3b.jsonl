@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374636,"/size":356,"@id":"BaseRemoveAltNetBiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393336,"/size":184,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374316,"/size":356,"@id":"BaseRemoveAltNetBiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393016,"/size":184,"@id":"BaseRevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128368,"/size":32,"@id":"CreateBoundaryDescriptorW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134176,"/size":16,"@id":"FreeConsole"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":16,"@id":"GetFileInformationByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4528,"/size":32,"@id":"HeapValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161984,"/size":144,"@id":"IsBadWritePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141232,"/size":636,"@id":"SdbpGetFileTimestamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236880,"/size":32,"@id":"SetMessageWaitingIndicator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434752,"/size":44,"@id":"TermsrvConvertSysRootToUserDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161664,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141140,"/size":636,"@id":"SdbpGetFileTimestamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236560,"/size":32,"@id":"SetMessageWaitingIndicator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434432,"/size":44,"@id":"TermsrvConvertSysRootToUserDir"}

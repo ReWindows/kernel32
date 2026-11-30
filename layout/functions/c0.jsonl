@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88468,"/size":188,"@id":"?WerpHeapCreate@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371872,"/size":328,"@id":"AddLocalAlternateComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157792,"/size":64,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371552,"/size":328,"@id":"AddLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157472,"/size":64,"@id":"CallbackMayRunLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132736,"/size":16,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159868,"/size":132,"@id":"GetNumberFormatW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159548,"/size":132,"@id":"GetNumberFormatW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102240,"/size":32,"@id":"HeapSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134368,"/size":16,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93408,"/size":224,"@id":"SetInformationJobObject"}
