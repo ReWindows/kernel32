@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6664,"/size":18,"@id":"__imp_load_BeginUpdateResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6034,"/size":18,"@id":"__imp_load_OpenPackageInfoByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331348,"/size":44,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204724,"/size":932,"@id":"BackupReadAlternateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75932,"/size":356,"@id":"BaseDllModifyMappedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398224,"/size":96,"@id":"CreateTapePartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356892,"/size":12,"@id":"EnterCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55472,"/size":256,"@id":"GetMailslotInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280752,"/size":32,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370256,"/size":96,"@id":"GetProcessDEPPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252208,"/size":20,"@id":"GlobalUnWire"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466404,"/size":572,"@id":"IsCallerAdminOrSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359632,"/size":16,"@id":"ReadConsoleOutputAttribute"}

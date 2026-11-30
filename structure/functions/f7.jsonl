@@ -1,2 +1,11 @@
-{"@id":"NotifyUILanguageChange","symbol_ids":["NotifyUILanguageChange","NotifyUILanguageChange_Forwarder"]}
-{"@id":"QueryUmsThreadInformation","symbol_ids":["QueryUmsThreadInformation","QueryUmsThreadInformation_Forwarder"]}
+{"@id":"ApplicationRecoveryInProgress","symbol_ids":["ApplicationRecoveryInProgress"]}
+{"@id":"AslpPathWildcardMakeLeaves","symbol_ids":["AslpPathWildcardMakeLeaves"]}
+{"@id":"BindIoCompletionCallback","symbol_ids":["BindIoCompletionCallback"]}
+{"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy","CheckAllowDecryptedRemoteDestinationPolicyStub"]}
+{"@id":"CommConfigDialogA","symbol_ids":["CommConfigDialogA"]}
+{"@id":"CptpQuirkApplyOverrides","symbol_ids":["CptpQuirkApplyOverrides"]}
+{"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline"]}
+{"@id":"NlsCopyUnicodeString","symbol_ids":["NlsCopyUnicodeString"]}
+{"@id":"NotifyUILanguageChange","symbol_ids":["NotifyUILanguageChange"]}
+{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA","RegEnumValueAStub"]}
+{"@id":"SdbGetNextChild","symbol_ids":["SdbGetNextChild"]}

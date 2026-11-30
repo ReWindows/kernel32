@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":128,"@id":"NotifyUILanguageChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16768,"/size":256,"@id":"QueryUmsThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402112,"/size":16,"@id":"ApplicationRecoveryInProgress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310032,"/size":428,"@id":"AslpPathWildcardMakeLeaves"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278720,"/size":48,"@id":"BindIoCompletionCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372096,"/size":32,"@id":"CheckAllowDecryptedRemoteDestinationPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380480,"/size":160,"@id":"CommConfigDialogA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101356,"/size":396,"@id":"CptpQuirkApplyOverrides"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528832,"/size":48,"@id":"Feature_CompatPreallocatedVelocity64251963__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96680,"/size":204,"@id":"NlsCopyUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220688,"/size":628,"@id":"NotifyUILanguageChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375936,"/size":80,"@id":"RegEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127020,"/size":240,"@id":"SdbGetNextChild"}
