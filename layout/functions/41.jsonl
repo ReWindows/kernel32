@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51020,"/size":68,"@id":"?WerpCurrentPeb@@YAPEAU_PEB@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431196,"/size":548,"@id":"AslEnvVarQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252132,"/size":19,"@id":"ConvertDataBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364336,"/size":48,"@id":"GetProfileStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148000,"/size":29,"@id":"GlobalLock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226272,"/size":16,"@id":"K32GetProcessImageFileNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139884,"/size":6,"@id":"NtTerminateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141600,"/size":16,"@id":"ReadFileScatter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72912,"/size":16,"@id":"SetProcessPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10528,"/size":2128,"@id":"SortCompareString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411047,"/size":32,"@id":"`_FindFileByPath'::`1'::filt$0"}

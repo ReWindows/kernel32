@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435316,"/size":212,"@id":"AslpFileGetChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422496,"/size":576,"@id":"BasepQueryModuleChpeSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61520,"/size":16,"@id":"GetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72480,"/size":16,"@id":"GetLocaleInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148029,"/size":92,"@id":"GetShortPathNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":8,"@id":"GetThreadTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":144,"@id":"IsBadReadPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222320,"/size":80,"@id":"IsBadStringPtrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63600,"/size":8,"@id":"RtlCaptureStackBackTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448832,"/size":156,"@id":"SdbReadQWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449212,"/size":360,"@id":"SdbpGetStringTableItemFromStringRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68736,"/size":16,"@id":"SetUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413680,"/size":2100,"@id":"WerpLaunchAeDebug"}
