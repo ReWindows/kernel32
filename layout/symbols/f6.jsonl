@@ -1,8 +1,8 @@
-{"/rva":582720,"/size":0,"/vaddr":6443033664,"@id":"??_C@_0CI@MMKEEBNH@SXS?3?5?$CFs?$CI?$CJ?5Bad?5lpApplication?5nam@"}
+{"/rva":582848,"/size":0,"/vaddr":6443033792,"@id":"??_C@_0CI@MMKEEBNH@SXS?3?5?$CFs?$CI?$CJ?5Bad?5lpApplication?5nam@"}
 {"/rva":562416,"/size":0,"/vaddr":6443013360,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":588320,"/size":0,"/vaddr":6443039264,"@id":"??_C@_1BK@JLAJAIHB@?$AA?$CF?$AA?4?$AA1?$AA6?$AAl?$AAs?$AA?$HM?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
-{"/rva":581888,"/size":0,"/vaddr":6443032832,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
-{"/rva":608728,"/size":0,"/vaddr":6443059672,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":588448,"/size":0,"/vaddr":6443039392,"@id":"??_C@_1BK@JLAJAIHB@?$AA?$CF?$AA?4?$AA1?$AA6?$AAl?$AAs?$AA?$HM?$AA?$CF?$AAI?$AA6?$AA4?$AAx@"}
+{"/rva":582016,"/size":0,"/vaddr":6443032960,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
+{"/rva":608856,"/size":0,"/vaddr":6443059800,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":298400,"/size":64,"/vaddr":6442749344,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
 {"/rva":472932,"/size":76,"/vaddr":6442923876,"@id":"AslFileClose"}
 {"/rva":66172,"/size":412,"/vaddr":6442517116,"@id":"AslFileMappingCreate"}
@@ -18,8 +18,8 @@
 {"/rva":428800,"/size":304,"/vaddr":6442879744,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":278464,"/size":16,"/vaddr":6442729408,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":4560,"/size":32,"/vaddr":6442455504,"@id":"WriteProcessMemoryStub"}
-{"/rva":710700,"/size":0,"/vaddr":6443161644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":708940,"/size":0,"/vaddr":6443159884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":710860,"/size":0,"/vaddr":6443161804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":709100,"/size":0,"/vaddr":6443160044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":541232,"/size":0,"/vaddr":6442992176,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":544720,"/size":0,"/vaddr":6442995664,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":790576,"/size":0,"/vaddr":6443241520,"@id":"__imp_RpcBindingFromStringBindingW"}

@@ -1,5 +1,5 @@
 {"/rva":293052,"/size":608,"/vaddr":6442743996,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
-{"/rva":600816,"/size":0,"/vaddr":6443051760,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
+{"/rva":600944,"/size":0,"/vaddr":6443051888,"@id":"??_C@_0CL@KEPLONEJ@AslRegistryOpenSubKey?5passed?5ba@"}
 {"/rva":367824,"/size":292,"/vaddr":6442818768,"@id":"AreShortNamesEnabled"}
 {"/rva":68388,"/size":272,"/vaddr":6442519332,"@id":"BaseDllAppendBufferToResultBuffer"}
 {"/rva":157856,"/size":32,"/vaddr":6442608800,"@id":"ContinueDebugEventStub"}
@@ -11,7 +11,7 @@
 {"/rva":101552,"/size":304,"/vaddr":6442552496,"@id":"Process32FirstW"}
 {"/rva":248720,"/size":0,"/vaddr":6442699664,"@id":"SetXStateFeaturesMask"}
 {"/rva":9232,"/size":32,"/vaddr":6442460176,"@id":"TransactNamedPipeStub"}
-{"/rva":708211,"/size":0,"/vaddr":6443159155,"@id":"__C_specific_handler#1"}
+{"/rva":708371,"/size":0,"/vaddr":6443159315,"@id":"__C_specific_handler#1"}
 {"/rva":547656,"/size":0,"/vaddr":6442998600,"@id":"__imp_AccessCheck"}
 {"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":544464,"/size":0,"/vaddr":6442995408,"@id":"__imp_DeleteBoundaryDescriptor"}
@@ -20,5 +20,5 @@
 {"/rva":550480,"/size":0,"/vaddr":6443001424,"@id":"__imp_RtlCreateSecurityDescriptor"}
 {"/rva":544168,"/size":0,"/vaddr":6442995112,"@id":"__imp_SetProcessWorkingSetSizeEx"}
 {"/rva":547056,"/size":0,"/vaddr":6442998000,"@id":"__imp_SystemTimeToFileTime"}
-{"/rva":621824,"/size":0,"/vaddr":6443072768,"@id":"__xmm@404325603925bb7b403f550f733a8a40"}
+{"/rva":621984,"/size":0,"/vaddr":6443072928,"@id":"__xmm@404325603925bb7b403f550f733a8a40"}
 {"/rva":97436,"/size":100,"/vaddr":6442548380,"@id":"lstrcmpA"}

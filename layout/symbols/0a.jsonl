@@ -1,5 +1,5 @@
-{"/rva":590528,"/size":0,"/vaddr":6443041472,"@id":"??_C@_0BM@KBJFEIEG@TermsrvGetWindowsDirectoryA@"}
-{"/rva":610048,"/size":0,"/vaddr":6443060992,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5re@"}
+{"/rva":590656,"/size":0,"/vaddr":6443041600,"@id":"??_C@_0BM@KBJFEIEG@TermsrvGetWindowsDirectoryA@"}
+{"/rva":610176,"/size":0,"/vaddr":6443061120,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5re@"}
 {"/rva":92512,"/size":80,"/vaddr":6442543456,"@id":"BasepCheckWebBladeHashes"}
 {"/procedure_size":1948,"/rva":272164,"/size":1948,"/vaddr":6442723108,"@id":"BuildDcb"}
 {"/rva":135104,"/size":16,"/vaddr":6442586048,"@id":"ExpungeConsoleCommandHistoryW"}
@@ -13,6 +13,6 @@
 {"/rva":540360,"/size":0,"/vaddr":6442991304,"@id":"__imp_LCIDToLocaleName"}
 {"/rva":549792,"/size":0,"/vaddr":6443000736,"@id":"__imp_NtPowerInformation"}
 {"/rva":549704,"/size":0,"/vaddr":6443000648,"@id":"__imp_RtlDestroyQueryDebugBuffer"}
-{"/rva":620776,"/size":0,"/vaddr":6443071720,"@id":"__real@405461eb851eb852"}
+{"/rva":620936,"/size":0,"/vaddr":6443071880,"@id":"__real@405461eb851eb852"}
 {"/rva":159824,"/size":0,"/vaddr":6442610768,"@id":"lstrcpynA"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"api-ms-win-core-localization-l2-1-0_NULL_THUNK_DATA"}

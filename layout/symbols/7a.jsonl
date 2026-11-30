@@ -1,8 +1,8 @@
-{"/rva":566504,"/size":0,"/vaddr":6443017448,"@id":"??_C@_0BM@GICDIMLK@Failed?5to?5query?5basic?5info?4@"}
-{"/rva":594752,"/size":0,"/vaddr":6443045696,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PE@"}
-{"/rva":597768,"/size":0,"/vaddr":6443048712,"@id":"??_C@_0DE@NJBFLCL@WER?1Recovery?3?$CFu?3?5ERROR?5WerpInit@"}
-{"/rva":620328,"/size":0,"/vaddr":6443071272,"@id":"??_C@_1CK@DMHCAALG@?$AA?2?$AA?2?$AA?4?$AA?2?$AAP?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AAD?$AAr?$AAi@"}
-{"/rva":614976,"/size":0,"/vaddr":6443065920,"@id":"??_C@_1GO@FHJHJCEA@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AA_?$AAL?$AAO?$AAG?$AAI?$AAC@"}
+{"/rva":566576,"/size":0,"/vaddr":6443017520,"@id":"??_C@_0BM@GICDIMLK@Failed?5to?5query?5basic?5info?4@"}
+{"/rva":594880,"/size":0,"/vaddr":6443045824,"@id":"??_C@_0CO@BMPNLCFK@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?532?5PE@"}
+{"/rva":597896,"/size":0,"/vaddr":6443048840,"@id":"??_C@_0DE@NJBFLCL@WER?1Recovery?3?$CFu?3?5ERROR?5WerpInit@"}
+{"/rva":620488,"/size":0,"/vaddr":6443071432,"@id":"??_C@_1CK@DMHCAALG@?$AA?2?$AA?2?$AA?4?$AA?2?$AAP?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AAD?$AAr?$AAi@"}
+{"/rva":615296,"/size":0,"/vaddr":6443066240,"@id":"??_C@_1GO@FHJHJCEA@?$AAT?$AAa?$AAg?$AA_?$AAM?$AAA?$AAT?$AAC?$AAH?$AA_?$AAL?$AAO?$AAG?$AAI?$AAC@"}
 {"/rva":348480,"/size":92,"/vaddr":6442799424,"@id":"?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":336384,"/size":96,"/vaddr":6442787328,"@id":"?IsLeapYear@PersianCalendar@Calendars@Globalization@Windows@@EEBA_NH@Z"}
 {"/rva":71648,"/size":1148,"/vaddr":6442522592,"@id":"BasepGetAppCompatData"}
@@ -12,9 +12,9 @@
 {"/rva":87392,"/size":144,"/vaddr":6442538336,"@id":"GetProcessAffinityMask"}
 {"/rva":243920,"/size":0,"/vaddr":6442694864,"@id":"GetProcessHeaps"}
 {"/rva":105216,"/size":64,"/vaddr":6442556160,"@id":"SetThreadExecutionState"}
-{"/rva":703859,"/size":0,"/vaddr":6443154803,"@id":"SleepConditionVariableCS"}
+{"/rva":704019,"/size":0,"/vaddr":6443154963,"@id":"SleepConditionVariableCS"}
 {"/rva":104384,"/size":0,"/vaddr":6442555328,"@id":"TerminateProcess"}
 {"/rva":550680,"/size":0,"/vaddr":6443001624,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":543328,"/size":0,"/vaddr":6442994272,"@id":"__imp_LoadLibraryW"}
 {"/rva":550184,"/size":0,"/vaddr":6443001128,"@id":"__imp_RtlWerpReportException"}
-{"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__real@4050533333333333"}
+{"/rva":620896,"/size":0,"/vaddr":6443071840,"@id":"__real@4050533333333333"}

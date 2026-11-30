@@ -1,7 +1,7 @@
-{"/rva":568112,"/size":0,"/vaddr":6443019056,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
-{"/rva":612288,"/size":0,"/vaddr":6443063232,"@id":"??_C@_0BP@DBMPHPCB@Can?8t?5convert?5tag?5ref?5trParent@"}
-{"/rva":603344,"/size":0,"/vaddr":6443054288,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
-{"/rva":616240,"/size":0,"/vaddr":6443067184,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":567992,"/size":0,"/vaddr":6443018936,"@id":"??_C@_0BJ@MNECNDBL@SdbpGetNextIndexedRecord@"}
+{"/rva":612416,"/size":0,"/vaddr":6443063360,"@id":"??_C@_0BP@DBMPHPCB@Can?8t?5convert?5tag?5ref?5trParent@"}
+{"/rva":603472,"/size":0,"/vaddr":6443054416,"@id":"??_C@_0EN@DKEABMJJ@NtQueryValueKey?5failed?5to?5get?5r@"}
+{"/rva":616480,"/size":0,"/vaddr":6443067424,"@id":"??_C@_1LG@BFHGLIHL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":471908,"/size":188,"/vaddr":6442922852,"@id":"CompatCacheRemoveExe"}
 {"/rva":89312,"/size":32,"/vaddr":6442540256,"@id":"CreateFileMappingWStub"}
 {"/rva":125376,"/size":32,"/vaddr":6442576320,"@id":"GetLocaleInfoAStub"}
@@ -11,11 +11,11 @@
 {"/rva":11376,"/size":132,"/vaddr":6442462320,"@id":"IsValidGregorianMonthAndDay"}
 {"/rva":245888,"/size":0,"/vaddr":6442696832,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/rva":134384,"/size":16,"/vaddr":6442585328,"@id":"SetConsoleMode"}
-{"/rva":706548,"/size":0,"/vaddr":6443157492,"@id":"WakeAllConditionVariable"}
+{"/rva":706708,"/size":0,"/vaddr":6443157652,"@id":"WakeAllConditionVariable"}
 {"/rva":762668,"/size":0,"/vaddr":6443213612,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
-{"/rva":709040,"/size":0,"/vaddr":6443159984,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":709200,"/size":0,"/vaddr":6443160144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":551016,"/size":0,"/vaddr":6443001960,"@id":"__guard_fids_table"}
 {"/rva":539992,"/size":0,"/vaddr":6442990936,"@id":"__imp_GetTargetPlatformContext"}
 {"/rva":545992,"/size":0,"/vaddr":6442996936,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":548824,"/size":0,"/vaddr":6442999768,"@id":"__imp_RtlCompactHeap"}
-{"/rva":620640,"/size":0,"/vaddr":6443071584,"@id":"__real@403c000000000000"}
+{"/rva":620800,"/size":0,"/vaddr":6443071744,"@id":"__real@403c000000000000"}

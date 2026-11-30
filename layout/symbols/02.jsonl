@@ -1,9 +1,9 @@
-{"/rva":612728,"/size":0,"/vaddr":6443063672,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":611656,"/size":0,"/vaddr":6443062600,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
-{"/rva":618720,"/size":0,"/vaddr":6443069664,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
-{"/rva":595608,"/size":0,"/vaddr":6443046552,"@id":"??_C@_0DI@INPCKCCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5done?5@"}
-{"/rva":569008,"/size":0,"/vaddr":6443019952,"@id":"??_C@_1CA@PGNOOACL@?$AAS?$AAB?$AA_?$AAE?$AAN?$AAA?$AAB?$AAL?$AAE?$AA_?$AAT?$AAR?$AAA?$AAC?$AAE@"}
-{"/rva":591496,"/size":0,"/vaddr":6443042440,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
+{"/rva":612928,"/size":0,"/vaddr":6443063872,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
+{"/rva":611784,"/size":0,"/vaddr":6443062728,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":618824,"/size":0,"/vaddr":6443069768,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
+{"/rva":595736,"/size":0,"/vaddr":6443046680,"@id":"??_C@_0DI@INPCKCCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5done?5@"}
+{"/rva":569024,"/size":0,"/vaddr":6443019968,"@id":"??_C@_1CA@PGNOOACL@?$AAS?$AAB?$AA_?$AAE?$AAN?$AAA?$AAB?$AAL?$AAE?$AA_?$AAT?$AAR?$AAA?$AAC?$AAE@"}
+{"/rva":591624,"/size":0,"/vaddr":6443042568,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
 {"/rva":345424,"/size":76,"/vaddr":6442796368,"@id":"?NormalizeLongitude@Longitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":241328,"/size":0,"/vaddr":6442692272,"@id":"BaseInitAppcompatCacheSupport"}
 {"/rva":423088,"/size":128,"/vaddr":6442874032,"@id":"FindVolumeMountPointClose"}
@@ -17,7 +17,7 @@
 {"/rva":80880,"/size":0,"/vaddr":6442531824,"@id":"VirtualAlloc"}
 {"/procedure_size":135,"/rva":464044,"/size":135,"/vaddr":6442914988,"@id":"WerpHeapGetBlockFromFreeList"}
 {"/rva":147892,"/size":139,"/vaddr":6442598836,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":709940,"/size":0,"/vaddr":6443160884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
+{"/rva":710100,"/size":0,"/vaddr":6443161044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
 {"/rva":545112,"/size":0,"/vaddr":6442996056,"@id":"__imp_QueryProcessAffinityUpdateMode"}
 {"/rva":548520,"/size":0,"/vaddr":6442999464,"@id":"__imp_RtlEqualSid"}
 {"/rva":540216,"/size":0,"/vaddr":6442991160,"@id":"__imp_SetFileApisToANSI"}

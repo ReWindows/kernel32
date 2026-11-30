@@ -1,7 +1,7 @@
 {"/rva":565136,"/size":0,"/vaddr":6443016080,"@id":"??_C@_0CA@OPLIPDLF@Unable?5to?5open?5main?5database?5?$CFS@"}
-{"/rva":598264,"/size":0,"/vaddr":6443049208,"@id":"??_C@_0CJ@PBABKOJK@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5bloc@"}
+{"/rva":598392,"/size":0,"/vaddr":6443049336,"@id":"??_C@_0CJ@PBABKOJK@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5bloc@"}
 {"/rva":561768,"/size":0,"/vaddr":6443012712,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs@"}
-{"/rva":609472,"/size":0,"/vaddr":6443060416,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":609600,"/size":0,"/vaddr":6443060544,"@id":"??_C@_1DI@IKFJEGJK@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":54852,"/size":152,"/vaddr":6442505796,"@id":"BaseDllGetVariableName"}
 {"/procedure_size":40,"/rva":150997,"/size":40,"/vaddr":6442601941,"@id":"BaseDllMapResourceIdA$fin$0"}
 {"/rva":242432,"/size":32,"/vaddr":6442693376,"@id":"EnumCalendarInfoExWStub"}
@@ -11,7 +11,7 @@
 {"/rva":441424,"/size":112,"/vaddr":6442892368,"@id":"SetConsoleCursorMode"}
 {"/rva":134976,"/size":16,"/vaddr":6442585920,"@id":"WriteConsoleOutputA"}
 {"/rva":277744,"/size":64,"/vaddr":6442728688,"@id":"ZombifyActCtxWorker"}
-{"/rva":710460,"/size":0,"/vaddr":6443161404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-2"}
+{"/rva":710620,"/size":0,"/vaddr":6443161564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-2"}
 {"/rva":545008,"/size":0,"/vaddr":6442995952,"@id":"__imp_GetExitCodeThread"}
 {"/rva":543808,"/size":0,"/vaddr":6442994752,"@id":"__imp_GetNLSVersionEx"}
 {"/rva":545616,"/size":0,"/vaddr":6442996560,"@id":"__imp_K32QueryWorkingSetEx"}

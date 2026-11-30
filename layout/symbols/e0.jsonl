@@ -1,8 +1,8 @@
-{"/rva":566784,"/size":0,"/vaddr":6443017728,"@id":"??_C@_0BJ@DNLNEGPF@Failed?5to?5open?5file?5?$FL?$CFx?$FN@"}
-{"/rva":618568,"/size":0,"/vaddr":6443069512,"@id":"??_C@_0CE@OCPNAOBE@Failed?5to?5check?5MATCHING_TEXT?5e@"}
-{"/rva":591820,"/size":0,"/vaddr":6443042764,"@id":"??_C@_15OAPFCFOO@?$AA?4?$AA_@"}
-{"/rva":589760,"/size":0,"/vaddr":6443040704,"@id":"??_C@_1BC@HBNOIGIO@?$AAD?$AAn?$AAs?$AAc?$AAa?$AAc?$AAh?$AAe@"}
-{"/rva":571176,"/size":0,"/vaddr":6443022120,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":566840,"/size":0,"/vaddr":6443017784,"@id":"??_C@_0BJ@DNLNEGPF@Failed?5to?5open?5file?5?$FL?$CFx?$FN@"}
+{"/rva":618784,"/size":0,"/vaddr":6443069728,"@id":"??_C@_0CE@OCPNAOBE@Failed?5to?5check?5MATCHING_TEXT?5e@"}
+{"/rva":591948,"/size":0,"/vaddr":6443042892,"@id":"??_C@_15OAPFCFOO@?$AA?4?$AA_@"}
+{"/rva":589888,"/size":0,"/vaddr":6443040832,"@id":"??_C@_1BC@HBNOIGIO@?$AAD?$AAn?$AAs?$AAc?$AAa?$AAc?$AAh?$AAe@"}
+{"/rva":571192,"/size":0,"/vaddr":6443022136,"@id":"??_C@_1DG@NGKIBMLA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":68328,"/size":60,"/vaddr":6442519272,"@id":"BaseDllAppendStringToResultBuffer"}
 {"/rva":135152,"/size":16,"/vaddr":6442586096,"@id":"GetConsoleAliasExesLengthA"}
 {"/rva":276000,"/size":48,"/vaddr":6442726944,"@id":"GetTapeStatus"}
@@ -10,9 +10,9 @@
 {"/rva":251936,"/size":672,"/vaddr":6442702880,"@id":"LZRead"}
 {"/rva":245632,"/size":32,"/vaddr":6442696576,"@id":"PssQuerySnapshotStub"}
 {"/rva":247360,"/size":32,"/vaddr":6442698304,"@id":"RegSaveKeyExWStub"}
-{"/rva":704050,"/size":0,"/vaddr":6443154994,"@id":"StartThreadpoolIo"}
+{"/rva":704210,"/size":0,"/vaddr":6443155154,"@id":"StartThreadpoolIo"}
 {"/rva":248848,"/size":32,"/vaddr":6442699792,"@id":"VerifyScriptsStub"}
-{"/rva":710520,"/size":0,"/vaddr":6443161464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-1-0"}
+{"/rva":710680,"/size":0,"/vaddr":6443161624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-1-0"}
 {"/rva":543800,"/size":0,"/vaddr":6442994744,"@id":"__imp_EnumSystemLocalesW"}
 {"/rva":541000,"/size":0,"/vaddr":6442991944,"@id":"__imp_GetLargestConsoleWindowSize"}
 {"/rva":546008,"/size":0,"/vaddr":6442996952,"@id":"__imp_RegOpenUserClassesRoot"}

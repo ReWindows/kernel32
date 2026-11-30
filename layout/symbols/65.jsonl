@@ -1,6 +1,6 @@
-{"/rva":609984,"/size":0,"/vaddr":6443060928,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
-{"/rva":617760,"/size":0,"/vaddr":6443068704,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
-{"/rva":597096,"/size":0,"/vaddr":6443048040,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":610112,"/size":0,"/vaddr":6443061056,"@id":"??_C@_0CD@HDIACEIF@AslStringAnsiToUnicode?5failed?5?$FL@"}
+{"/rva":617832,"/size":0,"/vaddr":6443068776,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5archite@"}
+{"/rva":597224,"/size":0,"/vaddr":6443048168,"@id":"??_C@_0DO@JBBOPJHE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":226768,"/size":0,"/vaddr":6442677712,"@id":"BaseDumpAppcompatCacheWorker"}
 {"/rva":134144,"/size":16,"/vaddr":6442585088,"@id":"ClosePseudoConsole"}
 {"/rva":307872,"/size":288,"/vaddr":6442758816,"@id":"ConvertCalDateTimeToSystemTime"}
@@ -12,7 +12,7 @@
 {"/rva":436660,"/size":1260,"/vaddr":6442887604,"@id":"TermsrvPutSyncTime"}
 {"/rva":437968,"/size":48,"/vaddr":6442888912,"@id":"TermsrvSyncUserIniFileExt"}
 {"/rva":133328,"/size":16,"/vaddr":6442584272,"@id":"UnlockFile"}
-{"/rva":710500,"/size":0,"/vaddr":6443161444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
+{"/rva":710660,"/size":0,"/vaddr":6443161604,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
 {"/rva":546352,"/size":0,"/vaddr":6442997296,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":548184,"/size":0,"/vaddr":6442999128,"@id":"__imp_RtlQueryPackageClaims"}
 {"/rva":542296,"/size":0,"/vaddr":6442993240,"@id":"__imp_SetFileTime"}
@@ -20,6 +20,6 @@
 {"/rva":544856,"/size":0,"/vaddr":6442995800,"@id":"__imp_SetThreadPriority"}
 {"/rva":543576,"/size":0,"/vaddr":6442994520,"@id":"__imp_SetThreadUILanguage"}
 {"/rva":547992,"/size":0,"/vaddr":6442998936,"@id":"__imp_wcsncmp"}
-{"/rva":620832,"/size":0,"/vaddr":6443071776,"@id":"__real@405b800000000000"}
+{"/rva":620992,"/size":0,"/vaddr":6443071936,"@id":"__real@405b800000000000"}
 {"/rva":131128,"/size":12,"/vaddr":6442582072,"@id":"strncmp"}
 {"/rva":542696,"/size":0,"/vaddr":6442993640,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

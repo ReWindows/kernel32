@@ -1,8 +1,8 @@
-{"/rva":582424,"/size":0,"/vaddr":6443033368,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
-{"/rva":612424,"/size":0,"/vaddr":6443063368,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
-{"/rva":594576,"/size":0,"/vaddr":6443045520,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
-{"/rva":608880,"/size":0,"/vaddr":6443059824,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
-{"/rva":570856,"/size":0,"/vaddr":6443021800,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
+{"/rva":582552,"/size":0,"/vaddr":6443033496,"@id":"??_C@_08KKLNHINJ@OCTS?$DNOFF@"}
+{"/rva":612552,"/size":0,"/vaddr":6443063496,"@id":"??_C@_0CO@EEHKEPJG@TagID?50x?$CFX?0?5Tag?50x?$CFX?5not?5of?5the@"}
+{"/rva":594704,"/size":0,"/vaddr":6443045648,"@id":"??_C@_0DI@OMBCCHIA@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpGetH@"}
+{"/rva":609008,"/size":0,"/vaddr":6443059952,"@id":"??_C@_1BO@DAFANMIE@?$AAL?$AAe?$AAg?$AAa?$AAl?$AAC?$AAo?$AAp?$AAy?$AAr?$AAi?$AAg?$AAh?$AAt@"}
+{"/rva":570872,"/size":0,"/vaddr":6443021816,"@id":"??_C@_1M@ELMJBOIA@?$AAC?$AAa?$AAc?$AAh?$AAe@"}
 {"/rva":337616,"/size":104,"/vaddr":6442788560,"@id":"AdjustPersianDays"}
 {"/rva":241040,"/size":32,"/vaddr":6442691984,"@id":"AllocateUserPhysicalPagesStub"}
 {"/rva":392536,"/size":152,"/vaddr":6442843480,"@id":"BackupWriteTxFsData"}
@@ -10,7 +10,7 @@
 {"/rva":134512,"/size":16,"/vaddr":6442585456,"@id":"GenerateConsoleCtrlEvent"}
 {"/rva":133872,"/size":16,"/vaddr":6442584816,"@id":"GetSystemWow64DirectoryA"}
 {"/rva":271584,"/size":48,"/vaddr":6442722528,"@id":"GetUmsSystemThreadInformation"}
-{"/rva":688554,"/size":0,"/vaddr":6443139498,"@id":"HeapReAlloc"}
+{"/rva":688714,"/size":0,"/vaddr":6443139658,"@id":"HeapReAlloc"}
 {"/rva":158704,"/size":0,"/vaddr":6442609648,"@id":"IsNormalizedString"}
 {"/rva":78480,"/size":32,"/vaddr":6442529424,"@id":"LCMapStringWStub"}
 {"/rva":251504,"/size":240,"/vaddr":6442702448,"@id":"LZOpenFileA"}
@@ -19,7 +19,7 @@
 {"/rva":245728,"/size":32,"/vaddr":6442696672,"@id":"PssWalkMarkerTell"}
 {"/rva":134704,"/size":16,"/vaddr":6442585648,"@id":"ReadConsoleOutputCharacterW"}
 {"/rva":131952,"/size":16,"/vaddr":6442582896,"@id":"ResetEvent"}
-{"/rva":698410,"/size":0,"/vaddr":6443149354,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":698570,"/size":0,"/vaddr":6443149514,"@id":"ResolveDelayLoadedAPI"}
 {"/procedure_size":22,"/rva":150708,"/size":22,"/vaddr":6442601652,"@id":"SdbInitDatabaseEx$filt$1"}
 {"/rva":13648,"/size":64,"/vaddr":6442464592,"@id":"UnregisterWait"}
 {"/rva":159664,"/size":32,"/vaddr":6442610608,"@id":"VirtualFreeExStub"}

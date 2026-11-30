@@ -1,6 +1,6 @@
-{"/rva":568056,"/size":0,"/vaddr":6443019000,"@id":"??_C@_0DD@LMANNPAC@Failed?5to?5get?5pointer?5to?5the?5in@"}
+{"/rva":568088,"/size":0,"/vaddr":6443019032,"@id":"??_C@_0DD@LMANNPAC@Failed?5to?5get?5pointer?5to?5the?5in@"}
 {"/rva":564704,"/size":0,"/vaddr":6443015648,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":601760,"/size":0,"/vaddr":6443052704,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
+{"/rva":601888,"/size":0,"/vaddr":6443052832,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":335456,"/size":80,"/vaddr":6442786400,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
 {"/rva":374636,"/size":356,"/vaddr":6442825580,"@id":"BaseRemoveAltNetBiosName"}
 {"/rva":393336,"/size":184,"/vaddr":6442844280,"@id":"BaseRevertToSelf"}
@@ -11,13 +11,13 @@
 {"/rva":132720,"/size":16,"/vaddr":6442583664,"@id":"GetFileInformationByHandle"}
 {"/rva":105568,"/size":32,"/vaddr":6442556512,"@id":"GlobalReAllocStub"}
 {"/rva":4528,"/size":0,"/vaddr":6442455472,"@id":"HeapValidate"}
-{"/rva":689735,"/size":0,"/vaddr":6443140679,"@id":"InterlockedPushEntrySList"}
+{"/rva":689895,"/size":0,"/vaddr":6443140839,"@id":"InterlockedPushEntrySList"}
 {"/rva":161984,"/size":144,"/vaddr":6442612928,"@id":"IsBadWritePtr"}
-{"/rva":693835,"/size":0,"/vaddr":6443144779,"@id":"PackageFamilyNameFromId"}
+{"/rva":693995,"/size":0,"/vaddr":6443144939,"@id":"PackageFamilyNameFromId"}
 {"/rva":245824,"/size":32,"/vaddr":6442696768,"@id":"PssWalkSnapshotStub"}
 {"/rva":141232,"/size":636,"/vaddr":6442592176,"@id":"SdbpGetFileTimestamp"}
 {"/rva":236880,"/size":32,"/vaddr":6442687824,"@id":"SetMessageWaitingIndicator"}
-{"/rva":702980,"/size":0,"/vaddr":6443153924,"@id":"SetThreadSelectedCpuSets"}
+{"/rva":703140,"/size":0,"/vaddr":6443154084,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":434752,"/size":44,"/vaddr":6442885696,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":547472,"/size":0,"/vaddr":6442998416,"@id":"__imp_CopyContext"}
 {"/rva":542392,"/size":0,"/vaddr":6442993336,"@id":"__imp_GetVolumeInformationW"}

@@ -1,12 +1,12 @@
-{"/rva":591352,"/size":0,"/vaddr":6443042296,"@id":"??_C@_0BG@BNFLFPPJ@TermsrvSetKeySecurity@"}
+{"/rva":591480,"/size":0,"/vaddr":6443042424,"@id":"??_C@_0BG@BNFLFPPJ@TermsrvSetKeySecurity@"}
 {"/rva":564632,"/size":0,"/vaddr":6443015576,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":618016,"/size":0,"/vaddr":6443068960,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
-{"/rva":582064,"/size":0,"/vaddr":6443033008,"@id":"??_C@_15DOHNAJB@?$AA?9?$AAw@"}
+{"/rva":618096,"/size":0,"/vaddr":6443069040,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
+{"/rva":582192,"/size":0,"/vaddr":6443033136,"@id":"??_C@_15DOHNAJB@?$AA?9?$AAw@"}
 {"/rva":563712,"/size":0,"/vaddr":6443014656,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":559936,"/size":0,"/vaddr":6443010880,"@id":"??_C@_1CI@DMCBFJDF@?$AAQ?$AAU?$AAI?$AAR?$AAK?$AAS?$AA_?$AAF?$AAO?$AAR?$AAC?$AAE?$AA_?$AAR?$AAE@"}
 {"/rva":336100,"/size":120,"/vaddr":6442787044,"@id":"?FixedFromPersian@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@HHH@Z"}
 {"/rva":366124,"/size":124,"/vaddr":6442817068,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
-{"/rva":669604,"/size":0,"/vaddr":6443120548,"@id":"BuildIoRingFlushFile"}
+{"/rva":669764,"/size":0,"/vaddr":6443120708,"@id":"BuildIoRingFlushFile"}
 {"/rva":408640,"/size":880,"/vaddr":6442859584,"@id":"CreateActCtxA"}
 {"/rva":242240,"/size":0,"/vaddr":6442693184,"@id":"DebugBreak"}
 {"/rva":243568,"/size":32,"/vaddr":6442694512,"@id":"GetEraNameCountedStringStub"}
@@ -17,7 +17,7 @@
 {"/rva":245008,"/size":0,"/vaddr":6442695952,"@id":"K32GetMappedFileNameA"}
 {"/rva":101376,"/size":0,"/vaddr":6442552320,"@id":"K32GetProcessImageFileNameW"}
 {"/rva":133792,"/size":16,"/vaddr":6442584736,"@id":"SetCommState"}
-{"/rva":760420,"/size":0,"/vaddr":6443211364,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
+{"/rva":760412,"/size":0,"/vaddr":6443211356,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
 {"/rva":548848,"/size":0,"/vaddr":6442999792,"@id":"__imp_NtOpenFile"}
 {"/rva":548608,"/size":0,"/vaddr":6442999552,"@id":"__imp_NtOpenKey"}
 {"/rva":548584,"/size":0,"/vaddr":6442999528,"@id":"__imp_NtSetInformationThread"}

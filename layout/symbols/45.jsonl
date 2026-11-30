@@ -1,5 +1,5 @@
-{"/rva":605808,"/size":0,"/vaddr":6443056752,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr@"}
-{"/rva":566568,"/size":0,"/vaddr":6443017512,"@id":"??_C@_0CJ@MEMBDIHF@Failed?5to?5allocate?5or?5convert?5s@"}
+{"/rva":605936,"/size":0,"/vaddr":6443056880,"@id":"??_C@_0BF@NIHLFCGF@AslGuidToString_UStr@"}
+{"/rva":566640,"/size":0,"/vaddr":6443017584,"@id":"??_C@_0CJ@MEMBDIHF@Failed?5to?5allocate?5or?5convert?5s@"}
 {"/rva":102480,"/size":0,"/vaddr":6442553424,"@id":"AreFileApisANSI"}
 {"/rva":501776,"/size":568,"/vaddr":6442952720,"@id":"AslpFileQueryVersionString"}
 {"/rva":10064,"/size":32,"/vaddr":6442461008,"@id":"GetCurrentThreadId"}
@@ -7,14 +7,14 @@
 {"/rva":159120,"/size":32,"/vaddr":6442610064,"@id":"QueryMemoryResourceNotificationStub"}
 {"/rva":761336,"/size":0,"/vaddr":6443212280,"@id":"QuirksEtwProvider"}
 {"/rva":761344,"/size":0,"/vaddr":6443212288,"@id":"QuirksTableCS"}
-{"/rva":698965,"/size":0,"/vaddr":6443149909,"@id":"RtlZeroMemory"}
+{"/rva":699125,"/size":0,"/vaddr":6443150069,"@id":"RtlZeroMemory"}
 {"/rva":61872,"/size":180,"/vaddr":6442512816,"@id":"SdbGetTagDataSize"}
 {"/rva":247968,"/size":0,"/vaddr":6442698912,"@id":"SetComputerNameEx2W"}
 {"/rva":440208,"/size":160,"/vaddr":6442891152,"@id":"SetConsoleKeyShortcuts"}
-{"/rva":709460,"/size":0,"/vaddr":6443160404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":709620,"/size":0,"/vaddr":6443160564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"__imp_CopyFileExW"}
 {"/rva":543560,"/size":0,"/vaddr":6442994504,"@id":"__imp_GetUserDefaultLangID"}
 {"/rva":548544,"/size":0,"/vaddr":6442999488,"@id":"__imp_RtlFormatCurrentUserKeyPath"}
 {"/rva":550072,"/size":0,"/vaddr":6443001016,"@id":"__imp_strcat_s"}
-{"/rva":620400,"/size":0,"/vaddr":6443071344,"@id":"__real@3f42ad81adea8976"}
+{"/rva":620560,"/size":0,"/vaddr":6443071504,"@id":"__real@3f42ad81adea8976"}
 {"/rva":761944,"/size":0,"/vaddr":6443212888,"@id":"g_wil_details_pfnFeatureLoggingHook"}

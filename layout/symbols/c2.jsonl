@@ -1,5 +1,5 @@
-{"/rva":582768,"/size":0,"/vaddr":6443033712,"@id":"??_C@_0EH@BAKPGMKK@SXS?3?5?$CFs?$CI?$CJ?5ACTCTX_FLAG_RESOURCE_@"}
-{"/rva":596384,"/size":0,"/vaddr":6443047328,"@id":"??_C@_0FK@JPLPDOJO@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
+{"/rva":582896,"/size":0,"/vaddr":6443033840,"@id":"??_C@_0EH@BAKPGMKK@SXS?3?5?$CFs?$CI?$CJ?5ACTCTX_FLAG_RESOURCE_@"}
+{"/rva":596512,"/size":0,"/vaddr":6443047456,"@id":"??_C@_0FK@JPLPDOJO@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
 {"/rva":560496,"/size":0,"/vaddr":6443011440,"@id":"??_C@_1CM@IJAENAFF@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?2@"}
 {"/rva":474140,"/size":180,"/vaddr":6442925084,"@id":"AslRegistryOpenSubKey"}
 {"/rva":75104,"/size":128,"/vaddr":6442526048,"@id":"BaseThreadInitThunk"}
@@ -9,9 +9,9 @@
 {"/rva":158016,"/size":32,"/vaddr":6442608960,"@id":"FoldStringWStub"}
 {"/procedure_size":72,"/rva":151314,"/size":72,"/vaddr":6442602258,"@id":"GetVolumePathNameA$fin$0"}
 {"/rva":416912,"/size":256,"/vaddr":6442867856,"@id":"Heap32ListNext"}
-{"/rva":690349,"/size":0,"/vaddr":6443141293,"@id":"IsProcessCritical"}
-{"/rva":693892,"/size":0,"/vaddr":6443144836,"@id":"PackageFullNameFromId"}
-{"/rva":695180,"/size":0,"/vaddr":6443146124,"@id":"QueryIoRingCapabilities"}
+{"/rva":690509,"/size":0,"/vaddr":6443141453,"@id":"IsProcessCritical"}
+{"/rva":694052,"/size":0,"/vaddr":6443144996,"@id":"PackageFullNameFromId"}
+{"/rva":695340,"/size":0,"/vaddr":6443146284,"@id":"QueryIoRingCapabilities"}
 {"/rva":246080,"/size":0,"/vaddr":6442697024,"@id":"ReadDirectoryChangesExW"}
 {"/rva":95216,"/size":48,"/vaddr":6442546160,"@id":"TermsrvDeleteValue"}
 {"/rva":760544,"/size":0,"/vaddr":6443211488,"@id":"TimerData"}

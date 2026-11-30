@@ -1,5 +1,5 @@
-{"/rva":607200,"/size":0,"/vaddr":6443058144,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
-{"/rva":580576,"/size":0,"/vaddr":6443031520,"@id":"??_C@_0N@LBNCJJHP@NullsoftInst@"}
+{"/rva":607328,"/size":0,"/vaddr":6443058272,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5fail@"}
+{"/rva":580704,"/size":0,"/vaddr":6443031648,"@id":"??_C@_0N@LBNCJJHP@NullsoftInst@"}
 {"/rva":135808,"/size":133,"/vaddr":6442586752,"@id":"ActivatePackageVirtualizationContext"}
 {"/rva":503180,"/size":180,"/vaddr":6442954124,"@id":"AslpFileVerStringBlockGetValue"}
 {"/procedure_size":33,"/rva":253057,"/size":33,"/vaddr":6442704001,"@id":"CommConfigDialogA$fin$0"}
@@ -8,7 +8,7 @@
 {"/rva":93632,"/size":32,"/vaddr":6442544576,"@id":"GetSystemInfoStub"}
 {"/rva":68832,"/size":0,"/vaddr":6442519776,"@id":"GetTickCount64"}
 {"/rva":141868,"/size":1024,"/vaddr":6442592812,"@id":"SdbpGetManifestedMergeStubAlloc"}
-{"/rva":710240,"/size":0,"/vaddr":6443161184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
+{"/rva":710400,"/size":0,"/vaddr":6443161344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-1"}
 {"/rva":547504,"/size":0,"/vaddr":6442998448,"@id":"__imp_EnableProcessOptionalXStateFeatures"}
 {"/rva":548088,"/size":0,"/vaddr":6442999032,"@id":"__imp_RtlFindActivationContextSectionGuid"}
 {"/rva":545216,"/size":0,"/vaddr":6442996160,"@id":"__imp_SetThreadIdealProcessorEx"}

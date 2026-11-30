@@ -1,6 +1,6 @@
 {"/rva":561384,"/size":0,"/vaddr":6443012328,"@id":"??_C@_0BL@OFGAADAD@Flags?3?$CFd?$DL?5DatabasePath?3?$CFws@"}
-{"/rva":599168,"/size":0,"/vaddr":6443050112,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
-{"/rva":588248,"/size":0,"/vaddr":6443039192,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa@"}
+{"/rva":599296,"/size":0,"/vaddr":6443050240,"@id":"??_C@_0FF@DKBNGKOC@WER?1ReportFault?3?$CFu?3?5ERROR?5WerpB@"}
+{"/rva":588376,"/size":0,"/vaddr":6443039320,"@id":"??_C@_1CG@JMAFPDIG@?$AAP?$AAr?$AAe?$AAv?$AAe?$AAn?$AAt?$AAG?$AAe?$AAo?$AAI?$AAd?$AAC?$AAh?$AAa@"}
 {"/rva":299116,"/size":120,"/vaddr":6442750060,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
 {"/rva":539296,"/size":0,"/vaddr":6442990240,"@id":"BaseDotExeSuffixName"}
 {"/rva":241296,"/size":0,"/vaddr":6442692240,"@id":"BaseGetNamedObjectDirectory"}
@@ -8,7 +8,7 @@
 {"/rva":105152,"/size":32,"/vaddr":6442556096,"@id":"BasepPostSuccessAppXExtension"}
 {"/rva":131648,"/size":16,"/vaddr":6442582592,"@id":"CreateEventExA"}
 {"/rva":132320,"/size":16,"/vaddr":6442583264,"@id":"FindFirstChangeNotificationA"}
-{"/rva":680320,"/size":0,"/vaddr":6443131264,"@id":"GetCurrentPackageInfo"}
+{"/rva":680480,"/size":0,"/vaddr":6443131424,"@id":"GetCurrentPackageInfo"}
 {"/rva":69040,"/size":0,"/vaddr":6442519984,"@id":"GetQueuedCompletionStatus"}
 {"/rva":69888,"/size":0,"/vaddr":6442520832,"@id":"GetSystemTimeAsFileTime"}
 {"/rva":133008,"/size":16,"/vaddr":6442583952,"@id":"GetVolumeInformationW"}
@@ -21,7 +21,7 @@
 {"/rva":159440,"/size":32,"/vaddr":6442610384,"@id":"SearchPathWStub"}
 {"/rva":248448,"/size":32,"/vaddr":6442699392,"@id":"SetProcessWorkingSetSizeExStub"}
 {"/rva":351040,"/size":52,"/vaddr":6442801984,"@id":"SortCloseHandle"}
-{"/rva":583664,"/size":0,"/vaddr":6443034608,"@id":"StorageServerDisallowedHashes"}
+{"/rva":583792,"/size":0,"/vaddr":6443034736,"@id":"StorageServerDisallowedHashes"}
 {"/rva":134032,"/size":16,"/vaddr":6442584976,"@id":"SwitchToFiber"}
 {"/rva":434564,"/size":188,"/vaddr":6442885508,"@id":"TermsrvCheckIniSync"}
 {"/rva":132032,"/size":16,"/vaddr":6442582976,"@id":"WaitForMultipleObjectsEx"}

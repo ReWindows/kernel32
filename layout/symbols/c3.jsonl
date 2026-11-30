@@ -1,10 +1,10 @@
-{"/rva":581176,"/size":0,"/vaddr":6443032120,"@id":"??_C@_1BM@BNIFHOFD@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?9?$AAP?$AA?5?$AA?$CF?$AAw?$AAs@"}
-{"/rva":600480,"/size":0,"/vaddr":6443051424,"@id":"??_C@_1IG@PNACCAJH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":581304,"/size":0,"/vaddr":6443032248,"@id":"??_C@_1BM@BNIFHOFD@?$AA?$CF?$AAw?$AAs?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?9?$AAP?$AA?5?$AA?$CF?$AAw?$AAs@"}
+{"/rva":600608,"/size":0,"/vaddr":6443051552,"@id":"??_C@_1IG@PNACCAJH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":483236,"/size":256,"/vaddr":6442934180,"@id":"AslpPathWildcardFreeFindContext"}
 {"/rva":69488,"/size":304,"/vaddr":6442520432,"@id":"BasepProbeForDllManifest"}
 {"/rva":22464,"/size":812,"/vaddr":6442473408,"@id":"BasepQueryAppCompat"}
 {"/rva":242688,"/size":0,"/vaddr":6442693632,"@id":"EnumResourceNamesExA"}
-{"/rva":677464,"/size":0,"/vaddr":6443128408,"@id":"FlushProcessWriteBuffers"}
+{"/rva":677624,"/size":0,"/vaddr":6443128568,"@id":"FlushProcessWriteBuffers"}
 {"/rva":371160,"/size":188,"/vaddr":6442822104,"@id":"GetSystemWindowsDirectoryA"}
 {"/rva":132928,"/size":16,"/vaddr":6442583872,"@id":"GetTempPath2W"}
 {"/rva":104672,"/size":32,"/vaddr":6442555616,"@id":"RegSetValueExWStub"}
@@ -19,5 +19,5 @@
 {"/rva":545840,"/size":0,"/vaddr":6442996784,"@id":"__imp_RegDisablePredefinedCacheEx"}
 {"/rva":542320,"/size":0,"/vaddr":6442993264,"@id":"__imp_UnlockFileEx"}
 {"/rva":550256,"/size":0,"/vaddr":6443001200,"@id":"__imp_ZwOpenKey"}
-{"/rva":621544,"/size":0,"/vaddr":6443072488,"@id":"__real@40f0188ef3b645a2"}
+{"/rva":621704,"/size":0,"/vaddr":6443072648,"@id":"__real@40f0188ef3b645a2"}
 {"/rva":128848,"/size":64,"/vaddr":6442579792,"@id":"_lwrite"}

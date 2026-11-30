@@ -1,12 +1,12 @@
-{"/rva":611096,"/size":0,"/vaddr":6443062040,"@id":"??_C@_0CE@HKAOIBJK@CLR?5version?5string?5null?5or?5too?5@"}
-{"/rva":605592,"/size":0,"/vaddr":6443056536,"@id":"??_C@_0CG@LPADCGAM@RtlUnicodeStringCatString?5faile@"}
-{"/rva":608784,"/size":0,"/vaddr":6443059728,"@id":"??_C@_1BI@CJGIOPAN@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":611224,"/size":0,"/vaddr":6443062168,"@id":"??_C@_0CE@HKAOIBJK@CLR?5version?5string?5null?5or?5too?5@"}
+{"/rva":605720,"/size":0,"/vaddr":6443056664,"@id":"??_C@_0CG@LPADCGAM@RtlUnicodeStringCatString?5faile@"}
+{"/rva":608912,"/size":0,"/vaddr":6443059856,"@id":"??_C@_1BI@CJGIOPAN@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":472736,"/size":196,"/vaddr":6442923680,"@id":"AslDoesFileExistNtPath"}
 {"/rva":9824,"/size":32,"/vaddr":6442460768,"@id":"CheckRemoteDebuggerPresentStub"}
 {"/rva":98240,"/size":0,"/vaddr":6442549184,"@id":"FindActCtxSectionGuid"}
 {"/rva":313040,"/size":224,"/vaddr":6442763984,"@id":"GetCPInfoExA"}
 {"/rva":133680,"/size":16,"/vaddr":6442584624,"@id":"GetCommProperties"}
-{"/rva":680511,"/size":0,"/vaddr":6443131455,"@id":"GetCurrentProcessorNumber"}
+{"/rva":680671,"/size":0,"/vaddr":6443131615,"@id":"GetCurrentProcessorNumber"}
 {"/rva":102976,"/size":32,"/vaddr":6442553920,"@id":"GetLogicalProcessorInformationStub"}
 {"/procedure_size":94,"/rva":150810,"/size":94,"/vaddr":6442601754,"@id":"GetLongPathNameW$fin$0"}
 {"/rva":239728,"/size":16,"/vaddr":6442690672,"@id":"IsBadHugeWritePtr"}
@@ -26,7 +26,7 @@
 {"/rva":549856,"/size":0,"/vaddr":6443000800,"@id":"__imp_NtQuerySystemInformationEx"}
 {"/rva":545048,"/size":0,"/vaddr":6442995992,"@id":"__imp_QueueUserAPC"}
 {"/rva":550632,"/size":0,"/vaddr":6443001576,"@id":"__imp_wcscmp"}
-{"/rva":620624,"/size":0,"/vaddr":6443071568,"@id":"__real@4039000000000000"}
-{"/rva":620680,"/size":0,"/vaddr":6443071624,"@id":"__real@4043000000000000"}
+{"/rva":620784,"/size":0,"/vaddr":6443071728,"@id":"__real@4039000000000000"}
+{"/rva":620840,"/size":0,"/vaddr":6443071784,"@id":"__real@4043000000000000"}
 {"/rva":135814,"/size":0,"/vaddr":6442586758,"@id":"__tailMerge_ext_ms_win_packagevirtualizationcontext_l1_1_0_dll"}
 {"/rva":270984,"/size":44,"/vaddr":6442721928,"@id":"_tlgKeywordOn"}

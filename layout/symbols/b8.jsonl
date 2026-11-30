@@ -1,6 +1,6 @@
 {"/rva":294720,"/size":448,"/vaddr":6442745664,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS@@K@Z"}
-{"/rva":613720,"/size":0,"/vaddr":6443064664,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
-{"/rva":593264,"/size":0,"/vaddr":6443044208,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
+{"/rva":613896,"/size":0,"/vaddr":6443064840,"@id":"??_C@_0CB@BBOOADBN@Failed?5to?5read?5database?5id?50x?$CFl@"}
+{"/rva":593392,"/size":0,"/vaddr":6443044336,"@id":"??_C@_0DE@LDBKBPNH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Exceptio@"}
 {"/rva":348832,"/size":32,"/vaddr":6442799776,"@id":"?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":234544,"/size":64,"/vaddr":6442685488,"@id":"EnumResourceLanguagesA"}
 {"/procedure_size":55,"/rva":421226,"/size":55,"/vaddr":6442872170,"@id":"FindNextVolumeA$fin$0"}
@@ -11,11 +11,11 @@
 {"/rva":105664,"/size":0,"/vaddr":6442556608,"@id":"K32QueryWorkingSet"}
 {"/rva":245168,"/size":0,"/vaddr":6442696112,"@id":"LCMapStringA"}
 {"/procedure_size":36,"/rva":234410,"/size":36,"/vaddr":6442685354,"@id":"LocalHandle$fin$1"}
-{"/rva":582936,"/size":0,"/vaddr":6443033880,"@id":"ManifestDefaultName"}
+{"/rva":583064,"/size":0,"/vaddr":6443034008,"@id":"ManifestDefaultName"}
 {"/rva":5840,"/size":320,"/vaddr":6442456784,"@id":"Module32FirstW"}
-{"/rva":710020,"/size":0,"/vaddr":6443160964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":710180,"/size":0,"/vaddr":6443161124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":540112,"/size":0,"/vaddr":6442991056,"@id":"__imp_Internal_EnumDateFormats"}
 {"/rva":545584,"/size":0,"/vaddr":6442996528,"@id":"__imp_K32GetWsChangesEx"}
 {"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"__imp_SetConsoleHistoryInfo"}
-{"/rva":621056,"/size":0,"/vaddr":6443072000,"@id":"__real@406e5ccccccccccd"}
-{"/rva":621320,"/size":0,"/vaddr":6443072264,"@id":"__real@40ae660000000000"}
+{"/rva":621216,"/size":0,"/vaddr":6443072160,"@id":"__real@406e5ccccccccccd"}
+{"/rva":621480,"/size":0,"/vaddr":6443072424,"@id":"__real@40ae660000000000"}

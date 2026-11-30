@@ -1,14 +1,14 @@
 {"/rva":562848,"/size":0,"/vaddr":6443013792,"@id":"??_C@_0BA@JIDJAHPK@ClientProcessId@"}
-{"/rva":613640,"/size":0,"/vaddr":6443064584,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
+{"/rva":613784,"/size":0,"/vaddr":6443064728,"@id":"??_C@_0BL@NBLFIGNK@Can?8t?5read?5database?5header@"}
 {"/rva":565352,"/size":0,"/vaddr":6443016296,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
-{"/rva":588232,"/size":0,"/vaddr":6443039176,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
+{"/rva":588360,"/size":0,"/vaddr":6443039304,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
 {"/rva":299672,"/size":808,"/vaddr":6442750616,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
 {"/procedure_size":40,"/rva":494241,"/size":40,"/vaddr":6442945185,"@id":"AslpFileGetClrVersion$filt$0"}
 {"/rva":340960,"/size":136,"/vaddr":6442791904,"@id":"ConvertSystemTimeToHijriDateTimeEx"}
 {"/rva":128560,"/size":32,"/vaddr":6442579504,"@id":"DeleteBoundaryDescriptorStub"}
 {"/rva":244304,"/size":32,"/vaddr":6442695248,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":18756,"/size":368,"/vaddr":6442469700,"@id":"InternalFindAtom"}
-{"/rva":693515,"/size":0,"/vaddr":6443144459,"@id":"OpenState"}
+{"/rva":693675,"/size":0,"/vaddr":6443144619,"@id":"OpenState"}
 {"/rva":761172,"/size":0,"/vaddr":6443212116,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":144760,"/size":144,"/vaddr":6442595704,"@id":"SdbpBinarySearchFirst"}
 {"/rva":524672,"/size":68,"/vaddr":6442975616,"@id":"SdbpCheckUptoVersion"}
@@ -23,4 +23,4 @@
 {"/rva":548208,"/size":0,"/vaddr":6442999152,"@id":"__imp_RtlActivateActivationContext"}
 {"/rva":548712,"/size":0,"/vaddr":6442999656,"@id":"__imp_RtlInitAnsiStringEx"}
 {"/rva":541688,"/size":0,"/vaddr":6442992632,"@id":"__imp_SetErrorMode"}
-{"/rva":620464,"/size":0,"/vaddr":6443071408,"@id":"__real@4008000000000000"}
+{"/rva":620624,"/size":0,"/vaddr":6443071568,"@id":"__real@4008000000000000"}

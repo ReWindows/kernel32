@@ -1,8 +1,8 @@
 {"/rva":563896,"/size":0,"/vaddr":6443014840,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams@"}
-{"/rva":594520,"/size":0,"/vaddr":6443045464,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":614528,"/size":0,"/vaddr":6443065472,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
-{"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
-{"/rva":580592,"/size":0,"/vaddr":6443031536,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
+{"/rva":594648,"/size":0,"/vaddr":6443045592,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
+{"/rva":614736,"/size":0,"/vaddr":6443065680,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
+{"/rva":619344,"/size":0,"/vaddr":6443070288,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
+{"/rva":580720,"/size":0,"/vaddr":6443031664,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
 {"/rva":500148,"/size":528,"/vaddr":6442951092,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/rva":104064,"/size":0,"/vaddr":6442555008,"@id":"BaseIsAppcompatInfrastructureDisabled"}
 {"/rva":760912,"/size":0,"/vaddr":6443211856,"@id":"BaseWindowsSys32x86Directory"}
@@ -21,4 +21,4 @@
 {"/rva":541584,"/size":0,"/vaddr":6442992528,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":544016,"/size":0,"/vaddr":6442994960,"@id":"__imp_OpenFileMappingW"}
 {"/rva":549880,"/size":0,"/vaddr":6443000824,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":621488,"/size":0,"/vaddr":6443072432,"@id":"__real@40e193ed16411f85"}
+{"/rva":621648,"/size":0,"/vaddr":6443072592,"@id":"__real@40e193ed16411f85"}
