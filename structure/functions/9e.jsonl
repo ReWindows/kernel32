@@ -1,1 +1,6 @@
-{"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily","GetPackagesByPackageFamily_Forwarder"]}
+{"@id":"AslRegistryOpenKey_UStr","symbol_ids":["AslRegistryOpenKey_UStr"]}
+{"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
+{"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent","CheckRemoteDebuggerPresentStub"]}
+{"@id":"Feature_DoYouCopyFix__private_IsEnabledFallback","symbol_ids":["Feature_DoYouCopyFix__private_IsEnabledFallback"]}
+{"@id":"SetConsoleCP","symbol_ids":["SetConsoleCP"]}
+{"@id":"VirtualProtect","symbol_ids":["VirtualProtect","VirtualProtectStub"]}
