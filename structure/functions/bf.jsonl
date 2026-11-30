@@ -1,0 +1,12 @@
+{"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"]}
+{"@id":"BeginUpdateResourceA","symbol_ids":["BeginUpdateResourceA"]}
+{"@id":"CompatCacheLookupExe","symbol_ids":["CompatCacheLookupExe"]}
+{"@id":"CreateWaitableTimerA","symbol_ids":["CreateWaitableTimerA"]}
+{"@id":"DisconnectNamedPipe","symbol_ids":["DisconnectNamedPipe","DisconnectNamedPipeStub"]}
+{"@id":"GetSystemTimes","symbol_ids":["GetSystemTimes","GetSystemTimesStub"]}
+{"@id":"InitializeSortInfo","symbol_ids":["InitializeSortInfo"]}
+{"@id":"LookupSortIdInfo","symbol_ids":["LookupSortIdInfo"]}
+{"@id":"ReadFile","symbol_ids":["ReadFile"]}
+{"@id":"SdbpOpenDatabaseInMemory","symbol_ids":["SdbpOpenDatabaseInMemory"]}
+{"@id":"SetThreadAffinityMask","symbol_ids":["SetThreadAffinityMask"]}
+{"@id":"WerUnregisterRuntimeExceptionModuleWorker","symbol_ids":["WerUnregisterRuntimeExceptionModuleWorker"]}

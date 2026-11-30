@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6326,"/size":14,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305392,"/size":208,"@id":"?AddMonths@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443448,"/size":472,"@id":"AslpFileGetClrVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471872,"/size":84,"@id":"BasepGetNameFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106792,"/size":340,"@id":"BasepGetValueFromReg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139232,"/size":16,"@id":"CreateSemaphoreW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126264,"/size":200,"@id":"GetGraphemeStartPositions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364640,"/size":16,"@id":"GetProfileSectionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114352,"/size":16,"@id":"GetStdHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146544,"/size":29,"@id":"GlobalUnlock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126256,"/size":8,"@id":"HeapDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226096,"/size":16,"@id":"NeedCurrentDirectoryForExePathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138630,"/size":6,"@id":"__C_specific_handler"}

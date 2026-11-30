@@ -1,3 +1,13 @@
-{"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"??_C@_1FC@NKFEMAHM@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":67878,"/size":0,"/vaddr":6442518822,"@id":"K32GetModuleBaseNameW"}
-{"/rva":95166,"/size":0,"/vaddr":6442546110,"@id":"VirtualUnlock"}
+{"/rva":276048,"/size":824,"/vaddr":6442726992,"@id":"?UpdateRCManifestName@@YAHPEAGJPEBGJ1HPEAK@Z"}
+{"/rva":74316,"/size":196,"/vaddr":6442525260,"@id":"BaseDllFindVarNameMapping"}
+{"/rva":132124,"/size":260,"/vaddr":6442583068,"@id":"BaseDllGetVariableValue"}
+{"/procedure_size":24,"/rva":214583,"/size":24,"/vaddr":6442665527,"@id":"GetFullPathNameTransactedA$fin$0"}
+{"/rva":123120,"/size":0,"/vaddr":6442574064,"@id":"K32GetModuleBaseNameW"}
+{"/rva":95704,"/size":136,"/vaddr":6442546648,"@id":"LUAGetUserType"}
+{"/rva":113856,"/size":0,"/vaddr":6442564800,"@id":"VirtualUnlock"}
+{"/rva":630312,"/size":0,"/vaddr":6443081256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-realtime-l1-1-0"}
+{"/rva":485528,"/size":0,"/vaddr":6442936472,"@id":"__imp_GetLogicalProcessorInformation"}
+{"/rva":484424,"/size":0,"/vaddr":6442935368,"@id":"__imp_K32QueryWorkingSet"}
+{"/rva":484792,"/size":0,"/vaddr":6442935736,"@id":"__imp_RegRestoreKeyW"}
+{"/rva":489328,"/size":0,"/vaddr":6442940272,"@id":"__imp_TpAllocWait"}
+{"/rva":124608,"/size":32,"/vaddr":6442575552,"@id":"pfnWebBladeHashCompare"}

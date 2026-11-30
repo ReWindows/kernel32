@@ -1,0 +1,11 @@
+{"@id":"AllocConsole","symbol_ids":["AllocConsole"]}
+{"@id":"BaseDllWriteVariableValue","symbol_ids":["BaseDllWriteVariableValue"]}
+{"@id":"CreateRemoteThread","symbol_ids":["CreateRemoteThread","CreateRemoteThreadStub"]}
+{"@id":"FindLFNorSFN_U","symbol_ids":["FindLFNorSFN_U"]}
+{"@id":"GetConsoleHardwareState","symbol_ids":["GetConsoleHardwareState"]}
+{"@id":"GetDllDirectoryA","symbol_ids":["GetDllDirectoryA"]}
+{"@id":"GetExpandedNameA","symbol_ids":["GetExpandedNameA"]}
+{"@id":"QueryPerformanceCounter","symbol_ids":["QueryPerformanceCounter","QueryPerformanceCounterStub"]}
+{"@id":"RtlCompareMemory","symbol_ids":["RtlCompareMemory","RtlCompareMemoryStub"]}
+{"@id":"SetConsoleIcon","symbol_ids":["SetConsoleIcon"]}
+{"@id":"SetLocalTime","symbol_ids":["SetLocalTime","SetLocalTimeStub"]}

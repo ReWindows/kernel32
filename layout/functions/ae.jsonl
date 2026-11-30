@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":16,"@id":"CreateTapePartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433088,"/size":36,"@id":"AslFileNotFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351596,"/size":724,"@id":"BackupReadAlternateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131868,"/size":256,"@id":"BaseDllModifyMappedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251904,"/size":96,"@id":"CreateTapePartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372576,"/size":224,"@id":"GetMailslotInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224992,"/size":16,"@id":"GetOEMCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221696,"/size":80,"@id":"GetProcessDEPPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218464,"/size":16,"@id":"GlobalUnWire"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390004,"/size":492,"@id":"IsCallerAdminOrSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141920,"/size":16,"@id":"ReadConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425840,"/size":64,"@id":"`FSPErrorMessages::CConfig::GetCurrentUserSID'::`1'::fin$0"}
