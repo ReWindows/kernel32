@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224560,"/size":16,"@id":"EnumSystemCodePagesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400240,"/size":32,"@id":"GetConsoleKeyboardLayoutNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120728,"/size":232,"@id":"IsFullTrustIntegrityToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224528,"/size":16,"@id":"EnumSystemCodePagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400208,"/size":32,"@id":"GetConsoleKeyboardLayoutNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120744,"/size":232,"@id":"IsFullTrustIntegrityToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141840,"/size":16,"@id":"ReadConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78448,"/size":96,"@id":"RegisterWaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108652,"/size":77,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78464,"/size":96,"@id":"RegisterWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108668,"/size":77,"@id":"StringCopyWorkerW"}

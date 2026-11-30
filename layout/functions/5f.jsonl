@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134672,"/size":256,"@id":"BaseIsDosApplication"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242800,"/size":256,"@id":"BaseUpdateVDMEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134688,"/size":256,"@id":"BaseIsDosApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242768,"/size":256,"@id":"BaseUpdateVDMEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140176,"/size":16,"@id":"GetFullPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225648,"/size":16,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225616,"/size":16,"@id":"InitializeSynchronizationBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140432,"/size":16,"@id":"ReadFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132288,"/size":16,"@id":"RegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130304,"/size":112,"@id":"SetMailslotInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132304,"/size":16,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130320,"/size":112,"@id":"SetMailslotInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138832,"/size":16,"@id":"SetThreadInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228192,"/size":48,"@id":"SetThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104848,"/size":160,"@id":"VerifyVersionInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228160,"/size":48,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104864,"/size":160,"@id":"VerifyVersionInfoA"}
