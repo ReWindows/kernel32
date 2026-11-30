@@ -14,7 +14,7 @@
 {"/rva":432256,"/size":144,"/vaddr":6442883200,"@id":"IsTSAppCompatEnabled"}
 {"/rva":244000,"/size":32,"/vaddr":6442694944,"@id":"K32GetWsChangesExStub"}
 {"/rva":136912,"/size":16,"/vaddr":6442587856,"@id":"ReleasePackageVirtualizationContext"}
-{"/rva":506616,"/size":172,"/vaddr":6442957560,"@id":"SdbpReadStringRef"}
+{"/rva":506632,"/size":172,"/vaddr":6442957576,"@id":"SdbpReadStringRef"}
 {"/procedure_size":34,"/rva":89120,"/size":34,"/vaddr":6442540064,"@id":"StringCchCopyW"}
 {"/rva":269856,"/size":24,"/vaddr":6442720800,"@id":"VDMOperationStarted"}
 {"/rva":134160,"/size":16,"/vaddr":6442585104,"@id":"WriteFileEx"}

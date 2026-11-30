@@ -14,7 +14,7 @@
 {"/rva":126096,"/size":32,"/vaddr":6442577040,"@id":"GetStringTypeExWStub"}
 {"/rva":16448,"/size":32,"/vaddr":6442467392,"@id":"GlobalDeleteAtom"}
 {"/rva":415776,"/size":704,"/vaddr":6442866720,"@id":"Heap32Next"}
-{"/rva":505376,"/size":176,"/vaddr":6442956320,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":505392,"/size":176,"/vaddr":6442956336,"@id":"InitOnceGetStringTableOffset"}
 {"/rva":277584,"/size":96,"/vaddr":6442728528,"@id":"SetTimerQueueTimer"}
 {"/rva":247712,"/size":32,"/vaddr":6442698656,"@id":"UnhandledExceptionFilterStub"}
 {"/rva":341416,"/size":84,"/vaddr":6442792360,"@id":"UpdateHijriDayOfWeek"}

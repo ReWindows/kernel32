@@ -10,8 +10,8 @@
 {"/rva":534016,"/size":0,"/vaddr":6442984960,"@id":"ModernFakeExePathSuffix"}
 {"/rva":135056,"/size":16,"/vaddr":6442586000,"@id":"PeekConsoleInputW"}
 {"/rva":244912,"/size":32,"/vaddr":6442695856,"@id":"QueryProcessAffinityUpdateModeStub"}
-{"/rva":470112,"/size":324,"/vaddr":6442921056,"@id":"QuirkIsEnabled2Worker"}
-{"/rva":510424,"/size":168,"/vaddr":6442961368,"@id":"SdbpGetProcessHostGuestArchitectures"}
+{"/rva":470128,"/size":324,"/vaddr":6442921072,"@id":"QuirkIsEnabled2Worker"}
+{"/rva":510440,"/size":168,"/vaddr":6442961384,"@id":"SdbpGetProcessHostGuestArchitectures"}
 {"/rva":426240,"/size":80,"/vaddr":6442877184,"@id":"SetProcessAffinityMask"}
 {"/rva":247344,"/size":32,"/vaddr":6442698288,"@id":"SetProcessPreferredUILanguagesStub"}
 {"/rva":708936,"/size":0,"/vaddr":6443159880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-1"}

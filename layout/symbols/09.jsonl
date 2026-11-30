@@ -3,8 +3,8 @@
 {"/rva":606408,"/size":0,"/vaddr":6443057352,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
 {"/rva":600568,"/size":0,"/vaddr":6443051512,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
 {"/rva":666176,"/size":0,"/vaddr":6443117120,"@id":"AppPolicyGetClrCompat"}
-{"/rva":500988,"/size":220,"/vaddr":6442951932,"@id":"AslpFileStringTokenize"}
-{"/rva":526352,"/size":312,"/vaddr":6442977296,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/rva":501004,"/size":220,"/vaddr":6442951948,"@id":"AslpFileStringTokenize"}
+{"/rva":526368,"/size":312,"/vaddr":6442977312,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/rva":105264,"/size":32,"/vaddr":6442556208,"@id":"CreateActCtxWStub"}
 {"/rva":126992,"/size":0,"/vaddr":6442577936,"@id":"GetCurrentDirectoryA"}
 {"/rva":106704,"/size":0,"/vaddr":6442557648,"@id":"GetProcessWorkingSetSizeEx"}
@@ -13,8 +13,8 @@
 {"/rva":94944,"/size":0,"/vaddr":6442545888,"@id":"LocaleNameToLCID"}
 {"/rva":379216,"/size":208,"/vaddr":6442830160,"@id":"OpenJobObjectW"}
 {"/procedure_size":22,"/rva":149854,"/size":22,"/vaddr":6442600798,"@id":"SdbInitDatabaseEx$filt$0"}
-{"/rva":516528,"/size":576,"/vaddr":6442967472,"@id":"SdbpCheckPackageAttributes"}
-{"/rva":506004,"/size":104,"/vaddr":6442956948,"@id":"SdbpGetMappedStringFromTable"}
+{"/rva":516544,"/size":576,"/vaddr":6442967488,"@id":"SdbpCheckPackageAttributes"}
+{"/rva":506020,"/size":104,"/vaddr":6442956964,"@id":"SdbpGetMappedStringFromTable"}
 {"/rva":63760,"/size":84,"/vaddr":6442514704,"@id":"SdbpValidateAndApplyCompatFlags"}
 {"/rva":247632,"/size":32,"/vaddr":6442698576,"@id":"SetTimeZoneInformationStub"}
 {"/rva":134688,"/size":16,"/vaddr":6442585632,"@id":"Wow64EnableWow64FsRedirection"}

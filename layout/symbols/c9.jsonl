@@ -8,7 +8,7 @@
 {"/rva":684280,"/size":0,"/vaddr":6443135224,"@id":"GetProcessDefaultCpuSetMasks"}
 {"/rva":580688,"/size":0,"/vaddr":6443031632,"@id":"Launch16BitApp"}
 {"/rva":244320,"/size":0,"/vaddr":6442695264,"@id":"MoveFileWithProgressW"}
-{"/rva":505336,"/size":40,"/vaddr":6442956280,"@id":"SdbFindFirstNamedTag"}
+{"/rva":505352,"/size":40,"/vaddr":6442956296,"@id":"SdbFindFirstNamedTag"}
 {"/rva":547704,"/size":0,"/vaddr":6442998648,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":547744,"/size":0,"/vaddr":6442998688,"@id":"__imp_RtlQueryInformationActivationContext"}
 {"/rva":540672,"/size":0,"/vaddr":6442991616,"@id":"__imp_SetConsoleCursorInfo"}

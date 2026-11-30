@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":398240,"/size":432,"@id":"GetPrivateProfileStructW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104176,"/size":32,"@id":"LCIDToLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158256,"/size":32,"@id":"QueryFullProcessImageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483592,"/size":180,"@id":"RtlUnicodeStringCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483608,"/size":180,"@id":"RtlUnicodeStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149950,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88532,"/size":314,"@id":"WerpInitPEBStore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442188,"/size":248,"@id":"lz_CopyFile"}

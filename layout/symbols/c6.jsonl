@@ -7,7 +7,7 @@
 {"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
 {"/rva":389148,"/size":200,"/vaddr":6442840092,"@id":"BackupWriteHeader"}
 {"/rva":392272,"/size":212,"/vaddr":6442843216,"@id":"BaseDllCheckKeyNotEmpty"}
-{"/rva":468736,"/size":160,"/vaddr":6442919680,"@id":"BasepInitAppCompatData"}
+{"/rva":468752,"/size":160,"/vaddr":6442919696,"@id":"BasepInitAppCompatData"}
 {"/rva":105904,"/size":32,"/vaddr":6442556848,"@id":"BasepReleaseAppXContext"}
 {"/rva":670268,"/size":0,"/vaddr":6443121212,"@id":"CloseState"}
 {"/rva":405072,"/size":352,"/vaddr":6442856016,"@id":"CreateFileTransactedW"}
@@ -24,7 +24,7 @@
 {"/rva":127328,"/size":0,"/vaddr":6442578272,"@id":"MoveFileExW"}
 {"/rva":131864,"/size":12,"/vaddr":6442582808,"@id":"NtSetInformationFile"}
 {"/rva":67660,"/size":356,"/vaddr":6442518604,"@id":"SdbReleaseDatabase"}
-{"/rva":507600,"/size":988,"/vaddr":6442958544,"@id":"SdbResolveDatabaseEx"}
+{"/rva":507616,"/size":988,"/vaddr":6442958560,"@id":"SdbResolveDatabaseEx"}
 {"/rva":63688,"/size":72,"/vaddr":6442514632,"@id":"SdbpGetBinaryRuntimePlatform"}
 {"/rva":92768,"/size":40,"/vaddr":6442543712,"@id":"TermsrvDeleteKey"}
 {"/rva":269512,"/size":344,"/vaddr":6442720456,"@id":"Upload16BitUTCData"}

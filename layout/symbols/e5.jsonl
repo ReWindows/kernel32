@@ -16,8 +16,8 @@
 {"/rva":757048,"/size":0,"/vaddr":6443207992,"@id":"QuirksDebugMode"}
 {"/rva":695682,"/size":0,"/vaddr":6443146626,"@id":"ReadConsoleInputExW"}
 {"/rva":62844,"/size":800,"/vaddr":6442513788,"@id":"SdbInitDatabaseEx"}
-{"/rva":506788,"/size":12,"/vaddr":6442957732,"@id":"SdbOpenDatabase"}
-{"/rva":509616,"/size":256,"/vaddr":6442960560,"@id":"SdbpGetPathCustomSdb"}
+{"/rva":506804,"/size":12,"/vaddr":6442957748,"@id":"SdbOpenDatabase"}
+{"/rva":509632,"/size":256,"/vaddr":6442960576,"@id":"SdbpGetPathCustomSdb"}
 {"/rva":70144,"/size":0,"/vaddr":6442521088,"@id":"SetLastError"}
 {"/rva":539600,"/size":0,"/vaddr":6442990544,"@id":"__imp_MoveFileWithProgressTransactedW"}
 {"/rva":545576,"/size":0,"/vaddr":6442996520,"@id":"__imp_RegCreateKeyExA"}

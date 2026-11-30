@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447620,"/size":60,"@id":"?StringCbCopyW@@YAJPEA_W_KPEB_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503304,"/size":439,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503320,"/size":439,"@id":"AslpFileLargeGetCrcChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235936,"/size":1920,"@id":"BasepProcessInvalidImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230864,"/size":196,"@id":"ByteMatchGetSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225440,"/size":16,"@id":"CopyLZFile"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100304,"/size":64,"@id":"GetNamedPipeClientProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157680,"/size":32,"@id":"HeapCompact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246480,"/size":32,"@id":"RegisterBadMemoryNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522992,"/size":460,"@id":"SdbpCheckAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523008,"/size":460,"@id":"SdbpCheckAttribute"}

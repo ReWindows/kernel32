@@ -6,7 +6,7 @@
 {"/procedure_size":40,"/rva":150165,"/size":40,"/vaddr":6442601109,"@id":"BaseDllMapResourceIdA$fin$0"}
 {"/rva":241392,"/size":32,"/vaddr":6442692336,"@id":"EnumCalendarInfoExWStub"}
 {"/rva":439536,"/size":112,"/vaddr":6442890480,"@id":"GetConsoleCharType"}
-{"/rva":510592,"/size":224,"/vaddr":6442961536,"@id":"SdbpCheckMatchingDevice"}
+{"/rva":510608,"/size":224,"/vaddr":6442961552,"@id":"SdbpCheckMatchingDevice"}
 {"/rva":135584,"/size":16,"/vaddr":6442586528,"@id":"SetConsoleCursorInfo"}
 {"/rva":440032,"/size":112,"/vaddr":6442890976,"@id":"SetConsoleCursorMode"}
 {"/rva":135760,"/size":16,"/vaddr":6442586704,"@id":"WriteConsoleOutputA"}

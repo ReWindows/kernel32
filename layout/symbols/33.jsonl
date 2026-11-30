@@ -11,7 +11,7 @@
 {"/rva":248688,"/size":240,"/vaddr":6442699632,"@id":"GetExpandedNameA"}
 {"/rva":69520,"/size":0,"/vaddr":6442520464,"@id":"QueryPerformanceCounter"}
 {"/rva":158480,"/size":0,"/vaddr":6442609424,"@id":"RtlCompareMemory"}
-{"/rva":483436,"/size":156,"/vaddr":6442934380,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/rva":483452,"/size":156,"/vaddr":6442934396,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":441152,"/size":96,"/vaddr":6442892096,"@id":"SetConsoleIcon"}
 {"/rva":247280,"/size":0,"/vaddr":6442698224,"@id":"SetLocalTime"}
 {"/rva":440528,"/size":48,"/vaddr":6442891472,"@id":"UnregisterConsoleIME"}
