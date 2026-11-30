@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":132544,"/size":96,"@id":"GetMaximumProcessorGroupCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138448,"/size":12,"@id":"NtOpenFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122336,"/size":16,"@id":"QueueUserAPC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456552,"/size":120,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466144,"/size":300,"@id":"SdbpCheckMatchingRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456572,"/size":120,"@id":"RtlStringCbLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466160,"/size":300,"@id":"SdbpCheckMatchingRegistry"}

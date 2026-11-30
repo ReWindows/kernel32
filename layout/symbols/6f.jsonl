@@ -1,7 +1,7 @@
-{"/rva":526112,"/size":0,"/vaddr":6442977056,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir@"}
+{"/rva":526576,"/size":0,"/vaddr":6442977520,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir@"}
 {"/rva":555664,"/size":0,"/vaddr":6443006608,"@id":"??_C@_1BI@NDKOFFBO@?$AAN?$AAV?$AA?5?$AAH?$AAo?$AAs?$AAt?$AAn?$AAa?$AAm?$AAe@"}
 {"/rva":509856,"/size":0,"/vaddr":6442960800,"@id":"??_C@_1BK@BHBNHDAL@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAS?$AAe?$AAt?$AAu?$AAp@"}
-{"/rva":519792,"/size":0,"/vaddr":6442970736,"@id":"??_C@_1M@HPNHIDJI@?$AAj?$AAa?$AA?9?$AAJ?$AAP@"}
+{"/rva":520256,"/size":0,"/vaddr":6442971200,"@id":"??_C@_1M@HPNHIDJI@?$AAj?$AAa?$AA?9?$AAJ?$AAP@"}
 {"/rva":601199,"/size":0,"/vaddr":6443052143,"@id":"AcquireSRWLockExclusive"}
 {"/rva":62260,"/size":64,"/vaddr":6442513204,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
 {"/rva":605507,"/size":0,"/vaddr":6443056451,"@id":"CloseThreadpoolTimer"}
@@ -12,7 +12,7 @@
 {"/rva":104624,"/size":16,"/vaddr":6442555568,"@id":"GlobalAllocStub"}
 {"/rva":301712,"/size":152,"/vaddr":6442752656,"@id":"IsValidHebrewDateTime"}
 {"/rva":106944,"/size":0,"/vaddr":6442557888,"@id":"LocalAlloc"}
-{"/rva":517184,"/size":0,"/vaddr":6442968128,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
+{"/rva":517648,"/size":0,"/vaddr":6442968592,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
 {"/rva":223120,"/size":16,"/vaddr":6442674064,"@id":"RegSaveKeyExAStub"}
 {"/rva":118144,"/size":16,"/vaddr":6442569088,"@id":"SetEnvironmentVariableAStub"}
 {"/rva":486648,"/size":0,"/vaddr":6442937592,"@id":"SxsManifestSuffix"}

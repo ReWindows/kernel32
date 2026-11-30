@@ -1,7 +1,7 @@
 {"/rva":508300,"/size":0,"/vaddr":6442959244,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":511496,"/size":0,"/vaddr":6442962440,"@id":"??_C@_0BK@NOCJMOGL@AslpPathWildcardInitStack@"}
 {"/rva":553504,"/size":0,"/vaddr":6443004448,"@id":"??_C@_0CH@DKPEDAPC@Failed?5to?5read?5MATCHING_TEXT?5fi@"}
-{"/rva":531264,"/size":0,"/vaddr":6442982208,"@id":"??_C@_0DD@EDOLEDBI@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpPath@"}
+{"/rva":531728,"/size":0,"/vaddr":6442982672,"@id":"??_C@_0DD@EDOLEDBI@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpPath@"}
 {"/rva":555688,"/size":0,"/vaddr":6443006632,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn@"}
 {"/rva":310144,"/size":128,"/vaddr":6442761088,"@id":"?EphemerisCorrection1900to1987@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
 {"/rva":18340,"/size":668,"/vaddr":6442469284,"@id":"BaseDllOpenMappingTarget"}
@@ -14,7 +14,7 @@
 {"/rva":132528,"/size":16,"/vaddr":6442583472,"@id":"GetStringTypeExWStub"}
 {"/rva":67552,"/size":16,"/vaddr":6442518496,"@id":"GlobalDeleteAtom"}
 {"/rva":377200,"/size":640,"/vaddr":6442828144,"@id":"Heap32Next"}
-{"/rva":459680,"/size":176,"/vaddr":6442910624,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":459696,"/size":176,"/vaddr":6442910640,"@id":"InitOnceGetStringTableOffset"}
 {"/rva":251856,"/size":80,"/vaddr":6442702800,"@id":"SetTimerQueueTimer"}
 {"/rva":223984,"/size":16,"/vaddr":6442674928,"@id":"UnhandledExceptionFilterStub"}
 {"/rva":308956,"/size":80,"/vaddr":6442759900,"@id":"UpdateHijriDayOfWeek"}

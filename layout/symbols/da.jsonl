@@ -13,7 +13,7 @@
 {"/rva":8732,"/size":104,"/vaddr":6442459676,"@id":"LUAShouldElevate"}
 {"/rva":425484,"/size":236,"/vaddr":6442876428,"@id":"QuirksLookupByName"}
 {"/rva":223248,"/size":0,"/vaddr":6442674192,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":465408,"/size":736,"/vaddr":6442916352,"@id":"SdbpCheckMatchingFiles"}
+{"/rva":465424,"/size":736,"/vaddr":6442916368,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":140976,"/size":16,"/vaddr":6442591920,"@id":"SetCommBreak"}
 {"/rva":251552,"/size":16,"/vaddr":6442702496,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/procedure_size":24,"/rva":420779,"/size":24,"/vaddr":6442871723,"@id":"WerpReportExceptionInProcessContext$filt$0"}

@@ -1,6 +1,6 @@
 {"/rva":547472,"/size":0,"/vaddr":6442998416,"@id":"??_C@_0BN@HINDECJ@SdbpGetBinaryRuntimePlatform@"}
-{"/rva":538320,"/size":0,"/vaddr":6442989264,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":539376,"/size":0,"/vaddr":6442990320,"@id":"??_C@_0CN@CDMGIAFG@AslPathBuildSignatureForInterne@"}
+{"/rva":538752,"/size":0,"/vaddr":6442989696,"@id":"??_C@_0BP@KPCJCHPL@AslStringDuplicate?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":539808,"/size":0,"/vaddr":6442990752,"@id":"??_C@_0CN@CDMGIAFG@AslPathBuildSignatureForInterne@"}
 {"/rva":509168,"/size":0,"/vaddr":6442960112,"@id":"??_C@_17BOCHJNM@?$AA?2?$AA?$CD?$AA?$CB@"}
 {"/rva":552832,"/size":0,"/vaddr":6443003776,"@id":"??_C@_1CM@EHGFELKK@?$AAd?$AAb?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AAD?$AAe?$AAf?$AAa?$AAu@"}
 {"/rva":315328,"/size":64,"/vaddr":6442766272,"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
@@ -14,8 +14,8 @@
 {"/rva":623377,"/size":0,"/vaddr":6443074321,"@id":"InterlockedFlushSList"}
 {"/rva":138448,"/size":12,"/vaddr":6442589392,"@id":"NtOpenFile"}
 {"/rva":122336,"/size":0,"/vaddr":6442573280,"@id":"QueueUserAPC"}
-{"/rva":456552,"/size":120,"/vaddr":6442907496,"@id":"RtlStringCbLengthW"}
-{"/rva":466144,"/size":300,"/vaddr":6442917088,"@id":"SdbpCheckMatchingRegistry"}
+{"/rva":456572,"/size":120,"/vaddr":6442907516,"@id":"RtlStringCbLengthW"}
+{"/rva":466160,"/size":300,"/vaddr":6442917104,"@id":"SdbpCheckMatchingRegistry"}
 {"/rva":111376,"/size":16,"/vaddr":6442562320,"@id":"VirtualQueryStub"}
 {"/rva":491760,"/size":0,"/vaddr":6442942704,"@id":"__imp_EnumDateFormatsExEx"}
 {"/rva":494576,"/size":0,"/vaddr":6442945520,"@id":"__imp_GlobalMemoryStatusEx"}

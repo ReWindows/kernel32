@@ -12,7 +12,7 @@
 {"/rva":222560,"/size":0,"/vaddr":6442673504,"@id":"RegEnumValueW"}
 {"/rva":97248,"/size":16,"/vaddr":6442548192,"@id":"SetThreadLocaleStub"}
 {"/rva":483328,"/size":0,"/vaddr":6442934272,"@id":"StringTableInstallers"}
-{"/rva":517280,"/size":0,"/vaddr":6442968224,"@id":"UACUnhandledErrorElevationRequired"}
+{"/rva":517744,"/size":0,"/vaddr":6442968688,"@id":"UACUnhandledErrorElevationRequired"}
 {"/rva":641912,"/size":0,"/vaddr":6443092856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":493104,"/size":0,"/vaddr":6442944048,"@id":"__imp_GetProcessHandleCount"}
 {"/rva":490968,"/size":0,"/vaddr":6442941912,"@id":"__imp_GetQueuedCompletionStatus"}

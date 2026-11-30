@@ -1,7 +1,7 @@
 {"/rva":510184,"/size":0,"/vaddr":6442961128,"@id":"??_C@_0BC@BKDPCHB@BasepCreateActCtx@"}
 {"/rva":552160,"/size":0,"/vaddr":6443003104,"@id":"??_C@_0BF@JOEMLKFM@ShimExceptionHandler@"}
-{"/rva":543664,"/size":0,"/vaddr":6442994608,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
-{"/rva":532368,"/size":0,"/vaddr":6442983312,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
+{"/rva":544096,"/size":0,"/vaddr":6442995040,"@id":"??_C@_0BN@FFFIIJNI@AslpFileGetVersionAttributes@"}
+{"/rva":532832,"/size":0,"/vaddr":6442983776,"@id":"??_C@_0EA@BFEKBFKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Failed?5t@"}
 {"/rva":509208,"/size":0,"/vaddr":6442960152,"@id":"??_C@_1BG@LJCPGHJ@?$AA?2?$AAC?$AAh?$AAi?$AAl?$AAd?$AAr?$AAe?$AAn?$AA?2@"}
 {"/rva":219536,"/size":0,"/vaddr":6442670480,"@id":"DebugActiveProcessStop"}
 {"/rva":209712,"/size":174,"/vaddr":6442660656,"@id":"FindFirstFileTransactedA"}
@@ -10,7 +10,7 @@
 {"/rva":220848,"/size":0,"/vaddr":6442671792,"@id":"GetUserDefaultLangID"}
 {"/procedure_size":32,"/rva":146456,"/size":32,"/vaddr":6442597400,"@id":"GlobalReAlloc$filt$0"}
 {"/rva":221184,"/size":0,"/vaddr":6442672128,"@id":"K32EnumPageFilesA"}
-{"/rva":517248,"/size":0,"/vaddr":6442968192,"@id":"MUI_ETW_EVENT_NOTIFY_ERROR"}
+{"/rva":517712,"/size":0,"/vaddr":6442968656,"@id":"MUI_ETW_EVENT_NOTIFY_ERROR"}
 {"/rva":222752,"/size":0,"/vaddr":6442673696,"@id":"RegLoadMUIStringW"}
 {"/rva":223744,"/size":16,"/vaddr":6442674688,"@id":"SetStdHandleExStub"}
 {"/rva":224256,"/size":0,"/vaddr":6442675200,"@id":"Wow64DisableWow64FsRedirection"}

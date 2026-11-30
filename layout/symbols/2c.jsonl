@@ -1,7 +1,7 @@
-{"/rva":544104,"/size":0,"/vaddr":6442995048,"@id":"??_C@_0BL@MHNFPBOP@Version?5block?5has?5bad?5size@"}
+{"/rva":544536,"/size":0,"/vaddr":6442995480,"@id":"??_C@_0BL@MHNFPBOP@Version?5block?5has?5bad?5size@"}
 {"/rva":546080,"/size":0,"/vaddr":6442997024,"@id":"??_C@_0BN@LNMNHIOO@AslpFileQuery16BitModuleName@"}
 {"/rva":554880,"/size":0,"/vaddr":6443005824,"@id":"??_C@_0DN@KMAJDPML@SDB?5compression?5algorithm?5does?5@"}
-{"/rva":514224,"/size":0,"/vaddr":6442965168,"@id":"??_C@_1BK@CABPEANJ@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAe?$AAr?$AAM?$AAa?$AAi?$AAn@"}
+{"/rva":514448,"/size":0,"/vaddr":6442965392,"@id":"??_C@_1BK@CABPEANJ@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAe?$AAr?$AAM?$AAa?$AAi?$AAn@"}
 {"/rva":511112,"/size":0,"/vaddr":6442962056,"@id":"??_C@_1CM@DHJDDPJO@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAS?$AAe?$AAt?$AAu?$AAp?$AAI?$AAn?$AAP?$AAr@"}
 {"/rva":510792,"/size":0,"/vaddr":6442961736,"@id":"??_C@_1CO@HCAPGOEH@?$AA_?$AAC?$AAL?$AAU?$AAS?$AAT?$AAE?$AAR?$AA_?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR@"}
 {"/rva":334900,"/size":188,"/vaddr":6442785844,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
@@ -20,8 +20,8 @@
 {"/rva":624348,"/size":0,"/vaddr":6443075292,"@id":"IsWow64GuestMachineSupported"}
 {"/rva":221872,"/size":0,"/vaddr":6442672816,"@id":"PssWalkMarkerCreate"}
 {"/rva":140432,"/size":16,"/vaddr":6442591376,"@id":"RemoveDirectoryA"}
-{"/rva":466944,"/size":896,"/vaddr":6442917888,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/rva":471252,"/size":136,"/vaddr":6442922196,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/rva":466960,"/size":896,"/vaddr":6442917904,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/rva":471268,"/size":136,"/vaddr":6442922212,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/rva":23752,"/size":68,"/vaddr":6442474696,"@id":"SdbpGetTagHeadSize"}
 {"/rva":92864,"/size":32,"/vaddr":6442543808,"@id":"TermsrvOpenRegEntry"}
 {"/rva":224288,"/size":0,"/vaddr":6442675232,"@id":"WriteProcessMemory"}

@@ -7,7 +7,7 @@
 {"/rva":65380,"/size":220,"/vaddr":6442516324,"@id":"BaseDllMapResourceIdA"}
 {"/rva":62924,"/size":308,"/vaddr":6442513868,"@id":"BasepSxsCreateFileStream"}
 {"/rva":127600,"/size":0,"/vaddr":6442578544,"@id":"CloseProfileUserMapping"}
-{"/rva":536120,"/size":0,"/vaddr":6442987064,"@id":"GUID_SYSMAIN_SDB"}
+{"/rva":536584,"/size":0,"/vaddr":6442987528,"@id":"GUID_SYSMAIN_SDB"}
 {"/rva":142464,"/size":16,"/vaddr":6442593408,"@id":"GetConsoleAliasesLengthW"}
 {"/rva":613739,"/size":0,"/vaddr":6443064683,"@id":"GetConsoleInputExeNameA"}
 {"/rva":400524,"/size":208,"/vaddr":6442851468,"@id":"GetHdr"}
@@ -23,4 +23,4 @@
 {"/rva":497160,"/size":0,"/vaddr":6442948104,"@id":"__imp_NtFlushKey"}
 {"/rva":497088,"/size":0,"/vaddr":6442948032,"@id":"__imp_RtlAddAtomToAtomTable"}
 {"/rva":496584,"/size":0,"/vaddr":6442947528,"@id":"__imp_RtlReleaseSRWLockExclusive"}
-{"/rva":515288,"/size":0,"/vaddr":6442966232,"@id":"__real@4076800000000000"}
+{"/rva":515752,"/size":0,"/vaddr":6442966696,"@id":"__real@4076800000000000"}

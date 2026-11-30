@@ -1,6 +1,6 @@
 {"/rva":127728,"/size":16,"/vaddr":6442578672,"@id":"?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":97472,"/size":56,"/vaddr":6442548416,"@id":"BaseDllInitialize"}
-{"/rva":487376,"/size":0,"/vaddr":6442938320,"@id":"BaseDotPifSuffixName"}
+{"/rva":487504,"/size":0,"/vaddr":6442938448,"@id":"BaseDotPifSuffixName"}
 {"/rva":251808,"/size":48,"/vaddr":6442702752,"@id":"CancelTimerQueueTimer"}
 {"/rva":219056,"/size":0,"/vaddr":6442670000,"@id":"CreateFileMappingNumaW"}
 {"/rva":109680,"/size":160,"/vaddr":6442560624,"@id":"CreateSemaphoreExA"}
@@ -14,11 +14,11 @@
 {"/rva":96256,"/size":976,"/vaddr":6442547200,"@id":"GlobalReAlloc"}
 {"/rva":306348,"/size":152,"/vaddr":6442757292,"@id":"IsPersianLeapYear"}
 {"/rva":118704,"/size":16,"/vaddr":6442569648,"@id":"LocaleNameToLCIDStub"}
-{"/rva":517232,"/size":0,"/vaddr":6442968176,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_LOAD_FAILURE"}
+{"/rva":517696,"/size":0,"/vaddr":6442968640,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_LOAD_FAILURE"}
 {"/rva":222176,"/size":0,"/vaddr":6442673120,"@id":"RegCreateKeyExA"}
 {"/rva":222720,"/size":0,"/vaddr":6442673664,"@id":"RegLoadKeyW"}
 {"/procedure_size":55,"/rva":438656,"/size":55,"/vaddr":6442889600,"@id":"RtlUnicodeStringValidateWorker"}
-{"/rva":468144,"/size":976,"/vaddr":6442919088,"@id":"SdbpCheckMatchingTextEntry"}
+{"/rva":468160,"/size":976,"/vaddr":6442919104,"@id":"SdbpCheckMatchingTextEntry"}
 {"/rva":108720,"/size":40,"/vaddr":6442559664,"@id":"TermsrvGetPreSetValue"}
 {"/rva":642092,"/size":0,"/vaddr":6443093036,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l2-1-0"}
 {"/rva":489848,"/size":0,"/vaddr":6442940792,"@id":"__imp_CreateFiber"}

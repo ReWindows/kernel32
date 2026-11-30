@@ -1,9 +1,9 @@
-{"/rva":541760,"/size":0,"/vaddr":6442992704,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN@"}
-{"/rva":533336,"/size":0,"/vaddr":6442984280,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args@"}
-{"/rva":540936,"/size":0,"/vaddr":6442991880,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
+{"/rva":542192,"/size":0,"/vaddr":6442993136,"@id":"??_C@_0BL@JLFODMA@AslEnvVarQuery?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":533800,"/size":0,"/vaddr":6442984744,"@id":"??_C@_0CB@NBDCFMGO@WER?1Heap?3?$CFu?3?5ERROR?5Invalid?5args@"}
+{"/rva":541368,"/size":0,"/vaddr":6442992312,"@id":"??_C@_0CJ@BHOLMBGC@RtlAssignUnicodeStringBuffer?5fa@"}
 {"/rva":549992,"/size":0,"/vaddr":6443000936,"@id":"??_C@_0DJ@PJIHKOPL@MajorVersion?5mismatch?0?5MajorVer@"}
-{"/rva":517512,"/size":0,"/vaddr":6442968456,"@id":"??_C@_1BK@BFIEKNFP@?$AAF?$AAr?$AAi?$AAe?$AAn?$AAd?$AAl?$AAy?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":520376,"/size":0,"/vaddr":6442971320,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
+{"/rva":517976,"/size":0,"/vaddr":6442968920,"@id":"??_C@_1BK@BFIEKNFP@?$AAF?$AAr?$AAi?$AAe?$AAn?$AAd?$AAl?$AAy?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":520840,"/size":0,"/vaddr":6442971784,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
 {"/rva":34640,"/size":516,"/vaddr":6442485584,"@id":"BaseDllReadWriteIniFile"}
 {"/rva":219552,"/size":0,"/vaddr":6442670496,"@id":"DebugActiveProcess"}
 {"/rva":342896,"/size":496,"/vaddr":6442793840,"@id":"EnumerateLocalComputerNamesW"}
@@ -16,7 +16,7 @@
 {"/rva":126080,"/size":0,"/vaddr":6442577024,"@id":"OpenFileMappingW"}
 {"/rva":221968,"/size":16,"/vaddr":6442672912,"@id":"QueryActCtxSettingsWStub"}
 {"/rva":141936,"/size":16,"/vaddr":6442592880,"@id":"ReadConsoleOutputW"}
-{"/rva":471388,"/size":128,"/vaddr":6442922332,"@id":"SdbpFindMatcher"}
+{"/rva":471404,"/size":128,"/vaddr":6442922348,"@id":"SdbpFindMatcher"}
 {"/rva":108624,"/size":16,"/vaddr":6442559568,"@id":"SetThreadPriorityStub"}
 {"/rva":125696,"/size":0,"/vaddr":6442576640,"@id":"VerLanguageNameW"}
 {"/rva":125696,"/size":16,"/vaddr":6442576640,"@id":"VerLanguageNameWStub"}

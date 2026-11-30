@@ -10,7 +10,7 @@
 {"/rva":125312,"/size":0,"/vaddr":6442576256,"@id":"FlsAlloc"}
 {"/rva":142544,"/size":16,"/vaddr":6442593488,"@id":"GetConsoleCommandHistoryW"}
 {"/rva":284176,"/size":92,"/vaddr":6442735120,"@id":"GetUmAlQuraDate"}
-{"/rva":512080,"/size":0,"/vaddr":6442963024,"@id":"IllegalMask"}
+{"/rva":512304,"/size":0,"/vaddr":6442963248,"@id":"IllegalMask"}
 {"/rva":490488,"/size":0,"/vaddr":6442941432,"@id":"__imp_CreateFile2"}
 {"/rva":490144,"/size":0,"/vaddr":6442941088,"@id":"__imp_GetFileAttributesA"}
 {"/rva":495784,"/size":0,"/vaddr":6442946728,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}

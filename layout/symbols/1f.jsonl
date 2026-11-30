@@ -1,7 +1,7 @@
 {"/rva":507208,"/size":0,"/vaddr":6442958152,"@id":"??_C@_01NEMOKFLO@?$DN@"}
 {"/rva":548456,"/size":0,"/vaddr":6442999400,"@id":"??_C@_0BN@LAHNJAJM@Can?8t?5convert?5tag?5ref?5trPrev@"}
-{"/rva":518456,"/size":0,"/vaddr":6442969400,"@id":"??_C@_0CG@IOEFNIJA@SXS?3?5?$CFs?$CI?$CJ?5Bad?5flags?1size?50x?$CFlx?1@"}
-{"/rva":529568,"/size":0,"/vaddr":6442980512,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
+{"/rva":518920,"/size":0,"/vaddr":6442969864,"@id":"??_C@_0CG@IOEFNIJA@SXS?3?5?$CFs?$CI?$CJ?5Bad?5flags?1size?50x?$CFlx?1@"}
+{"/rva":530032,"/size":0,"/vaddr":6442980976,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
 {"/rva":550672,"/size":0,"/vaddr":6443001616,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":450844,"/size":1460,"/vaddr":6442901788,"@id":"AslpFileGetVersionBlock"}
 {"/rva":350952,"/size":420,"/vaddr":6442801896,"@id":"BackupReadGhostedFileExtents"}
@@ -11,7 +11,7 @@
 {"/procedure_size":32,"/rva":242063,"/size":32,"/vaddr":6442693007,"@id":"GetNextVDMCommand$filt$2"}
 {"/rva":618117,"/size":0,"/vaddr":6443069061,"@id":"GetPackageFullName"}
 {"/rva":221456,"/size":16,"/vaddr":6442672400,"@id":"K32GetWsChangesStub"}
-{"/rva":517216,"/size":0,"/vaddr":6442968160,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
+{"/rva":517680,"/size":0,"/vaddr":6442968624,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
 {"/rva":136624,"/size":0,"/vaddr":6442587568,"@id":"RegCloseKey"}
 {"/rva":227688,"/size":120,"/vaddr":6442678632,"@id":"RtlStringCchCopyA"}
 {"/rva":122368,"/size":16,"/vaddr":6442573312,"@id":"SetThreadIdealProcessorStub"}

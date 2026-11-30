@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8732,"/size":104,"@id":"LUAShouldElevate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425484,"/size":236,"@id":"QuirksLookupByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223248,"/size":16,"@id":"RegisterWaitForSingleObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465408,"/size":736,"@id":"SdbpCheckMatchingFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465424,"/size":736,"@id":"SdbpCheckMatchingFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140976,"/size":16,"@id":"SetCommBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251552,"/size":16,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420779,"/size":24,"@id":"WerpReportExceptionInProcessContext$filt$0"}

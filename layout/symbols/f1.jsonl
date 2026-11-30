@@ -1,8 +1,8 @@
-{"/rva":518180,"/size":0,"/vaddr":6442969124,"@id":"??_C@_03GMOBGHL@1?45@"}
-{"/rva":526896,"/size":0,"/vaddr":6442977840,"@id":"??_C@_0BH@NEGBEHAL@TermsrvOpenUserClasses@"}
-{"/rva":520576,"/size":0,"/vaddr":6442971520,"@id":"??_C@_0BM@ODMDBECF@CryptCATAdminAcquireContext@"}
+{"/rva":518644,"/size":0,"/vaddr":6442969588,"@id":"??_C@_03GMOBGHL@1?45@"}
+{"/rva":527360,"/size":0,"/vaddr":6442978304,"@id":"??_C@_0BH@NEGBEHAL@TermsrvOpenUserClasses@"}
+{"/rva":521040,"/size":0,"/vaddr":6442971984,"@id":"??_C@_0BM@ODMDBECF@CryptCATAdminAcquireContext@"}
 {"/rva":510264,"/size":0,"/vaddr":6442961208,"@id":"??_C@_0BO@CLDDHGMP@SXS?3?5?$CFs?$CI?$CJ?5empty?5lpSource?5?$CFls?6@"}
-{"/rva":516960,"/size":0,"/vaddr":6442967904,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
+{"/rva":517424,"/size":0,"/vaddr":6442968368,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
 {"/rva":550704,"/size":0,"/vaddr":6443001648,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
 {"/rva":218608,"/size":16,"/vaddr":6442669552,"@id":"AddScopedPolicyIDAceStub"}
 {"/procedure_size":69,"/rva":285500,"/size":69,"/vaddr":6442736444,"@id":"CopyLangDataFromReg"}
@@ -10,7 +10,7 @@
 {"/rva":220320,"/size":0,"/vaddr":6442671264,"@id":"GetDateFormatA"}
 {"/rva":221600,"/size":0,"/vaddr":6442672544,"@id":"LocateXStateFeature"}
 {"/rva":138328,"/size":24,"/vaddr":6442589272,"@id":"RtlVirtualUnwind"}
-{"/rva":461660,"/size":208,"/vaddr":6442912604,"@id":"SdbGetPathCustomSdb"}
+{"/rva":461676,"/size":208,"/vaddr":6442912620,"@id":"SdbGetPathCustomSdb"}
 {"/rva":98848,"/size":136,"/vaddr":6442549792,"@id":"StringCbCopyW"}
 {"/rva":224192,"/size":0,"/vaddr":6442675136,"@id":"WerUnregisterAppLocalDump"}
 {"/rva":643212,"/size":0,"/vaddr":6443094156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}

@@ -18,7 +18,7 @@
 {"/rva":294232,"/size":196,"/vaddr":6442745176,"@id":"IsGregorianLeapDay"}
 {"/rva":208240,"/size":240,"/vaddr":6442659184,"@id":"IsNativeVhdBoot"}
 {"/rva":5664,"/size":96,"/vaddr":6442456608,"@id":"LoadImageFile"}
-{"/rva":517200,"/size":0,"/vaddr":6442968144,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
+{"/rva":517664,"/size":0,"/vaddr":6442968608,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_SIGNED"}
 {"/rva":110576,"/size":16,"/vaddr":6442561520,"@id":"ReadProcessMemoryStub"}
 {"/rva":223392,"/size":16,"/vaddr":6442674336,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":392192,"/size":260,"/vaddr":6442843136,"@id":"SetTermsrvAppInstallMode"}

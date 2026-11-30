@@ -1,7 +1,7 @@
-{"/rva":543064,"/size":0,"/vaddr":6442994008,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
+{"/rva":543496,"/size":0,"/vaddr":6442994440,"@id":"??_C@_0BL@BKIMFMMM@AslpFileMappingGetFileKind@"}
 {"/rva":551968,"/size":0,"/vaddr":6443002912,"@id":"??_C@_0CE@HLHNCJNF@Failed?5to?5get?5runtime?5platform?5@"}
-{"/rva":529480,"/size":0,"/vaddr":6442980424,"@id":"??_C@_0DG@ELJOIB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
-{"/rva":534120,"/size":0,"/vaddr":6442985064,"@id":"??_C@_1CK@CKBPLODJ@?$AA?$CF?$AAs?$AA?5?$AA?9?$AAu?$AA?5?$AA?9?$AAp?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?9?$AAs?$AA?5@"}
+{"/rva":529944,"/size":0,"/vaddr":6442980888,"@id":"??_C@_0DG@ELJOIB@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5t@"}
+{"/rva":534584,"/size":0,"/vaddr":6442985528,"@id":"??_C@_1CK@CKBPLODJ@?$AA?$CF?$AAs?$AA?5?$AA?9?$AAu?$AA?5?$AA?9?$AAp?$AA?5?$AA?$CF?$AAd?$AA?5?$AA?9?$AAs?$AA?5@"}
 {"/rva":311460,"/size":56,"/vaddr":6442762404,"@id":"?GetGregorianYear@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CAHN@Z"}
 {"/rva":218592,"/size":16,"/vaddr":6442669536,"@id":"AddResourceAttributeAceStub"}
 {"/rva":218656,"/size":0,"/vaddr":6442669600,"@id":"BaseCheckAppcompatCacheEx"}
@@ -11,9 +11,9 @@
 {"/rva":220544,"/size":16,"/vaddr":6442671488,"@id":"GetProcessGroupAffinityStub"}
 {"/rva":123152,"/size":0,"/vaddr":6442574096,"@id":"GetVersionExW"}
 {"/rva":221568,"/size":16,"/vaddr":6442672512,"@id":"LocalLockStub"}
-{"/rva":522288,"/size":0,"/vaddr":6442973232,"@id":"LunarMonthLen"}
+{"/rva":522752,"/size":0,"/vaddr":6442973696,"@id":"LunarMonthLen"}
 {"/rva":121456,"/size":144,"/vaddr":6442572400,"@id":"OOBEComplete"}
-{"/rva":477056,"/size":60,"/vaddr":6442928000,"@id":"SdbpCheckVersion"}
+{"/rva":477072,"/size":60,"/vaddr":6442928016,"@id":"SdbpCheckVersion"}
 {"/rva":122304,"/size":16,"/vaddr":6442573248,"@id":"SetThreadStackGuaranteeStub"}
 {"/rva":109408,"/size":32,"/vaddr":6442560352,"@id":"TermsrvSetKeySecurity"}
 {"/rva":15952,"/size":128,"/vaddr":6442466896,"@id":"UpdateCalendarDayOfWeek"}

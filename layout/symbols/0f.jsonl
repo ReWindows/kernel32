@@ -1,5 +1,5 @@
 {"/rva":509688,"/size":0,"/vaddr":6442960632,"@id":"??_C@_19JHEHLFPM@?$AA?2?$AA?$DP?$AA?$DP?$AA?2@"}
-{"/rva":517824,"/size":0,"/vaddr":6442968768,"@id":"??_C@_1EK@HDPMBLCK@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":518288,"/size":0,"/vaddr":6442969232,"@id":"??_C@_1EK@HDPMBLCK@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
 {"/rva":601973,"/size":0,"/vaddr":6443052917,"@id":"AppPolicyGetCreateFileAccess"}
 {"/rva":354560,"/size":376,"/vaddr":6442805504,"@id":"BackupWriteAlternateData"}
 {"/rva":355176,"/size":104,"/vaddr":6442806120,"@id":"BackupWriteEaData"}
@@ -13,7 +13,7 @@
 {"/rva":221056,"/size":16,"/vaddr":6442672000,"@id":"IsDBCSLeadByteExStub"}
 {"/rva":390416,"/size":247,"/vaddr":6442841360,"@id":"LocalFlags"}
 {"/procedure_size":24,"/rva":374467,"/size":24,"/vaddr":6442825411,"@id":"MoveFileTransactedA$fin$0"}
-{"/rva":517344,"/size":0,"/vaddr":6442968288,"@id":"NLS_ETW_EVENT_SET_USER_GEO_ID"}
+{"/rva":517808,"/size":0,"/vaddr":6442968752,"@id":"NLS_ETW_EVENT_SET_USER_GEO_ID"}
 {"/rva":221904,"/size":0,"/vaddr":6442672848,"@id":"PssWalkMarkerGetPositionStub"}
 {"/rva":45116,"/size":132,"/vaddr":6442496060,"@id":"RtlStringCchCopyW"}
 {"/rva":636000,"/size":0,"/vaddr":6443086944,"@id":"SetThreadpoolThreadMaximum"}

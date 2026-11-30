@@ -12,7 +12,7 @@
 {"/rva":249424,"/size":64,"/vaddr":6442700368,"@id":"PrepareTape"}
 {"/rva":126880,"/size":16,"/vaddr":6442577824,"@id":"QueueUserWorkItemStub"}
 {"/rva":222208,"/size":0,"/vaddr":6442673152,"@id":"RegDeleteKeyExA"}
-{"/rva":467840,"/size":304,"/vaddr":6442918784,"@id":"SdbpCheckMatchingText"}
+{"/rva":467856,"/size":304,"/vaddr":6442918800,"@id":"SdbpCheckMatchingText"}
 {"/rva":397600,"/size":96,"/vaddr":6442848544,"@id":"SetConsolePalette"}
 {"/rva":223600,"/size":0,"/vaddr":6442674544,"@id":"SetDynamicTimeZoneInformation"}
 {"/rva":75952,"/size":2816,"/vaddr":6442526896,"@id":"SortFindString"}
