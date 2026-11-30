@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":221168,"/size":16,"@id":"AllocateUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450486,"/size":40,"@id":"AslpFileGetCrcChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450905,"/size":40,"@id":"AslpFileGetExeWrapper$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49684,"/size":236,"@id":"AslpFileMappingGetFileKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252144,"/size":160,"@id":"CreateHardLinkTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140112,"/size":16,"@id":"FileTimeToLocalFileTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142368,"/size":16,"@id":"GetConsoleTitleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140592,"/size":16,"@id":"GetFileSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99440,"/size":80,"@id":"GetLogicalDrives"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141808,"/size":16,"@id":"NlsCheckPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":16,"@id":"ReadConsoleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18532,"/size":112,"@id":"SdbReadDWORDTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142528,"/size":16,"@id":"SetConsoleActiveScreenBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139360,"/size":16,"@id":"SetProcessInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127808,"/size":16,"@id":"SuspendThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226912,"/size":48,"@id":"Wow64SetThreadContext"}

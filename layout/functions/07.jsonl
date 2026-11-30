@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28828,"/size":18,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27848,"/size":139,"@id":"__imp_load_OpenPackageInfoByFullNameForUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28666,"/size":18,"@id":"__imp_load_VerifyPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304564,"/size":92,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455332,"/size":276,"@id":"AslpFileMakeBinVersionAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247904,"/size":112,"@id":"BuildCommDCBAndTimeoutsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108864,"/size":100,"@id":"ConvertSystemTimeToCalDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230896,"/size":110,"@id":"GetDefaultCommConfigA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139328,"/size":16,"@id":"GetProcessInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":152,"@id":"LUAIsElevatedToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403768,"/size":340,"@id":"MakeExpandedName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126768,"/size":29,"@id":"OOBECompleteWnfQueryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139696,"/size":16,"@id":"OpenEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93136,"/size":112,"@id":"QuirkIsEnabled3Worker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139088,"/size":12,"@id":"RtlCreateEnvironmentEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132160,"/size":16,"@id":"SetNamedPipeHandleState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226208,"/size":16,"@id":"SetThreadIdealProcessorEx"}
