@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":397312,"/size":16,"@id":"CloseConsoleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370144,"/size":192,"@id":"CreateFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247504,"/size":48,"@id":"CreateUmsCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340544,"/size":32,"@id":"GlobalAddAtomExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":496,"@id":"NtVdm64CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127168,"/size":16,"@id":"SetCurrentDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146823,"/size":22,"@id":"WerpRegisterRestart$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397440,"/size":16,"@id":"CloseConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370272,"/size":192,"@id":"CreateFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247648,"/size":48,"@id":"CreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340672,"/size":32,"@id":"GlobalAddAtomExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222224,"/size":496,"@id":"NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127072,"/size":16,"@id":"SetCurrentDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146951,"/size":22,"@id":"WerpRegisterRestart$fin$0"}

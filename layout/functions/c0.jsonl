@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":340720,"/size":280,"@id":"AddLocalAlternateComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223360,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140160,"/size":16,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340848,"/size":280,"@id":"AddLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223488,"/size":48,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140064,"/size":16,"@id":"GetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104236,"/size":92,"@id":"GetNumberFormatW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123728,"/size":16,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141616,"/size":16,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123632,"/size":16,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141520,"/size":16,"@id":"SetConsoleCtrlHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115168,"/size":212,"@id":"SetInformationJobObject"}
