@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215472,"/size":156,"@id":"FindFirstFileNameTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120880,"/size":68,"@id":"GetConsoleWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65840,"/size":336,"@id":"GetPrivateProfileStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225776,"/size":16,"@id":"IdnToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255152,"/size":48,"@id":"MapUserPhysicalPagesScatter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338560,"/size":208,"@id":"NlsConvertIntegerToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226880,"/size":16,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456736,"/size":124,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225792,"/size":16,"@id":"IdnToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255168,"/size":48,"@id":"MapUserPhysicalPagesScatter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":208,"@id":"NlsConvertIntegerToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226896,"/size":16,"@id":"RegDeleteTreeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456752,"/size":124,"@id":"SdbpGetMappedTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219728,"/size":48,"@id":"SetSearchPathMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114544,"/size":16,"@id":"VirtualQuery"}

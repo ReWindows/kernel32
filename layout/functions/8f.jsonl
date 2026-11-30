@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":426196,"/size":68,"@id":"?GetHeapSize@CConfig@FSPErrorMessages@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426212,"/size":68,"@id":"?GetHeapSize@CConfig@FSPErrorMessages@@QEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110832,"/size":16,"@id":"FindActCtxSectionGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284688,"/size":208,"@id":"GetCPInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284704,"/size":208,"@id":"GetCPInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141776,"/size":16,"@id":"GetCommProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147520,"/size":82,"@id":"GetLongPathNameW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222272,"/size":16,"@id":"IsBadHugeWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222288,"/size":16,"@id":"IsBadHugeWritePtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142176,"/size":16,"@id":"NlsUpdateSystemLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142272,"/size":16,"@id":"PeekConsoleInputA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227376,"/size":128,"@id":"RegQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227392,"/size":128,"@id":"RegQueryInfoKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":16,"@id":"RtlPcToFileHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11228,"/size":164,"@id":"SortNlsStrLenW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417372,"/size":314,"@id":"WerpUnregisterMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417388,"/size":314,"@id":"WerpUnregisterMemoryBlock"}

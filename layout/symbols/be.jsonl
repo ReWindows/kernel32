@@ -1,10 +1,10 @@
 {"/rva":540368,"/size":0,"/vaddr":6442991312,"@id":"??_C@_0BM@POJOAGMM@SdbpGetStandardDatabasePath?$AA@"}
 {"/rva":507056,"/size":0,"/vaddr":6442958000,"@id":"??_C@_1BI@CBOLNBDL@?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":136392,"/size":104,"/vaddr":6442587336,"@id":"BaseDllWriteSection"}
-{"/rva":223728,"/size":0,"/vaddr":6442674672,"@id":"ContinueDebugEvent"}
+{"/rva":223744,"/size":0,"/vaddr":6442674688,"@id":"ContinueDebugEvent"}
 {"/rva":597446,"/size":0,"/vaddr":6443048390,"@id":"DisassociateCurrentThreadFromCallback"}
-{"/rva":224816,"/size":16,"/vaddr":6442675760,"@id":"FindNLSStringStub"}
-{"/rva":366080,"/size":80,"/vaddr":6442817024,"@id":"GetBinaryTypeA"}
+{"/rva":224832,"/size":16,"/vaddr":6442675776,"@id":"FindNLSStringStub"}
+{"/rva":366096,"/size":80,"/vaddr":6442817040,"@id":"GetBinaryTypeA"}
 {"/rva":141664,"/size":16,"/vaddr":6442592608,"@id":"GetEnvironmentStringsA"}
 {"/rva":79744,"/size":1148,"/vaddr":6442530688,"@id":"GetShortPathNameW"}
 {"/rva":141984,"/size":16,"/vaddr":6442592928,"@id":"GetSystemWow64DirectoryW"}

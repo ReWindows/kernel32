@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":242224,"/size":136,"@id":"BaseGetEnvNameType_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242240,"/size":136,"@id":"BaseGetEnvNameType_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87512,"/size":680,"@id":"BasepInitializeApphelpGlobals"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224512,"/size":32,"@id":"EnumResourceLanguagesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224528,"/size":32,"@id":"EnumResourceLanguagesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125296,"/size":16,"@id":"K32EnumProcessModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142864,"/size":16,"@id":"SetConsoleTextAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127936,"/size":16,"@id":"SetProcessWorkingSetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":404,"@id":"SetupDefaultSortTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279220,"/size":64,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279236,"/size":64,"@id":"StringCchCopyA"}
