@@ -5,11 +5,11 @@
 {"/rva":606645,"/size":0,"/vaddr":6443057589,"@id":"AcquireSRWLockShared"}
 {"/rva":124944,"/size":0,"/vaddr":6442575888,"@id":"CancelIoEx"}
 {"/rva":37872,"/size":908,"/vaddr":6442488816,"@id":"CompatCacheLookupPackage"}
-{"/rva":253808,"/size":16,"/vaddr":6442704752,"@id":"GetApplicationRestartSettingsWorker"}
+{"/rva":253792,"/size":16,"/vaddr":6442704736,"@id":"GetApplicationRestartSettingsWorker"}
 {"/rva":126480,"/size":0,"/vaddr":6442577424,"@id":"GetEnvironmentStrings"}
 {"/rva":119344,"/size":0,"/vaddr":6442570288,"@id":"GetLocalTime"}
 {"/rva":124544,"/size":16,"/vaddr":6442575488,"@id":"GetModuleHandleExWStub"}
-{"/rva":377856,"/size":624,"/vaddr":6442828800,"@id":"Heap32First"}
+{"/rva":377840,"/size":624,"/vaddr":6442828784,"@id":"Heap32First"}
 {"/rva":91456,"/size":64,"/vaddr":6442542400,"@id":"VerifyVersionInfoW"}
 {"/rva":648064,"/size":0,"/vaddr":6443099008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":492624,"/size":0,"/vaddr":6442943568,"@id":"__imp_BaseDumpAppcompatCache"}

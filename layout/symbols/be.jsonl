@@ -1,10 +1,10 @@
 {"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"??_C@_0DC@HKCGIOKE@RtlEnsureUnicodeStringBufferSize@"}
 {"/rva":522000,"/size":0,"/vaddr":6442972944,"@id":"??_C@_1BI@CBOLNBDL@?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAV?$AAa?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":134032,"/size":560,"/vaddr":6442584976,"@id":"BaseDllWriteSection"}
-{"/rva":221504,"/size":0,"/vaddr":6442672448,"@id":"ContinueDebugEvent"}
+{"/rva":221488,"/size":0,"/vaddr":6442672432,"@id":"ContinueDebugEvent"}
 {"/rva":614185,"/size":0,"/vaddr":6443065129,"@id":"DisassociateCurrentThreadFromCallback"}
-{"/rva":222592,"/size":16,"/vaddr":6442673536,"@id":"FindNLSStringStub"}
-{"/rva":366224,"/size":80,"/vaddr":6442817168,"@id":"GetBinaryTypeA"}
+{"/rva":222576,"/size":16,"/vaddr":6442673520,"@id":"FindNLSStringStub"}
+{"/rva":366208,"/size":80,"/vaddr":6442817152,"@id":"GetBinaryTypeA"}
 {"/rva":141344,"/size":16,"/vaddr":6442592288,"@id":"GetEnvironmentStringsA"}
 {"/rva":88240,"/size":1152,"/vaddr":6442539184,"@id":"GetShortPathNameW"}
 {"/rva":141664,"/size":16,"/vaddr":6442592608,"@id":"GetSystemWow64DirectoryW"}
@@ -12,7 +12,7 @@
 {"/rva":124816,"/size":128,"/vaddr":6442575760,"@id":"PowerClearRequest"}
 {"/rva":692940,"/size":0,"/vaddr":6443143884,"@id":"QuirksGlobalOverride"}
 {"/rva":127536,"/size":160,"/vaddr":6442578480,"@id":"SetDllDirectoryW"}
-{"/rva":349748,"/size":0,"/vaddr":6442800692,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
+{"/rva":349732,"/size":0,"/vaddr":6442800676,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
 {"/rva":695200,"/size":0,"/vaddr":6443146144,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuyzhvUdrmDCUxorvmgUwzbglmzUlyquivUznwGEUyzhvwooOlyq@kernel32"}
 {"/rva":494120,"/size":0,"/vaddr":6442945064,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":500544,"/size":0,"/vaddr":6442951488,"@id":"__imp_RtlWow64LogMessageInEventLogger"}

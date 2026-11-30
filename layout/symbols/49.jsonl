@@ -3,13 +3,13 @@
 {"/rva":536672,"/size":0,"/vaddr":6442987616,"@id":"??_C@_0FC@NIAIPMKI@WER?1CrashAPI?3?$CFu?3?5ERROR?5Stringcch@"}
 {"/rva":542392,"/size":0,"/vaddr":6442993336,"@id":"??_C@_0N@FMFCHMDG@AslFileClose?$AA@"}
 {"/rva":549640,"/size":0,"/vaddr":6443000584,"@id":"??_C@_1CC@CHBCEHAO@?$AAO?$AAr?$AAi?$AAg?$AAi?$AAn?$AAa?$AAl?$AAF?$AAi?$AAl?$AAe?$AAn?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":428040,"/size":176,"/vaddr":6442878984,"@id":"CompatCacheRemoveExe"}
+{"/rva":428024,"/size":176,"/vaddr":6442878968,"@id":"CompatCacheRemoveExe"}
 {"/rva":114880,"/size":16,"/vaddr":6442565824,"@id":"CreateFileMappingWStub"}
 {"/rva":129936,"/size":16,"/vaddr":6442580880,"@id":"GetLocaleInfoAStub"}
-{"/rva":223168,"/size":16,"/vaddr":6442674112,"@id":"GetStringScriptsStub"}
+{"/rva":223152,"/size":16,"/vaddr":6442674096,"@id":"GetStringScriptsStub"}
 {"/rva":132416,"/size":16,"/vaddr":6442583360,"@id":"GetWindowsDirectoryAStub"}
 {"/rva":110184,"/size":144,"/vaddr":6442561128,"@id":"IsValidGregorianMonthAndDay"}
-{"/rva":224448,"/size":0,"/vaddr":6442675392,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/rva":224432,"/size":0,"/vaddr":6442675376,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/rva":142144,"/size":16,"/vaddr":6442593088,"@id":"SetConsoleMode"}
 {"/rva":644672,"/size":0,"/vaddr":6443095616,"@id":"WakeAllConditionVariable"}
 {"/rva":696556,"/size":0,"/vaddr":6443147500,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}

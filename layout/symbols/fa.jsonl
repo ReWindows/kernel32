@@ -1,13 +1,13 @@
 {"/rva":544800,"/size":0,"/vaddr":6442995744,"@id":"??_C@_0EG@OJMFCMDO@RtlStringCchPrintfW?5failed?5when?5@"}
 {"/rva":530880,"/size":0,"/vaddr":6442981824,"@id":"??_C@_1EM@FDODICLC@?$AA$?$AAE?$AAx?$AAt?$AAe?$AAn?$AAd?$AA?2?$AA$?$AAR?$AAe?$AAp?$AAa?$AAr?$AAs?$AAe?$AA?3?$AA$?$AAR?$AA?3?$AA$?$AAI?$AAN?$AAD?$AAE?$AAX?$AA_?$AAA?$AAL?$AAL?$AAO?$AAC@"}
-{"/rva":301096,"/size":88,"/vaddr":6442752040,"@id":"AbsoluteToHebrew"}
-{"/rva":253600,"/size":16,"/vaddr":6442704544,"@id":"ApplicationRecoveryFinished"}
+{"/rva":301080,"/size":88,"/vaddr":6442752024,"@id":"AbsoluteToHebrew"}
+{"/rva":253584,"/size":16,"/vaddr":6442704528,"@id":"ApplicationRecoveryFinished"}
 {"/rva":130352,"/size":16,"/vaddr":6442581296,"@id":"CancelIoStub"}
 {"/rva":119728,"/size":0,"/vaddr":6442570672,"@id":"GetUserDefaultLocaleName"}
 {"/rva":115056,"/size":240,"/vaddr":6442566000,"@id":"GlobalMemoryStatus"}
 {"/rva":627596,"/size":0,"/vaddr":6443078540,"@id":"HeapAlloc"}
 {"/rva":628038,"/size":0,"/vaddr":6443078982,"@id":"InitOnceExecuteOnce"}
-{"/rva":223984,"/size":0,"/vaddr":6442674928,"@id":"K32InitializeProcessForWsWatch"}
+{"/rva":223968,"/size":0,"/vaddr":6442674912,"@id":"K32InitializeProcessForWsWatch"}
 {"/rva":127808,"/size":16,"/vaddr":6442578752,"@id":"SuspendThreadStub"}
 {"/rva":112240,"/size":16,"/vaddr":6442563184,"@id":"VirtualQueryExStub"}
 {"/rva":500296,"/size":0,"/vaddr":6442951240,"@id":"__imp_RtlCreateUmsCompletionList"}

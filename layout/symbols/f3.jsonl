@@ -2,12 +2,12 @@
 {"/rva":525704,"/size":0,"/vaddr":6442976648,"@id":"??_C@_0BD@BJACPLLC@OnUILanguageRemove?$AA@"}
 {"/rva":107888,"/size":64,"/vaddr":6442558832,"@id":"ActivateActCtxWorker"}
 {"/rva":607092,"/size":0,"/vaddr":6443058036,"@id":"AddVectoredContinueHandler"}
-{"/rva":460516,"/size":536,"/vaddr":6442911460,"@id":"AslpFileLargeMapCreate"}
-{"/procedure_size":40,"/rva":457156,"/size":40,"/vaddr":6442908100,"@id":"AslpFileQueryExportName$filt$0"}
-{"/procedure_size":214,"/rva":250048,"/size":214,"/vaddr":6442700992,"@id":"ConvertBaudRate"}
-{"/rva":222880,"/size":0,"/vaddr":6442673824,"@id":"GetEraNameCountedString"}
-{"/rva":223008,"/size":16,"/vaddr":6442673952,"@id":"GetNumaNodeProcessorMaskExStub"}
-{"/rva":461408,"/size":144,"/vaddr":6442912352,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/rva":460500,"/size":536,"/vaddr":6442911444,"@id":"AslpFileLargeMapCreate"}
+{"/procedure_size":40,"/rva":457140,"/size":40,"/vaddr":6442908084,"@id":"AslpFileQueryExportName$filt$0"}
+{"/procedure_size":214,"/rva":250032,"/size":214,"/vaddr":6442700976,"@id":"ConvertBaudRate"}
+{"/rva":222864,"/size":0,"/vaddr":6442673808,"@id":"GetEraNameCountedString"}
+{"/rva":222992,"/size":16,"/vaddr":6442673936,"@id":"GetNumaNodeProcessorMaskExStub"}
+{"/rva":461392,"/size":144,"/vaddr":6442912336,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/rva":641502,"/size":0,"/vaddr":6443092446,"@id":"SetThreadpoolTimerEx"}
 {"/rva":105624,"/size":56,"/vaddr":6442556568,"@id":"ThpCopyAnsiToUnicode"}
 {"/rva":495528,"/size":0,"/vaddr":6442946472,"@id":"__imp_GetLocaleInfoW"}
@@ -17,6 +17,6 @@
 {"/rva":501288,"/size":0,"/vaddr":6442952232,"@id":"__imp_RtlLeaveCriticalSection"}
 {"/rva":562248,"/size":0,"/vaddr":6443013192,"@id":"__real@40cc792624dd2f1b"}
 {"/rva":562480,"/size":0,"/vaddr":6443013424,"@id":"__real@40fa5dd67ae147ae"}
-{"/procedure_size":16,"/rva":411944,"/size":16,"/vaddr":6442862888,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
+{"/procedure_size":16,"/rva":411928,"/size":16,"/vaddr":6442862872,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
 {"/rva":695360,"/size":0,"/vaddr":6443146304,"@id":"gApphelpGlobals"}
 {"/rva":129408,"/size":0,"/vaddr":6442580352,"@id":"lstrcpynW"}

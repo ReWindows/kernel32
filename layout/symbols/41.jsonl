@@ -2,12 +2,12 @@
 {"/rva":518248,"/size":0,"/vaddr":6442969192,"@id":"??_C@_0BD@OJMNPICA@?$DL?$CB?$EAInstall?$EA?$CBUTF?98?$CB?$AA@"}
 {"/rva":529176,"/size":0,"/vaddr":6442980120,"@id":"?DaysToMonth@PersianCalendar@Calendars@Globalization@Windows@@0QBHB"}
 {"/rva":114564,"/size":76,"/vaddr":6442565508,"@id":"?WerpCurrentPeb@@YAPEAU_PEB@@XZ"}
-{"/rva":444548,"/size":544,"/vaddr":6442895492,"@id":"AslEnvVarQuery"}
-{"/procedure_size":19,"/rva":250268,"/size":19,"/vaddr":6442701212,"@id":"ConvertDataBits"}
+{"/rva":444532,"/size":544,"/vaddr":6442895476,"@id":"AslEnvVarQuery"}
+{"/procedure_size":19,"/rva":250252,"/size":19,"/vaddr":6442701196,"@id":"ConvertDataBits"}
 {"/rva":133712,"/size":16,"/vaddr":6442584656,"@id":"DisconnectNamedPipeStub"}
-{"/rva":364976,"/size":48,"/vaddr":6442815920,"@id":"GetProfileStringW"}
-{"/procedure_size":29,"/rva":147680,"/size":29,"/vaddr":6442598624,"@id":"GlobalLock$fin$1"}
-{"/rva":223920,"/size":0,"/vaddr":6442674864,"@id":"K32GetProcessImageFileNameA"}
+{"/rva":364960,"/size":48,"/vaddr":6442815904,"@id":"GetProfileStringW"}
+{"/procedure_size":29,"/rva":147664,"/size":29,"/vaddr":6442598608,"@id":"GlobalLock$fin$1"}
+{"/rva":223904,"/size":0,"/vaddr":6442674848,"@id":"K32GetProcessImageFileNameA"}
 {"/rva":139208,"/size":12,"/vaddr":6442590152,"@id":"NtTerminateProcess"}
 {"/rva":132112,"/size":16,"/vaddr":6442583056,"@id":"QueryIdleProcessorCycleTimeStub"}
 {"/rva":140960,"/size":16,"/vaddr":6442591904,"@id":"ReadFileScatter"}
@@ -22,4 +22,4 @@
 {"/rva":497704,"/size":0,"/vaddr":6442948648,"@id":"__imp_RegSetValueExA"}
 {"/rva":561376,"/size":0,"/vaddr":6443012320,"@id":"__real@4014cccccccccccd"}
 {"/rva":692712,"/size":0,"/vaddr":6443143656,"@id":"__security_cookie_complement"}
-{"/procedure_size":32,"/rva":411677,"/size":32,"/vaddr":6442862621,"@id":"`_FindFileByPath'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":411661,"/size":32,"/vaddr":6442862605,"@id":"`_FindFileByPath'::`1'::filt$0"}

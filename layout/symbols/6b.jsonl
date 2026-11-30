@@ -4,13 +4,13 @@
 {"/rva":510504,"/size":0,"/vaddr":6442961448,"@id":"AE_LOG"}
 {"/rva":24140,"/size":324,"/vaddr":6442475084,"@id":"CompatCachepGetPackageAlias"}
 {"/rva":137760,"/size":16,"/vaddr":6442588704,"@id":"CreateHardLinkWStub"}
-{"/procedure_size":24,"/rva":212092,"/size":24,"/vaddr":6442663036,"@id":"FindFirstFileNameTransactedW$fin$0"}
-{"/rva":281244,"/size":156,"/vaddr":6442732188,"@id":"GetFirstDayWeekOfYear"}
+{"/procedure_size":24,"/rva":212076,"/size":24,"/vaddr":6442663020,"@id":"FindFirstFileNameTransactedW$fin$0"}
+{"/rva":281228,"/size":156,"/vaddr":6442732172,"@id":"GetFirstDayWeekOfYear"}
 {"/rva":98620,"/size":116,"/vaddr":6442549564,"@id":"IsTSAppCompatEnabled"}
-{"/rva":223952,"/size":16,"/vaddr":6442674896,"@id":"K32GetWsChangesExStub"}
-{"/rva":463440,"/size":172,"/vaddr":6442914384,"@id":"SdbpReadStringRef"}
+{"/rva":223936,"/size":16,"/vaddr":6442674880,"@id":"K32GetWsChangesExStub"}
+{"/rva":463424,"/size":172,"/vaddr":6442914368,"@id":"SdbpReadStringRef"}
 {"/procedure_size":58,"/rva":113776,"/size":58,"/vaddr":6442564720,"@id":"StringCchCopyW"}
-{"/rva":246704,"/size":24,"/vaddr":6442697648,"@id":"VDMOperationStarted"}
+{"/rva":246688,"/size":24,"/vaddr":6442697632,"@id":"VDMOperationStarted"}
 {"/rva":141184,"/size":16,"/vaddr":6442592128,"@id":"WriteFileEx"}
 {"/rva":647004,"/size":0,"/vaddr":6443097948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":498160,"/size":0,"/vaddr":6442949104,"@id":"__imp_FindActCtxSectionStringW"}
@@ -20,6 +20,6 @@
 {"/rva":499312,"/size":0,"/vaddr":6442950256,"@id":"__imp_IsWow64Process2"}
 {"/rva":499848,"/size":0,"/vaddr":6442950792,"@id":"__imp_RtlImageNtHeaderEx"}
 {"/rva":493320,"/size":0,"/vaddr":6442944264,"@id":"__imp_SetConsoleTitleW"}
-{"/rva":144891,"/size":12,"/vaddr":6442595835,"@id":"_local_unwind"}
+{"/rva":144875,"/size":12,"/vaddr":6442595819,"@id":"_local_unwind"}
 {"/rva":493680,"/size":0,"/vaddr":6442944624,"@id":"api-ms-win-core-datetime-l1-1-2_NULL_THUNK_DATA"}
 {"/rva":496224,"/size":0,"/vaddr":6442947168,"@id":"api-ms-win-core-memory-l1-1-1_NULL_THUNK_DATA"}

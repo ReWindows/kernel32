@@ -1,12 +1,12 @@
 {"/rva":548112,"/size":0,"/vaddr":6442999056,"@id":"??_C@_0BF@GCAEIEGC@AslFileMappingEnsure?$AA@"}
 {"/rva":550792,"/size":0,"/vaddr":6443001736,"@id":"??_C@_0BG@GIHCJHBB@AslpFileGetExportName?$AA@"}
 {"/rva":551328,"/size":0,"/vaddr":6443002272,"@id":"??_C@_0BO@GDMLKCJC@AslpFileQuery16BitDescription?$AA@"}
-{"/rva":311648,"/size":112,"/vaddr":6442762592,"@id":"?EphemerisCorrection1620to1699@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
+{"/rva":311632,"/size":112,"/vaddr":6442762576,"@id":"?EphemerisCorrection1620to1699@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
 {"/rva":130464,"/size":16,"/vaddr":6442581408,"@id":"?IsLeapYear@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
 {"/rva":95696,"/size":124,"/vaddr":6442546640,"@id":"BaseGenerateAppCompatData"}
-{"/rva":295528,"/size":116,"/vaddr":6442746472,"@id":"ConvertGregorianDateTimeToSystemTime"}
+{"/rva":295512,"/size":116,"/vaddr":6442746456,"@id":"ConvertGregorianDateTimeToSystemTime"}
 {"/rva":129168,"/size":0,"/vaddr":6442580112,"@id":"GetComputerNameExW"}
-{"/rva":302248,"/size":80,"/vaddr":6442753192,"@id":"GetHebrewDaysInMonth"}
+{"/rva":302232,"/size":80,"/vaddr":6442753176,"@id":"GetHebrewDaysInMonth"}
 {"/rva":126560,"/size":16,"/vaddr":6442577504,"@id":"GetTimeFormatWStub"}
 {"/rva":112304,"/size":0,"/vaddr":6442563248,"@id":"PulseEvent"}
 {"/rva":95472,"/size":88,"/vaddr":6442546416,"@id":"SbGetContextDetailsByGuid"}

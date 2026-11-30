@@ -4,13 +4,13 @@
 {"/rva":559104,"/size":0,"/vaddr":6443010048,"@id":"??_C@_0CF@DDPIMIDA@Failed?5to?5initialize?5SEARCHDBCON@"}
 {"/rva":513504,"/size":0,"/vaddr":6442964448,"@id":"??_C@_17BOCHJNM@?$AA?2?$AA?$CD?$AA?$CB?$AA?$AA@"}
 {"/rva":514160,"/size":0,"/vaddr":6442965104,"@id":"??_C@_1BK@BHBNHDAL@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?$AA@"}
-{"/rva":410452,"/size":276,"/vaddr":6442861396,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
+{"/rva":410436,"/size":276,"/vaddr":6442861380,"@id":"?WerpReadPebFromProcess@@YAJPEAX0KK@Z"}
 {"/rva":96672,"/size":112,"/vaddr":6442547616,"@id":"BasepInitializeTermsrvFpns"}
 {"/rva":120352,"/size":0,"/vaddr":6442571296,"@id":"ExitProcessImplementation"}
 {"/rva":66064,"/size":192,"/vaddr":6442517008,"@id":"FileTimeToDosDateTime"}
-{"/rva":222592,"/size":0,"/vaddr":6442673536,"@id":"FindNLSString"}
+{"/rva":222576,"/size":0,"/vaddr":6442673520,"@id":"FindNLSString"}
 {"/rva":143168,"/size":16,"/vaddr":6442594112,"@id":"GetConsoleSelectionInfo"}
-{"/procedure_size":32,"/rva":244916,"/size":32,"/vaddr":6442695860,"@id":"GetVDMCurrentDirectories$filt$0"}
+{"/procedure_size":32,"/rva":244900,"/size":32,"/vaddr":6442695844,"@id":"GetVDMCurrentDirectories$filt$0"}
 {"/rva":99948,"/size":68,"/vaddr":6442550892,"@id":"RtlStringCbCopyW"}
 {"/rva":97984,"/size":124,"/vaddr":6442548928,"@id":"StringCbPrintfW"}
 {"/rva":643453,"/size":0,"/vaddr":6443094397,"@id":"UnmapViewOfFileEx"}
