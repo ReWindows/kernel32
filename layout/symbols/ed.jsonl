@@ -6,13 +6,13 @@
 {"/rva":424016,"/size":32,"/vaddr":6442874960,"@id":"CloseConsoleHandle"}
 {"/rva":392864,"/size":192,"/vaddr":6442843808,"@id":"CreateFileTransactedA"}
 {"/rva":261088,"/size":0,"/vaddr":6442712032,"@id":"CreateUmsCompletionList"}
-{"/rva":647940,"/size":0,"/vaddr":6443098884,"@id":"EnterCriticalSection#1"}
+{"/rva":647956,"/size":0,"/vaddr":6443098900,"@id":"EnterCriticalSection#1"}
 {"/rva":231728,"/size":32,"/vaddr":6442682672,"@id":"EnumResourceTypesExWStub"}
 {"/rva":358656,"/size":32,"/vaddr":6442809600,"@id":"GlobalAddAtomExA"}
 {"/rva":228720,"/size":544,"/vaddr":6442679664,"@id":"NtVdm64CreateProcessInternalW"}
 {"/rva":132272,"/size":0,"/vaddr":6442583216,"@id":"SetCurrentDirectoryW"}
 {"/rva":551232,"/size":0,"/vaddr":6443002176,"@id":"WNF_DEP_OOBE_COMPLETE"}
-{"/rva":682728,"/size":0,"/vaddr":6443133672,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
+{"/rva":682744,"/size":0,"/vaddr":6443133688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
 {"/rva":522808,"/size":0,"/vaddr":6442973752,"@id":"__imp_CheckIsMSIXPackage"}
 {"/rva":527936,"/size":0,"/vaddr":6442978880,"@id":"__imp_GetThreadIdealProcessorEx"}
 {"/rva":532824,"/size":0,"/vaddr":6442983768,"@id":"__imp_NtQueryInformationThread"}

@@ -6,13 +6,13 @@
 {"/rva":39344,"/size":4336,"/vaddr":6442490288,"@id":"BasepCreateActCtx"}
 {"/rva":230528,"/size":0,"/vaddr":6442681472,"@id":"CreateDirectoryExW"}
 {"/rva":143328,"/size":16,"/vaddr":6442594272,"@id":"CreateEventW"}
-{"/rva":646835,"/size":0,"/vaddr":6443097779,"@id":"DeleteCriticalSection"}
+{"/rva":646851,"/size":0,"/vaddr":6443097795,"@id":"DeleteCriticalSection"}
 {"/rva":146880,"/size":16,"/vaddr":6442597824,"@id":"GetConsoleAliasesLengthA"}
 {"/rva":35712,"/size":76,"/vaddr":6442486656,"@id":"IsValidGregorianTime"}
-{"/rva":664518,"/size":0,"/vaddr":6443115462,"@id":"LeaveCriticalSection#1"}
+{"/rva":664534,"/size":0,"/vaddr":6443115478,"@id":"LeaveCriticalSection#1"}
 {"/rva":145376,"/size":16,"/vaddr":6442596320,"@id":"PurgeComm"}
 {"/rva":267856,"/size":96,"/vaddr":6442718800,"@id":"SetComPlusPackageInstallStatus"}
-{"/rva":682148,"/size":0,"/vaddr":6443133092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":682164,"/size":0,"/vaddr":6443133108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":527224,"/size":0,"/vaddr":6442978168,"@id":"__imp_CreateBoundaryDescriptorW"}
 {"/rva":529288,"/size":0,"/vaddr":6442980232,"@id":"__imp_CreateMutexW"}
 {"/rva":527728,"/size":0,"/vaddr":6442978672,"@id":"__imp_CreateProcessW"}

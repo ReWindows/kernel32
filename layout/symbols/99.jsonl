@@ -9,7 +9,7 @@
 {"/rva":233456,"/size":32,"/vaddr":6442684400,"@id":"GetXStateFeaturesMaskStub"}
 {"/rva":34144,"/size":384,"/vaddr":6442485088,"@id":"InternalFindAtom"}
 {"/procedure_size":32,"/rva":417494,"/size":32,"/vaddr":6442868438,"@id":"LocalFlags$filt$0"}
-{"/rva":666347,"/size":0,"/vaddr":6443117291,"@id":"OpenState"}
+{"/rva":666363,"/size":0,"/vaddr":6443117307,"@id":"OpenState"}
 {"/rva":732428,"/size":0,"/vaddr":6443183372,"@id":"QuirksEtwEventEnabledCache"}
 {"/rva":510820,"/size":68,"/vaddr":6442961764,"@id":"SdbpCheckUptoVersion"}
 {"/rva":132496,"/size":32,"/vaddr":6442583440,"@id":"SetThreadPriorityBoostStub"}
@@ -22,4 +22,4 @@
 {"/rva":531000,"/size":0,"/vaddr":6442981944,"@id":"__imp_RtlActivateActivationContext"}
 {"/rva":531504,"/size":0,"/vaddr":6442982448,"@id":"__imp_RtlInitAnsiStringEx"}
 {"/rva":524584,"/size":0,"/vaddr":6442975528,"@id":"__imp_SetErrorMode"}
-{"/rva":594472,"/size":0,"/vaddr":6443045416,"@id":"__real@4008000000000000"}
+{"/rva":594480,"/size":0,"/vaddr":6443045424,"@id":"__real@4008000000000000"}

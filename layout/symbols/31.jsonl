@@ -22,5 +22,5 @@
 {"/rva":109296,"/size":32,"/vaddr":6442560240,"@id":"ReadProcessMemoryStub"}
 {"/rva":237392,"/size":32,"/vaddr":6442688336,"@id":"RtlInstallFunctionTableCallbackStub"}
 {"/rva":419296,"/size":312,"/vaddr":6442870240,"@id":"SetTermsrvAppInstallMode"}
-{"/rva":676852,"/size":0,"/vaddr":6443127796,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
+{"/rva":676868,"/size":0,"/vaddr":6443127812,"@id":"SystemTimeToTzSpecificLocalTimeEx"}
 {"/rva":522928,"/size":0,"/vaddr":6442973872,"@id":"__imp_GetPtrCalDataArray"}

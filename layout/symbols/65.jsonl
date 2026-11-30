@@ -13,7 +13,7 @@
 {"/rva":422272,"/size":1264,"/vaddr":6442873216,"@id":"TermsrvPutSyncTime"}
 {"/rva":423584,"/size":48,"/vaddr":6442874528,"@id":"TermsrvSyncUserIniFileExt"}
 {"/rva":144976,"/size":16,"/vaddr":6442595920,"@id":"UnlockFile"}
-{"/rva":683028,"/size":0,"/vaddr":6443133972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
+{"/rva":683044,"/size":0,"/vaddr":6443133988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-3"}
 {"/rva":529144,"/size":0,"/vaddr":6442980088,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":530976,"/size":0,"/vaddr":6442981920,"@id":"__imp_RtlQueryPackageClaims"}
 {"/rva":525160,"/size":0,"/vaddr":6442976104,"@id":"__imp_SetFileTime"}
@@ -21,6 +21,6 @@
 {"/rva":527800,"/size":0,"/vaddr":6442978744,"@id":"__imp_SetThreadPriority"}
 {"/rva":526536,"/size":0,"/vaddr":6442977480,"@id":"__imp_SetThreadUILanguage"}
 {"/rva":530608,"/size":0,"/vaddr":6442981552,"@id":"__imp_wcsncmp"}
-{"/rva":594840,"/size":0,"/vaddr":6443045784,"@id":"__real@405b800000000000"}
+{"/rva":594848,"/size":0,"/vaddr":6443045792,"@id":"__real@405b800000000000"}
 {"/rva":142776,"/size":12,"/vaddr":6442593720,"@id":"strncmp"}
 {"/rva":525560,"/size":0,"/vaddr":6442976504,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

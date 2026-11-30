@@ -1,10 +1,10 @@
 {"/rva":564448,"/size":0,"/vaddr":6443015392,"@id":"??_C@_0BP@PFANFLBE@TermsrvConvertSysRootToUserDir@"}
-{"/rva":594144,"/size":0,"/vaddr":6443045088,"@id":"??_C@_1BI@NDKOFFBO@?$AAN?$AAV?$AA?5?$AAH?$AAo?$AAs?$AAt?$AAn?$AAa?$AAm?$AAe@"}
+{"/rva":594000,"/size":0,"/vaddr":6443044944,"@id":"??_C@_1BI@NDKOFFBO@?$AAN?$AAV?$AA?5?$AAH?$AAo?$AAs?$AAt?$AAn?$AAa?$AAm?$AAe@"}
 {"/rva":545608,"/size":0,"/vaddr":6442996552,"@id":"??_C@_1BK@BHBNHDAL@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAS?$AAe?$AAt?$AAu?$AAp@"}
 {"/rva":557840,"/size":0,"/vaddr":6443008784,"@id":"??_C@_1M@HPNHIDJI@?$AAj?$AAa?$AA?9?$AAJ?$AAP@"}
-{"/rva":639431,"/size":0,"/vaddr":6443090375,"@id":"AcquireSRWLockExclusive"}
+{"/rva":639447,"/size":0,"/vaddr":6443090391,"@id":"AcquireSRWLockExclusive"}
 {"/rva":37688,"/size":72,"/vaddr":6442488632,"@id":"BasepSxsIsStatusFileNotFoundEtc"}
-{"/rva":643999,"/size":0,"/vaddr":6443094943,"@id":"CloseThreadpoolTimer"}
+{"/rva":644015,"/size":0,"/vaddr":6443094959,"@id":"CloseThreadpoolTimer"}
 {"/rva":404672,"/size":80,"/vaddr":6442855616,"@id":"DeleteVolumeMountPointA"}
 {"/rva":117872,"/size":0,"/vaddr":6442568816,"@id":"GetCPInfo"}
 {"/rva":311992,"/size":80,"/vaddr":6442762936,"@id":"GetGregBasedDayOfYear"}
@@ -18,4 +18,4 @@
 {"/rva":238928,"/size":0,"/vaddr":6442689872,"@id":"WaitNamedPipeW"}
 {"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"__imp_GetPackagedDataForFile"}
 {"/rva":531656,"/size":0,"/vaddr":6442982600,"@id":"__imp_NtClose"}
-{"/rva":595920,"/size":0,"/vaddr":6443046864,"@id":"__xmm@bea01b2b29a4692bbf246f22cd8a61ee"}
+{"/rva":595936,"/size":0,"/vaddr":6443046880,"@id":"__xmm@bea01b2b29a4692bbf246f22cd8a61ee"}

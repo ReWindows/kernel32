@@ -1,7 +1,7 @@
 {"/rva":585240,"/size":0,"/vaddr":6443036184,"@id":"??_C@_0DC@EODMJGNB@SdbGuestTargetPlatformFlagsToRu@"}
 {"/rva":319632,"/size":128,"/vaddr":6442770576,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":449796,"/size":399,"/vaddr":6442900740,"@id":"AicGetPackageActivationTokenForFilePath"}
-{"/rva":640653,"/size":0,"/vaddr":6443091597,"@id":"AppPolicyGetThreadInitializationType"}
+{"/rva":640669,"/size":0,"/vaddr":6443091613,"@id":"AppPolicyGetThreadInitializationType"}
 {"/rva":316936,"/size":92,"/vaddr":6442767880,"@id":"ConvertSystemTimeToHebrewDateTime"}
 {"/rva":145616,"/size":16,"/vaddr":6442596560,"@id":"ConvertThreadToFiberEx"}
 {"/rva":90600,"/size":120,"/vaddr":6442541544,"@id":"CptpGetEnvironmentVariable"}
@@ -14,14 +14,14 @@
 {"/rva":104160,"/size":32,"/vaddr":6442555104,"@id":"SetThreadLocaleStub"}
 {"/rva":517440,"/size":0,"/vaddr":6442968384,"@id":"StringTableInstallers"}
 {"/rva":555216,"/size":0,"/vaddr":6443006160,"@id":"UACUnhandledErrorElevationRequired"}
-{"/rva":681768,"/size":0,"/vaddr":6443132712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
-{"/rva":682808,"/size":0,"/vaddr":6443133752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-2"}
+{"/rva":681784,"/size":0,"/vaddr":6443132728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":682824,"/size":0,"/vaddr":6443133768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-xstate-l2-1-2"}
 {"/rva":527960,"/size":0,"/vaddr":6442978904,"@id":"__imp_GetProcessHandleCount"}
 {"/rva":525840,"/size":0,"/vaddr":6442976784,"@id":"__imp_GetQueuedCompletionStatus"}
 {"/rva":528672,"/size":0,"/vaddr":6442979616,"@id":"__imp_RegLoadKeyW"}
 {"/rva":761992,"/size":0,"/vaddr":6443212936,"@id":"__imp_ReleasePackageVirtualizationContext"}
 {"/rva":761872,"/size":0,"/vaddr":6443212816,"@id":"__imp_RpcStringFreeW"}
 {"/rva":533152,"/size":0,"/vaddr":6442984096,"@id":"__imp_RtlNtPathNameToDosPathName"}
-{"/rva":594992,"/size":0,"/vaddr":6443045936,"@id":"__real@4066de6666666666"}
+{"/rva":595000,"/size":0,"/vaddr":6443045944,"@id":"__real@4066de6666666666"}
 {"/rva":530520,"/size":0,"/vaddr":6442981464,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}
-{"/rva":622632,"/size":0,"/vaddr":6443073576,"@id":"ext-ms-win-packagevirtualizationcontext-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":622648,"/size":0,"/vaddr":6443073592,"@id":"ext-ms-win-packagevirtualizationcontext-l1-1-0_NULL_THUNK_DATA_DLB"}

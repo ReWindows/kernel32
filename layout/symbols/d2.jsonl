@@ -4,7 +4,7 @@
 {"/rva":567496,"/size":0,"/vaddr":6443018440,"@id":"??_C@_0CP@LJPKLFCD@WER?1CrashAPI?3?$CFu?3?5ERROR?5PEB?5is?5n@"}
 {"/rva":550704,"/size":0,"/vaddr":6443001648,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":329144,"/size":56,"/vaddr":6442780088,"@id":"?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z"}
-{"/rva":640033,"/size":0,"/vaddr":6443090977,"@id":"AddVectoredExceptionHandler"}
+{"/rva":640049,"/size":0,"/vaddr":6443090993,"@id":"AddVectoredExceptionHandler"}
 {"/rva":476096,"/size":208,"/vaddr":6442927040,"@id":"AslFileMappingEnsure"}
 {"/rva":468312,"/size":156,"/vaddr":6442919256,"@id":"AslpAllocMatchNode"}
 {"/rva":488504,"/size":528,"/vaddr":6442939448,"@id":"AslpFileVerQueryBlock"}
@@ -15,7 +15,7 @@
 {"/rva":326320,"/size":60,"/vaddr":6442777264,"@id":"IsValidHijriYear"}
 {"/rva":313592,"/size":168,"/vaddr":6442764536,"@id":"IsValidJapanDate"}
 {"/rva":543848,"/size":0,"/vaddr":6442994792,"@id":"MS_Windows_Kernel_AppCompat_Provider"}
-{"/rva":672264,"/size":0,"/vaddr":6443123208,"@id":"SetConsoleInputExeNameA"}
+{"/rva":672280,"/size":0,"/vaddr":6443123224,"@id":"SetConsoleInputExeNameA"}
 {"/rva":415376,"/size":937,"/vaddr":6442866320,"@id":"SetVolumeLabelW"}
 {"/procedure_size":170,"/rva":455218,"/size":170,"/vaddr":6442906162,"@id":"WerpReportFaultInternal$fin$0"}
 {"/rva":527112,"/size":0,"/vaddr":6442978056,"@id":"__imp_CreateNamedPipeW"}
@@ -27,6 +27,6 @@
 {"/rva":526936,"/size":0,"/vaddr":6442977880,"@id":"__imp_ResetWriteWatch"}
 {"/rva":532160,"/size":0,"/vaddr":6442983104,"@id":"__imp_RtlAcquirePrivilege"}
 {"/rva":525648,"/size":0,"/vaddr":6442976592,"@id":"__imp_SetHandleInformation"}
-{"/rva":594400,"/size":0,"/vaddr":6443045344,"@id":"__real@3f38083481e7cc2d"}
-{"/rva":595096,"/size":0,"/vaddr":6443046040,"@id":"__real@407001999999999a"}
+{"/rva":594408,"/size":0,"/vaddr":6443045352,"@id":"__real@3f38083481e7cc2d"}
+{"/rva":595104,"/size":0,"/vaddr":6443046048,"@id":"__real@407001999999999a"}
 {"/rva":525320,"/size":0,"/vaddr":6442976264,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

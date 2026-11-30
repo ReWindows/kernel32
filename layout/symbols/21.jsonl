@@ -1,5 +1,5 @@
 {"/rva":289864,"/size":292,"/vaddr":6442740808,"@id":"?UpdateRCManifestID@@YAHPEAKK0KPEBGH0@Z"}
-{"/rva":639656,"/size":0,"/vaddr":6443090600,"@id":"AddDllDirectory"}
+{"/rva":639672,"/size":0,"/vaddr":6443090616,"@id":"AddDllDirectory"}
 {"/rva":252548,"/size":1427,"/vaddr":6442703492,"@id":"BaseCreateVDMEnvironment"}
 {"/rva":98096,"/size":32,"/vaddr":6442549040,"@id":"CompareStringOrdinalStub"}
 {"/rva":131216,"/size":32,"/vaddr":6442582160,"@id":"DeleteTimerQueueTimerStub"}
@@ -7,11 +7,11 @@
 {"/procedure_size":55,"/rva":405112,"/size":55,"/vaddr":6442856056,"@id":"FindFirstVolumeA$fin$0"}
 {"/rva":232112,"/size":32,"/vaddr":6442683056,"@id":"GetApplicationRecoveryCallbackStub"}
 {"/procedure_size":36,"/rva":153181,"/size":36,"/vaddr":6442604125,"@id":"GlobalHandle$fin$1"}
-{"/rva":666852,"/size":0,"/vaddr":6443117796,"@id":"PackageNameAndPublisherIdFromFamilyName"}
+{"/rva":666868,"/size":0,"/vaddr":6443117812,"@id":"PackageNameAndPublisherIdFromFamilyName"}
 {"/rva":235872,"/size":32,"/vaddr":6442686816,"@id":"RegDeleteValueWStub"}
 {"/rva":225568,"/size":32,"/vaddr":6442676512,"@id":"RequestDeviceWakeup"}
 {"/rva":238176,"/size":0,"/vaddr":6442689120,"@id":"SetLocaleInfoW"}
-{"/rva":681868,"/size":0,"/vaddr":6443132812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-largeinteger-l1-1-0"}
+{"/rva":681884,"/size":0,"/vaddr":6443132828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-largeinteger-l1-1-0"}
 {"/rva":525624,"/size":0,"/vaddr":6442976568,"@id":"__imp_CloseHandle"}
 {"/rva":530416,"/size":0,"/vaddr":6442981360,"@id":"__imp_GetSidSubAuthority"}
 {"/rva":522664,"/size":0,"/vaddr":6442973608,"@id":"__imp_GetUnicodeStringToEightBitSizeRoutine"}

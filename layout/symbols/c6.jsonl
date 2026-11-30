@@ -9,7 +9,7 @@
 {"/rva":380688,"/size":212,"/vaddr":6442831632,"@id":"BaseDllCheckKeyNotEmpty"}
 {"/rva":455856,"/size":160,"/vaddr":6442906800,"@id":"BasepInitAppCompatData"}
 {"/rva":131664,"/size":32,"/vaddr":6442582608,"@id":"BasepReleaseAppXContext"}
-{"/rva":643748,"/size":0,"/vaddr":6443094692,"@id":"CloseState"}
+{"/rva":643764,"/size":0,"/vaddr":6443094708,"@id":"CloseState"}
 {"/rva":393056,"/size":352,"/vaddr":6442844000,"@id":"CreateFileTransactedW"}
 {"/rva":116512,"/size":176,"/vaddr":6442567456,"@id":"CreateJobObjectW"}
 {"/rva":367216,"/size":64,"/vaddr":6442818160,"@id":"CreateJobSet"}
@@ -33,5 +33,5 @@
 {"/rva":525272,"/size":0,"/vaddr":6442976216,"@id":"__imp_GetFileAttributesExA"}
 {"/rva":526456,"/size":0,"/vaddr":6442977400,"@id":"__imp_IsValidNLSVersion"}
 {"/rva":528584,"/size":0,"/vaddr":6442979528,"@id":"__imp_RegDeleteTreeA"}
-{"/rva":595360,"/size":0,"/vaddr":6443046304,"@id":"__real@40c1a6e000000000"}
+{"/rva":595368,"/size":0,"/vaddr":6443046312,"@id":"__real@40c1a6e000000000"}
 {"/rva":519848,"/size":0,"/vaddr":6442970792,"@id":"g_CompatCacheServiceApi"}

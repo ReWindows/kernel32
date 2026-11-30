@@ -14,8 +14,8 @@
 {"/rva":222832,"/size":32,"/vaddr":6442673776,"@id":"LocalCompact"}
 {"/rva":217360,"/size":64,"/vaddr":6442668304,"@id":"MIDL_user_allocate"}
 {"/rva":234912,"/size":32,"/vaddr":6442685856,"@id":"OpenFileByIdStub"}
-{"/rva":667122,"/size":0,"/vaddr":6443118066,"@id":"PrefetchVirtualMemory"}
-{"/rva":670340,"/size":0,"/vaddr":6443121284,"@id":"ReleaseSRWLockExclusive"}
+{"/rva":667138,"/size":0,"/vaddr":6443118082,"@id":"PrefetchVirtualMemory"}
+{"/rva":670356,"/size":0,"/vaddr":6443121300,"@id":"ReleaseSRWLockExclusive"}
 {"/rva":497120,"/size":384,"/vaddr":6442948064,"@id":"SdbpGetPathCustomSdbPreRS3"}
 {"/rva":334588,"/size":548,"/vaddr":6442785532,"@id":"SetUserGeoNameAndIdHelper"}
 {"/rva":239504,"/size":140,"/vaddr":6442690448,"@id":"Toolhelp32ReadProcessMemory"}
@@ -27,4 +27,4 @@
 {"/rva":533400,"/size":0,"/vaddr":6442984344,"@id":"__imp_floor"}
 {"/rva":148051,"/size":18,"/vaddr":6442598995,"@id":"__imp_load_RpcAsyncCancelCall"}
 {"/rva":100128,"/size":0,"/vaddr":6442551072,"@id":"lstrlen"}
-{"/rva":621992,"/size":0,"/vaddr":6443072936,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":622008,"/size":0,"/vaddr":6443072952,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -5,7 +5,7 @@
 {"/rva":230080,"/size":32,"/vaddr":6442681024,"@id":"BaseCleanupAppcompatCacheSupportStub"}
 {"/rva":380284,"/size":80,"/vaddr":6442831228,"@id":"BaseRestoreImpersonation"}
 {"/rva":134480,"/size":32,"/vaddr":6442585424,"@id":"ClosePrivateNamespaceStub"}
-{"/rva":643834,"/size":0,"/vaddr":6443094778,"@id":"CloseThreadpoolCleanupGroup"}
+{"/rva":643850,"/size":0,"/vaddr":6443094794,"@id":"CloseThreadpoolCleanupGroup"}
 {"/rva":732224,"/size":0,"/vaddr":6443183168,"@id":"HotPatchSpareGlobals"}
 {"/rva":238336,"/size":32,"/vaddr":6442689280,"@id":"SetSystemTimeStub"}
 {"/rva":135680,"/size":256,"/vaddr":6442586624,"@id":"Thread32Next"}

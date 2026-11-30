@@ -7,11 +7,11 @@
 {"/rva":109120,"/size":32,"/vaddr":6442560064,"@id":"FlsSetValueStub"}
 {"/rva":147008,"/size":16,"/vaddr":6442597952,"@id":"GetConsoleFontSize"}
 {"/rva":128384,"/size":112,"/vaddr":6442579328,"@id":"GetConsoleHost"}
-{"/rva":653227,"/size":0,"/vaddr":6443104171,"@id":"GetCurrentPackageId"}
+{"/rva":653243,"/size":0,"/vaddr":6443104187,"@id":"GetCurrentPackageId"}
 {"/rva":413760,"/size":96,"/vaddr":6442864704,"@id":"GetDevicePowerState"}
 {"/rva":241088,"/size":432,"/vaddr":6442692032,"@id":"LZInit"}
 {"/rva":108960,"/size":32,"/vaddr":6442559904,"@id":"PulseEventStub"}
 {"/rva":238800,"/size":0,"/vaddr":6442689744,"@id":"VirtualAllocEx"}
 {"/rva":530376,"/size":0,"/vaddr":6442981320,"@id":"__imp_DuplicateToken"}
 {"/rva":527592,"/size":0,"/vaddr":6442978536,"@id":"__imp_PssQuerySnapshot"}
-{"/rva":733064,"/size":0,"/vaddr":6443184008,"@id":"gpTermsrvLogInstallIniFile"}
+{"/rva":733032,"/size":0,"/vaddr":6443183976,"@id":"gpTermsrvLogInstallIniFile"}

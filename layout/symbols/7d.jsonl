@@ -11,13 +11,13 @@
 {"/rva":301088,"/size":208,"/vaddr":6442752032,"@id":"GetGeoInfoA"}
 {"/rva":121104,"/size":32,"/vaddr":6442572048,"@id":"GetModuleFileNameAStub"}
 {"/rva":131600,"/size":32,"/vaddr":6442582544,"@id":"GetProductInfoStub"}
-{"/rva":660031,"/size":0,"/vaddr":6443110975,"@id":"GetThreadSelectedCpuSets"}
+{"/rva":660047,"/size":0,"/vaddr":6443110991,"@id":"GetThreadSelectedCpuSets"}
 {"/rva":127168,"/size":0,"/vaddr":6442578112,"@id":"GetVersionExA"}
-{"/rva":662132,"/size":0,"/vaddr":6443113076,"@id":"InitializeEnclave"}
+{"/rva":662148,"/size":0,"/vaddr":6443113092,"@id":"InitializeEnclave"}
 {"/rva":234608,"/size":32,"/vaddr":6442685552,"@id":"LoadStringBaseExWStub"}
 {"/rva":155840,"/size":32,"/vaddr":6442606784,"@id":"PeekNamedPipeStub"}
 {"/rva":144752,"/size":16,"/vaddr":6442595696,"@id":"QueryDosDeviceW"}
-{"/rva":671150,"/size":0,"/vaddr":6443122094,"@id":"ResolveDelayLoadsFromDll"}
+{"/rva":671166,"/size":0,"/vaddr":6443122110,"@id":"ResolveDelayLoadsFromDll"}
 {"/rva":130320,"/size":176,"/vaddr":6442581264,"@id":"SXSManifest"}
 {"/rva":118240,"/size":0,"/vaddr":6442569184,"@id":"SystemTimeToFileTime"}
 {"/rva":526616,"/size":0,"/vaddr":6442977560,"@id":"__imp_GetLocaleInfoA"}

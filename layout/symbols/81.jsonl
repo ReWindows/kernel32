@@ -20,7 +20,7 @@
 {"/rva":237696,"/size":0,"/vaddr":6442688640,"@id":"SearchPathW"}
 {"/rva":420412,"/size":120,"/vaddr":6442871356,"@id":"TermsrvDoesFileExist"}
 {"/rva":156112,"/size":0,"/vaddr":6442607056,"@id":"WerUnregisterMemoryBlock"}
-{"/rva":682128,"/size":0,"/vaddr":6443133072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":682144,"/size":0,"/vaddr":6443133088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":530512,"/size":0,"/vaddr":6442981456,"@id":"__imp_AddScopedPolicyIDAce"}
 {"/rva":525032,"/size":0,"/vaddr":6442975976,"@id":"__imp_CreateFileW"}
 {"/rva":525992,"/size":0,"/vaddr":6442976936,"@id":"__imp_GetModuleHandleExA"}
@@ -28,5 +28,5 @@
 {"/rva":527552,"/size":0,"/vaddr":6442978496,"@id":"__imp_PssFreeSnapshot"}
 {"/rva":523920,"/size":0,"/vaddr":6442974864,"@id":"__imp_SetConsoleActiveScreenBuffer"}
 {"/rva":533112,"/size":0,"/vaddr":6442984056,"@id":"__imp_ZwQueryValueKey"}
-{"/rva":595256,"/size":0,"/vaddr":6443046200,"@id":"__real@4076d3e00192a737"}
+{"/rva":595264,"/size":0,"/vaddr":6443046208,"@id":"__real@4076d3e00192a737"}
 {"/rva":731640,"/size":0,"/vaddr":6443182584,"@id":"g_AslLogPfnVPrintf"}

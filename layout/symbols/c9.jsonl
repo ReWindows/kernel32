@@ -5,7 +5,7 @@
 {"/rva":544848,"/size":0,"/vaddr":6442995792,"@id":"??_C@_1DA@FKEAONL@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAe?$AAd?$AAg?$AAe?$AAb?$AAc@"}
 {"/rva":99788,"/size":92,"/vaddr":6442550732,"@id":"BasepAreExtensionPointsBlocked"}
 {"/rva":298048,"/size":112,"/vaddr":6442748992,"@id":"EnumDateFormatsA"}
-{"/rva":657646,"/size":0,"/vaddr":6443108590,"@id":"GetProcessDefaultCpuSetMasks"}
+{"/rva":657662,"/size":0,"/vaddr":6443108606,"@id":"GetProcessDefaultCpuSetMasks"}
 {"/rva":555248,"/size":0,"/vaddr":6443006192,"@id":"Launch16BitApp"}
 {"/rva":234736,"/size":0,"/vaddr":6442685680,"@id":"MoveFileWithProgressW"}
 {"/rva":492424,"/size":200,"/vaddr":6442943368,"@id":"SdbFindFirstNamedTag"}
@@ -14,5 +14,5 @@
 {"/rva":523936,"/size":0,"/vaddr":6442974880,"@id":"__imp_SetConsoleCursorInfo"}
 {"/rva":523128,"/size":0,"/vaddr":6442974072,"@id":"__imp_SetFileApisToOEM"}
 {"/rva":533136,"/size":0,"/vaddr":6442984080,"@id":"__imp_ZwCreateSection"}
-{"/rva":595536,"/size":0,"/vaddr":6443046480,"@id":"__real@40eeb5c55810624e"}
+{"/rva":595544,"/size":0,"/vaddr":6443046488,"@id":"__real@40eeb5c55810624e"}
 {"/rva":527208,"/size":0,"/vaddr":6442978152,"@id":"api-ms-win-core-namedpipe-l1-2-2_NULL_THUNK_DATA"}

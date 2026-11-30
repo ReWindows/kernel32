@@ -14,7 +14,7 @@
 {"/rva":237088,"/size":0,"/vaddr":6442688032,"@id":"RegSetValueExW"}
 {"/rva":143648,"/size":16,"/vaddr":6442594592,"@id":"SleepEx"}
 {"/rva":115648,"/size":32,"/vaddr":6442566592,"@id":"TlsFreeStub"}
-{"/rva":681988,"/size":0,"/vaddr":6443132932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-2"}
+{"/rva":682004,"/size":0,"/vaddr":6443132948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-2"}
 {"/rva":527072,"/size":0,"/vaddr":6442978016,"@id":"__imp_GetMemoryErrorHandlingCapabilities"}
 {"/rva":528240,"/size":0,"/vaddr":6442979184,"@id":"__imp_K32GetDeviceDriverFileNameA"}
 {"/rva":532968,"/size":0,"/vaddr":6442983912,"@id":"__imp_NtReadVirtualMemory"}
