@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55760,"/size":1188,"@id":"BasepConstructSxsCreateProcessMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403728,"/size":176,"@id":"DefineDosDeviceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":1188,"@id":"BasepConstructSxsCreateProcessMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407248,"/size":176,"@id":"DefineDosDeviceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":496,"@id":"GetCalendarDateFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146208,"/size":16,"@id":"GetConsoleDisplayMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144096,"/size":16,"@id":"SetFileAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145264,"/size":16,"@id":"WriteConsoleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147159,"/size":18,"@id":"__imp_load_RpcBindingFromStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147792,"/size":16,"@id":"GetConsoleDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145680,"/size":16,"@id":"SetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146848,"/size":16,"@id":"WriteConsoleA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148743,"/size":18,"@id":"__imp_load_RpcBindingFromStringBindingW"}
