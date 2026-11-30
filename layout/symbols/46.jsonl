@@ -3,7 +3,7 @@
 {"/rva":611032,"/size":0,"/vaddr":6443061976,"@id":"??_C@_0BM@KJPBCINA@SdbGetPathSystemSdb?5failed?4@"}
 {"/rva":558104,"/size":0,"/vaddr":6443009048,"@id":"??_C@_1CC@EICOCLMM@?$AA?$FL?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?5?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
 {"/rva":557888,"/size":0,"/vaddr":6443008832,"@id":"??_C@_1GK@NIBGBKLB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":661937,"/size":0,"/vaddr":6443112881,"@id":"AppPolicyGetProcessTerminationMethod"}
+{"/rva":661921,"/size":0,"/vaddr":6443112865,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/rva":752640,"/size":0,"/vaddr":6443203584,"@id":"BaseCSDVersion"}
 {"/rva":467376,"/size":16,"/vaddr":6442918320,"@id":"BaseCheckAppcompatCacheExWorker"}
 {"/rva":227920,"/size":272,"/vaddr":6442678864,"@id":"DuplicateEncryptionInfoFileExt"}
@@ -22,7 +22,7 @@
 {"/rva":537368,"/size":0,"/vaddr":6442988312,"@id":"__imp_ConvertThreadToFiberEx"}
 {"/rva":544968,"/size":0,"/vaddr":6442995912,"@id":"__imp_NtEnumerateValueKey"}
 {"/rva":536104,"/size":0,"/vaddr":6442987048,"@id":"__imp_PurgeComm"}
-{"/rva":616000,"/size":0,"/vaddr":6443066944,"@id":"__real@4043904189374bc7"}
-{"/rva":616904,"/size":0,"/vaddr":6443067848,"@id":"__real@40f5fd9c72b020c5"}
+{"/rva":615984,"/size":0,"/vaddr":6443066928,"@id":"__real@4043904189374bc7"}
+{"/rva":616888,"/size":0,"/vaddr":6443067832,"@id":"__real@40f5fd9c72b020c5"}
 {"/rva":752896,"/size":0,"/vaddr":6443203840,"@id":"gsrwlAppCert"}
 {"/rva":86048,"/size":288,"/vaddr":6442536992,"@id":"timeEndPeriod"}

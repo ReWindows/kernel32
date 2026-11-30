@@ -2,10 +2,10 @@
 {"/rva":602312,"/size":0,"/vaddr":6443053256,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
 {"/rva":613968,"/size":0,"/vaddr":6443064912,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
 {"/rva":603144,"/size":0,"/vaddr":6443054088,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
-{"/rva":565320,"/size":0,"/vaddr":6443016264,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
+{"/rva":565336,"/size":0,"/vaddr":6443016280,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":343196,"/size":240,"/vaddr":6442794140,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":120448,"/size":16,"/vaddr":6442571392,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":661766,"/size":0,"/vaddr":6443112710,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":661750,"/size":0,"/vaddr":6443112694,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":88,"/rva":272324,"/size":88,"/vaddr":6442723268,"@id":"ConvertParity"}
 {"/rva":133280,"/size":16,"/vaddr":6442584224,"@id":"DeleteFiber"}
 {"/rva":439664,"/size":176,"/vaddr":6442890608,"@id":"GetConsoleFontInfo"}
@@ -14,7 +14,7 @@
 {"/rva":245248,"/size":0,"/vaddr":6442696192,"@id":"RtlAddFunctionTable"}
 {"/rva":528912,"/size":0,"/vaddr":6442979856,"@id":"SbSupportedOsList"}
 {"/rva":517208,"/size":812,"/vaddr":6442968152,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":705072,"/size":0,"/vaddr":6443156016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":705056,"/size":0,"/vaddr":6443156000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":539432,"/size":0,"/vaddr":6442990376,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":539688,"/size":0,"/vaddr":6442990632,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":540016,"/size":0,"/vaddr":6442990960,"@id":"__imp_IsNormalizedString"}

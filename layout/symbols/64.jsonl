@@ -2,7 +2,7 @@
 {"/rva":606456,"/size":0,"/vaddr":6443057400,"@id":"??_C@_0CD@ODGCHBAF@AslpFileLargeGetChecksumAttribu@"}
 {"/rva":596224,"/size":0,"/vaddr":6443047168,"@id":"??_C@_0DA@HFFCFNMM@AslRegistryBuildMachinePath?5fai@"}
 {"/rva":558192,"/size":0,"/vaddr":6443009136,"@id":"??_C@_1BM@MKPHKNOG@?$AAP?$AAE?$AAB?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
-{"/rva":563472,"/size":0,"/vaddr":6443014416,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
+{"/rva":563488,"/size":0,"/vaddr":6443014432,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE@"}
 {"/rva":610640,"/size":0,"/vaddr":6443061584,"@id":"??_C@_1CA@JIADDLNO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA?2?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AA6?$AA4@"}
 {"/rva":574176,"/size":0,"/vaddr":6443025120,"@id":"??_C@_1FC@GAGNECEB@?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?5?$AAc?$AAo?$AAu?$AAl?$AAd?$AAn?$AA?8?$AAt?$AA?5@"}
 {"/rva":261872,"/size":68,"/vaddr":6442712816,"@id":"BaseDestroyVDMEnvironment"}
@@ -19,10 +19,10 @@
 {"/rva":80496,"/size":80,"/vaddr":6442531440,"@id":"RtlVirtualUnwindStub"}
 {"/rva":133072,"/size":16,"/vaddr":6442584016,"@id":"SetCommTimeouts"}
 {"/rva":427024,"/size":32,"/vaddr":6442877968,"@id":"SetFirmwareEnvironmentVariableW"}
-{"/rva":705132,"/size":0,"/vaddr":6443156076,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
+{"/rva":705116,"/size":0,"/vaddr":6443156060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
 {"/rva":538560,"/size":0,"/vaddr":6442989504,"@id":"__imp_DeviceIoControl"}
 {"/rva":536992,"/size":0,"/vaddr":6442987936,"@id":"__imp_GetTimeFormatA"}
 {"/rva":540304,"/size":0,"/vaddr":6442991248,"@id":"__imp_PssWalkMarkerSetPosition"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"__imp_RtlFreeAnsiString"}
 {"/rva":546096,"/size":0,"/vaddr":6442997040,"@id":"__imp_memcpy"}
-{"/rva":616352,"/size":0,"/vaddr":6443067296,"@id":"__real@406e01a9fbe76c8b"}
+{"/rva":616336,"/size":0,"/vaddr":6443067280,"@id":"__real@406e01a9fbe76c8b"}

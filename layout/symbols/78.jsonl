@@ -7,10 +7,10 @@
 {"/rva":50136,"/size":456,"/vaddr":6442501080,"@id":"BaseDllReadWriteIniFileOnDisk"}
 {"/rva":239632,"/size":128,"/vaddr":6442690576,"@id":"CreateProcessInternalWStub"}
 {"/rva":99840,"/size":0,"/vaddr":6442550784,"@id":"CreateTimerQueueTimer"}
-{"/rva":675566,"/size":0,"/vaddr":6443126510,"@id":"GetCurrentProcessorNumberEx"}
+{"/rva":675550,"/size":0,"/vaddr":6443126494,"@id":"GetCurrentProcessorNumberEx"}
 {"/rva":13244,"/size":236,"/vaddr":6442464188,"@id":"GetGeoInfoWorker"}
 {"/rva":326648,"/size":96,"/vaddr":6442777592,"@id":"GetJapaneseEraItems"}
-{"/rva":680072,"/size":0,"/vaddr":6443131016,"@id":"GetProcessMitigationPolicy"}
+{"/rva":680056,"/size":0,"/vaddr":6443131000,"@id":"GetProcessMitigationPolicy"}
 {"/rva":443856,"/size":136,"/vaddr":6442894800,"@id":"LZIsCharUpperA"}
 {"/rva":416336,"/size":544,"/vaddr":6442867280,"@id":"QueryDosDeviceA"}
 {"/rva":86356,"/size":156,"/vaddr":6442537300,"@id":"RtlDownlevelGetNtSystemRoot"}
@@ -22,7 +22,7 @@
 {"/rva":546072,"/size":0,"/vaddr":6442997016,"@id":"__imp_cos"}
 {"/rva":135613,"/size":18,"/vaddr":6442586557,"@id":"__imp_load_RpcAsyncCompleteCall"}
 {"/rva":545376,"/size":0,"/vaddr":6442996320,"@id":"__imp_strchr"}
-{"/rva":615800,"/size":0,"/vaddr":6443066744,"@id":"__real@4010000000000000"}
-{"/rva":615896,"/size":0,"/vaddr":6443066840,"@id":"__real@403370e560418937"}
+{"/rva":615784,"/size":0,"/vaddr":6443066728,"@id":"__real@4010000000000000"}
+{"/rva":615880,"/size":0,"/vaddr":6443066824,"@id":"__real@403370e560418937"}
 {"/rva":129992,"/size":76,"/vaddr":6442580936,"@id":"__security_init_cookie"}
 {"/rva":541528,"/size":0,"/vaddr":6442992472,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

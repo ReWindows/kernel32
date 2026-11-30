@@ -3,7 +3,7 @@
 {"/rva":555952,"/size":0,"/vaddr":6443006896,"@id":"??_C@_1CG@MEAEOOFP@?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN@"}
 {"/rva":501992,"/size":244,"/vaddr":6442952936,"@id":"AslpFileLargeGetChecksumAttributes"}
 {"/rva":5184,"/size":476,"/vaddr":6442456128,"@id":"BaseReadAppCompatDataForProcessWorker"}
-{"/rva":666056,"/size":0,"/vaddr":6443117000,"@id":"CloseThreadpoolWork"}
+{"/rva":666040,"/size":0,"/vaddr":6443116984,"@id":"CloseThreadpoolWork"}
 {"/rva":753064,"/size":0,"/vaddr":6443204008,"@id":"Feature_Servicing_CompatCacheOutOfMemoryCrashAslPathGetFileNamePart_39380349__private_reporting"}
 {"/rva":101504,"/size":32,"/vaddr":6442552448,"@id":"HeapSetInformationStub"}
 {"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"K32GetMappedFileNameW"}
@@ -14,7 +14,7 @@
 {"/procedure_size":96,"/rva":76360,"/size":96,"/vaddr":6442527304,"@id":"StringVPrintfWorkerW"}
 {"/procedure_size":27,"/rva":459655,"/size":27,"/vaddr":6442910599,"@id":"WerpUnregisterMemoryBlock$fin$0"}
 {"/rva":397824,"/size":112,"/vaddr":6442848768,"@id":"WritePrivateProfileSectionA"}
-{"/rva":704052,"/size":0,"/vaddr":6443154996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-1"}
+{"/rva":704036,"/size":0,"/vaddr":6443154980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-1"}
 {"/rva":538512,"/size":0,"/vaddr":6442989456,"@id":"__imp_CancelIoEx"}
 {"/rva":539816,"/size":0,"/vaddr":6442990760,"@id":"__imp_ConnectNamedPipe"}
 {"/rva":544048,"/size":0,"/vaddr":6442994992,"@id":"__imp_RtlAcquireSRWLockExclusive"}

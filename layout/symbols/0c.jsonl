@@ -7,7 +7,7 @@
 {"/rva":491864,"/size":396,"/vaddr":6442942808,"@id":"AslpFileGetClrVersionAttribute"}
 {"/rva":498252,"/size":257,"/vaddr":6442949196,"@id":"AslpFileQuery16BitDescription"}
 {"/rva":6160,"/size":64,"/vaddr":6442457104,"@id":"BasepFinishPackageActivationForSxS"}
-{"/rva":665762,"/size":0,"/vaddr":6443116706,"@id":"CloseThreadpool"}
+{"/rva":665746,"/size":0,"/vaddr":6443116690,"@id":"CloseThreadpool"}
 {"/rva":323920,"/size":176,"/vaddr":6442774864,"@id":"GetGregorianDaysInMonth"}
 {"/rva":332428,"/size":100,"/vaddr":6442783372,"@id":"IsHebrewLeapYear"}
 {"/rva":224192,"/size":272,"/vaddr":6442675136,"@id":"LZCopy"}
@@ -15,12 +15,12 @@
 {"/rva":14272,"/size":164,"/vaddr":6442465216,"@id":"QuirkIsEnabledForPackageWorker"}
 {"/rva":244784,"/size":0,"/vaddr":6442695728,"@id":"RegQueryInfoKeyW"}
 {"/rva":9424,"/size":32,"/vaddr":6442460368,"@id":"TzSpecificLocalTimeToSystemTimeStub"}
-{"/rva":700604,"/size":0,"/vaddr":6443151548,"@id":"UpdateProcThreadAttribute"}
+{"/rva":700588,"/size":0,"/vaddr":6443151532,"@id":"UpdateProcThreadAttribute"}
 {"/rva":438336,"/size":144,"/vaddr":6442889280,"@id":"WriteConsoleInputVDMA"}
 {"/rva":539880,"/size":0,"/vaddr":6442990824,"@id":"__imp_CreatePipe"}
 {"/rva":537560,"/size":0,"/vaddr":6442988504,"@id":"__imp_FindFirstChangeNotificationW"}
 {"/rva":535680,"/size":0,"/vaddr":6442986624,"@id":"__imp_GetCalendar"}
 {"/rva":543784,"/size":0,"/vaddr":6442994728,"@id":"__imp_RtlAddRefActivationContext"}
 {"/rva":545560,"/size":0,"/vaddr":6442996504,"@id":"__imp_strnlen"}
-{"/rva":615888,"/size":0,"/vaddr":6443066832,"@id":"__real@4032000000000000"}
-{"/rva":617088,"/size":0,"/vaddr":6443068032,"@id":"__xmm@3febb41bfbdf090f3fb564628027d88c"}
+{"/rva":615872,"/size":0,"/vaddr":6443066816,"@id":"__real@4032000000000000"}
+{"/rva":617072,"/size":0,"/vaddr":6443068016,"@id":"__xmm@3febb41bfbdf090f3fb564628027d88c"}

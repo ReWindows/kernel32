@@ -10,7 +10,7 @@
 {"/rva":753056,"/size":0,"/vaddr":6443204000,"@id":"Feature_Servicing_CompatCacheOutOfMemoryCrashAslPathGetFileNamePart_39380349__private_featureState"}
 {"/rva":595568,"/size":0,"/vaddr":6443046512,"@id":"GUID_SYSMAIN_SDB"}
 {"/rva":134512,"/size":16,"/vaddr":6442585456,"@id":"GetConsoleAliasesLengthW"}
-{"/rva":674411,"/size":0,"/vaddr":6443125355,"@id":"GetConsoleInputExeNameA"}
+{"/rva":674395,"/size":0,"/vaddr":6443125339,"@id":"GetConsoleInputExeNameA"}
 {"/rva":442580,"/size":208,"/vaddr":6442893524,"@id":"GetHdr"}
 {"/rva":326744,"/size":36,"/vaddr":6442777688,"@id":"GetMaxJapanEras"}
 {"/rva":241552,"/size":0,"/vaddr":6442692496,"@id":"GetNumaProximityNodeEx"}
@@ -20,9 +20,9 @@
 {"/rva":245792,"/size":32,"/vaddr":6442696736,"@id":"SetCurrentDirectoryAStub"}
 {"/rva":155904,"/size":0,"/vaddr":6442606848,"@id":"SignalObjectAndWait"}
 {"/rva":438480,"/size":144,"/vaddr":6442889424,"@id":"WriteConsoleInputVDMW"}
-{"/rva":704652,"/size":0,"/vaddr":6443155596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":704636,"/size":0,"/vaddr":6443155580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":538304,"/size":0,"/vaddr":6442989248,"@id":"__imp_HeapCompact"}
 {"/rva":544696,"/size":0,"/vaddr":6442995640,"@id":"__imp_NtFlushKey"}
 {"/rva":544624,"/size":0,"/vaddr":6442995568,"@id":"__imp_RtlAddAtomToAtomTable"}
 {"/rva":544072,"/size":0,"/vaddr":6442995016,"@id":"__imp_RtlReleaseSRWLockExclusive"}
-{"/rva":569192,"/size":0,"/vaddr":6443020136,"@id":"__real@4076800000000000"}
+{"/rva":569208,"/size":0,"/vaddr":6443020152,"@id":"__real@4076800000000000"}

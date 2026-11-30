@@ -9,7 +9,7 @@
 {"/rva":103712,"/size":32,"/vaddr":6442554656,"@id":"GetPriorityClassStub"}
 {"/rva":121392,"/size":16,"/vaddr":6442572336,"@id":"GetSystemWindowsDirectoryWStub"}
 {"/rva":156336,"/size":32,"/vaddr":6442607280,"@id":"GlobalFindAtomA"}
-{"/rva":684848,"/size":0,"/vaddr":6443135792,"@id":"InterlockedPushListSListEx"}
+{"/rva":684832,"/size":0,"/vaddr":6443135776,"@id":"InterlockedPushListSListEx"}
 {"/rva":329208,"/size":160,"/vaddr":6442780152,"@id":"IsValidUmAlQuraDateTime"}
 {"/rva":82752,"/size":0,"/vaddr":6442533696,"@id":"QueryPerformanceFrequency"}
 {"/rva":245088,"/size":0,"/vaddr":6442696032,"@id":"RegSetKeySecurity"}
@@ -21,5 +21,5 @@
 {"/rva":538112,"/size":0,"/vaddr":6442989056,"@id":"__imp_MoveFileExW"}
 {"/rva":540008,"/size":0,"/vaddr":6442990952,"@id":"__imp_NormalizeString"}
 {"/rva":545296,"/size":0,"/vaddr":6442996240,"@id":"__imp_NtSetThreadExecutionState"}
-{"/rva":616344,"/size":0,"/vaddr":6443067288,"@id":"__real@406d400000000000"}
-{"/rva":569200,"/size":0,"/vaddr":6443020144,"@id":"__real@40e193e097635e74"}
+{"/rva":616328,"/size":0,"/vaddr":6443067272,"@id":"__real@406d400000000000"}
+{"/rva":569216,"/size":0,"/vaddr":6443020160,"@id":"__real@40e193e097635e74"}

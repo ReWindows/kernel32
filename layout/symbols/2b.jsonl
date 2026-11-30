@@ -5,7 +5,7 @@
 {"/rva":223664,"/size":0,"/vaddr":6442674608,"@id":"BasepJobObjectHeapFree"}
 {"/rva":104192,"/size":128,"/vaddr":6442555136,"@id":"GetDllDirectoryW"}
 {"/rva":82944,"/size":0,"/vaddr":6442533888,"@id":"GetEnvironmentVariableW"}
-{"/rva":677675,"/size":0,"/vaddr":6443128619,"@id":"GetMachineTypeAttributes"}
+{"/rva":677659,"/size":0,"/vaddr":6443128603,"@id":"GetMachineTypeAttributes"}
 {"/rva":233776,"/size":96,"/vaddr":6442684720,"@id":"GetNumaNodeNumberFromHandle"}
 {"/rva":89172,"/size":284,"/vaddr":6442540116,"@id":"GetUserDefaultGeoInfo"}
 {"/rva":155008,"/size":32,"/vaddr":6442605952,"@id":"IsDBCSLeadByteStub"}
@@ -13,7 +13,7 @@
 {"/rva":437200,"/size":96,"/vaddr":6442888144,"@id":"OpenConsoleW"}
 {"/procedure_size":39,"/rva":405954,"/size":39,"/vaddr":6442856898,"@id":"OpenFile$fin$0"}
 {"/rva":18720,"/size":416,"/vaddr":6442469664,"@id":"QueryActCtxSettingsWWorker"}
-{"/rva":752136,"/size":0,"/vaddr":6443203080,"@id":"SystemRangeStart"}
+{"/rva":752128,"/size":0,"/vaddr":6443203072,"@id":"SystemRangeStart"}
 {"/rva":246480,"/size":0,"/vaddr":6442697424,"@id":"UnregisterBadMemoryNotification"}
 {"/rva":4592,"/size":0,"/vaddr":6442455536,"@id":"VirtualProtectEx"}
 {"/rva":543888,"/size":0,"/vaddr":6442994832,"@id":"__imp_CsrFreeCaptureBuffer"}
@@ -23,4 +23,4 @@
 {"/rva":538800,"/size":0,"/vaddr":6442989744,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":542040,"/size":0,"/vaddr":6442992984,"@id":"__imp_OpenEventW"}
 {"/rva":540272,"/size":0,"/vaddr":6442991216,"@id":"__imp_PssWalkMarkerSeekToBeginning"}
-{"/rva":615912,"/size":0,"/vaddr":6443066856,"@id":"__real@4034000000000000"}
+{"/rva":615896,"/size":0,"/vaddr":6443066840,"@id":"__real@4034000000000000"}

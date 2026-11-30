@@ -1,14 +1,14 @@
 {"/rva":601224,"/size":0,"/vaddr":6443052168,"@id":"??_C@_0BF@CBLFNIKF@AslEnvExpandStrings2@"}
 {"/rva":601984,"/size":0,"/vaddr":6443052928,"@id":"??_C@_0CF@MHINMGAF@ZwQuerySystemInformation?5failed@"}
 {"/rva":561792,"/size":0,"/vaddr":6443012736,"@id":"??_C@_0CG@DKIEIIFI@Failed?5to?5get?5timestamp?5from?5?$CFS@"}
-{"/rva":563824,"/size":0,"/vaddr":6443014768,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
+{"/rva":563840,"/size":0,"/vaddr":6443014784,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":573712,"/size":0,"/vaddr":6443024656,"@id":"??_C@_1CI@JAPAFNLG@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AA?4?$AAS@"}
 {"/rva":238736,"/size":0,"/vaddr":6442689680,"@id":"AllocateUserPhysicalPages"}
 {"/procedure_size":40,"/rva":492390,"/size":40,"/vaddr":6442943334,"@id":"AslpFileGetCrcChecksum$filt$0"}
 {"/procedure_size":40,"/rva":492824,"/size":40,"/vaddr":6442943768,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/rva":64080,"/size":228,"/vaddr":6442515024,"@id":"AslpFileMappingGetFileKind"}
 {"/rva":274112,"/size":176,"/vaddr":6442725056,"@id":"CreateHardLinkTransactedA"}
-{"/rva":669841,"/size":0,"/vaddr":6443120785,"@id":"EncodePointer"}
+{"/rva":669825,"/size":0,"/vaddr":6443120769,"@id":"EncodePointer"}
 {"/rva":138844,"/size":104,"/vaddr":6442589788,"@id":"Feature_Servicing_CompatCacheOutOfMemoryCrashAslPathGetFileNamePart_39380349__private_IsEnabled"}
 {"/rva":131536,"/size":16,"/vaddr":6442582480,"@id":"FileTimeToLocalFileTime"}
 {"/rva":97504,"/size":20,"/vaddr":6442548448,"@id":"FindActCtxSectionGuidStub"}
@@ -24,7 +24,7 @@
 {"/rva":130752,"/size":16,"/vaddr":6442581696,"@id":"SetProcessInformation"}
 {"/rva":104448,"/size":0,"/vaddr":6442555392,"@id":"SuspendThread"}
 {"/rva":246864,"/size":0,"/vaddr":6442697808,"@id":"Wow64SetThreadContext"}
-{"/rva":704232,"/size":0,"/vaddr":6443155176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":704216,"/size":0,"/vaddr":6443155160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":536424,"/size":0,"/vaddr":6442987368,"@id":"__imp_FillConsoleOutputCharacterW"}
 {"/rva":542376,"/size":0,"/vaddr":6442993320,"@id":"__imp_GetPhysicallyInstalledSystemMemory"}
 {"/rva":540352,"/size":0,"/vaddr":6442991296,"@id":"__imp_GetProcessId"}

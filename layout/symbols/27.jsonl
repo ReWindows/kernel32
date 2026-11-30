@@ -26,6 +26,6 @@
 {"/rva":542344,"/size":0,"/vaddr":6442993288,"@id":"__imp_SetComputerNameExW"}
 {"/rva":540080,"/size":0,"/vaddr":6442991024,"@id":"__imp_SetCurrentDirectoryW"}
 {"/rva":135577,"/size":18,"/vaddr":6442586521,"@id":"__imp_load_RpcStringBindingComposeW"}
-{"/rva":615864,"/size":0,"/vaddr":6443066808,"@id":"__real@402c000000000000"}
-{"/rva":615944,"/size":0,"/vaddr":6443066888,"@id":"__real@403b000000000000"}
+{"/rva":615848,"/size":0,"/vaddr":6443066792,"@id":"__real@402c000000000000"}
+{"/rva":615928,"/size":0,"/vaddr":6443066872,"@id":"__real@403b000000000000"}
 {"/rva":536720,"/size":0,"/vaddr":6442987664,"@id":"api-ms-win-core-console-l2-2-0_NULL_THUNK_DATA"}

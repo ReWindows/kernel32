@@ -13,7 +13,7 @@
 {"/procedure_size":101,"/rva":482704,"/size":101,"/vaddr":6442933648,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":104544,"/size":0,"/vaddr":6442555488,"@id":"WerRegisterMemoryBlock"}
 {"/rva":539800,"/size":0,"/vaddr":6442990744,"@id":"__imp_UnregisterBadMemoryNotification"}
-{"/rva":615728,"/size":0,"/vaddr":6443066672,"@id":"__real@3f967154d6f1e9bd"}
-{"/rva":616624,"/size":0,"/vaddr":6443067568,"@id":"__real@40a7b5896bb98c7e"}
-{"/rva":617280,"/size":0,"/vaddr":6443068224,"@id":"__xmm@bf74db7f75b495a740203cd0d7af900c"}
+{"/rva":615712,"/size":0,"/vaddr":6443066656,"@id":"__real@3f967154d6f1e9bd"}
+{"/rva":616608,"/size":0,"/vaddr":6443067552,"@id":"__real@40a7b5896bb98c7e"}
+{"/rva":617264,"/size":0,"/vaddr":6443068208,"@id":"__xmm@bf74db7f75b495a740203cd0d7af900c"}
 {"/rva":144455,"/size":25,"/vaddr":6442595399,"@id":"wcscmp"}
