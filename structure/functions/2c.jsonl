@@ -15,4 +15,5 @@
 {"@id":"SdbpCheckRuntimePlatformV2Impl","symbol_ids":["SdbpCheckRuntimePlatformV2Impl"]}
 {"@id":"SdbpGetTagHeadSize","symbol_ids":["SdbpGetTagHeadSize"]}
 {"@id":"TermsrvOpenRegEntry","symbol_ids":["TermsrvOpenRegEntry"]}
+{"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"WriteProcessMemory","symbol_ids":["WriteProcessMemory","WriteProcessMemoryStub"]}

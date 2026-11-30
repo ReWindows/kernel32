@@ -10,4 +10,5 @@
 {"@id":"SdbpGetPathCustomSdbPreRS3","symbol_ids":["SdbpGetPathCustomSdbPreRS3"]}
 {"@id":"SetUserGeoNameAndIdHelper","symbol_ids":["SetUserGeoNameAndIdHelper"]}
 {"@id":"Toolhelp32ReadProcessMemory","symbol_ids":["Toolhelp32ReadProcessMemory"]}
+{"@id":"__imp_load_RpcAsyncCancelCall","symbol_ids":["__imp_load_RpcAsyncCancelCall"]}
 {"@id":"lstrlen","symbol_ids":["lstrlen","lstrlenA","lstrlenAStub","lstrlenStub"]}

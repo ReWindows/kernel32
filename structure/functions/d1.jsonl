@@ -6,4 +6,5 @@
 {"@id":"LockResource","symbol_ids":["LockResource","LockResourceStub"]}
 {"@id":"QuirkIsEnabledForPackage2Worker","symbol_ids":["QuirkIsEnabledForPackage2Worker"]}
 {"@id":"RtlRaiseException","symbol_ids":["RtlRaiseException","RtlRaiseExceptionStub"]}
-{"@id":"UnregisterApplicationRestart","symbol_ids":["UnregisterApplicationRestart"]}
+{"@id":"UnregisterApplicationRestart","symbol_ids":["UnregisterApplicationRestart","UnregisterApplicationRestartStub"]}
+{"@id":"__imp_load_Ndr64AsyncClientCall","symbol_ids":["__imp_load_Ndr64AsyncClientCall"]}

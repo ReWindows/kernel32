@@ -11,4 +11,4 @@
 {"@id":"SkipUnsortable","symbol_ids":["SkipUnsortable"]}
 {"@id":"TokenExtCreateEnvironment","symbol_ids":["TokenExtCreateEnvironment"]}
 {"@id":"WerpSetFlags","symbol_ids":["WerpSetFlags"]}
-{"@id":"Wow64SuspendThread","symbol_ids":["Wow64SuspendThread"]}
+{"@id":"Wow64SuspendThread","symbol_ids":["Wow64SuspendThread","Wow64SuspendThreadStub"]}

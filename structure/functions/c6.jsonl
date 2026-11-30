@@ -14,6 +14,7 @@
 {"@id":"NtSetInformationFile","symbol_ids":["NtSetInformationFile"]}
 {"@id":"SdbReleaseDatabase","symbol_ids":["SdbReleaseDatabase"]}
 {"@id":"SdbResolveDatabaseEx","symbol_ids":["SdbResolveDatabaseEx"]}
+{"@id":"SdbpGetBinaryRuntimePlatform","symbol_ids":["SdbpGetBinaryRuntimePlatform"]}
 {"@id":"TermsrvDeleteKey","symbol_ids":["TermsrvDeleteKey"]}
 {"@id":"Upload16BitUTCData","symbol_ids":["Upload16BitUTCData"]}
 {"@id":"VirtualLock","symbol_ids":["VirtualLock","VirtualLockStub"]}

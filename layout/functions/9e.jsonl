@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140720,"/size":16,"@id":"CallNamedPipeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":16,"@id":"CheckRemoteDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142000,"/size":16,"@id":"SetConsoleCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110560,"/size":16,"@id":"VirtualProtect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151504,"/size":16,"@id":"CallNamedPipeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4688,"/size":32,"@id":"CheckRemoteDebuggerPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152784,"/size":16,"@id":"SetConsoleCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113680,"/size":32,"@id":"VirtualProtect"}

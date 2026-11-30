@@ -1,5 +1,5 @@
 {"@id":"BasepFindActCtxSection_FillOutReturnData","symbol_ids":["BasepFindActCtxSection_FillOutReturnData"]}
-{"@id":"BasepJobObjectHeapFree","symbol_ids":["BasepJobObjectHeapFree"]}
+{"@id":"BasepJobObjectHeapFree","symbol_ids":["BasepJobObjectHeapFree","MIDL_user_free"]}
 {"@id":"GetDllDirectoryW","symbol_ids":["GetDllDirectoryW"]}
 {"@id":"GetEnvironmentVariableW","symbol_ids":["GetEnvironmentVariableW","GetEnvironmentVariableWStub"]}
 {"@id":"GetNumaNodeNumberFromHandle","symbol_ids":["GetNumaNodeNumberFromHandle"]}
@@ -8,4 +8,3 @@
 {"@id":"QueryActCtxSettingsWWorker","symbol_ids":["QueryActCtxSettingsWWorker"]}
 {"@id":"UnregisterBadMemoryNotification","symbol_ids":["UnregisterBadMemoryNotification","UnregisterBadMemoryNotificationStub"]}
 {"@id":"VirtualProtectEx","symbol_ids":["VirtualProtectEx","VirtualProtectExStub"]}
-{"@id":"_TlgCreateWsz","symbol_ids":["_TlgCreateWsz"]}

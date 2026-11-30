@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130704,"/size":16,"@id":"AddRefActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428144,"/size":228,"@id":"AslRegistryGetUInt32_UStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140832,"/size":16,"@id":"ClearCommError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140896,"/size":16,"@id":"GetCommModemStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139872,"/size":16,"@id":"GetDiskFreeSpaceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67124,"/size":396,"@id":"InternalGetAtomName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221840,"/size":16,"@id":"PssFreeSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138652,"/size":12,"@id":"wcsncmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139792,"/size":32,"@id":"AddRefActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461636,"/size":232,"@id":"AslRegistryGetUInt32_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151616,"/size":16,"@id":"ClearCommError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151680,"/size":16,"@id":"GetCommModemStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150656,"/size":16,"@id":"GetDiskFreeSpaceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75336,"/size":424,"@id":"InternalGetAtomName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240784,"/size":32,"@id":"PssFreeSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149436,"/size":12,"@id":"wcsncmp"}

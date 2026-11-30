@@ -11,3 +11,4 @@
 {"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}
 {"@id":"UnmapViewOfFile","symbol_ids":["UnmapViewOfFile","UnmapViewOfFileStub"]}
 {"@id":"WerRegisterCustomMetadata","symbol_ids":["WerRegisterCustomMetadata","WerRegisterCustomMetadataStub"]}
+{"@id":"__imp_load_RpcAsyncInitializeHandle","symbol_ids":["__imp_load_RpcAsyncInitializeHandle"]}

@@ -7,5 +7,6 @@
 {"@id":"SetComputerNameW","symbol_ids":["SetComputerNameW","SetComputerNameWStub"]}
 {"@id":"StringCchLengthW","symbol_ids":["StringCchLengthW"]}
 {"@id":"WerpInitiateRemoteRecovery","symbol_ids":["WerpInitiateRemoteRecovery"]}
+{"@id":"WerpRecoveryInvokedRemotely","symbol_ids":["WerpRecoveryInvokedRemotely"]}
 {"@id":"WerpUnregisterFile","symbol_ids":["WerpUnregisterFile"]}
 {"@id":"lstrcpyW$filt$0","symbol_ids":["lstrcpyW$filt$0"]}

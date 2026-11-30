@@ -4,7 +4,6 @@
 {"@id":"GetCalendarDateFormat","symbol_ids":["GetCalendarDateFormat"]}
 {"@id":"GetGeoInfoFromRegionName","symbol_ids":["GetGeoInfoFromRegionName"]}
 {"@id":"GetNumaAvailableMemoryNode","symbol_ids":["GetNumaAvailableMemoryNode"]}
-{"@id":"NlsEventDataDescCreate","symbol_ids":["NlsEventDataDescCreate","NlsEventDataDescCreateStub"]}
 {"@id":"PssWalkSnapshot","symbol_ids":["PssWalkSnapshot","PssWalkSnapshotStub"]}
 {"@id":"RegisterConsoleIME","symbol_ids":["RegisterConsoleIME","UnregisterConsoleIME"]}
 {"@id":"SetVDMCurrentDirectories$fin$0","symbol_ids":["SetVDMCurrentDirectories$fin$0"]}
