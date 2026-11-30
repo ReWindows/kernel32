@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":208,"@id":"FindPackagesByPackageFamily"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517624,"/size":48,"@id":"Feature_DisableCrcChecksumBoot__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398604,"/size":20,"@id":"Feature_PackagedComElevationSupport_v2__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244656,"/size":308,"@id":"GetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362064,"/size":192,"@id":"GetFullPathNameTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96932,"/size":44,"@id":"GetLocaleNullStringFromArrayInPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542722,"/size":72,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356288,"/size":16,"@id":"InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88268,"/size":196,"@id":"IsValidGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474096,"/size":128,"@id":"SetConsoleNlsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362496,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}
