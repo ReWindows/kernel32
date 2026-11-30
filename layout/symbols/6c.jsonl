@@ -4,14 +4,14 @@
 {"/rva":254892,"/size":84,"/vaddr":6442705836,"@id":"BaseIsConsoleHandle"}
 {"/rva":6064,"/size":336,"/vaddr":6442457008,"@id":"CreateMailslotW"}
 {"/rva":143360,"/size":16,"/vaddr":6442594304,"@id":"CreateMutexExA"}
-{"/rva":657072,"/size":0,"/vaddr":6443108016,"@id":"GetPackageInfo"}
+{"/rva":657056,"/size":0,"/vaddr":6443108000,"@id":"GetPackageInfo"}
 {"/rva":131536,"/size":32,"/vaddr":6442582480,"@id":"GetThreadIdStub"}
 {"/rva":234512,"/size":0,"/vaddr":6442685456,"@id":"K32QueryWorkingSetEx"}
 {"/procedure_size":32,"/rva":413131,"/size":32,"/vaddr":6442864075,"@id":"LoadModule$filt$1"}
 {"/rva":236448,"/size":32,"/vaddr":6442687392,"@id":"RegLoadMUIStringAStub"}
 {"/rva":367904,"/size":108,"/vaddr":6442818848,"@id":"RtlStringCbCopyUnicodeString"}
 {"/rva":156080,"/size":32,"/vaddr":6442607024,"@id":"SetNamedPipeHandleStateStub"}
-{"/rva":683184,"/size":0,"/vaddr":6443134128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":683168,"/size":0,"/vaddr":6443134112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":526880,"/size":0,"/vaddr":6442977824,"@id":"__imp_FlushViewOfFile"}
 {"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"__imp_GetUnicodeStringToEightBitStringRoutine"}
 {"/rva":527920,"/size":0,"/vaddr":6442978864,"@id":"__imp_InitializeProcThreadAttributeList"}

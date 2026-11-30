@@ -2,11 +2,11 @@
 {"/rva":546848,"/size":0,"/vaddr":6442997792,"@id":"??_C@_0DE@EGOAMOEI@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
 {"/rva":522040,"/size":0,"/vaddr":6442972984,"@id":"BaseDllIniDefaultUserKeyPath"}
 {"/rva":132176,"/size":32,"/vaddr":6442583120,"@id":"ChangeTimerQueueTimerStub"}
-{"/rva":650152,"/size":0,"/vaddr":6443101096,"@id":"FindPackagesByPackageFamily"}
+{"/rva":650136,"/size":0,"/vaddr":6443101080,"@id":"FindPackagesByPackageFamily"}
 {"/rva":66144,"/size":140,"/vaddr":6442517088,"@id":"GetComputerNameA"}
 {"/rva":218224,"/size":182,"/vaddr":6442669168,"@id":"GetFullPathNameTransactedA"}
 {"/rva":37260,"/size":44,"/vaddr":6442488204,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/rva":657754,"/size":0,"/vaddr":6443108698,"@id":"GetProcessDefaultCpuSets"}
+{"/rva":657738,"/size":0,"/vaddr":6443108682,"@id":"GetProcessDefaultCpuSets"}
 {"/procedure_size":72,"/rva":409648,"/size":72,"/vaddr":6442860592,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":143472,"/size":16,"/vaddr":6442594416,"@id":"InitializeCriticalSectionEx"}
 {"/rva":313420,"/size":172,"/vaddr":6442764364,"@id":"IsValidGregBasedDateTime"}
@@ -14,7 +14,7 @@
 {"/rva":235456,"/size":32,"/vaddr":6442686400,"@id":"QueryProcessCycleTimeStub"}
 {"/rva":426464,"/size":96,"/vaddr":6442877408,"@id":"SetConsoleNlsMode"}
 {"/rva":218720,"/size":112,"/vaddr":6442669664,"@id":"Wow64GetThreadSelectorEntry"}
-{"/rva":681744,"/size":0,"/vaddr":6443132688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":681728,"/size":0,"/vaddr":6443132672,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":523048,"/size":0,"/vaddr":6442973992,"@id":"__imp_BaseDllFreeResourceId"}
 {"/rva":522760,"/size":0,"/vaddr":6442973704,"@id":"__imp_BasepNotifyTrackingService"}
 {"/rva":524104,"/size":0,"/vaddr":6442975048,"@id":"__imp_GetConsoleAliasesLengthW"}

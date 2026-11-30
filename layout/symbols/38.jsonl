@@ -18,5 +18,5 @@
 {"/rva":528072,"/size":0,"/vaddr":6442979016,"@id":"__imp_GetProcessPriorityBoost"}
 {"/rva":529352,"/size":0,"/vaddr":6442980296,"@id":"__imp_OpenMutexW"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"__imp_RegQueryValueExW"}
-{"/rva":595776,"/size":0,"/vaddr":6443046720,"@id":"__xmm@3f6f7d73c9257860bee2dfd694ccab3f"}
+{"/rva":595760,"/size":0,"/vaddr":6443046704,"@id":"__xmm@3f6f7d73c9257860bee2dfd694ccab3f"}
 {"/procedure_size":24,"/rva":160320,"/size":24,"/vaddr":6442611264,"@id":"lstrcpyW$filt$0"}

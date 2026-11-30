@@ -4,7 +4,7 @@
 {"/rva":92048,"/size":304,"/vaddr":6442542992,"@id":"BasepProbeForDllManifest"}
 {"/rva":61232,"/size":804,"/vaddr":6442512176,"@id":"BasepQueryAppCompat"}
 {"/rva":231632,"/size":0,"/vaddr":6442682576,"@id":"EnumResourceNamesExA"}
-{"/rva":650440,"/size":0,"/vaddr":6443101384,"@id":"FlushProcessWriteBuffers"}
+{"/rva":650424,"/size":0,"/vaddr":6443101368,"@id":"FlushProcessWriteBuffers"}
 {"/rva":358248,"/size":188,"/vaddr":6442809192,"@id":"GetSystemWindowsDirectoryA"}
 {"/rva":144576,"/size":16,"/vaddr":6442595520,"@id":"GetTempPath2W"}
 {"/rva":237088,"/size":32,"/vaddr":6442688032,"@id":"RegSetValueExWStub"}
@@ -19,5 +19,5 @@
 {"/rva":528576,"/size":0,"/vaddr":6442979520,"@id":"__imp_RegDisablePredefinedCacheEx"}
 {"/rva":525184,"/size":0,"/vaddr":6442976128,"@id":"__imp_UnlockFileEx"}
 {"/rva":533096,"/size":0,"/vaddr":6442984040,"@id":"__imp_ZwOpenKey"}
-{"/rva":595560,"/size":0,"/vaddr":6443046504,"@id":"__real@40f0188ef3b645a2"}
+{"/rva":595552,"/size":0,"/vaddr":6443046496,"@id":"__real@40f0188ef3b645a2"}
 {"/rva":141120,"/size":80,"/vaddr":6442592064,"@id":"_lwrite"}

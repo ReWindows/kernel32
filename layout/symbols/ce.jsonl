@@ -21,5 +21,5 @@
 {"/rva":529080,"/size":0,"/vaddr":6442980024,"@id":"__imp_GetStringTypeW"}
 {"/rva":531544,"/size":0,"/vaddr":6442982488,"@id":"__imp_NtCreateEvent"}
 {"/rva":533424,"/size":0,"/vaddr":6442984368,"@id":"__imp_memset"}
-{"/rva":595248,"/size":0,"/vaddr":6443046192,"@id":"__real@4075723d70a3d70a"}
+{"/rva":595240,"/size":0,"/vaddr":6443046184,"@id":"__real@4075723d70a3d70a"}
 {"/rva":100128,"/size":32,"/vaddr":6442551072,"@id":"lstrlenStub"}

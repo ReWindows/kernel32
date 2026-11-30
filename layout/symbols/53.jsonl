@@ -13,10 +13,10 @@
 {"/procedure_size":36,"/rva":153285,"/size":36,"/vaddr":6442604229,"@id":"GlobalFlags$fin$1"}
 {"/rva":114384,"/size":0,"/vaddr":6442565328,"@id":"GlobalMemoryStatusEx"}
 {"/rva":143552,"/size":16,"/vaddr":6442594496,"@id":"OpenWaitableTimerW"}
-{"/rva":668673,"/size":0,"/vaddr":6443119617,"@id":"RaiseFailFastException"}
+{"/rva":668657,"/size":0,"/vaddr":6443119601,"@id":"RaiseFailFastException"}
 {"/rva":146560,"/size":16,"/vaddr":6442597504,"@id":"SetConsoleTitleW"}
 {"/rva":239024,"/size":0,"/vaddr":6442689968,"@id":"WerRegisterExcludedMemoryBlock"}
-{"/rva":681584,"/size":0,"/vaddr":6443132528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":681568,"/size":0,"/vaddr":6443132512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":525872,"/size":0,"/vaddr":6442976816,"@id":"__imp_CancelIo"}
 {"/rva":529792,"/size":0,"/vaddr":6442980736,"@id":"__imp_DeleteTimerQueueEx"}
 {"/rva":526152,"/size":0,"/vaddr":6442977096,"@id":"__imp_EnumResourceNamesW"}

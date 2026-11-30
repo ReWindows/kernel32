@@ -13,5 +13,5 @@
 {"/procedure_size":83,"/rva":111288,"/size":83,"/vaddr":6442562232,"@id":"StringCopyWorkerW"}
 {"/rva":529208,"/size":0,"/vaddr":6442980152,"@id":"__imp_ReleaseMutex"}
 {"/rva":525136,"/size":0,"/vaddr":6442976080,"@id":"__imp_SetFileInformationByHandle"}
-{"/rva":594424,"/size":0,"/vaddr":6443045368,"@id":"__real@3f60e66cb10342ab"}
+{"/rva":594416,"/size":0,"/vaddr":6443045360,"@id":"__real@3f60e66cb10342ab"}
 {"/rva":529928,"/size":0,"/vaddr":6442980872,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

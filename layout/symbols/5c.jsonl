@@ -7,7 +7,7 @@
 {"/rva":311728,"/size":264,"/vaddr":6442762672,"@id":"GetEraOffsets"}
 {"/rva":31872,"/size":40,"/vaddr":6442482816,"@id":"GlobalGetAtomNameW"}
 {"/rva":233712,"/size":0,"/vaddr":6442684656,"@id":"InitializeContext"}
-{"/rva":665117,"/size":0,"/vaddr":6443116061,"@id":"LocalSystemTimeToLocalFileTime"}
+{"/rva":665101,"/size":0,"/vaddr":6443116045,"@id":"LocalSystemTimeToLocalFileTime"}
 {"/rva":115280,"/size":32,"/vaddr":6442566224,"@id":"RaiseExceptionStub"}
 {"/rva":116832,"/size":0,"/vaddr":6442567776,"@id":"SetEnvironmentVariableA"}
 {"/rva":238528,"/size":16,"/vaddr":6442689472,"@id":"SetVolumeMountPointWStub"}
@@ -17,4 +17,4 @@
 {"/rva":529520,"/size":0,"/vaddr":6442980464,"@id":"__imp_GetVersionExW"}
 {"/rva":531648,"/size":0,"/vaddr":6442982592,"@id":"__imp_NtFsControlFile"}
 {"/rva":530688,"/size":0,"/vaddr":6442981632,"@id":"__imp_NtQueryInstallUILanguage"}
-{"/rva":595496,"/size":0,"/vaddr":6443046440,"@id":"__real@40e193e4680105b9"}
+{"/rva":595488,"/size":0,"/vaddr":6443046432,"@id":"__real@40e193e4680105b9"}

@@ -11,7 +11,7 @@
 {"/rva":398688,"/size":189,"/vaddr":6442849632,"@id":"GetFileAttributesTransactedW"}
 {"/rva":135440,"/size":96,"/vaddr":6442586384,"@id":"GetMaximumProcessorGroupCount"}
 {"/rva":155504,"/size":32,"/vaddr":6442606448,"@id":"GetNumberFormatExStub"}
-{"/rva":662537,"/size":0,"/vaddr":6443113481,"@id":"InterlockedFlushSList"}
+{"/rva":662521,"/size":0,"/vaddr":6443113465,"@id":"InterlockedFlushSList"}
 {"/rva":142764,"/size":12,"/vaddr":6442593708,"@id":"NtOpenFile"}
 {"/rva":121168,"/size":0,"/vaddr":6442572112,"@id":"QueueUserAPC"}
 {"/rva":489460,"/size":116,"/vaddr":6442940404,"@id":"RtlStringCbLengthW"}
@@ -21,4 +21,4 @@
 {"/rva":529568,"/size":0,"/vaddr":6442980512,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":532640,"/size":0,"/vaddr":6442983584,"@id":"__imp_NtQuerySystemEnvironmentValueEx"}
 {"/rva":523424,"/size":0,"/vaddr":6442974368,"@id":"__imp_SetCommBreak"}
-{"/rva":594744,"/size":0,"/vaddr":6443045688,"@id":"__real@4050000000000000"}
+{"/rva":594736,"/size":0,"/vaddr":6443045680,"@id":"__real@4050000000000000"}

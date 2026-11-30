@@ -8,7 +8,7 @@
 {"/rva":232448,"/size":0,"/vaddr":6442683392,"@id":"GetEnabledXStateFeatures"}
 {"/rva":232960,"/size":32,"/vaddr":6442683904,"@id":"GetProcessWorkingSetSizeExStub"}
 {"/rva":234864,"/size":0,"/vaddr":6442685808,"@id":"NotifyMountMgr"}
-{"/rva":666458,"/size":0,"/vaddr":6443117402,"@id":"OpenThreadToken"}
+{"/rva":666442,"/size":0,"/vaddr":6443117386,"@id":"OpenThreadToken"}
 {"/rva":265952,"/size":64,"/vaddr":6442716896,"@id":"PrepareTape"}
 {"/rva":131184,"/size":32,"/vaddr":6442582128,"@id":"QueueUserWorkItemStub"}
 {"/rva":235712,"/size":0,"/vaddr":6442686656,"@id":"RegDeleteKeyExA"}
@@ -22,5 +22,5 @@
 {"/rva":530904,"/size":0,"/vaddr":6442981848,"@id":"__imp_RtlDoesFileExists_U"}
 {"/rva":532520,"/size":0,"/vaddr":6442983464,"@id":"__imp_RtlQueryProcessDebugInformation"}
 {"/rva":529896,"/size":0,"/vaddr":6442980840,"@id":"__imp_SetTimeZoneInformation"}
-{"/rva":595584,"/size":0,"/vaddr":6443046528,"@id":"__real@40f193e33de3fbbd"}
-{"/rva":596016,"/size":0,"/vaddr":6443046960,"@id":"__xmm@bfc72f5dbb9cf9a03f99c9d5a187a4a5"}
+{"/rva":595576,"/size":0,"/vaddr":6443046520,"@id":"__real@40f193e33de3fbbd"}
+{"/rva":596000,"/size":0,"/vaddr":6443046944,"@id":"__xmm@bfc72f5dbb9cf9a03f99c9d5a187a4a5"}

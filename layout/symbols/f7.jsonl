@@ -18,7 +18,7 @@
 {"/rva":236096,"/size":0,"/vaddr":6442687040,"@id":"RegEnumValueA"}
 {"/rva":76652,"/size":112,"/vaddr":6442527596,"@id":"SdbGetNextChild"}
 {"/rva":141024,"/size":32,"/vaddr":6442591968,"@id":"SetProcessAffinityUpdateModeStub"}
-{"/rva":682084,"/size":0,"/vaddr":6443133028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":682068,"/size":0,"/vaddr":6443133012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":525592,"/size":0,"/vaddr":6442976536,"@id":"__imp_CreateHardLinkA"}
 {"/rva":523024,"/size":0,"/vaddr":6442973968,"@id":"__imp_GetUserOverrideWord"}
 {"/rva":526384,"/size":0,"/vaddr":6442977328,"@id":"__imp_LCMapStringEx"}

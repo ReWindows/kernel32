@@ -3,13 +3,13 @@
 {"/rva":130224,"/size":0,"/vaddr":6442581168,"@id":"CreateMemoryResourceNotification"}
 {"/rva":231504,"/size":32,"/vaddr":6442682448,"@id":"EnumDateFormatsWStub"}
 {"/rva":232016,"/size":32,"/vaddr":6442682960,"@id":"FatalAppExitWStub"}
-{"/rva":653351,"/size":0,"/vaddr":6443104295,"@id":"GetCurrentPackagePath"}
+{"/rva":653335,"/size":0,"/vaddr":6443104279,"@id":"GetCurrentPackagePath"}
 {"/rva":134080,"/size":112,"/vaddr":6442585024,"@id":"GetFirmwareType"}
 {"/rva":390320,"/size":294,"/vaddr":6442841264,"@id":"GetNamedPipeClientComputerNameA"}
-{"/rva":656882,"/size":0,"/vaddr":6443107826,"@id":"GetPackageApplicationIds"}
+{"/rva":656866,"/size":0,"/vaddr":6443107810,"@id":"GetPackageApplicationIds"}
 {"/rva":25184,"/size":16,"/vaddr":6442476128,"@id":"GetProfileIntA"}
 {"/rva":233232,"/size":0,"/vaddr":6442684176,"@id":"GetThreadIOPendingFlag"}
-{"/rva":661524,"/size":0,"/vaddr":6443112468,"@id":"HeapSize"}
+{"/rva":661508,"/size":0,"/vaddr":6443112452,"@id":"HeapSize"}
 {"/rva":113840,"/size":32,"/vaddr":6442564784,"@id":"IsThreadAFiber"}
 {"/rva":234912,"/size":0,"/vaddr":6442685856,"@id":"OpenFileById"}
 {"/rva":146464,"/size":16,"/vaddr":6442597408,"@id":"SetConsoleCursorPosition"}

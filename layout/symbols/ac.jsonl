@@ -12,7 +12,7 @@
 {"/procedure_size":29,"/rva":395592,"/size":29,"/vaddr":6442846536,"@id":"CreateDirectoryTransactedW$fin$0"}
 {"/rva":145088,"/size":16,"/vaddr":6442596032,"@id":"EnumResourceNamesA"}
 {"/rva":219088,"/size":187,"/vaddr":6442670032,"@id":"FindFirstFileNameTransactedW"}
-{"/rva":649996,"/size":0,"/vaddr":6443100940,"@id":"FindNextStreamW"}
+{"/rva":649980,"/size":0,"/vaddr":6443100924,"@id":"FindNextStreamW"}
 {"/rva":147072,"/size":16,"/vaddr":6442598016,"@id":"GetConsoleWindow"}
 {"/rva":31040,"/size":368,"/vaddr":6442481984,"@id":"GetPrivateProfileStringW"}
 {"/rva":233552,"/size":32,"/vaddr":6442684496,"@id":"HeapSummaryStub"}
@@ -28,4 +28,4 @@
 {"/rva":528640,"/size":0,"/vaddr":6442979584,"@id":"__imp_RegLoadKeyA"}
 {"/rva":528664,"/size":0,"/vaddr":6442979608,"@id":"__imp_RegQueryInfoKeyA"}
 {"/rva":532888,"/size":0,"/vaddr":6442983832,"@id":"__imp_RtlGetAppContainerParent"}
-{"/rva":595040,"/size":0,"/vaddr":6443045984,"@id":"__real@406d100000000000"}
+{"/rva":595032,"/size":0,"/vaddr":6443045976,"@id":"__real@406d100000000000"}

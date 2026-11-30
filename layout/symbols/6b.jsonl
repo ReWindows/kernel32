@@ -16,7 +16,7 @@
 {"/procedure_size":34,"/rva":111248,"/size":34,"/vaddr":6442562192,"@id":"StringCchCopyW"}
 {"/rva":260784,"/size":24,"/vaddr":6442711728,"@id":"VDMOperationStarted"}
 {"/rva":145024,"/size":16,"/vaddr":6442595968,"@id":"WriteFileEx"}
-{"/rva":681464,"/size":0,"/vaddr":6443132408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":681448,"/size":0,"/vaddr":6443132392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":529016,"/size":0,"/vaddr":6442979960,"@id":"__imp_FindActCtxSectionStringW"}
 {"/rva":524136,"/size":0,"/vaddr":6442975080,"@id":"__imp_GetConsoleAliasExesW"}
 {"/rva":529448,"/size":0,"/vaddr":6442980392,"@id":"__imp_GetLocalTime"}

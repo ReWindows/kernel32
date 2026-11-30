@@ -10,6 +10,6 @@
 {"/rva":523184,"/size":0,"/vaddr":6442974128,"@id":"__imp_EnumSystemLocalesEx"}
 {"/rva":529608,"/size":0,"/vaddr":6442980552,"@id":"__imp_GetSystemTimePreciseAsFileTime"}
 {"/rva":529392,"/size":0,"/vaddr":6442980336,"@id":"__imp_SignalObjectAndWait"}
-{"/rva":595288,"/size":0,"/vaddr":6443046232,"@id":"__real@409317fef9db22d1"}
+{"/rva":595280,"/size":0,"/vaddr":6443046224,"@id":"__real@409317fef9db22d1"}
 {"/rva":106288,"/size":64,"/vaddr":6442557232,"@id":"_llseek"}
 {"/rva":106368,"/size":0,"/vaddr":6442557312,"@id":"lstrcmpiAStub"}

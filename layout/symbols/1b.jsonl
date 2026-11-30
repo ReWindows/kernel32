@@ -5,7 +5,7 @@
 {"/rva":462472,"/size":744,"/vaddr":6442913416,"@id":"AslPathCleanUstr"}
 {"/rva":486816,"/size":251,"/vaddr":6442937760,"@id":"AslpFileQuery16BitModuleName"}
 {"/procedure_size":29,"/rva":396237,"/size":29,"/vaddr":6442847181,"@id":"CreateHardLinkTransactedW$fin$0"}
-{"/rva":646453,"/size":0,"/vaddr":6443097397,"@id":"CtrlRoutine"}
+{"/rva":646437,"/size":0,"/vaddr":6443097381,"@id":"CtrlRoutine"}
 {"/rva":518464,"/size":0,"/vaddr":6442969408,"@id":"DoubleNulString"}
 {"/rva":231984,"/size":0,"/vaddr":6442682928,"@id":"FatalAppExitA"}
 {"/rva":144000,"/size":16,"/vaddr":6442594944,"@id":"FindFirstFileA"}
@@ -18,11 +18,11 @@
 {"/rva":132416,"/size":0,"/vaddr":6442583360,"@id":"RegisterApplicationRestart"}
 {"/rva":237392,"/size":0,"/vaddr":6442688336,"@id":"RtlInstallFunctionTableCallback"}
 {"/rva":238016,"/size":0,"/vaddr":6442688960,"@id":"SetEnvironmentStringsW"}
-{"/rva":673232,"/size":0,"/vaddr":6443124176,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":673216,"/size":0,"/vaddr":6443124160,"@id":"SetEventWhenCallbackReturns"}
 {"/rva":131088,"/size":32,"/vaddr":6442582032,"@id":"WTSGetActiveConsoleSessionId"}
 {"/rva":529720,"/size":0,"/vaddr":6442980664,"@id":"__imp_GetNumaNodeProcessorMaskEx"}
 {"/rva":532536,"/size":0,"/vaddr":6442983480,"@id":"__imp_NtQueryDirectoryFile"}
 {"/rva":523624,"/size":0,"/vaddr":6442974568,"@id":"__imp_ReadConsoleInputA"}
 {"/rva":531984,"/size":0,"/vaddr":6442982928,"@id":"__imp_RtlDeleteAtomFromAtomTable"}
-{"/rva":594624,"/size":0,"/vaddr":6443045568,"@id":"__real@4035000000000000"}
+{"/rva":594616,"/size":0,"/vaddr":6443045560,"@id":"__real@4035000000000000"}
 {"/rva":530000,"/size":0,"/vaddr":6442980944,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

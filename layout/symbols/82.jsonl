@@ -14,7 +14,7 @@
 {"/procedure_size":32,"/rva":410324,"/size":32,"/vaddr":6442861268,"@id":"DosPathToSessionPathA$filt$0"}
 {"/rva":398272,"/size":96,"/vaddr":6442849216,"@id":"GetCompressedFileSizeTransactedA"}
 {"/rva":143232,"/size":16,"/vaddr":6442594176,"@id":"GetHandleInformation"}
-{"/rva":661740,"/size":0,"/vaddr":6443112684,"@id":"InitOnceComplete"}
+{"/rva":661724,"/size":0,"/vaddr":6443112668,"@id":"InitOnceComplete"}
 {"/rva":234224,"/size":32,"/vaddr":6442685168,"@id":"K32GetMappedFileNameAStub"}
 {"/rva":107728,"/size":32,"/vaddr":6442558672,"@id":"PostQueuedCompletionStatusStub"}
 {"/rva":234944,"/size":32,"/vaddr":6442685888,"@id":"PssCaptureSnapshotStub"}
@@ -27,7 +27,7 @@
 {"/rva":527560,"/size":0,"/vaddr":6442978504,"@id":"__imp_PssWalkMarkerGetPosition"}
 {"/rva":531776,"/size":0,"/vaddr":6442982720,"@id":"__imp_RtlGetCurrentTransaction"}
 {"/rva":531568,"/size":0,"/vaddr":6442982512,"@id":"__imp_RtlLockHeap"}
-{"/rva":594608,"/size":0,"/vaddr":6443045552,"@id":"__real@4033f95182a9930c"}
-{"/rva":594760,"/size":0,"/vaddr":6443045704,"@id":"__real@4051000000000000"}
+{"/rva":594600,"/size":0,"/vaddr":6443045544,"@id":"__real@4033f95182a9930c"}
+{"/rva":594752,"/size":0,"/vaddr":6443045696,"@id":"__real@4051000000000000"}
 {"/rva":142788,"/size":12,"/vaddr":6442593732,"@id":"_wcsnicmp"}
 {"/rva":562180,"/size":0,"/vaddr":6443013124,"@id":"pXWDrop"}

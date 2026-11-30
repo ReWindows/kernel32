@@ -8,7 +8,7 @@
 {"/rva":155440,"/size":32,"/vaddr":6442606384,"@id":"GetAppContainerNamedObjectPathStub"}
 {"/rva":317204,"/size":128,"/vaddr":6442768148,"@id":"GetHebrewDayOfYear"}
 {"/rva":144592,"/size":16,"/vaddr":6442595536,"@id":"GetTempPathA"}
-{"/rva":659625,"/size":0,"/vaddr":6443110569,"@id":"GetThreadDescription"}
+{"/rva":659609,"/size":0,"/vaddr":6443110553,"@id":"GetThreadDescription"}
 {"/rva":429784,"/size":88,"/vaddr":6442880728,"@id":"IsCompressed"}
 {"/rva":142836,"/size":12,"/vaddr":6442593780,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":424848,"/size":96,"/vaddr":6442875792,"@id":"SetConsoleHardwareState"}
@@ -17,5 +17,5 @@
 {"/rva":524728,"/size":0,"/vaddr":6442975672,"@id":"__imp_CreateFiberEx"}
 {"/rva":523008,"/size":0,"/vaddr":6442973952,"@id":"__imp_Internal_EnumTimeFormats"}
 {"/rva":527504,"/size":0,"/vaddr":6442978448,"@id":"__imp_NeedCurrentDirectoryForExePathA"}
-{"/rva":594880,"/size":0,"/vaddr":6443045824,"@id":"__real@405fa66666666666"}
+{"/rva":594872,"/size":0,"/vaddr":6443045816,"@id":"__real@405fa66666666666"}
 {"/rva":732416,"/size":0,"/vaddr":6443183360,"@id":"pfnTermsrvSyncUserIniFile"}

@@ -11,7 +11,7 @@
 {"/rva":109664,"/size":32,"/vaddr":6442560608,"@id":"QueryFullProcessImageNameWStub"}
 {"/rva":517360,"/size":0,"/vaddr":6442968304,"@id":"ResourceDataMatchInstallers"}
 {"/rva":504400,"/size":88,"/vaddr":6442955344,"@id":"SdbpCheckRuntimePlatform"}
-{"/rva":678986,"/size":0,"/vaddr":6443129930,"@id":"WaitForThreadpoolWaitCallbacks"}
-{"/rva":683104,"/size":0,"/vaddr":6443134048,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
+{"/rva":678970,"/size":0,"/vaddr":6443129914,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":683088,"/size":0,"/vaddr":6443134032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
 {"/rva":528368,"/size":0,"/vaddr":6442979312,"@id":"__imp_K32GetPerformanceInfo"}
 {"/rva":530056,"/size":0,"/vaddr":6442981000,"@id":"api-ms-win-core-windowserrorreporting-l1-1-1_NULL_THUNK_DATA"}
