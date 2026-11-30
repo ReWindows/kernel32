@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":394516,"/size":220,"@id":"BasepDoTapeOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142128,"/size":16,"@id":"ClearCommBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224304,"/size":16,"@id":"EnumLanguageGroupLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":16,"@id":"GetLargePageMinimum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":16,"@id":"GetUserDefaultLCID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149986,"/size":32,"@id":"InternalAddAtom$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225744,"/size":16,"@id":"K32EmptyWorkingSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63504,"/size":272,"@id":"QueryInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226800,"/size":80,"@id":"RegEnumKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227152,"/size":16,"@id":"RegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139616,"/size":12,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21004,"/size":324,"@id":"SdbOpenDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141792,"/size":16,"@id":"SetFileAttributesA"}

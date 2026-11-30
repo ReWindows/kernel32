@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27468,"/size":84,"@id":"IsWinExecPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461156,"/size":116,"@id":"AslpImageRvaToVa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346096,"/size":272,"@id":"EnumerateLocalComputerNamesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128752,"/size":16,"@id":"GetSystemTimeAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405524,"/size":212,"@id":"MakeCompressedName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144096,"/size":12,"@id":"NtApphelpCacheControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475952,"/size":88,"@id":"SdbpCheckRuntimePlatform"}

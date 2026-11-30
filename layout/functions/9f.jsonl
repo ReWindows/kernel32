@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":408092,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":160,"@id":"CreateDirectoryTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67952,"/size":192,"@id":"GetFirmwareEnvironmentVariableExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225536,"/size":16,"@id":"HeapWalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132880,"/size":16,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140208,"/size":16,"@id":"SetHandleInformation"}

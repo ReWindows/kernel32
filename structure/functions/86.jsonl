@@ -1,0 +1,11 @@
+{"@id":"CancelDeviceWakeupRequest","symbol_ids":["CancelDeviceWakeupRequest","RequestDeviceWakeup","RequestWakeupLatency","SetMessageWaitingIndicator"]}
+{"@id":"GetVolumeInformationByHandleW","symbol_ids":["GetVolumeInformationByHandleW"]}
+{"@id":"IsValidLocale","symbol_ids":["IsValidLocale","IsValidLocaleStub"]}
+{"@id":"LoadLibraryW","symbol_ids":["LoadLibraryW","LoadLibraryWStub"]}
+{"@id":"MoveFileTransactedW","symbol_ids":["MoveFileTransactedW"]}
+{"@id":"QuirkIsEnabledForPackage3Worker","symbol_ids":["QuirkIsEnabledForPackage3Worker"]}
+{"@id":"ReplacePartitionUnit","symbol_ids":["ReplacePartitionUnit"]}
+{"@id":"SetCurrentConsoleFontEx","symbol_ids":["SetCurrentConsoleFontEx"]}
+{"@id":"SetThreadPriority","symbol_ids":["SetThreadPriority","SetThreadPriorityStub"]}
+{"@id":"WerUnregisterFile","symbol_ids":["WerUnregisterFile","WerUnregisterFileStub"]}
+{"@id":"WerpUnregisterFile$fin$0","symbol_ids":["WerpUnregisterFile$fin$0"]}
