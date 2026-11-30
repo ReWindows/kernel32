@@ -1,9 +1,9 @@
 {"/rva":42968,"/size":0,"/vaddr":6442493912,"@id":"??_C@_1DA@GMGADCB@?$AAC?$AAr?$AAe?$AAa?$AAt?$AAe?$AAU?$AAm?$AAs?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe@"}
-{"/rva":72183,"/size":0,"/vaddr":6442523127,"@id":"AllocConsole"}
-{"/rva":80120,"/size":0,"/vaddr":6442531064,"@id":"CreateRemoteThread"}
-{"/rva":82997,"/size":0,"/vaddr":6442533941,"@id":"DeleteProcThreadAttributeList"}
+{"/rva":72253,"/size":0,"/vaddr":6442523197,"@id":"AllocConsole"}
+{"/rva":80370,"/size":0,"/vaddr":6442531314,"@id":"CreateRemoteThread"}
+{"/rva":83355,"/size":0,"/vaddr":6442534299,"@id":"DeleteProcThreadAttributeList"}
 {"/rva":24688,"/size":0,"/vaddr":6442475632,"@id":"GetExpandedNameA"}
-{"/rva":133265,"/size":0,"/vaddr":6442584209,"@id":"QueryPerformanceCounter"}
-{"/rva":139072,"/size":0,"/vaddr":6442590016,"@id":"RtlCompareMemory"}
-{"/rva":145380,"/size":0,"/vaddr":6442596324,"@id":"SetLocalTime"}
+{"/rva":133623,"/size":0,"/vaddr":6442584567,"@id":"QueryPerformanceCounter"}
+{"/rva":139558,"/size":0,"/vaddr":6442590502,"@id":"RtlCompareMemory"}
+{"/rva":145866,"/size":0,"/vaddr":6442596810,"@id":"SetLocalTime"}
 {"/rva":30640,"/size":68,"/vaddr":6442481584,"@id":"__delayLoadHelper2"}

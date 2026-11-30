@@ -1,7 +1,8 @@
 {"/rva":42512,"/size":0,"/vaddr":6442493456,"@id":"??_C@_1FA@MEAFIFEK@?$AAW?$AAe?$AAr?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAR?$AAu?$AAn?$AAt@"}
-{"/rva":85060,"/size":0,"/vaddr":6442536004,"@id":"EnumCalendarInfoExEx"}
-{"/rva":101333,"/size":0,"/vaddr":6442552277,"@id":"GetExitCodeThread"}
-{"/rva":158311,"/size":0,"/vaddr":6442609255,"@id":"Wow64RevertWow64FsRedirection"}
+{"/rva":78188,"/size":0,"/vaddr":6442529132,"@id":"CreateFile3"}
+{"/rva":85418,"/size":0,"/vaddr":6442536362,"@id":"EnumCalendarInfoExEx"}
+{"/rva":101691,"/size":0,"/vaddr":6442552635,"@id":"GetExitCodeThread"}
+{"/rva":158797,"/size":0,"/vaddr":6442609741,"@id":"Wow64RevertWow64FsRedirection"}
 {"/rva":7797,"/size":18,"/vaddr":6442458741,"@id":"__imp_load_WerSetFlagsWorker"}
 {"/rva":37808,"/size":0,"/vaddr":6442488752,"@id":"__xc_a"}
-{"/rva":161265,"/size":0,"/vaddr":6442612209,"@id":"lstrlenA"}
+{"/rva":161751,"/size":0,"/vaddr":6442612695,"@id":"lstrlenA"}

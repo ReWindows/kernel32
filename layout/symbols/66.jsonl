@@ -1,9 +1,9 @@
-{"/rva":72819,"/size":0,"/vaddr":6442523763,"@id":"AreShortNamesEnabled"}
-{"/rva":102774,"/size":0,"/vaddr":6442553718,"@id":"GetFirmwareEnvironmentVariableExA"}
-{"/rva":103681,"/size":0,"/vaddr":6442554625,"@id":"GetLargestConsoleWindowSize"}
-{"/rva":131116,"/size":0,"/vaddr":6442582060,"@id":"Process32FirstW"}
-{"/rva":150537,"/size":0,"/vaddr":6442601481,"@id":"SetXStateFeaturesMask"}
-{"/rva":159979,"/size":0,"/vaddr":6442610923,"@id":"__C_specific_handler#1"}
+{"/rva":72889,"/size":0,"/vaddr":6442523833,"@id":"AreShortNamesEnabled"}
+{"/rva":103132,"/size":0,"/vaddr":6442554076,"@id":"GetFirmwareEnvironmentVariableExA"}
+{"/rva":104039,"/size":0,"/vaddr":6442554983,"@id":"GetLargestConsoleWindowSize"}
+{"/rva":131474,"/size":0,"/vaddr":6442582418,"@id":"Process32FirstW"}
+{"/rva":151023,"/size":0,"/vaddr":6442601967,"@id":"SetXStateFeaturesMask"}
+{"/rva":160465,"/size":0,"/vaddr":6442611409,"@id":"__C_specific_handler#1"}
 {"/rva":176144,"/size":0,"/vaddr":6442627088,"@id":"__imp_OpenPackageInfoByFullName"}
 {"/rva":7869,"/size":18,"/vaddr":6442458813,"@id":"__imp_load_WerUnregisterFileWorker"}
-{"/rva":160573,"/size":0,"/vaddr":6442611517,"@id":"lstrcmpA"}
+{"/rva":161059,"/size":0,"/vaddr":6442612003,"@id":"lstrcmpA"}

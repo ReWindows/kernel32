@@ -1,6 +1,6 @@
-{"/rva":95316,"/size":0,"/vaddr":6442546260,"@id":"GetCommandLineA"}
-{"/rva":102005,"/size":0,"/vaddr":6442552949,"@id":"GetFileInformationByHandleEx"}
+{"/rva":95674,"/size":0,"/vaddr":6442546618,"@id":"GetCommandLineA"}
+{"/rva":102363,"/size":0,"/vaddr":6442553307,"@id":"GetFileInformationByHandleEx"}
 {"/rva":7520,"/size":0,"/vaddr":6442458464,"@id":"IsWerSetFlagsWorkerPresent"}
-{"/rva":130818,"/size":0,"/vaddr":6442581762,"@id":"PowerSetRequest"}
-{"/rva":158462,"/size":0,"/vaddr":6442609406,"@id":"Wow64SuspendThread"}
+{"/rva":131176,"/size":0,"/vaddr":6442582120,"@id":"PowerSetRequest"}
+{"/rva":158948,"/size":0,"/vaddr":6442609892,"@id":"Wow64SuspendThread"}
 {"/rva":169848,"/size":0,"/vaddr":6442620792,"@id":"__hmod__ext_ms_win_kernel32_localization_l1_1_0_dll"}

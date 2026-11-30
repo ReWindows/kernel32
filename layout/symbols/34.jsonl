@@ -1,7 +1,7 @@
 {"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"BuildCommDCBW"}
-{"/rva":86301,"/size":0,"/vaddr":6442537245,"@id":"EnumResourceNamesW"}
-{"/rva":119741,"/size":0,"/vaddr":6442570685,"@id":"HeapUnlock"}
-{"/rva":135891,"/size":0,"/vaddr":6442586835,"@id":"RegOpenKeyExW"}
-{"/rva":145908,"/size":0,"/vaddr":6442596852,"@id":"SetProcessAffinityUpdateMode"}
+{"/rva":86659,"/size":0,"/vaddr":6442537603,"@id":"EnumResourceNamesW"}
+{"/rva":120099,"/size":0,"/vaddr":6442571043,"@id":"HeapUnlock"}
+{"/rva":136249,"/size":0,"/vaddr":6442587193,"@id":"RegOpenKeyExW"}
+{"/rva":146394,"/size":0,"/vaddr":6442597338,"@id":"SetProcessAffinityUpdateMode"}
 {"/rva":24992,"/size":32,"/vaddr":6442475936,"@id":"WriteProfileSectionA"}
-{"/rva":160403,"/size":0,"/vaddr":6442611347,"@id":"lstrcatA"}
+{"/rva":160889,"/size":0,"/vaddr":6442611833,"@id":"lstrcatA"}

@@ -1,6 +1,6 @@
-{"/rva":78660,"/size":0,"/vaddr":6442529604,"@id":"CreateHardLinkA"}
-{"/rva":91830,"/size":0,"/vaddr":6442542774,"@id":"FlsGetValue"}
-{"/rva":101442,"/size":0,"/vaddr":6442552386,"@id":"GetFileAttributesA"}
+{"/rva":78910,"/size":0,"/vaddr":6442529854,"@id":"CreateHardLinkA"}
+{"/rva":92188,"/size":0,"/vaddr":6442543132,"@id":"FlsGetValue"}
+{"/rva":101800,"/size":0,"/vaddr":6442552744,"@id":"GetFileAttributesA"}
 {"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"PackageFamilyNameFromFullName"}
-{"/rva":135093,"/size":0,"/vaddr":6442586037,"@id":"ReadDirectoryChangesW"}
+{"/rva":135451,"/size":0,"/vaddr":6442586395,"@id":"ReadDirectoryChangesW"}
 {"/rva":6142,"/size":139,"/vaddr":6442457086,"@id":"__imp_load_ClosePackageInfo"}

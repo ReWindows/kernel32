@@ -1,7 +1,7 @@
-{"/rva":76390,"/size":0,"/vaddr":6442527334,"@id":"CopyContext"}
+{"/rva":76460,"/size":0,"/vaddr":6442527404,"@id":"CopyContext"}
 {"/rva":24672,"/size":0,"/vaddr":6442475616,"@id":"IsBadCodePtr"}
-{"/rva":134165,"/size":0,"/vaddr":6442585109,"@id":"RaiseException"}
-{"/rva":142390,"/size":0,"/vaddr":6442593334,"@id":"SetCriticalSectionSpinCount"}
-{"/rva":148869,"/size":0,"/vaddr":6442599813,"@id":"SetThreadSelectedCpuSetMasks"}
-{"/rva":150919,"/size":0,"/vaddr":6442601863,"@id":"SleepConditionVariableSRW"}
+{"/rva":134523,"/size":0,"/vaddr":6442585467,"@id":"RaiseException"}
+{"/rva":142876,"/size":0,"/vaddr":6442593820,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":149355,"/size":0,"/vaddr":6442600299,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/rva":151405,"/size":0,"/vaddr":6442602349,"@id":"SleepConditionVariableSRW"}
 {"/rva":25088,"/size":32,"/vaddr":6442476032,"@id":"WriteProfileStringW"}

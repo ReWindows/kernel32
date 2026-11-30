@@ -1,6 +1,7 @@
-{"/rva":89269,"/size":0,"/vaddr":6442540213,"@id":"FindAtomA"}
-{"/rva":90212,"/size":0,"/vaddr":6442541156,"@id":"FindFirstVolumeMountPointA"}
-{"/rva":94962,"/size":0,"/vaddr":6442545906,"@id":"GetCommConfig"}
-{"/rva":124258,"/size":0,"/vaddr":6442575202,"@id":"K32GetModuleBaseNameA"}
-{"/rva":159455,"/size":0,"/vaddr":6442610399,"@id":"WritePrivateProfileSectionW"}
+{"/rva":89627,"/size":0,"/vaddr":6442540571,"@id":"FindAtomA"}
+{"/rva":90570,"/size":0,"/vaddr":6442541514,"@id":"FindFirstVolumeMountPointA"}
+{"/rva":95320,"/size":0,"/vaddr":6442546264,"@id":"GetCommConfig"}
+{"/rva":124616,"/size":0,"/vaddr":6442575560,"@id":"K32GetModuleBaseNameA"}
+{"/rva":137750,"/size":0,"/vaddr":6442588694,"@id":"RemoveDirectory2W"}
+{"/rva":159941,"/size":0,"/vaddr":6442610885,"@id":"WritePrivateProfileSectionW"}
 {"/rva":37504,"/size":0,"/vaddr":6442488448,"@id":"__imp_GetPrivateProfileStringW"}
