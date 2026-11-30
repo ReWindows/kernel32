@@ -1,4 +1,1 @@
-{"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
-{"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent","CheckRemoteDebuggerPresentStub"]}
-{"@id":"SetConsoleCP","symbol_ids":["SetConsoleCP"]}
-{"@id":"VirtualProtect","symbol_ids":["VirtualProtect","VirtualProtectStub"]}
+{"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily","GetPackagesByPackageFamily_Forwarder"]}
