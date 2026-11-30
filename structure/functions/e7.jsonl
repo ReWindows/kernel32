@@ -1,0 +1,14 @@
+{"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z","symbol_ids":["?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z"]}
+{"@id":"AdjustHebrewMonths","symbol_ids":["AdjustHebrewMonths"]}
+{"@id":"AdjustHijriMonths","symbol_ids":["AdjustHijriMonths"]}
+{"@id":"BackupAlloc","symbol_ids":["BackupAlloc"]}
+{"@id":"BackupReadObjectId","symbol_ids":["BackupReadObjectId"]}
+{"@id":"BaseDllWriteApplicationVariables$filt$0","symbol_ids":["BaseDllWriteApplicationVariables$filt$0"]}
+{"@id":"BasepQueryIoRateControlInformationForVolume","symbol_ids":["BasepQueryIoRateControlInformationForVolume"]}
+{"@id":"ExitProcess","symbol_ids":["ExitProcess","ExitProcessImplementation"]}
+{"@id":"OpenProcess","symbol_ids":["OpenProcess","OpenProcessStub"]}
+{"@id":"RegGetKeySecurity","symbol_ids":["RegGetKeySecurity","RegGetKeySecurityStub"]}
+{"@id":"ReleaseSemaphore","symbol_ids":["ReleaseSemaphore"]}
+{"@id":"UnmapViewOfFile","symbol_ids":["UnmapViewOfFile","UnmapViewOfFileStub"]}
+{"@id":"WerRegisterCustomMetadata","symbol_ids":["WerRegisterCustomMetadata","WerRegisterCustomMetadataStub"]}
+{"@id":"__imp_load_RpcAsyncInitializeHandle","symbol_ids":["__imp_load_RpcAsyncInitializeHandle"]}

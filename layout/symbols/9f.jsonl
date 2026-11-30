@@ -1,0 +1,16 @@
+{"/rva":591224,"/size":0,"/vaddr":6443042168,"@id":"??_C@_0BP@PPALAHKM@SdbpCheckMatchingRegistryEntry@"}
+{"/rva":430780,"/size":100,"/vaddr":6442881724,"@id":"ConsoleCallServerWithBuffers"}
+{"/rva":218608,"/size":176,"/vaddr":6442669552,"@id":"CreateDirectoryTransactedA"}
+{"/rva":25568,"/size":212,"/vaddr":6442476512,"@id":"GetFirmwareEnvironmentVariableExW"}
+{"/rva":154000,"/size":0,"/vaddr":6442604944,"@id":"HeapWalk"}
+{"/rva":99024,"/size":32,"/vaddr":6442549968,"@id":"LocalFreeStub"}
+{"/rva":235136,"/size":0,"/vaddr":6442686080,"@id":"QueryIdleProcessorCycleTime"}
+{"/rva":154160,"/size":32,"/vaddr":6442605104,"@id":"QueryThreadCycleTimeStub"}
+{"/rva":142464,"/size":16,"/vaddr":6442593408,"@id":"SetHandleInformation"}
+{"/rva":125088,"/size":32,"/vaddr":6442576032,"@id":"WerUnregisterFileStub"}
+{"/rva":526944,"/size":0,"/vaddr":6442977888,"@id":"__imp_CreateMemoryResourceNotification"}
+{"/rva":528056,"/size":0,"/vaddr":6442979000,"@id":"__imp_GetSystemTimes"}
+{"/rva":533240,"/size":0,"/vaddr":6442984184,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
+{"/rva":525208,"/size":0,"/vaddr":6442976152,"@id":"__imp_WriteFileGather"}
+{"/rva":522608,"/size":0,"/vaddr":6442973552,"@id":"__imp_lstrcmpW"}
+{"/rva":594384,"/size":0,"/vaddr":6443045328,"@id":"__real@3fe0000000000000"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":437060,"/size":241,"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316116,"/size":308,"@id":"AdjustHebrewMonths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324264,"/size":292,"@id":"AdjustHijriMonths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369244,"/size":68,"@id":"BackupAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372456,"/size":244,"@id":"BackupReadObjectId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383431,"/size":32,"@id":"BaseDllWriteApplicationVariables$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366528,"/size":352,"@id":"BasepQueryIoRateControlInformationForVolume"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116320,"/size":32,"@id":"ExitProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105712,"/size":32,"@id":"OpenProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236064,"/size":32,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142800,"/size":16,"@id":"ReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114800,"/size":32,"@id":"UnmapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131296,"/size":32,"@id":"WerRegisterCustomMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147020,"/size":139,"@id":"__imp_load_RpcAsyncInitializeHandle"}
