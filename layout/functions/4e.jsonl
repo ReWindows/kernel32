@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106272,"/size":32,"@id":"CancelIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406201,"/size":29,"@id":"CopyFileTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128976,"/size":32,"@id":"GetNumaHighestNodeNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131612,"/size":12,"@id":"RtlAppendUnicodeToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365524,"/size":104,"@id":"SetRegValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81008,"/size":32,"@id":"lstrcmpiW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106912,"/size":32,"@id":"CancelIo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406233,"/size":29,"@id":"CopyFileTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129616,"/size":32,"@id":"GetNumaHighestNodeNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132252,"/size":12,"@id":"RtlAppendUnicodeToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365556,"/size":104,"@id":"SetRegValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81648,"/size":32,"@id":"lstrcmpiW"}
