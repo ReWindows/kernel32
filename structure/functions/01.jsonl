@@ -1,0 +1,10 @@
+{"@id":"BasepSxsCreateProcessCsrMessage","symbol_ids":["BasepSxsCreateProcessCsrMessage"]}
+{"@id":"FindNextVolumeMountPointA","symbol_ids":["FindNextVolumeMountPointA"]}
+{"@id":"GetFileType","symbol_ids":["GetFileType"]}
+{"@id":"GlobalFindAtomA","symbol_ids":["GlobalFindAtomA"]}
+{"@id":"IsValidUmAlQuraDateTime","symbol_ids":["IsValidUmAlQuraDateTime"]}
+{"@id":"QueryPerformanceFrequency","symbol_ids":["QueryPerformanceFrequency","QueryPerformanceFrequencyStub"]}
+{"@id":"RegSetKeySecurity","symbol_ids":["RegSetKeySecurity","RegSetKeySecurityStub"]}
+{"@id":"RtlFreeHeap","symbol_ids":["RtlFreeHeap"]}
+{"@id":"SbpGetShimData","symbol_ids":["SbpGetShimData"]}
+{"@id":"SearchPathA","symbol_ids":["SearchPathA","SearchPathAStub"]}
