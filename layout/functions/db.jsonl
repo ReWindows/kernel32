@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":311632,"/size":112,"@id":"?EphemerisCorrection1620to1699@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130464,"/size":16,"@id":"?IsLeapYear@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95696,"/size":124,"@id":"BaseGenerateAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295512,"/size":116,"@id":"ConvertGregorianDateTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129168,"/size":16,"@id":"GetComputerNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302232,"/size":80,"@id":"GetHebrewDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112304,"/size":16,"@id":"PulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":88,"@id":"SbGetContextDetailsByGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94364,"/size":348,"@id":"SbPrepareSwitchContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19768,"/size":116,"@id":"SdbFindFirstTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29156,"/size":84,"@id":"IsRegisterApplicationRestartPresent"}

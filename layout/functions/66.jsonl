@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":266468,"/size":604,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS64@@1KPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47052,"/size":484,"@id":"BaseDllAppendBufferToResultBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389808,"/size":256,"@id":"GetFirmwareEnvironmentVariableExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142400,"/size":16,"@id":"GetLargestConsoleWindowSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302528,"/size":432,"@id":"GregorianToHebrew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133296,"/size":288,"@id":"Process32FirstW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226288,"/size":16,"@id":"SetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116748,"/size":100,"@id":"lstrcmpA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29505,"/size":18,"@id":"__imp_load_WerUnregisterFileWorker"}

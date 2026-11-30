@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305232,"/size":16,"@id":"?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139264,"/size":16,"@id":"BaseFormatObjectAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112320,"/size":112,"@id":"BasepFreeAppCompatData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140448,"/size":16,"@id":"GetDiskFreeSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25192,"/size":256,"@id":"GetSortTablesInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318480,"/size":448,"@id":"GetUserDefaultGeoName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148053,"/size":30,"@id":"LocalSize$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245612,"/size":276,"@id":"NTVDMTraceLoggingCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377680,"/size":127,"@id":"SetFileAttributesTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217184,"/size":80,"@id":"SetSystemPowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118912,"/size":16,"@id":"SetThreadPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6368,"/size":288,"@id":"GetPackageFullNameFromToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28988,"/size":84,"@id":"IsNotifyUILanguageChangePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21184,"/size":80,"@id":"SetSystemPowerState"}
