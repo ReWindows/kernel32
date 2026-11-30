@@ -1,2 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":320,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":240,"@id":"WerUnregisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539068,"/size":164,"@id":"BaseValidateNetbiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241648,"/size":32,"@id":"DeactivateActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401424,"/size":64,"@id":"EnableThreadProfiling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356976,"/size":16,"@id":"FlushFileBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423476,"/size":348,"@id":"GetAdvanceHijriDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262048,"/size":160,"@id":"GetPrivateProfileIntA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160520,"/size":240,"@id":"GetTokenILValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224400,"/size":96,"@id":"IsBadStringPtrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391112,"/size":744,"@id":"IsDOSFileCorrupted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261008,"/size":32,"@id":"LoadLibraryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401056,"/size":16,"@id":"WerUnregisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311896,"/size":118,"@id":"WerpValidatePebHeader"}

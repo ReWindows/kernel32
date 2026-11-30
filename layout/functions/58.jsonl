@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6870,"/size":18,"@id":"__imp_load_GetPackageApplicationIds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7099,"/size":21,"@id":"__imp_load_NotifyUILanguageChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318304,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250112,"/size":664,"@id":"BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475676,"/size":112,"@id":"ExtractFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526484,"/size":48,"@id":"Feature_FoxitScreenRecorderArm64Fix__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260064,"/size":32,"@id":"K32GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238008,"/size":104,"@id":"MapIsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328544,"/size":32,"@id":"RegNotifyChangeKeyValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522424,"/size":152,"@id":"SdbpGetCustomSdbFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229024,"/size":128,"@id":"SetFileCompletionNotificationModes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166404,"/size":196,"@id":"StringCchCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":112,"@id":"WritePrivateProfileSectionA"}

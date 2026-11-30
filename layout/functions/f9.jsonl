@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408560,"/size":176,"@id":"CompareCalendarDates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262208,"/size":464,"@id":"GetPrivateProfileStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217424,"/size":32,"@id":"IsValidCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281408,"/size":32,"@id":"LocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237076,"/size":932,"@id":"MapTitleCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328480,"/size":32,"@id":"Wow64GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541968,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
