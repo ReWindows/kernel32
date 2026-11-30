@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":48,"@id":"GetPrivateProfileSectionNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312248,"/size":152,"@id":"?WerpValidateHeapSignature@@YAJPEAUWER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494220,"/size":736,"@id":"AslPathClean"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124488,"/size":192,"@id":"AslPathToSystemPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531180,"/size":188,"@id":"BaseValidateFQDnsName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535771,"/size":43,"@id":"BasepSetFileEncryptionCompression$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373936,"/size":32,"@id":"GetNumaNodeProcessorMaskEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248832,"/size":48,"@id":"GetPrivateProfileSectionNamesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174508,"/size":92,"@id":"IsSystemProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290848,"/size":20,"@id":"ReOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376544,"/size":32,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360480,"/size":16,"@id":"SetConsoleScreenBufferInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":272,"@id":"Thread32First"}

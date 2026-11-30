@@ -1,1 +1,13 @@
-{"@id":"GetApplicationRecoveryCallbackWorker","symbol_ids":["GetApplicationRecoveryCallbackWorker","GetApplicationRecoveryCallbackWorker_Forwarder"]}
+{"@id":"?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ","symbol_ids":["?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"]}
+{"@id":"BasepMapModuleHandle","symbol_ids":["BasepMapModuleHandle"]}
+{"@id":"CreateThreadpoolWait","symbol_ids":["CreateThreadpoolWait","CreateThreadpoolWaitStub"]}
+{"@id":"GetActiveProcessorCount","symbol_ids":["GetActiveProcessorCount"]}
+{"@id":"GetApplicationRecoveryCallbackWorker","symbol_ids":["GetApplicationRecoveryCallbackWorker"]}
+{"@id":"GetFileAttributesTransactedW","symbol_ids":["GetFileAttributesTransactedW"]}
+{"@id":"GetMaximumProcessorGroupCount","symbol_ids":["GetMaximumProcessorGroupCount"]}
+{"@id":"NtOpenFile","symbol_ids":["NtOpenFile"]}
+{"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC","QueueUserAPCStub"]}
+{"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}
+{"@id":"SbGetTargetPlatform","symbol_ids":["SbGetTargetPlatform"]}
+{"@id":"SdbpCheckMatchingRegistry","symbol_ids":["SdbpCheckMatchingRegistry"]}
+{"@id":"SdbpGetPathMergeSource","symbol_ids":["SdbpGetPathMergeSource"]}
