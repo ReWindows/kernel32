@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":310800,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134496,"/size":16,"@id":"CreateSemaphoreExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277024,"/size":16,"@id":"EnumSystemLanguageGroupsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373104,"/size":96,"@id":"GetFileAttributesTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97744,"/size":8,"@id":"GetSystemDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118288,"/size":120,"@id":"PowerCreateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220256,"/size":32,"@id":"RtlCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317072,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138112,"/size":16,"@id":"CreateSemaphoreExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282752,"/size":16,"@id":"EnumSystemLanguageGroupsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375744,"/size":96,"@id":"GetFileAttributesTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106992,"/size":12,"@id":"GetSystemDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118896,"/size":124,"@id":"PowerCreateRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225504,"/size":32,"@id":"RtlCopyMemory"}

@@ -8,5 +8,6 @@
 {"@id":"IsValidLocaleName","symbol_ids":["IsValidLocaleName","IsValidLocaleNameStub"]}
 {"@id":"K32GetDeviceDriverFileNameA","symbol_ids":["K32GetDeviceDriverFileNameA","K32GetDeviceDriverFileNameAStub"]}
 {"@id":"SdbpCheckAllAttributes","symbol_ids":["SdbpCheckAllAttributes"]}
+{"@id":"SdbpCheckMatchingDir","symbol_ids":["SdbpCheckMatchingDir"]}
 {"@id":"SetUserGeoID","symbol_ids":["SetUserGeoID"]}
 {"@id":"WerpRecoveryInProgress","symbol_ids":["WerpRecoveryInProgress"]}

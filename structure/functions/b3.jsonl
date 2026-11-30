@@ -3,6 +3,7 @@
 {"@id":"BasepIsServiceSidBlocked","symbol_ids":["BasepIsServiceSidBlocked"]}
 {"@id":"CreateDirectoryExA","symbol_ids":["CreateDirectoryExA"]}
 {"@id":"GetCurrentActCtx","symbol_ids":["GetCurrentActCtx","GetCurrentActCtxStub"]}
+{"@id":"InitializeContext2","symbol_ids":["InitializeContext2","InitializeContext2Stub"]}
 {"@id":"NeedCurrentDirectoryForExePathA","symbol_ids":["NeedCurrentDirectoryForExePathA","NeedCurrentDirectoryForExePathAStub"]}
 {"@id":"RegOpenKeyExA","symbol_ids":["RegOpenKeyExA","RegOpenKeyExAStub"]}
 {"@id":"SetUserGeoName","symbol_ids":["SetUserGeoName"]}

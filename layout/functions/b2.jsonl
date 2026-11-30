@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355992,"/size":360,"@id":"BackupWriteSecurityData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339772,"/size":472,"@id":"BaseIsNetBiosNameInUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216416,"/size":128,"@id":"CreateProcessInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113328,"/size":16,"@id":"GetLocaleInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219600,"/size":16,"@id":"RegFlushKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6992,"/size":3552,"@id":"SortGetSortKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123552,"/size":16,"@id":"TerminateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104376,"/size":88,"@id":"lstrcmpiA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358436,"/size":368,"@id":"BackupWriteSecurityData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341940,"/size":480,"@id":"BaseIsNetBiosNameInUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221664,"/size":128,"@id":"CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113200,"/size":16,"@id":"GetLocaleInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224864,"/size":16,"@id":"RegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69216,"/size":4900,"@id":"SortGetSortKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226144,"/size":16,"@id":"TerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108924,"/size":84,"@id":"lstrcmpiA"}
