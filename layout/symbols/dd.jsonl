@@ -12,8 +12,8 @@
 {"/rva":273744,"/size":0,"/vaddr":6442724688,"@id":"MapViewOfFileExNuma"}
 {"/rva":274128,"/size":0,"/vaddr":6442725072,"@id":"QueryThreadpoolStackInformation"}
 {"/rva":274256,"/size":0,"/vaddr":6442725200,"@id":"RegDeleteTreeA"}
-{"/rva":422288,"/size":244,"/vaddr":6442873232,"@id":"SXSEnumProc"}
-{"/rva":412624,"/size":160,"/vaddr":6442863568,"@id":"SetConsoleNumberOfCommandsInternal"}
+{"/rva":422256,"/size":244,"/vaddr":6442873200,"@id":"SXSEnumProc"}
+{"/rva":412592,"/size":160,"/vaddr":6442863536,"@id":"SetConsoleNumberOfCommandsInternal"}
 {"/rva":312736,"/size":44,"/vaddr":6442763680,"@id":"UmsThreadYield"}
 {"/rva":22972,"/size":212,"/vaddr":6442473916,"@id":"WerpGetRestartCommandLine"}
 {"/rva":475520,"/size":0,"/vaddr":6442926464,"@id":"__imp_GetProcAddressForCaller"}

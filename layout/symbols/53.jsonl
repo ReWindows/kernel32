@@ -1,13 +1,13 @@
 {"/rva":536640,"/size":0,"/vaddr":6442987584,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed?5@"}
 {"/rva":523696,"/size":0,"/vaddr":6442974640,"@id":"??_C@_0FA@FDAENFKF@WER?1ReportFault?3?$CFu?3?5ERROR?5Update@"}
 {"/rva":343012,"/size":36,"/vaddr":6442793956,"@id":"?MuWrite@@YAKHPEBXK@Z"}
-{"/rva":464972,"/size":353,"/vaddr":6442915916,"@id":"AslpFileGetExeWrapper"}
+{"/rva":464940,"/size":353,"/vaddr":6442915884,"@id":"AslpFileGetExeWrapper"}
 {"/rva":43344,"/size":104,"/vaddr":6442494288,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
 {"/rva":510320,"/size":0,"/vaddr":6442961264,"@id":"ComputeServerDisallowedHashes"}
 {"/rva":365780,"/size":104,"/vaddr":6442816724,"@id":"ConvertHijriDateTimeToSystemTime"}
 {"/rva":254832,"/size":176,"/vaddr":6442705776,"@id":"CopyFileExA"}
 {"/rva":33340,"/size":84,"/vaddr":6442484284,"@id":"CptpQuirkIsEnabledForPackage"}
-{"/rva":411264,"/size":16,"/vaddr":6442862208,"@id":"GetConsoleAliasExesW"}
+{"/rva":411232,"/size":16,"/vaddr":6442862176,"@id":"GetConsoleAliasExesW"}
 {"/procedure_size":30,"/rva":163892,"/size":30,"/vaddr":6442614836,"@id":"GlobalFlags$fin$1"}
 {"/rva":140336,"/size":0,"/vaddr":6442591280,"@id":"GlobalMemoryStatusEx"}
 {"/rva":154736,"/size":16,"/vaddr":6442605680,"@id":"OpenWaitableTimerW"}

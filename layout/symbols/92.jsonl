@@ -7,7 +7,7 @@
 {"/rva":248272,"/size":144,"/vaddr":6442699216,"@id":"DefineDosDeviceA"}
 {"/rva":595553,"/size":0,"/vaddr":6443046497,"@id":"FindFirstStreamW"}
 {"/rva":99584,"/size":484,"/vaddr":6442550528,"@id":"GetCalendarDateFormatEx"}
-{"/rva":413248,"/size":80,"/vaddr":6442864192,"@id":"GetConsoleDisplayMode"}
+{"/rva":413216,"/size":80,"/vaddr":6442864160,"@id":"GetConsoleDisplayMode"}
 {"/rva":155904,"/size":16,"/vaddr":6442606848,"@id":"SetFileAttributesW"}
 {"/rva":156944,"/size":16,"/vaddr":6442607888,"@id":"WriteConsoleA"}
 {"/rva":625348,"/size":0,"/vaddr":6443076292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-1"}

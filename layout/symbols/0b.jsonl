@@ -2,12 +2,12 @@
 {"/rva":498064,"/size":0,"/vaddr":6442949008,"@id":"??_C@_0EF@MDECKOHB@WER?1ReportFault?3?$CFu?3?5WARNING?5Snap@"}
 {"/rva":506968,"/size":0,"/vaddr":6442957912,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/rva":343256,"/size":520,"/vaddr":6442794200,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
-{"/rva":409112,"/size":160,"/vaddr":6442860056,"@id":"BasepGetComputerNameExWRtlAlloc"}
+{"/rva":409080,"/size":160,"/vaddr":6442860024,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/rva":234912,"/size":144,"/vaddr":6442685856,"@id":"BeepImplementation"}
 {"/rva":254688,"/size":144,"/vaddr":6442705632,"@id":"CopyFileA"}
 {"/rva":272336,"/size":16,"/vaddr":6442723280,"@id":"FatalAppExitAStub"}
 {"/rva":155216,"/size":16,"/vaddr":6442606160,"@id":"FindNextChangeNotification"}
-{"/rva":410944,"/size":64,"/vaddr":6442861888,"@id":"GetConsoleAliasA"}
+{"/rva":410912,"/size":64,"/vaddr":6442861856,"@id":"GetConsoleAliasA"}
 {"/rva":308640,"/size":367,"/vaddr":6442759584,"@id":"GetVolumePathNameA"}
 {"/rva":274624,"/size":128,"/vaddr":6442725568,"@id":"RegQueryInfoKeyAStub"}
 {"/procedure_size":32,"/rva":163410,"/size":32,"/vaddr":6442614354,"@id":"ThpCreateRawSnap$filt$0"}

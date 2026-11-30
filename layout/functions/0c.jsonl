@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84368,"/size":32,"@id":"AddAtomW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443004,"/size":80,"@id":"AslUnicodeStringFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464372,"/size":400,"@id":"AslpFileGetClrVersionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470388,"/size":282,"@id":"AslpFileQuery16BitDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442972,"/size":80,"@id":"AslUnicodeStringFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464340,"/size":400,"@id":"AslpFileGetClrVersionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470356,"/size":282,"@id":"AslpFileQuery16BitDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99116,"/size":148,"@id":"GetGregorianDaysInMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380656,"/size":92,"@id":"IsHebrewLeapYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380632,"/size":92,"@id":"IsHebrewLeapYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241184,"/size":256,"@id":"LZCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260448,"/size":32,"@id":"LoadStringBaseW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33184,"/size":156,"@id":"QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128304,"/size":128,"@id":"RegQueryInfoKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414176,"/size":128,"@id":"WriteConsoleInputVDMA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414144,"/size":128,"@id":"WriteConsoleInputVDMA"}

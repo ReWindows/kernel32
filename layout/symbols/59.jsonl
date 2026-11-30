@@ -1,4 +1,4 @@
-{"/rva":382556,"/size":56,"/vaddr":6442833500,"@id":"??$DivideAndFloor@H@Calendars@Globalization@Windows@@YAHHH@Z"}
+{"/rva":382524,"/size":56,"/vaddr":6442833468,"@id":"??$DivideAndFloor@H@Calendars@Globalization@Windows@@YAHHH@Z"}
 {"/rva":523328,"/size":0,"/vaddr":6442974272,"@id":"??_C@_0EB@PDNDFAIK@WER?1ReportFault?3?$CFu?3?5ERROR?5String@"}
 {"/rva":525960,"/size":0,"/vaddr":6442976904,"@id":"??_C@_15CBJAGMFH@?$AAw?$AAs?$AA?$AA@"}
 {"/rva":509008,"/size":0,"/vaddr":6442959952,"@id":"??_C@_1DE@LHODKJEE@?$AA?$CC?$AA?$CF?$AAs?$AA?2?$AAn?$AAt?$AAv?$AAd?$AAm?$AA?4?$AAe?$AAx?$AAe?$AA?$CC?$AA?5?$AA?9?$AAi?$AA?$CF?$AAl?$AAx?$AA?5?$AA?$CF?$AAs?$AA?$CF?$AAc?$AA?$AA@"}
@@ -14,9 +14,9 @@
 {"/rva":273344,"/size":0,"/vaddr":6442724288,"@id":"K32EnumDeviceDrivers"}
 {"/rva":267424,"/size":1079,"/vaddr":6442718368,"@id":"LoadModule"}
 {"/rva":111376,"/size":16,"/vaddr":6442562320,"@id":"OpenThreadStub"}
-{"/rva":378016,"/size":216,"/vaddr":6442828960,"@id":"UmAlQuraToGregorian"}
+{"/rva":377992,"/size":216,"/vaddr":6442828936,"@id":"UmAlQuraToGregorian"}
 {"/rva":483744,"/size":0,"/vaddr":6442934688,"@id":"__imp_EtwEventEnabled"}
 {"/rva":475568,"/size":0,"/vaddr":6442926512,"@id":"__imp_LocalLock"}
 {"/rva":480632,"/size":0,"/vaddr":6442931576,"@id":"__imp_RegEnumValueW"}
 {"/rva":483440,"/size":0,"/vaddr":6442934384,"@id":"__imp_RtlSetEnvironmentStrings"}
-{"/procedure_size":22,"/rva":422932,"/size":22,"/vaddr":6442873876,"@id":"`WerpGetRecoveryInfoForSelf'::`1'::fin$0"}
+{"/procedure_size":22,"/rva":422900,"/size":22,"/vaddr":6442873844,"@id":"`WerpGetRecoveryInfoForSelf'::`1'::fin$0"}

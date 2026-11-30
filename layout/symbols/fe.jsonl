@@ -11,7 +11,7 @@
 {"/rva":144608,"/size":0,"/vaddr":6442595552,"@id":"ResolveLocaleName"}
 {"/rva":354384,"/size":224,"/vaddr":6442805328,"@id":"SetCalendarInfoA"}
 {"/rva":115760,"/size":96,"/vaddr":6442566704,"@id":"TermsrvSetValueKey"}
-{"/rva":424460,"/size":532,"/vaddr":6442875404,"@id":"WerpIsProcessInAeDebugExclusionList"}
+{"/rva":424428,"/size":532,"/vaddr":6442875372,"@id":"WerpIsProcessInAeDebugExclusionList"}
 {"/rva":483664,"/size":0,"/vaddr":6442934608,"@id":"__imp_EtwEventUnregister"}
 {"/rva":475224,"/size":0,"/vaddr":6442926168,"@id":"__imp_KernelBaseGetGlobalData"}
 {"/rva":483696,"/size":0,"/vaddr":6442934640,"@id":"__imp_NtSetInformationProcess"}

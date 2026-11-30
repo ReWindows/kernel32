@@ -7,10 +7,10 @@
 {"/rva":128656,"/size":16,"/vaddr":6442579600,"@id":"GetStartupInfoWStub"}
 {"/rva":140784,"/size":264,"/vaddr":6442591728,"@id":"GetUserGeoID"}
 {"/rva":127744,"/size":0,"/vaddr":6442578688,"@id":"GetWriteWatch"}
-{"/rva":419136,"/size":776,"/vaddr":6442870080,"@id":"LZDecode"}
+{"/rva":419104,"/size":776,"/vaddr":6442870048,"@id":"LZDecode"}
 {"/rva":273840,"/size":0,"/vaddr":6442724784,"@id":"NormalizeString"}
 {"/rva":276576,"/size":112,"/vaddr":6442727520,"@id":"OpenSemaphoreA"}
-{"/rva":403168,"/size":92,"/vaddr":6442854112,"@id":"SortIsDefinedString"}
+{"/rva":403136,"/size":92,"/vaddr":6442854080,"@id":"SortIsDefinedString"}
 {"/rva":670400,"/size":0,"/vaddr":6443121344,"@id":"__@@_PchSym_@00@yzhvUdrmDCUxorvmgUwzbglmzUlyquivUznwGEUyzhvwooOlyq@kernel32"}
 {"/rva":480744,"/size":0,"/vaddr":6442931688,"@id":"__imp_RegGetKeySecurity"}
 {"/rva":477312,"/size":0,"/vaddr":6442928256,"@id":"__imp_RemoveDirectoryW"}

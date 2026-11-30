@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47264,"/size":92,"@id":"?WerpAcquirePebLock@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117884,"/size":228,"@id":"BasepUnicodeToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123520,"/size":16,"@id":"CompareStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415888,"/size":144,"@id":"GetConsoleProcessList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415856,"/size":144,"@id":"GetConsoleProcessList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272544,"/size":16,"@id":"GetCurrencyFormatEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155600,"/size":16,"@id":"GetLogicalDriveStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407936,"/size":497,"@id":"GetLongPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407904,"/size":497,"@id":"GetLongPathNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242048,"/size":32,"@id":"GetThreadSelectorEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273600,"/size":16,"@id":"K32GetProcessMemoryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":16,"@id":"OpenEventA"}

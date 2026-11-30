@@ -5,7 +5,7 @@
 {"/rva":522656,"/size":0,"/vaddr":6442973600,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5whi@"}
 {"/rva":35968,"/size":0,"/vaddr":6442486912,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":369824,"/size":32,"/vaddr":6442820768,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":464772,"/size":152,"/vaddr":6442915716,"@id":"AslpFileGetCrcChecksum"}
+{"/rva":464740,"/size":152,"/vaddr":6442915684,"@id":"AslpFileGetCrcChecksum"}
 {"/rva":50944,"/size":56,"/vaddr":6442501888,"@id":"CheckElevationEnabled"}
 {"/rva":272224,"/size":0,"/vaddr":6442723168,"@id":"EnumResourceTypesExW"}
 {"/rva":144624,"/size":16,"/vaddr":6442595568,"@id":"EnumTimeFormatsExStub"}
@@ -15,9 +15,9 @@
 {"/rva":101440,"/size":16,"/vaddr":6442552384,"@id":"GetQueuedCompletionStatusStub"}
 {"/rva":122480,"/size":16,"/vaddr":6442573424,"@id":"HeapValidateStub"}
 {"/rva":107968,"/size":108,"/vaddr":6442558912,"@id":"LUAShouldElevate"}
-{"/rva":439216,"/size":236,"/vaddr":6442890160,"@id":"QuirksLookupByName"}
+{"/rva":439184,"/size":236,"/vaddr":6442890128,"@id":"QuirksLookupByName"}
 {"/rva":274912,"/size":0,"/vaddr":6442725856,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":449824,"/size":656,"/vaddr":6442900768,"@id":"SdbpCheckMatchingFiles"}
+{"/rva":449792,"/size":656,"/vaddr":6442900736,"@id":"SdbpCheckMatchingFiles"}
 {"/rva":156368,"/size":16,"/vaddr":6442607312,"@id":"SetCommBreak"}
 {"/rva":33424,"/size":12,"/vaddr":6442484368,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/procedure_size":24,"/rva":163787,"/size":24,"/vaddr":6442614731,"@id":"WerpReportExceptionInProcessContext$filt$0"}

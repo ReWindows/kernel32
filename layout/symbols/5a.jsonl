@@ -6,13 +6,13 @@
 {"/rva":493552,"/size":0,"/vaddr":6442944496,"@id":"??_C@_1BO@PKMNPBKH@?$AAH?$AAE?$AAA?$AAP?$AA_?$AAS?$AAI?$AAG?$AAN?$AAA?$AAT?$AAU?$AAR?$AAE?$AA?$AA@"}
 {"/rva":161264,"/size":16,"/vaddr":6442612208,"@id":"?get_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":30868,"/size":208,"/vaddr":6442481812,"@id":"AllocateConglomeratedUnicodeStrings"}
-{"/rva":439876,"/size":420,"/vaddr":6442890820,"@id":"AslFileOpen"}
+{"/rva":439844,"/size":420,"/vaddr":6442890788,"@id":"AslFileOpen"}
 {"/rva":226464,"/size":668,"/vaddr":6442677408,"@id":"BackupRead"}
 {"/rva":351312,"/size":144,"/vaddr":6442802256,"@id":"EnumCalendarInfoExA"}
 {"/procedure_size":24,"/rva":249726,"/size":24,"/vaddr":6442700670,"@id":"FindFirstFileTransactedW$fin$0"}
 {"/procedure_size":24,"/rva":249916,"/size":24,"/vaddr":6442700860,"@id":"FindFirstStreamTransactedW$fin$0"}
 {"/rva":84632,"/size":328,"/vaddr":6442535576,"@id":"InternalAddAtom"}
-{"/rva":416848,"/size":80,"/vaddr":6442867792,"@id":"InvalidateConsoleDIBits"}
+{"/rva":416816,"/size":80,"/vaddr":6442867760,"@id":"InvalidateConsoleDIBits"}
 {"/rva":350752,"/size":224,"/vaddr":6442801696,"@id":"IsCalendarLeapMonth"}
 {"/rva":273936,"/size":16,"/vaddr":6442724880,"@id":"PssFreeSnapshotStub"}
 {"/rva":144608,"/size":16,"/vaddr":6442595552,"@id":"ResolveLocaleNameStub"}

@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43640,"/size":320,"@id":"BasepSxsCreateStreams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275904,"/size":368,"@id":"CheckForReadOnlyResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131616,"/size":108,"@id":"CreateProcessAsUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403260,"/size":68,"@id":"GetJamoIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403228,"/size":68,"@id":"GetJamoIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111584,"/size":32,"@id":"GetProcAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274800,"/size":16,"@id":"RegSaveKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275488,"/size":16,"@id":"SetThreadGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431692,"/size":91,"@id":"StringVPrintfWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431660,"/size":91,"@id":"StringVPrintfWorkerA"}

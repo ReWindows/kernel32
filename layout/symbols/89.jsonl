@@ -1,7 +1,7 @@
 {"/rva":510000,"/size":0,"/vaddr":6442960944,"@id":"??_C@_0DC@LDBBGJLN@SXS?3?5RtlCreateActivationContext?$CI@"}
 {"/rva":502560,"/size":0,"/vaddr":6442953504,"@id":"??_C@_1BM@EBPMKFLG@?$AAN?$AAu?$AAl?$AAl?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAN?$AAS?$AAI?$AAS?$AA?$AA@"}
 {"/rva":77488,"/size":368,"/vaddr":6442528432,"@id":"BaseDllCloseIniFileOnDisk"}
-{"/rva":403440,"/size":80,"/vaddr":6442854384,"@id":"BasepTpIoCleanupCallback"}
+{"/rva":403408,"/size":80,"/vaddr":6442854352,"@id":"BasepTpIoCleanupCallback"}
 {"/rva":144928,"/size":16,"/vaddr":6442595872,"@id":"ConvertDefaultLocaleStub"}
 {"/rva":271360,"/size":16,"/vaddr":6442722304,"@id":"CreateFileMappingNumaWStub"}
 {"/rva":64972,"/size":1888,"/vaddr":6442515916,"@id":"DoFormatDate"}
@@ -9,8 +9,8 @@
 {"/rva":272192,"/size":0,"/vaddr":6442723136,"@id":"EnumResourceTypesExA"}
 {"/rva":272400,"/size":0,"/vaddr":6442723344,"@id":"FoldStringW"}
 {"/rva":348920,"/size":312,"/vaddr":6442799864,"@id":"GetCalendarDaysInYear"}
-{"/rva":415712,"/size":20,"/vaddr":6442866656,"@id":"GetConsoleKeyboardLayoutNameW"}
-{"/rva":406340,"/size":312,"/vaddr":6442857284,"@id":"IsCSVDisk"}
+{"/rva":415680,"/size":20,"/vaddr":6442866624,"@id":"GetConsoleKeyboardLayoutNameW"}
+{"/rva":406308,"/size":312,"/vaddr":6442857252,"@id":"IsCSVDisk"}
 {"/rva":37644,"/size":52,"/vaddr":6442488588,"@id":"IsProcessInModernEnvironment"}
 {"/rva":115136,"/size":0,"/vaddr":6442566080,"@id":"LoadLibraryExW"}
 {"/rva":66860,"/size":68,"/vaddr":6442517804,"@id":"NlsInsertBidiMark"}

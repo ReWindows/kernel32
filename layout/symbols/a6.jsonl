@@ -9,7 +9,7 @@
 {"/rva":273808,"/size":0,"/vaddr":6442724752,"@id":"NlsEventDataDescCreate"}
 {"/rva":274048,"/size":0,"/vaddr":6442724992,"@id":"PssWalkSnapshot"}
 {"/rva":94768,"/size":16,"/vaddr":6442545712,"@id":"QueryPerformanceCounterStub"}
-{"/rva":415280,"/size":0,"/vaddr":6442866224,"@id":"RegisterConsoleIME"}
+{"/rva":415248,"/size":0,"/vaddr":6442866192,"@id":"RegisterConsoleIME"}
 {"/rva":274912,"/size":16,"/vaddr":6442725856,"@id":"RegisterWaitForSingleObjectExStub"}
 {"/procedure_size":34,"/rva":304658,"/size":34,"/vaddr":6442755602,"@id":"SetVDMCurrentDirectories$fin$0"}
 {"/rva":481240,"/size":0,"/vaddr":6442932184,"@id":"__imp_EnterCriticalSection"}

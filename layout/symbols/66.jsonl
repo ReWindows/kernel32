@@ -7,7 +7,7 @@
 {"/rva":258400,"/size":256,"/vaddr":6442709344,"@id":"GetFirmwareEnvironmentVariableExA"}
 {"/rva":157168,"/size":16,"/vaddr":6442608112,"@id":"GetLargestConsoleWindowSize"}
 {"/rva":143616,"/size":16,"/vaddr":6442594560,"@id":"GetUserPreferredUILanguagesStub"}
-{"/rva":379720,"/size":416,"/vaddr":6442830664,"@id":"GregorianToHebrew"}
+{"/rva":379696,"/size":416,"/vaddr":6442830640,"@id":"GregorianToHebrew"}
 {"/rva":152976,"/size":16,"/vaddr":6442603920,"@id":"IdnToAsciiStub"}
 {"/rva":132080,"/size":288,"/vaddr":6442583024,"@id":"Process32FirstW"}
 {"/rva":145168,"/size":0,"/vaddr":6442596112,"@id":"SetXStateFeaturesMask"}

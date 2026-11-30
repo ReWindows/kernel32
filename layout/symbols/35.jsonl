@@ -1,7 +1,7 @@
 {"/rva":502112,"/size":0,"/vaddr":6442953056,"@id":"??_C@_0BB@FCOMPIIA@Gentee?4Installer?$AA@"}
 {"/rva":530928,"/size":0,"/vaddr":6442981872,"@id":"??_C@_0BE@LKLGKBNO@Can?8t?5convert?5TAGID?$AA@"}
 {"/rva":530312,"/size":0,"/vaddr":6442981256,"@id":"??_C@_0BP@EOBDJNOH@Failed?5to?5allocate?5sdb?5context?$AA@"}
-{"/rva":432752,"/size":132,"/vaddr":6442883696,"@id":"?IsRestrictedProcess@CConfig@FSPErrorMessages@@AEAAHXZ"}
+{"/rva":432720,"/size":132,"/vaddr":6442883664,"@id":"?IsRestrictedProcess@CConfig@FSPErrorMessages@@AEAAHXZ"}
 {"/rva":106640,"/size":416,"/vaddr":6442557584,"@id":"BaseCheckElevation"}
 {"/rva":108452,"/size":284,"/vaddr":6442559396,"@id":"BasepCheckFusion"}
 {"/rva":493792,"/size":0,"/vaddr":6442944736,"@id":"CompatUserModeQueryStart"}
@@ -10,7 +10,7 @@
 {"/rva":272576,"/size":16,"/vaddr":6442723520,"@id":"GetDateFormatExStub"}
 {"/rva":128688,"/size":16,"/vaddr":6442579632,"@id":"GetEnvironmentVariableAStub"}
 {"/rva":126304,"/size":64,"/vaddr":6442577248,"@id":"GetExitCodeProcessImplementation"}
-{"/rva":373868,"/size":80,"/vaddr":6442824812,"@id":"GetMaxJapanYears"}
+{"/rva":373844,"/size":80,"/vaddr":6442824788,"@id":"GetMaxJapanYears"}
 {"/rva":147536,"/size":0,"/vaddr":6442598480,"@id":"GetStringTypeExW"}
 {"/rva":101456,"/size":48,"/vaddr":6442552400,"@id":"GetTickCount64Kernel32"}
 {"/rva":273040,"/size":16,"/vaddr":6442723984,"@id":"GetUILanguageInfoStub"}

@@ -3,14 +3,14 @@
 {"/rva":365424,"/size":80,"/vaddr":6442816368,"@id":"AdjustHijriDays"}
 {"/rva":77128,"/size":232,"/vaddr":6442528072,"@id":"AslPackageAliasEncode"}
 {"/rva":271264,"/size":0,"/vaddr":6442722208,"@id":"CheckTokenCapability"}
-{"/rva":418212,"/size":84,"/vaddr":6442869156,"@id":"CopyDateTimeStamp"}
+{"/rva":418180,"/size":84,"/vaddr":6442869124,"@id":"CopyDateTimeStamp"}
 {"/rva":154220,"/size":12,"/vaddr":6442605164,"@id":"DbgPrintEx"}
 {"/rva":155152,"/size":16,"/vaddr":6442606096,"@id":"FindFirstFileExA"}
 {"/rva":96368,"/size":1144,"/vaddr":6442547312,"@id":"GetLongPathNameW"}
 {"/rva":234720,"/size":132,"/vaddr":6442685664,"@id":"GrowBuffer"}
 {"/procedure_size":376,"/rva":357964,"/size":376,"/vaddr":6442808908,"@id":"Internal_InvokeSwitchCallbacksOnINIT"}
 {"/rva":158672,"/size":0,"/vaddr":6442609616,"@id":"LZDone"}
-{"/rva":260192,"/size":0,"/vaddr":6442711136,"@id":"LocalCompact"}
+{"/rva":259648,"/size":0,"/vaddr":6442710592,"@id":"LocalCompact"}
 {"/rva":273888,"/size":16,"/vaddr":6442724832,"@id":"OpenFileByIdStub"}
 {"/rva":611555,"/size":0,"/vaddr":6443062499,"@id":"PrefetchVirtualMemory"}
 {"/rva":614647,"/size":0,"/vaddr":6443065591,"@id":"ReleaseSRWLockExclusive"}

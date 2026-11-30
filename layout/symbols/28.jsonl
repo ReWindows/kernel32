@@ -13,7 +13,7 @@
 {"/rva":143984,"/size":0,"/vaddr":6442594928,"@id":"GetPriorityClass"}
 {"/rva":272816,"/size":16,"/vaddr":6442723760,"@id":"GetProcessPriorityBoostStub"}
 {"/rva":274032,"/size":16,"/vaddr":6442724976,"@id":"PssWalkMarkerSetPositionStub"}
-{"/rva":381124,"/size":80,"/vaddr":6442832068,"@id":"UpdateHebrewDayOfWeek"}
+{"/rva":381100,"/size":80,"/vaddr":6442832044,"@id":"UpdateHebrewDayOfWeek"}
 {"/rva":476824,"/size":0,"/vaddr":6442927768,"@id":"__imp_FlsSetValue"}
 {"/rva":482072,"/size":0,"/vaddr":6442933016,"@id":"__imp_GetCachedSigningLevel"}
 {"/rva":483896,"/size":0,"/vaddr":6442934840,"@id":"__imp__wtol"}

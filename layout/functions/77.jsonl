@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81520,"/size":12,"@id":"GetSystemWindowsDirectoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127600,"/size":16,"@id":"IsWow64Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274528,"/size":16,"@id":"RegLoadKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412784,"/size":16,"@id":"SetConsoleNumberOfCommandsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412752,"/size":16,"@id":"SetConsoleNumberOfCommandsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290395,"/size":79,"@id":"SetDefaultCommConfigW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122464,"/size":16,"@id":"SetErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135696,"/size":16,"@id":"SetThreadStackGuarantee"}

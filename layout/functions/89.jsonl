@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77488,"/size":368,"@id":"BaseDllCloseIniFileOnDisk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403440,"/size":80,"@id":"BasepTpIoCleanupCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403408,"/size":80,"@id":"BasepTpIoCleanupCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64972,"/size":1888,"@id":"DoFormatDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84400,"/size":208,"@id":"DosDateTimeToFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272192,"/size":32,"@id":"EnumResourceTypesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272400,"/size":16,"@id":"FoldStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348920,"/size":312,"@id":"GetCalendarDaysInYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415712,"/size":20,"@id":"GetConsoleKeyboardLayoutNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406340,"/size":312,"@id":"IsCSVDisk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415680,"/size":20,"@id":"GetConsoleKeyboardLayoutNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406308,"/size":312,"@id":"IsCSVDisk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37644,"/size":52,"@id":"IsProcessInModernEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115136,"/size":16,"@id":"LoadLibraryExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66860,"/size":68,"@id":"NlsInsertBidiMark"}

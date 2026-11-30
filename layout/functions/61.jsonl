@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":388464,"/size":96,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388432,"/size":96,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369168,"/size":44,"@id":"?Pack@PersianCalendar@Calendars@Globalization@Windows@@UEBA?AUFixedDate@234@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30632,"/size":236,"@id":"AslStringDuplicate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90132,"/size":172,"@id":"BaseDllReadWriteIniFileViaMapping"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151888,"/size":384,"@id":"GetVolumeNameForVolumeMountPointA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154172,"/size":12,"@id":"NtUnmapViewOfSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151088,"/size":16,"@id":"PrivCopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438112,"/size":192,"@id":"QuirkGetDataWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438080,"/size":192,"@id":"QuirkGetDataWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154292,"/size":28,"@id":"RtlUnhandledExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415184,"/size":96,"@id":"SetConsoleOS2OemFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415152,"/size":96,"@id":"SetConsoleOS2OemFormat"}

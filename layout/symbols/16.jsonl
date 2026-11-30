@@ -6,7 +6,7 @@
 {"/rva":130704,"/size":16,"/vaddr":6442581648,"@id":"GetEnvironmentStringsWStub"}
 {"/procedure_size":45,"/rva":162650,"/size":45,"/vaddr":6442613594,"@id":"InternalFindAtom$fin$1"}
 {"/rva":144288,"/size":16,"/vaddr":6442595232,"@id":"K32GetModuleInformationStub"}
-{"/rva":459716,"/size":300,"/vaddr":6442910660,"@id":"SbpQueryContexts"}
+{"/rva":459684,"/size":300,"/vaddr":6442910628,"@id":"SbpQueryContexts"}
 {"/rva":275328,"/size":16,"/vaddr":6442726272,"@id":"SetFileApisToANSIStub"}
 {"/rva":477696,"/size":0,"/vaddr":6442928640,"@id":"__imp_DuplicateHandle"}
 {"/rva":478000,"/size":0,"/vaddr":6442928944,"@id":"__imp_FreeLibraryAndExitThread"}

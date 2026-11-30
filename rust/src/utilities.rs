@@ -693,7 +693,7 @@ pub unsafe fn Windows_Globalization_Calendars_PersianCalendar_get_NumberOfMonths
 
 /// Method | PDB Internal | ABI __cdecl | ?MonthFromOrdinalDay@PersianCalendar@Calendars@Globalization@Windows@@CAHH@Z
 pub unsafe fn Windows_Globalization_Calendars_PersianCalendar_MonthFromOrdinalDay(p0: i32) -> i32 {
-    let address = crate::resolve(0x5d114);
+    let address = crate::resolve(0x5d0fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -701,7 +701,7 @@ pub unsafe fn Windows_Globalization_Calendars_PersianCalendar_MonthFromOrdinalDa
 
 /// Method | PDB Internal | ABI __cdecl | ?AddDays@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_AddDays(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d170);
+    let address = crate::resolve(0x5d150);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -709,7 +709,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_AddDays(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?AddEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_AddEras(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d1d0);
+    let address = crate::resolve(0x5d1b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -717,7 +717,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_AddEras(this: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_IsValidEra(this: *const Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> bool {
-    let address = crate::resolve(0x5d2f0);
+    let address = crate::resolve(0x5d2d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const Windows_Globalization_Calendars_YearMonthCalendar, i32) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -725,7 +725,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_IsValidEra(this:
 
 /// Method | PDB Internal | ABI __cdecl | ?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastDayInThisMonth(this: *const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 {
-    let address = crate::resolve(0x5d300);
+    let address = crate::resolve(0x5d2e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -733,7 +733,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastDayInThi
 
 /// Method | PDB Internal | ABI __cdecl | ?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastEra(this: *const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 {
-    let address = crate::resolve(0x5d360);
+    let address = crate::resolve(0x5d340);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -741,7 +741,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastEra(this
 
 /// Method | PDB Internal | ABI __cdecl | ?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastMonthInThisYear(this: *const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 {
-    let address = crate::resolve(0x5d3a0);
+    let address = crate::resolve(0x5d380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -749,7 +749,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastMonthInT
 
 /// Method | PDB Internal | ABI __cdecl | ?get_LastYearInThisEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastYearInThisEra(this: *const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 {
-    let address = crate::resolve(0x5d400);
+    let address = crate::resolve(0x5d3e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const Windows_Globalization_Calendars_YearMonthCalendar) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -757,7 +757,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_get_LastYearInTh
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Day(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d460);
+    let address = crate::resolve(0x5d440);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -765,7 +765,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Day(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Era@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Era(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d4e0);
+    let address = crate::resolve(0x5d4c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -773,7 +773,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Era(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Month@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Month(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d550);
+    let address = crate::resolve(0x5d530);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -781,7 +781,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Month(this: 
 
 /// Method | PDB Internal | ABI __cdecl | ?put_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z
 pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Year(this: *mut Windows_Globalization_Calendars_YearMonthCalendar, p0: i32) -> () {
-    let address = crate::resolve(0x5d5e0);
+    let address = crate::resolve(0x5d5c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_YearMonthCalendar, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -789,7 +789,7 @@ pub unsafe fn Windows_Globalization_Calendars_YearMonthCalendar_put_Year(this: *
 
 /// Method | PDB Internal | ABI __cdecl | ??$DivideAndFloor@H@Calendars@Globalization@Windows@@YAHHH@Z
 pub unsafe fn Windows_Globalization_Calendars_DivideAndFloor_int(this: *mut Windows_Globalization_Calendars, p0: i32, p1: i32) -> i32 {
-    let address = crate::resolve(0x5d65c);
+    let address = crate::resolve(0x5d63c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -797,7 +797,7 @@ pub unsafe fn Windows_Globalization_Calendars_DivideAndFloor_int(this: *mut Wind
 
 /// Method | PDB Internal | ABI __cdecl | ??$PolynomialSum@PEBNN@CalendricalCalculations@Calendars@Globalization@Windows@@YANPEBN0N@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_PolynomialSum_double_const____double(this: *mut Windows_Globalization_Calendars_CalendricalCalculations, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: f64) -> f64 {
-    let address = crate::resolve(0x5d694);
+    let address = crate::resolve(0x5d674);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_CalendricalCalculations, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, f64) -> f64 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -805,7 +805,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_Polynomial
 
 /// CFunc | PDB Internal | ABI __cdecl | ??$is_negative@N@@YA_NN@Z
 pub unsafe fn is_negative_double(p0: f64) -> bool {
-    let address = crate::resolve(0x5d730);
+    let address = crate::resolve(0x5d710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -813,7 +813,7 @@ pub unsafe fn is_negative_double(p0: f64) -> bool {
 
 /// Method | PDB Internal | ABI __cdecl | ?CenturiesFrom1900@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_CenturiesFrom1900(p0: i32) -> f64 {
-    let address = crate::resolve(0x5d824);
+    let address = crate::resolve(0x5d804);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -821,7 +821,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?DefaultEphemerisCorrection@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_DefaultEphemerisCorrection(p0: i32) -> f64 {
-    let address = crate::resolve(0x5d940);
+    let address = crate::resolve(0x5d920);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -829,7 +829,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection1620to1699@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection1620to1699(p0: i32) -> f64 {
-    let address = crate::resolve(0x5d9c0);
+    let address = crate::resolve(0x5d9a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -837,7 +837,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection1700to1799@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection1700to1799(p0: i32) -> f64 {
-    let address = crate::resolve(0x5da30);
+    let address = crate::resolve(0x5da10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -845,7 +845,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection1800to1899@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection1800to1899(p0: i32) -> f64 {
-    let address = crate::resolve(0x5daa0);
+    let address = crate::resolve(0x5da80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -853,7 +853,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection1900to1987@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection1900to1987(p0: i32) -> f64 {
-    let address = crate::resolve(0x5db40);
+    let address = crate::resolve(0x5db20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -861,7 +861,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection1988to2019@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection1988to2019(p0: i32) -> f64 {
-    let address = crate::resolve(0x5dbc0);
+    let address = crate::resolve(0x5dba0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -869,7 +869,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EphemerisCorrection@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_EphemerisCorrection(p0: f64) -> f64 {
-    let address = crate::resolve(0x5dbe0);
+    let address = crate::resolve(0x5dbc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -877,7 +877,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?EquationOfTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInApparentTime_EquationOfTime(p0: f64) -> f64 {
-    let address = crate::resolve(0x5dcd0);
+    let address = crate::resolve(0x5dcb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -885,7 +885,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInAp
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetGregorianYear@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CAHN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDynamicalTime_GetGregorianYear(p0: f64) -> i32 {
-    let address = crate::resolve(0x5e08c);
+    let address = crate::resolve(0x5e06c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -893,7 +893,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_MomentInDy
 
 /// Method | PDB Internal | ABI __cdecl | ?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_JulianCenturies(this: *mut Windows_Globalization_Calendars_CalendricalCalculations, p0: f64) -> f64 {
-    let address = crate::resolve(0x5e194);
+    let address = crate::resolve(0x5e174);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Windows_Globalization_Calendars_CalendricalCalculations, f64) -> f64 = ::core::mem::transmute(address);
     f(this, p0)
@@ -901,7 +901,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_JulianCent
 
 /// Method | PDB Internal | ABI __cdecl | ?NormalizeLongitude@Longitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_Longitude_NormalizeLongitude(p0: f64) -> f64 {
-    let address = crate::resolve(0x5e22c);
+    let address = crate::resolve(0x5e20c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -909,7 +909,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_Longitude_
 
 /// Method | PDB Internal | ABI __cdecl | ?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_SolarLongitude_Nutation(p0: f64) -> f64 {
-    let address = crate::resolve(0x5e278);
+    let address = crate::resolve(0x5e258);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -917,7 +917,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_SolarLongi
 
 /// Method | PDB Internal | ABI __cdecl | ?SumLongSequenceOfPeriodicTerms@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z
 pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_SolarLongitude_SumLongSequenceOfPeriodicTerms(p0: f64) -> f64 {
-    let address = crate::resolve(0x5e3f0);
+    let address = crate::resolve(0x5e3d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(f64) -> f64 = ::core::mem::transmute(address);
     f(p0)
@@ -925,7 +925,7 @@ pub unsafe fn Windows_Globalization_Calendars_CalendricalCalculations_SolarLongi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z
 pub unsafe fn Windows_Globalization_Calendars_GregorianCalendar_IsGregorianLeapYear(p0: i32) -> bool {
-    let address = crate::resolve(0x5ed70);
+    let address = crate::resolve(0x5ed50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -933,7 +933,7 @@ pub unsafe fn Windows_Globalization_Calendars_GregorianCalendar_IsGregorianLeapY
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ERROR_HR_FROM_WIN32@@YAJK@Z
 pub unsafe fn ERROR_HR_FROM_WIN32(p0: u32) -> i32 {
-    let address = crate::resolve(0x67284);
+    let address = crate::resolve(0x67264);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -941,7 +941,7 @@ pub unsafe fn ERROR_HR_FROM_WIN32(p0: u32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpGetRecoveryInfoForSelf@@YAJPEAPEAU_WER_RECOVERY_INFO@@@Z
 pub unsafe fn WerpGetRecoveryInfoForSelf(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x67324);
+    let address = crate::resolve(0x67304);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -949,7 +949,7 @@ pub unsafe fn WerpGetRecoveryInfoForSelf(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpIsProtectedProcess@@YAHPEAX@Z
 pub unsafe fn WerpIsProtectedProcess(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x67430);
+    let address = crate::resolve(0x67410);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -957,7 +957,7 @@ pub unsafe fn WerpIsProtectedProcess(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpPathTail@@YAPEBGPEBG@Z
 pub unsafe fn WerpPathTail(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x674b4);
+    let address = crate::resolve(0x67494);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -965,7 +965,7 @@ pub unsafe fn WerpPathTail(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z
 pub unsafe fn WerpReadPeb32FromProcess(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: u32) -> i32 {
-    let address = crate::resolve(0x67514);
+    let address = crate::resolve(0x674f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -973,7 +973,7 @@ pub unsafe fn WerpReadPeb32FromProcess(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpInitiateRecovery@@YAJPEAU_WER_RECOVERY_INFO@@@Z
 pub unsafe fn WerpInitiateRecovery(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x68720);
+    let address = crate::resolve(0x68700);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -981,7 +981,7 @@ pub unsafe fn WerpInitiateRecovery(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCrashVerticalPaths@@YAJPEAX0PEAGK1K1K@Z
 pub unsafe fn GetCrashVerticalPaths(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: u32, p6: *mut ::core::ffi::c_void, p7: u32) -> i32 {
-    let address = crate::resolve(0x6887c);
+    let address = crate::resolve(0x6885c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -989,7 +989,7 @@ pub unsafe fn GetCrashVerticalPaths(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?StartCrashVertical@@YAJPEAXPEAPEAXK1@Z
 pub unsafe fn StartCrashVertical(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x68a54);
+    let address = crate::resolve(0x68a34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -997,7 +997,7 @@ pub unsafe fn StartCrashVertical(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K@Z
 pub unsafe fn WerpBuildCreateProcessAttributeList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u32) -> i32 {
-    let address = crate::resolve(0x68d7c);
+    let address = crate::resolve(0x68d5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -1005,7 +1005,7 @@ pub unsafe fn WerpBuildCreateProcessAttributeList(p0: *mut ::core::ffi::c_void, 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?WerpGetLastError@@YAKXZ
 pub unsafe fn WerpGetLastError() -> u32 {
-    let address = crate::resolve(0x68fbc);
+    let address = crate::resolve(0x68f9c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> u32 = ::core::mem::transmute(address);
     f()
@@ -1013,7 +1013,7 @@ pub unsafe fn WerpGetLastError() -> u32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetModuleVersionFromFileNameNoLock@CMessageMapper@FSPErrorMessages@@AEAAJPEBGPEAK1@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_GetModuleVersionFromFileNameNoLock(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x68ffc);
+    let address = crate::resolve(0x68fdc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1021,7 +1021,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_GetModuleVersionFromFileNameNoLock
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HashStringToDwordCaseInsensitive@@YAKPEBG@Z
 pub unsafe fn HashStringToDwordCaseInsensitive(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6913c);
+    let address = crate::resolve(0x6911c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -1029,7 +1029,7 @@ pub unsafe fn HashStringToDwordCaseInsensitive(p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?PopulateModuleInformation@CMessageMapper@FSPErrorMessages@@AEAAJPEBGKPEAUtagWerpMessageId@@@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_PopulateModuleInformation(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x691a4);
+    let address = crate::resolve(0x69184);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1037,7 +1037,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_PopulateModuleInformation(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?ReportMessage@CMessageMapper@FSPErrorMessages@@AEAAJPEAUtagWerpMessageId@@KPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessage(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x692f4);
+    let address = crate::resolve(0x692d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1045,7 +1045,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessage(this: *mut FSPErrorM
 
 /// Method | PDB Internal | ABI __cdecl | ?ReportMessageFromStringId@CMessageMapper@FSPErrorMessages@@AEAAJPEAUHINSTANCE__@@IK@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageFromStringId(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32) -> i32 {
-    let address = crate::resolve(0x6938c);
+    let address = crate::resolve(0x6936c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1053,7 +1053,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageFromStringId(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?ReportMessageFromText@CMessageMapper@FSPErrorMessages@@AEAAJPEBGK@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageFromText(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x6941c);
+    let address = crate::resolve(0x693fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1061,7 +1061,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageFromText(this: *mut F
 
 /// Method | PDB Internal | ABI __cdecl | ?ReportMessageText@CMessageMapper@FSPErrorMessages@@AEAAJPEBGK@Z
 pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageText(this: *mut FSPErrorMessages_CMessageMapper, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x695a0);
+    let address = crate::resolve(0x69580);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageMapper, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1069,7 +1069,7 @@ pub unsafe fn FSPErrorMessages_CMessageMapper_ReportMessageText(this: *mut FSPEr
 
 /// Method | PDB Internal | ABI __cdecl | ?CheckTokenMembership@CConfig@FSPErrorMessages@@AEAAHPEAX0PEAH@Z
 pub unsafe fn FSPErrorMessages_CConfig_CheckTokenMembership(this: *mut FSPErrorMessages_CConfig, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x696b0);
+    let address = crate::resolve(0x69690);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1077,7 +1077,7 @@ pub unsafe fn FSPErrorMessages_CConfig_CheckTokenMembership(this: *mut FSPErrorM
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetAppName@CConfig@FSPErrorMessages@@QEAAXPEAG@Z
 pub unsafe fn FSPErrorMessages_CConfig_GetAppName(this: *mut FSPErrorMessages_CConfig, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x698ac);
+    let address = crate::resolve(0x6988c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -1085,7 +1085,7 @@ pub unsafe fn FSPErrorMessages_CConfig_GetAppName(this: *mut FSPErrorMessages_CC
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHeapSize@CConfig@FSPErrorMessages@@QEAAKXZ
 pub unsafe fn FSPErrorMessages_CConfig_GetHeapSize(this: *mut FSPErrorMessages_CConfig) -> u32 {
-    let address = crate::resolve(0x6991c);
+    let address = crate::resolve(0x698fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -1093,7 +1093,7 @@ pub unsafe fn FSPErrorMessages_CConfig_GetHeapSize(this: *mut FSPErrorMessages_C
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHeapSizeFromKey@CConfig@FSPErrorMessages@@AEAAKPEAX@Z
 pub unsafe fn FSPErrorMessages_CConfig_GetHeapSizeFromKey(this: *mut FSPErrorMessages_CConfig, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x69964);
+    let address = crate::resolve(0x69944);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1101,7 +1101,7 @@ pub unsafe fn FSPErrorMessages_CConfig_GetHeapSizeFromKey(this: *mut FSPErrorMes
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsInteractiveUser@CConfig@FSPErrorMessages@@AEAAHXZ
 pub unsafe fn FSPErrorMessages_CConfig_IsInteractiveUser(this: *mut FSPErrorMessages_CConfig) -> i32 {
-    let address = crate::resolve(0x699b4);
+    let address = crate::resolve(0x69994);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1109,7 +1109,7 @@ pub unsafe fn FSPErrorMessages_CConfig_IsInteractiveUser(this: *mut FSPErrorMess
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsRestrictedProcess@CConfig@FSPErrorMessages@@AEAAHXZ
 pub unsafe fn FSPErrorMessages_CConfig_IsRestrictedProcess(this: *mut FSPErrorMessages_CConfig) -> i32 {
-    let address = crate::resolve(0x69a70);
+    let address = crate::resolve(0x69a50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1117,7 +1117,7 @@ pub unsafe fn FSPErrorMessages_CConfig_IsRestrictedProcess(this: *mut FSPErrorMe
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsSetupInProgress@CConfig@FSPErrorMessages@@AEAAHXZ
 pub unsafe fn FSPErrorMessages_CConfig_IsSetupInProgress(this: *mut FSPErrorMessages_CConfig) -> i32 {
-    let address = crate::resolve(0x69af4);
+    let address = crate::resolve(0x69ad4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1125,7 +1125,7 @@ pub unsafe fn FSPErrorMessages_CConfig_IsSetupInProgress(this: *mut FSPErrorMess
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsTracedProcess@CConfig@FSPErrorMessages@@AEAAHXZ
 pub unsafe fn FSPErrorMessages_CConfig_IsTracedProcess(this: *mut FSPErrorMessages_CConfig) -> i32 {
-    let address = crate::resolve(0x69ba0);
+    let address = crate::resolve(0x69b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1133,7 +1133,7 @@ pub unsafe fn FSPErrorMessages_CConfig_IsTracedProcess(this: *mut FSPErrorMessag
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsTracingEnabled@CConfig@FSPErrorMessages@@QEAAHXZ
 pub unsafe fn FSPErrorMessages_CConfig_IsTracingEnabled(this: *mut FSPErrorMessages_CConfig) -> i32 {
-    let address = crate::resolve(0x69c24);
+    let address = crate::resolve(0x69c04);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CConfig) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1141,7 +1141,7 @@ pub unsafe fn FSPErrorMessages_CConfig_IsTracingEnabled(this: *mut FSPErrorMessa
 
 /// Method | PDB Internal | ABI __cdecl | ?Insert@CMessageTagCache@FSPErrorMessages@@QEAAJPEAUMessageTag@2@PEBGPEAPEAX@Z
 pub unsafe fn FSPErrorMessages_CMessageTagCache_Insert(this: *mut FSPErrorMessages_CMessageTagCache, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x69d98);
+    let address = crate::resolve(0x69d78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1149,7 +1149,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_Insert(this: *mut FSPErrorMessag
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertNode@CMessageTagCache@FSPErrorMessages@@AEAAXKPEAUNode@12@@Z
 pub unsafe fn FSPErrorMessages_CMessageTagCache_InsertNode(this: *mut FSPErrorMessages_CMessageTagCache, p0: u32, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x69fa8);
+    let address = crate::resolve(0x69f88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1157,7 +1157,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_InsertNode(this: *mut FSPErrorMe
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@CMessageTagCache@FSPErrorMessages@@QEAAHPEBGPEAPEAX@Z
 pub unsafe fn FSPErrorMessages_CMessageTagCache_Lookup(this: *mut FSPErrorMessages_CMessageTagCache, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6a00c);
+    let address = crate::resolve(0x69fec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1165,7 +1165,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_Lookup(this: *mut FSPErrorMessag
 
 /// Method | PDB Internal | ABI __cdecl | ?LookupNodeByMessageTag@CMessageTagCache@FSPErrorMessages@@AEAAPEAUNode@12@KPEAUMessageTag@2@@Z
 pub unsafe fn FSPErrorMessages_CMessageTagCache_LookupNodeByMessageTag(this: *mut FSPErrorMessages_CMessageTagCache, p0: u32, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x6a0f0);
+    let address = crate::resolve(0x6a0d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache, u32, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1173,7 +1173,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_LookupNodeByMessageTag(this: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?LookupTag@CMessageTagCache@FSPErrorMessages@@QEAAHPEBGPEAUMessageTag@2@@Z
 pub unsafe fn FSPErrorMessages_CMessageTagCache_LookupTag(this: *mut FSPErrorMessages_CMessageTagCache, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6a180);
+    let address = crate::resolve(0x6a160);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1181,7 +1181,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_LookupTag(this: *mut FSPErrorMes
 
 /// Method | PDB Internal | ABI __cdecl | ?ReclaimMemory@CMessageTagCache@FSPErrorMessages@@AEAAHXZ
 pub unsafe fn FSPErrorMessages_CMessageTagCache_ReclaimMemory(this: *mut FSPErrorMessages_CMessageTagCache) -> i32 {
-    let address = crate::resolve(0x6a290);
+    let address = crate::resolve(0x6a270);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageTagCache) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -1189,7 +1189,7 @@ pub unsafe fn FSPErrorMessages_CMessageTagCache_ReclaimMemory(this: *mut FSPErro
 
 /// Method | PDB Internal | ABI __cdecl | ?Construct@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAHPEBGKPEAVCMessageHashVector@2@@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_Construct(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6a3b8);
+    let address = crate::resolve(0x6a398);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1197,7 +1197,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_Construct(this: *mut FS
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCombinedIndexHash@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetCombinedIndexHash(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6a4b8);
+    let address = crate::resolve(0x6a498);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1205,7 +1205,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetCombinedIndexHash(th
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEndIndexHash@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetEndIndexHash(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6a4e8);
+    let address = crate::resolve(0x6a4c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1213,7 +1213,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetEndIndexHash(this: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetFormatStringLength(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6a560);
+    let address = crate::resolve(0x6a540);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1221,7 +1221,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetFormatStringLength(t
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPrintfFormatStringLength@CMessageHashVectorBuilder@FSPErrorMessages@@AEAAIPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetPrintfFormatStringLength(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6a658);
+    let address = crate::resolve(0x6a638);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1229,7 +1229,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetPrintfFormatStringLe
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetStartIndexHash@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetStartIndexHash(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x6a7d8);
+    let address = crate::resolve(0x6a7b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1237,7 +1237,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_GetStartIndexHash(this:
 
 /// Method | PDB Internal | ABI __cdecl | ?HashStringToDword@FSPErrorMessages@@YAKPEBGI@Z
 pub unsafe fn FSPErrorMessages_HashStringToDword(this: *mut FSPErrorMessages, p0: *mut ::core::ffi::c_void, p1: u32) -> u32 {
-    let address = crate::resolve(0x6a830);
+    let address = crate::resolve(0x6a810);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1245,7 +1245,7 @@ pub unsafe fn FSPErrorMessages_HashStringToDword(this: *mut FSPErrorMessages, p0
 
 /// Method | PDB Internal | ABI __cdecl | ?Match@CMessageHashVector@FSPErrorMessages@@QEBAHPEBG@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVector_Match(this: *const FSPErrorMessages_CMessageHashVector, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6a8a0);
+    let address = crate::resolve(0x6a880);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const FSPErrorMessages_CMessageHashVector, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1253,7 +1253,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVector_Match(this: *const FSPErrorMes
 
 /// Method | PDB Internal | ABI __cdecl | ?NormalizeString@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBGPEAGK@Z
 pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_NormalizeString(this: *mut FSPErrorMessages_CMessageHashVectorBuilder, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> u32 {
-    let address = crate::resolve(0x6a9a0);
+    let address = crate::resolve(0x6a980);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CMessageHashVectorBuilder, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -1261,7 +1261,7 @@ pub unsafe fn FSPErrorMessages_CMessageHashVectorBuilder_NormalizeString(this: *
 
 /// Method | PDB Internal | ABI __cdecl | ?Deintern@CResourceModuleInfoTable@FSPErrorMessages@@QEAAJPEBG@Z
 pub unsafe fn FSPErrorMessages_CResourceModuleInfoTable_Deintern(this: *mut FSPErrorMessages_CResourceModuleInfoTable, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6aaf0);
+    let address = crate::resolve(0x6aad0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CResourceModuleInfoTable, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -1269,7 +1269,7 @@ pub unsafe fn FSPErrorMessages_CResourceModuleInfoTable_Deintern(this: *mut FSPE
 
 /// Method | PDB Internal | ABI __cdecl | ?Intern@CResourceModuleInfoTable@FSPErrorMessages@@QEAAJPEBGPEAPEBG@Z
 pub unsafe fn FSPErrorMessages_CResourceModuleInfoTable_Intern(this: *mut FSPErrorMessages_CResourceModuleInfoTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x6ab70);
+    let address = crate::resolve(0x6ab50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CResourceModuleInfoTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -1277,7 +1277,7 @@ pub unsafe fn FSPErrorMessages_CResourceModuleInfoTable_Intern(this: *mut FSPErr
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@CResourceModuleInfoTable@FSPErrorMessages@@AEAAPEAUBucket@12@PEBGPEAIPEAPEAU312@@Z
 pub unsafe fn FSPErrorMessages_CResourceModuleInfoTable_Lookup(this: *mut FSPErrorMessages_CResourceModuleInfoTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x6ac98);
+    let address = crate::resolve(0x6ac78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut FSPErrorMessages_CResourceModuleInfoTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2)

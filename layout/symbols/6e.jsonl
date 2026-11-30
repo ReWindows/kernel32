@@ -5,14 +5,14 @@
 {"/rva":511904,"/size":0,"/vaddr":6442962848,"@id":"??_C@_1DG@HMEOKFPL@?$AAN?$AAo?$AAt?$AAi?$AAf?$AAy?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?$AA@"}
 {"/rva":502224,"/size":0,"/vaddr":6442953168,"@id":"??_C@_1EG@IKCNKPGH@?$AAT?$AAh?$AAr?$AAa?$AAe?$AAx?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?4?$AAA?$AAs?$AAt?$AAr?$AAu?$AAm?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAW?$AAi?$AAz?$AAa@"}
 {"/rva":497712,"/size":0,"/vaddr":6442948656,"@id":"??_C@_1FM@KLFCJFLD@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC@"}
-{"/rva":471048,"/size":477,"/vaddr":6442921992,"@id":"AslpFileQueryExportName"}
+{"/rva":471016,"/size":477,"/vaddr":6442921960,"@id":"AslpFileQueryExportName"}
 {"/rva":149200,"/size":0,"/vaddr":6442600144,"@id":"CreateHardLinkW"}
 {"/procedure_size":24,"/rva":251888,"/size":24,"/vaddr":6442702832,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
 {"/rva":141264,"/size":0,"/vaddr":6442592208,"@id":"DisableThreadLibraryCalls"}
 {"/rva":135968,"/size":0,"/vaddr":6442586912,"@id":"GetThreadContext"}
 {"/rva":282176,"/size":240,"/vaddr":6442733120,"@id":"Heap32ListFirst"}
 {"/rva":154040,"/size":12,"/vaddr":6442604984,"@id":"NtClose"}
-{"/rva":412608,"/size":16,"/vaddr":6442863552,"@id":"SetConsoleNumberOfCommandsA"}
+{"/rva":412576,"/size":16,"/vaddr":6442863520,"@id":"SetConsoleNumberOfCommandsA"}
 {"/rva":126160,"/size":96,"/vaddr":6442577104,"@id":"TermsrvCreateRegEntry"}
 {"/rva":477624,"/size":0,"/vaddr":6442928568,"@id":"__imp_CopyFile2"}
 {"/rva":481192,"/size":0,"/vaddr":6442932136,"@id":"__imp_CreateEventW"}

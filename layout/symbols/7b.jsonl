@@ -2,13 +2,13 @@
 {"/rva":511416,"/size":0,"/vaddr":6442962360,"@id":"??_C@_0CB@LMMPHAEH@CryptCATAdminEnumCatalogFromHash@"}
 {"/rva":520904,"/size":0,"/vaddr":6442971848,"@id":"??_C@_0DI@MBLEPHJK@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
 {"/rva":518944,"/size":0,"/vaddr":6442969888,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmeti@"}
-{"/rva":381856,"/size":96,"/vaddr":6442832800,"@id":"?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
+{"/rva":381824,"/size":96,"/vaddr":6442832768,"@id":"?get_LastMonthInThisYear@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":228220,"/size":296,"/vaddr":6442679164,"@id":"BackupReadEaData"}
 {"/rva":144528,"/size":48,"/vaddr":6442595472,"@id":"CallbackMayRunLongStub"}
 {"/rva":603976,"/size":0,"/vaddr":6443054920,"@id":"GetStateFolder"}
 {"/rva":273728,"/size":0,"/vaddr":6442724672,"@id":"MapUserPhysicalPages"}
 {"/rva":274544,"/size":16,"/vaddr":6442725488,"@id":"RegLoadKeyWStub"}
-{"/rva":457088,"/size":412,"/vaddr":6442908032,"@id":"SdbpGetProcessHistory"}
+{"/rva":457056,"/size":412,"/vaddr":6442908000,"@id":"SdbpGetProcessHistory"}
 {"/rva":277832,"/size":140,"/vaddr":6442728776,"@id":"StringCbCopyExW"}
 {"/rva":149472,"/size":16,"/vaddr":6442600416,"@id":"VirtualAllocExNumaStub"}
 {"/rva":23304,"/size":276,"/vaddr":6442474248,"@id":"WerpGetRecoveryRoutine"}

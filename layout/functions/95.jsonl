@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272528,"/size":16,"@id":"GetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116288,"/size":556,"@id":"GetNumberFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156128,"/size":16,"@id":"GetSystemTimePreciseAsFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389224,"/size":507,"@id":"InitalizeGeoIDExclusionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402676,"/size":492,"@id":"IsSortingCodePointDefined"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389192,"/size":507,"@id":"InitalizeGeoIDExclusionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402644,"/size":492,"@id":"IsSortingCodePointDefined"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157756,"/size":748,"@id":"MapOldHangulSortKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414112,"/size":64,"@id":"ShowConsoleCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414080,"/size":64,"@id":"ShowConsoleCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248240,"/size":16,"@id":"WriteProfileStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317440,"/size":88,"@id":"WriteTapemark"}

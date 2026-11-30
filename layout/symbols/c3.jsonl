@@ -7,7 +7,7 @@
 {"/rva":50144,"/size":728,"/vaddr":6442501088,"@id":"BasepQueryAppCompat"}
 {"/rva":272128,"/size":0,"/vaddr":6442723072,"@id":"EnumResourceNamesExA"}
 {"/rva":596249,"/size":0,"/vaddr":6443047193,"@id":"FlushProcessWriteBuffers"}
-{"/rva":410056,"/size":156,"/vaddr":6442861000,"@id":"GetSystemWindowsDirectoryA"}
+{"/rva":410024,"/size":156,"/vaddr":6442860968,"@id":"GetSystemWindowsDirectoryA"}
 {"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"RegSetValueExWStub"}
 {"/rva":154800,"/size":16,"/vaddr":6442605744,"@id":"SetEvent"}
 {"/rva":145184,"/size":0,"/vaddr":6442596128,"@id":"VerLanguageNameA"}

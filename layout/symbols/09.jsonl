@@ -1,7 +1,7 @@
 {"/rva":534696,"/size":0,"/vaddr":6442985640,"@id":"??_C@_0BK@JNHKJALB@Failed?5to?5allocate?5memory?$AA@"}
 {"/rva":520272,"/size":0,"/vaddr":6442971216,"@id":"??_C@_0EL@IOBLPKAC@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":508712,"/size":0,"/vaddr":6442959656,"@id":"??_C@_1BK@KPGJEHOP@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAD?$AAi?$AAa?$AAl?$AAo?$AAg?$AA?$AA@"}
-{"/rva":409804,"/size":252,"/vaddr":6442860748,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/rva":409772,"/size":252,"/vaddr":6442860716,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/rva":144480,"/size":16,"/vaddr":6442595424,"@id":"CreateActCtxWStub"}
 {"/rva":144400,"/size":0,"/vaddr":6442595344,"@id":"GetCurrentDirectoryA"}
 {"/rva":272848,"/size":0,"/vaddr":6442723792,"@id":"GetProcessWorkingSetSizeEx"}
@@ -10,8 +10,8 @@
 {"/rva":141792,"/size":0,"/vaddr":6442592736,"@id":"LocaleNameToLCID"}
 {"/rva":319200,"/size":176,"/vaddr":6442770144,"@id":"OpenJobObjectW"}
 {"/procedure_size":22,"/rva":161486,"/size":22,"/vaddr":6442612430,"@id":"SdbInitDatabaseEx$filt$0"}
-{"/rva":453232,"/size":528,"/vaddr":6442904176,"@id":"SdbpCheckPackageAttributes"}
-{"/rva":446260,"/size":180,"/vaddr":6442897204,"@id":"SdbpGetMappedStringFromTable"}
+{"/rva":453200,"/size":528,"/vaddr":6442904144,"@id":"SdbpCheckPackageAttributes"}
+{"/rva":446228,"/size":180,"/vaddr":6442897172,"@id":"SdbpGetMappedStringFromTable"}
 {"/rva":275568,"/size":16,"/vaddr":6442726512,"@id":"SetTimeZoneInformationStub"}
 {"/rva":145344,"/size":48,"/vaddr":6442596288,"@id":"Wow64EnableWow64FsRedirection"}
 {"/rva":482096,"/size":0,"/vaddr":6442933040,"@id":"__imp_CheckTokenCapability"}

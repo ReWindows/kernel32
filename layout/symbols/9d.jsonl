@@ -8,13 +8,13 @@
 {"/rva":502784,"/size":0,"/vaddr":6442953728,"@id":"??_C@_1EG@EJOJHEFA@?$AAA?$AAu?$AAt?$AAo?$AAe?$AAx?$AAt?$AAr?$AAa?$AAc?$AAt?$AAo?$AAr?$AA?5?$AAE?$AAX?$AAE?$AA?5?$AAd?$AAe?$AA?5?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe@"}
 {"/rva":290652,"/size":468,"/vaddr":6442741596,"@id":"BaseCheckVDM"}
 {"/rva":76728,"/size":400,"/vaddr":6442527672,"@id":"BaseDllFindIniFileNameMapping"}
-{"/rva":437712,"/size":12,"/vaddr":6442888656,"@id":"BaseQueryModuleData"}
+{"/rva":437680,"/size":12,"/vaddr":6442888624,"@id":"BaseQueryModuleData"}
 {"/rva":271328,"/size":0,"/vaddr":6442722272,"@id":"CopyFile2"}
 {"/rva":156272,"/size":16,"/vaddr":6442607216,"@id":"GetCommMask"}
 {"/rva":272720,"/size":16,"/vaddr":6442723664,"@id":"GetNamedPipeHandleStateWStub"}
 {"/procedure_size":27,"/rva":302545,"/size":27,"/vaddr":6442753489,"@id":"GetNextVDMCommand$fin$1"}
 {"/procedure_size":32,"/rva":163236,"/size":32,"/vaddr":6442614180,"@id":"GlobalSize$filt$0"}
-{"/rva":381068,"/size":56,"/vaddr":6442832012,"@id":"IsValidHebrewYear"}
+{"/rva":381044,"/size":56,"/vaddr":6442831988,"@id":"IsValidHebrewYear"}
 {"/rva":273632,"/size":0,"/vaddr":6442724576,"@id":"K32GetWsChanges"}
 {"/procedure_size":85,"/rva":263904,"/size":85,"/vaddr":6442714848,"@id":"OOBECompleteWnfWaitCallback"}
 {"/rva":274272,"/size":16,"/vaddr":6442725216,"@id":"RegDeleteTreeWStub"}

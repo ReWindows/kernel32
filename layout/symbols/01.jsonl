@@ -2,7 +2,7 @@
 {"/rva":500064,"/size":0,"/vaddr":6442951008,"@id":"??_C@_0BG@NGDGBFBB@Version?5block?5invalid?$AA@"}
 {"/rva":530696,"/size":0,"/vaddr":6442981640,"@id":"??_C@_0CD@NMKNANJ@Can?8t?5find?5DATABASE?5tag?5in?5main?5@"}
 {"/rva":522120,"/size":0,"/vaddr":6442973064,"@id":"??_C@_0CH@KAIEIAOO@WER?1Recovery?3?$CFu?3?5ERROR?5Invalid?5p@"}
-{"/rva":435128,"/size":256,"/vaddr":6442886072,"@id":"?Construct@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAHPEBGKPEAVCMessageHashVector@2@@Z"}
+{"/rva":435096,"/size":256,"/vaddr":6442886040,"@id":"?Construct@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAHPEBGKPEAVCMessageHashVector@2@@Z"}
 {"/rva":321136,"/size":576,"/vaddr":6442772080,"@id":"BasepSxsCreateProcessCsrMessage"}
 {"/rva":306928,"/size":318,"/vaddr":6442757872,"@id":"FindNextVolumeMountPointA"}
 {"/rva":155520,"/size":16,"/vaddr":6442606464,"@id":"GetFileType"}
@@ -10,11 +10,11 @@
 {"/rva":81520,"/size":12,"/vaddr":6442532464,"@id":"GetSystemWindowsDirectoryWStub"}
 {"/rva":243008,"/size":32,"/vaddr":6442693952,"@id":"GlobalFindAtomA"}
 {"/rva":607722,"/size":0,"/vaddr":6443058666,"@id":"InterlockedPushListSListEx"}
-{"/rva":377592,"/size":152,"/vaddr":6442828536,"@id":"IsValidUmAlQuraDateTime"}
+{"/rva":377568,"/size":152,"/vaddr":6442828512,"@id":"IsValidUmAlQuraDateTime"}
 {"/rva":104048,"/size":0,"/vaddr":6442554992,"@id":"QueryPerformanceFrequency"}
 {"/rva":274832,"/size":0,"/vaddr":6442725776,"@id":"RegSetKeySecurity"}
 {"/rva":153956,"/size":12,"/vaddr":6442604900,"@id":"RtlFreeHeap"}
-{"/rva":458996,"/size":180,"/vaddr":6442909940,"@id":"SbpGetShimData"}
+{"/rva":458964,"/size":180,"/vaddr":6442909908,"@id":"SbpGetShimData"}
 {"/rva":275168,"/size":0,"/vaddr":6442726112,"@id":"SearchPathA"}
 {"/rva":477568,"/size":0,"/vaddr":6442928512,"@id":"__imp_CreateDirectoryExW"}
 {"/rva":479184,"/size":0,"/vaddr":6442930128,"@id":"__imp_GetNamedPipeHandleStateW"}

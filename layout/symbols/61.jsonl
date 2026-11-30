@@ -4,7 +4,7 @@
 {"/rva":533432,"/size":0,"/vaddr":6442984376,"@id":"??_C@_0CB@HAJBCKAO@Failed?5to?5get?5database?5type?5?$FL?$CFx?$FN@"}
 {"/rva":517296,"/size":0,"/vaddr":6442968240,"@id":"??_C@_1IO@DBBAANCO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":367568,"/size":0,"/vaddr":6442818512,"@id":"??_EYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
-{"/rva":388464,"/size":96,"/vaddr":6442839408,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
+{"/rva":388432,"/size":96,"/vaddr":6442839376,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
 {"/rva":369168,"/size":44,"/vaddr":6442820112,"@id":"?Pack@PersianCalendar@Calendars@Globalization@Windows@@UEBA?AUFixedDate@234@XZ"}
 {"/rva":30632,"/size":236,"/vaddr":6442481576,"@id":"AslStringDuplicate"}
 {"/rva":90132,"/size":172,"/vaddr":6442541076,"@id":"BaseDllReadWriteIniFileViaMapping"}
@@ -18,9 +18,9 @@
 {"/rva":273456,"/size":16,"/vaddr":6442724400,"@id":"K32GetDeviceDriverFileNameWStub"}
 {"/rva":154172,"/size":12,"/vaddr":6442605116,"@id":"NtUnmapViewOfSection"}
 {"/rva":151088,"/size":0,"/vaddr":6442602032,"@id":"PrivCopyFileExW"}
-{"/rva":438112,"/size":192,"/vaddr":6442889056,"@id":"QuirkGetDataWorker"}
+{"/rva":438080,"/size":192,"/vaddr":6442889024,"@id":"QuirkGetDataWorker"}
 {"/rva":154292,"/size":28,"/vaddr":6442605236,"@id":"RtlUnhandledExceptionFilter"}
-{"/rva":415184,"/size":96,"/vaddr":6442866128,"@id":"SetConsoleOS2OemFormat"}
+{"/rva":415152,"/size":96,"/vaddr":6442866096,"@id":"SetConsoleOS2OemFormat"}
 {"/rva":475448,"/size":0,"/vaddr":6442926392,"@id":"__imp_CreateProcessInternalA"}
 {"/rva":478560,"/size":0,"/vaddr":6442929504,"@id":"__imp_GetSystemDefaultLCID"}
 {"/rva":483040,"/size":0,"/vaddr":6442933984,"@id":"__imp_RtlInitializeSid"}

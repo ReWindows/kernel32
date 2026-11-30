@@ -2,14 +2,14 @@
 {"/rva":534648,"/size":0,"/vaddr":6442985592,"@id":"??_C@_0CK@OOILAFO@Failed?5to?5get?5processor?5architec@"}
 {"/rva":525136,"/size":0,"/vaddr":6442976080,"@id":"??_C@_1BA@EOPDFCEA@?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA?$AA?$AA@"}
 {"/rva":523280,"/size":0,"/vaddr":6442974224,"@id":"??_C@_1BK@KMAIFHBB@?$AAW?$AAe?$AAr?$AAF?$AAa?$AAu?$AAl?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
-{"/rva":473060,"/size":109,"/vaddr":6442924004,"@id":"AslpImageRvaToVa"}
+{"/rva":473028,"/size":109,"/vaddr":6442923972,"@id":"AslpImageRvaToVa"}
 {"/rva":506640,"/size":0,"/vaddr":6442957584,"@id":"ENCRYPTFILEEX_NAME"}
 {"/rva":239104,"/size":272,"/vaddr":6442690048,"@id":"EnumerateLocalComputerNamesA"}
 {"/rva":141280,"/size":0,"/vaddr":6442592224,"@id":"GetSystemTimeAdjustment"}
-{"/rva":418448,"/size":196,"/vaddr":6442869392,"@id":"MakeCompressedName"}
+{"/rva":418416,"/size":196,"/vaddr":6442869360,"@id":"MakeCompressedName"}
 {"/rva":157744,"/size":12,"/vaddr":6442608688,"@id":"NtApphelpCacheControl"}
 {"/rva":136192,"/size":16,"/vaddr":6442587136,"@id":"QueryFullProcessImageNameWStub"}
 {"/rva":496272,"/size":0,"/vaddr":6442947216,"@id":"ResourceDataMatchInstallers"}
-{"/rva":453760,"/size":80,"/vaddr":6442904704,"@id":"SdbpCheckRuntimePlatform"}
+{"/rva":453728,"/size":80,"/vaddr":6442904672,"@id":"SdbpCheckRuntimePlatform"}
 {"/rva":622647,"/size":0,"/vaddr":6443073591,"@id":"WaitForThreadpoolWaitCallbacks"}
 {"/rva":480224,"/size":0,"/vaddr":6442931168,"@id":"__imp_K32GetPerformanceInfo"}

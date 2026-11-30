@@ -6,7 +6,7 @@
 {"/rva":271872,"/size":0,"/vaddr":6442722816,"@id":"DebugActiveProcess"}
 {"/rva":239376,"/size":496,"/vaddr":6442690320,"@id":"EnumerateLocalComputerNamesW"}
 {"/rva":130720,"/size":0,"/vaddr":6442581664,"@id":"FreeEnvironmentStringsW"}
-{"/rva":416128,"/size":112,"/vaddr":6442867072,"@id":"GetCurrentConsoleFont"}
+{"/rva":416096,"/size":112,"/vaddr":6442867040,"@id":"GetCurrentConsoleFont"}
 {"/rva":126144,"/size":0,"/vaddr":6442577088,"@id":"GetModuleHandleW"}
 {"/rva":602587,"/size":0,"/vaddr":6443053531,"@id":"GetPackagePathByFullName"}
 {"/rva":149088,"/size":96,"/vaddr":6442600032,"@id":"InitAtomTable"}
@@ -14,7 +14,7 @@
 {"/rva":130288,"/size":0,"/vaddr":6442581232,"@id":"OpenFileMappingW"}
 {"/rva":274064,"/size":16,"/vaddr":6442725008,"@id":"QueryActCtxSettingsWStub"}
 {"/rva":157264,"/size":16,"/vaddr":6442608208,"@id":"ReadConsoleOutputW"}
-{"/rva":454088,"/size":128,"/vaddr":6442905032,"@id":"SdbpFindMatcher"}
+{"/rva":454056,"/size":128,"/vaddr":6442905000,"@id":"SdbpFindMatcher"}
 {"/rva":127712,"/size":16,"/vaddr":6442578656,"@id":"SetThreadPriorityStub"}
 {"/rva":144976,"/size":0,"/vaddr":6442595920,"@id":"VerLanguageNameW"}
 {"/rva":144976,"/size":16,"/vaddr":6442595920,"@id":"VerLanguageNameWStub"}

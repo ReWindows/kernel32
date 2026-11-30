@@ -6,7 +6,7 @@
 {"/rva":273520,"/size":16,"/vaddr":6442724464,"@id":"K32GetModuleBaseNameWStub"}
 {"/rva":136192,"/size":0,"/vaddr":6442587136,"@id":"QueryFullProcessImageNameW"}
 {"/rva":275472,"/size":0,"/vaddr":6442726416,"@id":"SetSystemTime"}
-{"/rva":374792,"/size":192,"/vaddr":6442825736,"@id":"UpdateGregBasedYearAndEra"}
+{"/rva":374768,"/size":192,"/vaddr":6442825712,"@id":"UpdateGregBasedYearAndEra"}
 {"/rva":482112,"/size":0,"/vaddr":6442933056,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":484240,"/size":0,"/vaddr":6442935184,"@id":"__imp_DbgUiGetThreadDebugObject"}
 {"/rva":476720,"/size":0,"/vaddr":6442927664,"@id":"__imp_RaiseException"}

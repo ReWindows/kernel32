@@ -9,9 +9,9 @@
 {"/rva":271632,"/size":128,"/vaddr":6442722576,"@id":"CreateProcessInternalWStub"}
 {"/rva":122432,"/size":0,"/vaddr":6442573376,"@id":"CreateTimerQueueTimer"}
 {"/rva":599320,"/size":0,"/vaddr":6443050264,"@id":"GetCurrentProcessorNumberEx"}
-{"/rva":373736,"/size":80,"/vaddr":6442824680,"@id":"GetJapaneseEraItems"}
+{"/rva":373712,"/size":80,"/vaddr":6442824656,"@id":"GetJapaneseEraItems"}
 {"/rva":603325,"/size":0,"/vaddr":6443054269,"@id":"GetProcessMitigationPolicy"}
-{"/rva":420380,"/size":120,"/vaddr":6442871324,"@id":"LZIsCharUpperA"}
+{"/rva":420348,"/size":120,"/vaddr":6442871292,"@id":"LZIsCharUpperA"}
 {"/rva":248416,"/size":484,"/vaddr":6442699360,"@id":"QueryDosDeviceA"}
 {"/rva":364140,"/size":1000,"/vaddr":6442815084,"@id":"ValidateFileSignature"}
 {"/rva":483392,"/size":0,"/vaddr":6442934336,"@id":"__imp_CsrCaptureMessageMultiUnicodeStringsInPlace"}

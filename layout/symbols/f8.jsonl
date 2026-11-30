@@ -10,8 +10,8 @@
 {"/rva":144928,"/size":0,"/vaddr":6442595872,"@id":"ConvertDefaultLocale"}
 {"/rva":272576,"/size":0,"/vaddr":6442723520,"@id":"GetDateFormatEx"}
 {"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"GetDurationFormatExStub"}
-{"/rva":373144,"/size":92,"/vaddr":6442824088,"@id":"GetGregBasedDifferenceInDays"}
-{"/rva":379568,"/size":152,"/vaddr":6442830512,"@id":"GetLunarMonthDay"}
+{"/rva":373120,"/size":92,"/vaddr":6442824064,"@id":"GetGregBasedDifferenceInDays"}
+{"/rva":379544,"/size":152,"/vaddr":6442830488,"@id":"GetLunarMonthDay"}
 {"/rva":312416,"/size":48,"/vaddr":6442763360,"@id":"GetNextUmsListItem"}
 {"/rva":143248,"/size":0,"/vaddr":6442594192,"@id":"GetUserDefaultUILanguage"}
 {"/rva":609162,"/size":0,"/vaddr":6443060106,"@id":"LeaveCriticalSection"}

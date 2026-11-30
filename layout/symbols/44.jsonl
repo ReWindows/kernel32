@@ -5,7 +5,7 @@
 {"/rva":145920,"/size":560,"/vaddr":6442596864,"@id":"CreateActCtxA"}
 {"/rva":271888,"/size":0,"/vaddr":6442722832,"@id":"DebugBreak"}
 {"/rva":272608,"/size":16,"/vaddr":6442723552,"@id":"GetEraNameCountedStringStub"}
-{"/rva":389064,"/size":160,"/vaddr":6442840008,"@id":"GetGeoLCID"}
+{"/rva":389032,"/size":160,"/vaddr":6442839976,"@id":"GetGeoLCID"}
 {"/rva":366468,"/size":116,"/vaddr":6442817412,"@id":"GetHijriDayOfYear"}
 {"/rva":143552,"/size":0,"/vaddr":6442594496,"@id":"GetSystemDefaultUILanguage"}
 {"/rva":77856,"/size":484,"/vaddr":6442528800,"@id":"GetTimeFormatWWorker"}

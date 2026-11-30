@@ -1,12 +1,12 @@
 {"/rva":495680,"/size":0,"/vaddr":6442946624,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":503232,"/size":0,"/vaddr":6442954176,"@id":"??_C@_1BK@CABPEANJ@?$AAL?$AAa?$AAu?$AAn?$AAc?$AAh?$AAe?$AAr?$AAM?$AAa?$AAi?$AAn?$AA?$AA@"}
 {"/rva":135712,"/size":0,"/vaddr":6442586656,"@id":"CompareStringA"}
-{"/rva":412384,"/size":32,"/vaddr":6442863328,"@id":"GetConsoleOriginalTitleW"}
+{"/rva":412352,"/size":32,"/vaddr":6442863296,"@id":"GetConsoleOriginalTitleW"}
 {"/rva":145280,"/size":0,"/vaddr":6442596224,"@id":"GetErrorMode"}
 {"/rva":64396,"/size":88,"/vaddr":6442515340,"@id":"GetSortkeyInfo"}
 {"/rva":273328,"/size":16,"/vaddr":6442724272,"@id":"K32EmptyWorkingSetStub"}
 {"/rva":146944,"/size":16,"/vaddr":6442597888,"@id":"RegOpenCurrentUserStub"}
-{"/rva":445116,"/size":500,"/vaddr":6442896060,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/rva":445084,"/size":500,"/vaddr":6442896028,"@id":"SdbpOpenLocalDatabaseEx"}
 {"/rva":116144,"/size":16,"/vaddr":6442567088,"@id":"VirtualFreeStub"}
 {"/rva":478080,"/size":0,"/vaddr":6442929024,"@id":"__imp_EnumResourceLanguagesExW"}
 {"/rva":477128,"/size":0,"/vaddr":6442928072,"@id":"__imp_GetFileInformationByHandle"}

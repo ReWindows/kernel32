@@ -5,11 +5,11 @@
 {"/rva":532920,"/size":0,"/vaddr":6442983864,"@id":"??_C@_1BI@KKFMLODM@?$AAm?$AAs?$AAi?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb?$AA?$AA@"}
 {"/rva":368292,"/size":76,"/vaddr":6442819236,"@id":"?GetCalDateTime@PersianCalendar@Calendars@Globalization@Windows@@QEAA_NPEAUCALDATETIME@@@Z"}
 {"/rva":506664,"/size":0,"/vaddr":6442957608,"@id":"AdvapiDllString"}
-{"/rva":461188,"/size":564,"/vaddr":6442912132,"@id":"AslFileMappingGetImageTypeEx"}
+{"/rva":461156,"/size":564,"/vaddr":6442912100,"@id":"AslFileMappingGetImageTypeEx"}
 {"/rva":79776,"/size":400,"/vaddr":6442530720,"@id":"BaseDllFindSection"}
-{"/rva":404080,"/size":96,"/vaddr":6442855024,"@id":"BaseVerifyUnicodeString"}
+{"/rva":404048,"/size":96,"/vaddr":6442854992,"@id":"BaseVerifyUnicodeString"}
 {"/rva":312048,"/size":48,"/vaddr":6442762992,"@id":"CreateUmsThreadContext"}
-{"/rva":388768,"/size":296,"/vaddr":6442839712,"@id":"EnumSystemGeoID"}
+{"/rva":388736,"/size":296,"/vaddr":6442839680,"@id":"EnumSystemGeoID"}
 {"/rva":111584,"/size":32,"/vaddr":6442562528,"@id":"GetProcAddressStub"}
 {"/rva":127888,"/size":16,"/vaddr":6442578832,"@id":"GetUserDefaultLCIDStub"}
 {"/rva":86340,"/size":104,"/vaddr":6442537284,"@id":"InternalInitAtomTable"}

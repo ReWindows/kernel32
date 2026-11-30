@@ -11,9 +11,9 @@
 {"/rva":273104,"/size":16,"/vaddr":6442724048,"@id":"HeapSummaryStub"}
 {"/rva":273168,"/size":0,"/vaddr":6442724112,"@id":"IdnToUnicode"}
 {"/rva":322688,"/size":48,"/vaddr":6442773632,"@id":"MapUserPhysicalPagesScatter"}
-{"/rva":403616,"/size":216,"/vaddr":6442854560,"@id":"NlsConvertIntegerToString"}
+{"/rva":403584,"/size":216,"/vaddr":6442854528,"@id":"NlsConvertIntegerToString"}
 {"/rva":274272,"/size":0,"/vaddr":6442725216,"@id":"RegDeleteTreeW"}
-{"/rva":446440,"/size":132,"/vaddr":6442897384,"@id":"SdbpGetMappedTagData"}
+{"/rva":446408,"/size":132,"/vaddr":6442897352,"@id":"SdbpGetMappedTagData"}
 {"/rva":261200,"/size":48,"/vaddr":6442712144,"@id":"SetSearchPathMode"}
 {"/rva":124864,"/size":0,"/vaddr":6442575808,"@id":"VirtualQuery"}
 {"/rva":475408,"/size":0,"/vaddr":6442926352,"@id":"__imp_AppXPreCreationExtension"}

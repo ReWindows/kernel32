@@ -4,13 +4,13 @@
 {"/rva":69792,"/size":0,"/vaddr":6442520736,"@id":"?IsDisabled@CConfig@FSPErrorMessages@@QEAAHXZ"}
 {"/rva":103984,"/size":64,"/vaddr":6442554928,"@id":"ActivateActCtxWorker"}
 {"/rva":586922,"/size":0,"/vaddr":6443037866,"@id":"AddVectoredContinueHandler"}
-{"/procedure_size":40,"/rva":471525,"/size":40,"/vaddr":6442922469,"@id":"AslpFileQueryExportName$filt$0"}
+{"/procedure_size":40,"/rva":471493,"/size":40,"/vaddr":6442922437,"@id":"AslpFileQueryExportName$filt$0"}
 {"/procedure_size":206,"/rva":315128,"/size":206,"/vaddr":6442766072,"@id":"ConvertBaudRate"}
-{"/rva":412436,"/size":120,"/vaddr":6442863380,"@id":"GetConsoleTitleInternal"}
+{"/rva":412404,"/size":120,"/vaddr":6442863348,"@id":"GetConsoleTitleInternal"}
 {"/rva":272608,"/size":0,"/vaddr":6442723552,"@id":"GetEraNameCountedString"}
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"GetNumaNodeProcessorMaskExStub"}
-{"/rva":458900,"/size":32,"/vaddr":6442909844,"@id":"SbGetProcessOsMaxVersionTested"}
-{"/rva":444972,"/size":144,"/vaddr":6442895916,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/rva":458868,"/size":32,"/vaddr":6442909812,"@id":"SbGetProcessOsMaxVersionTested"}
+{"/rva":444940,"/size":144,"/vaddr":6442895884,"@id":"SdbpCloseLocalDatabaseEx"}
 {"/rva":619618,"/size":0,"/vaddr":6443070562,"@id":"SetThreadpoolTimerEx"}
 {"/rva":103804,"/size":68,"/vaddr":6442554748,"@id":"ThpCopyAnsiToUnicode"}
 {"/rva":478528,"/size":0,"/vaddr":6442929472,"@id":"__imp_GetLocaleInfoW"}
