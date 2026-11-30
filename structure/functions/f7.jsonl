@@ -1,6 +1,6 @@
 {"@id":"ApplicationRecoveryInProgress","symbol_ids":["ApplicationRecoveryInProgress"]}
 {"@id":"BindIoCompletionCallback","symbol_ids":["BindIoCompletionCallback"]}
-{"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
+{"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy","CheckAllowDecryptedRemoteDestinationPolicyStub"]}
 {"@id":"CommConfigDialogA","symbol_ids":["CommConfigDialogA"]}
 {"@id":"CptpQuirkApplyOverrides","symbol_ids":["CptpQuirkApplyOverrides"]}
 {"@id":"GetExeName","symbol_ids":["GetExeName"]}

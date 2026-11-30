@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134480,"/size":520,"@id":"BaseReadAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272576,"/size":16,"@id":"K32GetMappedFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144960,"/size":16,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134224,"/size":96,"@id":"SetFileCompletionNotificationModes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66900,"/size":184,"@id":"StringCchCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163369,"/size":22,"@id":"WerpUnregisterMemoryBlock$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246400,"/size":96,"@id":"WritePrivateProfileSectionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149664,"/size":520,"@id":"BaseReadAppCompatDataForProcessWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287168,"/size":16,"@id":"K32GetMappedFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166416,"/size":16,"@id":"RegNotifyChangeKeyValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150944,"/size":100,"@id":"SetFileCompletionNotificationModes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95556,"/size":184,"@id":"StringCchCopyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193461,"/size":22,"@id":"WerpUnregisterMemoryBlock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261872,"/size":96,"@id":"WritePrivateProfileSectionA"}

@@ -3,6 +3,7 @@
 {"@id":"BasepGetPeb32FromProcess","symbol_ids":["BasepGetPeb32FromProcess"]}
 {"@id":"GetCommandLineW","symbol_ids":["GetCommandLineW","GetCommandLineWStub"]}
 {"@id":"GetConsoleOutputCP","symbol_ids":["GetConsoleOutputCP"]}
+{"@id":"GetMaxEras","symbol_ids":["GetMaxEras"]}
 {"@id":"GetVolumePathNameW","symbol_ids":["GetVolumePathNameW"]}
 {"@id":"IsTerminalServerCompatible","symbol_ids":["IsTerminalServerCompatible"]}
 {"@id":"LockFile","symbol_ids":["LockFile"]}

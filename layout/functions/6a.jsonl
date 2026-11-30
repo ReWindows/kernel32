@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265252,"/size":444,"@id":"BasepSaveAppCertRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64340,"/size":360,"@id":"FindSortId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68304,"/size":200,"@id":"GetDefaultSortFileMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146208,"/size":16,"@id":"GetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258736,"/size":32,"@id":"GlobalCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116944,"/size":112,"@id":"NlsGetACPFromLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":332,"@id":"QuirkIsEnabledWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156368,"/size":16,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279940,"/size":444,"@id":"BasepSaveAppCertRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93828,"/size":360,"@id":"FindSortId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96972,"/size":200,"@id":"GetDefaultSortFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172064,"/size":16,"@id":"GetDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273440,"/size":32,"@id":"GlobalCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142460,"/size":100,"@id":"NlsGetACPFromLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":332,"@id":"QuirkIsEnabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186432,"/size":16,"@id":"WaitForSingleObject"}

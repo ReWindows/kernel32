@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117456,"/size":140,"@id":"GetComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240528,"/size":151,"@id":"GetFullPathNameTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134160,"/size":48,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308586,"/size":60,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156144,"/size":16,"@id":"InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373848,"/size":168,"@id":"IsValidGregBasedDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414608,"/size":80,"@id":"SetConsoleNlsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241168,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159104,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_misc_l1_5_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139456,"/size":140,"@id":"GetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256240,"/size":151,"@id":"GetFullPathNameTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103396,"/size":40,"@id":"GetLocaleNullStringFromArrayInPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320858,"/size":60,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186208,"/size":16,"@id":"InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382944,"/size":168,"@id":"IsValidGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419968,"/size":80,"@id":"SetConsoleNlsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256880,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}
