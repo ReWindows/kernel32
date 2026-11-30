@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348080,"/size":176,"@id":"CompareCalendarDates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249518,"/size":24,"@id":"FindFirstFileTransactedA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92128,"/size":288,"@id":"GetPrivateProfileStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362572,"/size":604,"@id":"IsMSSigned"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122912,"/size":16,"@id":"IsValidCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":16,"@id":"LocalReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397688,"/size":916,"@id":"MapTitleCase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281376,"/size":48,"@id":"Wow64GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348176,"/size":176,"@id":"CompareCalendarDates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248622,"/size":24,"@id":"FindFirstFileTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91856,"/size":288,"@id":"GetPrivateProfileStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362668,"/size":604,"@id":"IsMSSigned"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122640,"/size":16,"@id":"IsValidCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145408,"/size":16,"@id":"LocalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397784,"/size":916,"@id":"MapTitleCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280480,"/size":48,"@id":"Wow64GetThreadContext"}
