@@ -1,15 +1,15 @@
 {"/rva":580112,"/size":0,"/vaddr":6443031056,"@id":"??_C@_09PLHBMEEA@mem16?4dll@"}
-{"/rva":616488,"/size":0,"/vaddr":6443067432,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path@"}
-{"/rva":617664,"/size":0,"/vaddr":6443068608,"@id":"??_C@_0CC@MGLCBEGO@Failed?5to?5read?5matching?5text?5bl@"}
+{"/rva":616552,"/size":0,"/vaddr":6443067496,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path@"}
+{"/rva":617584,"/size":0,"/vaddr":6443068528,"@id":"??_C@_0CC@MGLCBEGO@Failed?5to?5read?5matching?5text?5bl@"}
 {"/rva":610576,"/size":0,"/vaddr":6443061520,"@id":"??_C@_0CD@IEAEKNMD@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":617984,"/size":0,"/vaddr":6443068928,"@id":"??_C@_0CD@OCCPIEKO@Failed?5to?5read?5MATCHING_TEXT?5en@"}
+{"/rva":617928,"/size":0,"/vaddr":6443068872,"@id":"??_C@_0CD@OCCPIEKO@Failed?5to?5read?5MATCHING_TEXT?5en@"}
 {"/rva":602448,"/size":0,"/vaddr":6443053392,"@id":"??_C@_0CL@BJFJIDJN@?$CFws?5not?5a?5full?5path?5we?5can?5oper@"}
-{"/rva":573936,"/size":0,"/vaddr":6443024880,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
+{"/rva":573920,"/size":0,"/vaddr":6443024864,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
 {"/rva":389148,"/size":200,"/vaddr":6442840092,"@id":"BackupWriteHeader"}
 {"/rva":392272,"/size":212,"/vaddr":6442843216,"@id":"BaseDllCheckKeyNotEmpty"}
 {"/rva":468736,"/size":160,"/vaddr":6442919680,"@id":"BasepInitAppCompatData"}
 {"/rva":105904,"/size":32,"/vaddr":6442556848,"@id":"BasepReleaseAppXContext"}
-{"/rva":670284,"/size":0,"/vaddr":6443121228,"@id":"CloseState"}
+{"/rva":670268,"/size":0,"/vaddr":6443121212,"@id":"CloseState"}
 {"/rva":405072,"/size":352,"/vaddr":6442856016,"@id":"CreateFileTransactedW"}
 {"/rva":95072,"/size":176,"/vaddr":6442546016,"@id":"CreateJobObjectW"}
 {"/rva":379008,"/size":64,"/vaddr":6442829952,"@id":"CreateJobSet"}
@@ -34,5 +34,5 @@
 {"/rva":541552,"/size":0,"/vaddr":6442992496,"@id":"__imp_GetFileAttributesExA"}
 {"/rva":543160,"/size":0,"/vaddr":6442994104,"@id":"__imp_IsValidNLSVersion"}
 {"/rva":545432,"/size":0,"/vaddr":6442996376,"@id":"__imp_RegDeleteTreeA"}
-{"/rva":621176,"/size":0,"/vaddr":6443072120,"@id":"__real@40c1a6e000000000"}
+{"/rva":621160,"/size":0,"/vaddr":6443072104,"@id":"__real@40c1a6e000000000"}
 {"/rva":536248,"/size":0,"/vaddr":6442987192,"@id":"g_CompatCacheServiceApi"}

@@ -3,7 +3,7 @@
 {"/rva":8068,"/size":220,"/vaddr":6442459012,"@id":"BasepCheckFusion"}
 {"/rva":559592,"/size":0,"/vaddr":6443010536,"@id":"CompatUserModeQueryStart"}
 {"/rva":241296,"/size":0,"/vaddr":6442692240,"@id":"DnsHostnameToComputerNameExW"}
-{"/rva":647520,"/size":0,"/vaddr":6443098464,"@id":"Feature_Servicing_QuirksTelemetry__private_descriptor"}
+{"/rva":647504,"/size":0,"/vaddr":6443098448,"@id":"Feature_Servicing_QuirksTelemetry__private_descriptor"}
 {"/rva":87856,"/size":0,"/vaddr":6442538800,"@id":"FreeLibrary"}
 {"/rva":157312,"/size":32,"/vaddr":6442608256,"@id":"GetDateFormatExStub"}
 {"/rva":104048,"/size":32,"/vaddr":6442554992,"@id":"GetEnvironmentVariableAStub"}
@@ -24,5 +24,5 @@
 {"/rva":542552,"/size":0,"/vaddr":6442993496,"@id":"__imp_GlobalHandle"}
 {"/rva":544392,"/size":0,"/vaddr":6442995336,"@id":"__imp_PssWalkSnapshot"}
 {"/rva":549256,"/size":0,"/vaddr":6443000200,"@id":"__imp_RtlDeregisterWait"}
-{"/rva":620544,"/size":0,"/vaddr":6443071488,"@id":"__real@404ff592b7fe08af"}
+{"/rva":620528,"/size":0,"/vaddr":6443071472,"@id":"__real@404ff592b7fe08af"}
 {"/rva":757768,"/size":0,"/vaddr":6443208712,"@id":"gpTermsrvCopyIniFile"}

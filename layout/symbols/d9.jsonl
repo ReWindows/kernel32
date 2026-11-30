@@ -15,4 +15,4 @@
 {"/rva":545328,"/size":0,"/vaddr":6442996272,"@id":"__imp_RegGetKeySecurity"}
 {"/rva":541904,"/size":0,"/vaddr":6442992848,"@id":"__imp_RemoveDirectoryW"}
 {"/rva":550208,"/size":0,"/vaddr":6443001152,"@id":"__imp_memcmp"}
-{"/rva":621112,"/size":0,"/vaddr":6443072056,"@id":"__real@40a1d18bc6a7ef9e"}
+{"/rva":621096,"/size":0,"/vaddr":6443072040,"@id":"__real@40a1d18bc6a7ef9e"}

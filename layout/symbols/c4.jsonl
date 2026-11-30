@@ -1,7 +1,7 @@
 {"/rva":614192,"/size":0,"/vaddr":6443065136,"@id":"??_C@_0BA@LODJODGH@SdbGetNextChild@"}
 {"/rva":612096,"/size":0,"/vaddr":6443063040,"@id":"??_C@_0BF@FOBBDLEK@SdbpGetMappedTagData@"}
 {"/rva":610208,"/size":0,"/vaddr":6443061152,"@id":"??_C@_0BH@GOPFMGLL@AslpFileGetCrcChecksum@"}
-{"/rva":568408,"/size":0,"/vaddr":6443019352,"@id":"??_C@_1BK@LCHAKNFP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAb?$AAl?$AAu?$AAe@"}
+{"/rva":568392,"/size":0,"/vaddr":6443019336,"@id":"??_C@_1BK@LCHAKNFP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAb?$AAl?$AAu?$AAe@"}
 {"/rva":580984,"/size":0,"/vaddr":6443031928,"@id":"??_C@_1M@NHOPBEPN@?$AAm?$AAo?$AAd?$AAe?$AAm@"}
 {"/rva":326388,"/size":180,"/vaddr":6442777332,"@id":"AdjustGregBasedDateTime"}
 {"/rva":77144,"/size":76,"/vaddr":6442528088,"@id":"BaseDllInitializeMemoryManager2"}
@@ -21,4 +21,4 @@
 {"/rva":543432,"/size":0,"/vaddr":6442994376,"@id":"__imp_FindNLSStringEx"}
 {"/rva":540200,"/size":0,"/vaddr":6442991144,"@id":"__imp_GetCommMask"}
 {"/rva":544592,"/size":0,"/vaddr":6442995536,"@id":"__imp_ResumeThread"}
-{"/rva":620960,"/size":0,"/vaddr":6443071904,"@id":"__real@4071ac6f57dc5fe8"}
+{"/rva":620944,"/size":0,"/vaddr":6443071888,"@id":"__real@4071ac6f57dc5fe8"}

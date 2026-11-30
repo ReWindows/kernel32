@@ -1,6 +1,6 @@
 {"/rva":611792,"/size":0,"/vaddr":6443062736,"@id":"??_C@_0BD@MJHGMCAF@SdbpGetTagHeadSize@"}
 {"/rva":610264,"/size":0,"/vaddr":6443061208,"@id":"??_C@_0CC@HLMBHAHE@AslpFileGetClrVersion?5failed?5?$FL?$CF@"}
-{"/rva":618160,"/size":0,"/vaddr":6443069104,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
+{"/rva":618200,"/size":0,"/vaddr":6443069144,"@id":"??_C@_0CL@CODINPLA@Failed?5to?5get?5the?5string?5from?5t@"}
 {"/rva":599032,"/size":0,"/vaddr":6443049976,"@id":"??_C@_0DF@IONFOFH@WER?1ReportFault?3?$CFu?3?5ERROR?5MapVi@"}
 {"/rva":493504,"/size":388,"/vaddr":6442944448,"@id":"AslpFileGetExeWrapper"}
 {"/rva":31792,"/size":116,"/vaddr":6442482736,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
@@ -12,10 +12,10 @@
 {"/rva":135968,"/size":16,"/vaddr":6442586912,"@id":"GetConsoleAliasExesW"}
 {"/rva":101824,"/size":0,"/vaddr":6442552768,"@id":"GlobalMemoryStatusEx"}
 {"/rva":132688,"/size":16,"/vaddr":6442583632,"@id":"OpenWaitableTimerW"}
-{"/rva":695525,"/size":0,"/vaddr":6443146469,"@id":"RaiseFailFastException"}
+{"/rva":695509,"/size":0,"/vaddr":6443146453,"@id":"RaiseFailFastException"}
 {"/rva":135696,"/size":16,"/vaddr":6442586640,"@id":"SetConsoleTitleW"}
 {"/rva":247904,"/size":0,"/vaddr":6442698848,"@id":"WerRegisterExcludedMemoryBlock"}
-{"/rva":708572,"/size":0,"/vaddr":6443159516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":708556,"/size":0,"/vaddr":6443159500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":542680,"/size":0,"/vaddr":6442993624,"@id":"__imp_CancelIo"}
 {"/rva":546592,"/size":0,"/vaddr":6442997536,"@id":"__imp_DeleteTimerQueueEx"}
 {"/rva":542960,"/size":0,"/vaddr":6442993904,"@id":"__imp_EnumResourceNamesW"}

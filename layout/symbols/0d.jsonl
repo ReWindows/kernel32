@@ -10,10 +10,10 @@
 {"/rva":92640,"/size":32,"/vaddr":6442543584,"@id":"ReleaseActCtxWorker"}
 {"/rva":239544,"/size":136,"/vaddr":6442690488,"@id":"RtlStringCchPrintfW"}
 {"/rva":254880,"/size":334,"/vaddr":6442705824,"@id":"SetDefaultCommConfigW"}
-{"/rva":702836,"/size":0,"/vaddr":6443153780,"@id":"SetThreadpoolTimer"}
+{"/rva":702820,"/size":0,"/vaddr":6443153764,"@id":"SetThreadpoolTimer"}
 {"/rva":32736,"/size":168,"/vaddr":6442483680,"@id":"SortGetHandle"}
 {"/rva":328812,"/size":96,"/vaddr":6442779756,"@id":"UpdateGregBasedDayOfWeek"}
-{"/rva":708472,"/size":0,"/vaddr":6443159416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":708456,"/size":0,"/vaddr":6443159400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":548744,"/size":0,"/vaddr":6442999688,"@id":"__imp_NtFindAtom"}
 {"/rva":549416,"/size":0,"/vaddr":6443000360,"@id":"__imp_NtInitiatePowerAction"}
 {"/rva":545496,"/size":0,"/vaddr":6442996440,"@id":"__imp_RegOpenKeyExA"}
@@ -22,6 +22,6 @@
 {"/rva":548336,"/size":0,"/vaddr":6442999280,"@id":"__imp_RtlGetCurrentProcessorNumberEx"}
 {"/rva":549384,"/size":0,"/vaddr":6443000328,"@id":"__imp_RtlSwitchedVVI"}
 {"/rva":137205,"/size":18,"/vaddr":6442588149,"@id":"__imp_load_RpcBindingFree"}
-{"/rva":620776,"/size":0,"/vaddr":6443071720,"@id":"__real@406440f5c28f5c29"}
+{"/rva":620760,"/size":0,"/vaddr":6443071704,"@id":"__real@406440f5c28f5c29"}
 {"/rva":161472,"/size":0,"/vaddr":6442612416,"@id":"lstrcpy"}
 {"/rva":757312,"/size":0,"/vaddr":6443208256,"@id":"pfnWowGlobalFreeHook"}

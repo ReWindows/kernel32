@@ -25,7 +25,7 @@
 {"/rva":545104,"/size":0,"/vaddr":6442996048,"@id":"__imp_QueryFullProcessImageNameW"}
 {"/rva":549072,"/size":0,"/vaddr":6443000016,"@id":"__imp_RtlRaiseStatus"}
 {"/rva":547760,"/size":0,"/vaddr":6442998704,"@id":"__imp_swprintf_s"}
-{"/rva":621208,"/size":0,"/vaddr":6443072152,"@id":"__real@40d076c48b439581"}
+{"/rva":621192,"/size":0,"/vaddr":6443072136,"@id":"__real@40d076c48b439581"}
 {"/rva":122208,"/size":112,"/vaddr":6442573152,"@id":"timeGetDevCaps"}
 {"/rva":542600,"/size":0,"/vaddr":6442993544,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":648488,"/size":0,"/vaddr":6443099432,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":648472,"/size":0,"/vaddr":6443099416,"@id":"ext-ms-win-oobe-query-l1-1-0_NULL_THUNK_DATA_DLB"}

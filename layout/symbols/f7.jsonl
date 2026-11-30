@@ -19,7 +19,7 @@
 {"/rva":245520,"/size":0,"/vaddr":6442696464,"@id":"RegEnumValueA"}
 {"/rva":61856,"/size":112,"/vaddr":6442512800,"@id":"SdbGetNextChild"}
 {"/rva":127360,"/size":32,"/vaddr":6442578304,"@id":"SetProcessAffinityUpdateModeStub"}
-{"/rva":709072,"/size":0,"/vaddr":6443160016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":709056,"/size":0,"/vaddr":6443160000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":542320,"/size":0,"/vaddr":6442993264,"@id":"__imp_CreateHardLinkA"}
 {"/rva":539760,"/size":0,"/vaddr":6442990704,"@id":"__imp_GetUserOverrideWord"}
 {"/rva":543368,"/size":0,"/vaddr":6442994312,"@id":"__imp_LCMapStringEx"}
