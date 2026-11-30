@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54852,"/size":152,"@id":"BaseDllGetVariableName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150901,"/size":40,"@id":"BaseDllMapResourceIdA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440832,"/size":112,"@id":"GetConsoleCharType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511744,"/size":224,"@id":"SdbpCheckMatchingDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150997,"/size":40,"@id":"BaseDllMapResourceIdA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440928,"/size":112,"@id":"GetConsoleCharType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511952,"/size":224,"@id":"SdbpCheckMatchingDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134800,"/size":16,"@id":"SetConsoleCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441328,"/size":112,"@id":"SetConsoleCursorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441424,"/size":112,"@id":"SetConsoleCursorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":16,"@id":"WriteConsoleOutputA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277648,"/size":64,"@id":"ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438032,"/size":128,"@id":"_lopen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225232,"/size":48,"@id":"uaw_wcslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277744,"/size":64,"@id":"ZombifyActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438128,"/size":128,"@id":"_lopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225328,"/size":48,"@id":"uaw_wcslen"}
