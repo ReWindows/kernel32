@@ -1,7 +1,7 @@
-{"/rva":54885,"/size":0,"/vaddr":6442505829,"@id":"CreateSemaphoreW"}
-{"/rva":85001,"/size":0,"/vaddr":6442535945,"@id":"GetProfileSectionA"}
-{"/rva":85766,"/size":0,"/vaddr":6442536710,"@id":"GetStdHandle"}
-{"/rva":93876,"/size":0,"/vaddr":6442544820,"@id":"HeapDestroy"}
-{"/rva":95560,"/size":0,"/vaddr":6442546504,"@id":"InitializeSRWLock"}
-{"/rva":103065,"/size":0,"/vaddr":6442554009,"@id":"NeedCurrentDirectoryForExePathW"}
+{"/rva":54895,"/size":0,"/vaddr":6442505839,"@id":"CreateSemaphoreW"}
+{"/rva":85011,"/size":0,"/vaddr":6442535955,"@id":"GetProfileSectionA"}
+{"/rva":85776,"/size":0,"/vaddr":6442536720,"@id":"GetStdHandle"}
+{"/rva":93969,"/size":0,"/vaddr":6442544913,"@id":"HeapDestroy"}
+{"/rva":95653,"/size":0,"/vaddr":6442546597,"@id":"InitializeSRWLock"}
+{"/rva":103158,"/size":0,"/vaddr":6442554102,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/rva":7141,"/size":27,"/vaddr":6442458085,"@id":"__C_specific_handler"}

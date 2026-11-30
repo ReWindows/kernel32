@@ -1,6 +1,6 @@
-{"/rva":77386,"/size":0,"/vaddr":6442528330,"@id":"GetFirmwareEnvironmentVariableExW"}
-{"/rva":94355,"/size":0,"/vaddr":6442545299,"@id":"HeapWalk"}
-{"/rva":107323,"/size":0,"/vaddr":6442558267,"@id":"QueryIdleProcessorCycleTime"}
-{"/rva":119689,"/size":0,"/vaddr":6442570633,"@id":"SetHandleInformation"}
+{"/rva":77396,"/size":0,"/vaddr":6442528340,"@id":"GetFirmwareEnvironmentVariableExW"}
+{"/rva":94448,"/size":0,"/vaddr":6442545392,"@id":"HeapWalk"}
+{"/rva":107416,"/size":0,"/vaddr":6442558360,"@id":"QueryIdleProcessorCycleTime"}
+{"/rva":119782,"/size":0,"/vaddr":6442570726,"@id":"SetHandleInformation"}
 {"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"__imp_DecodePointer"}
-{"/rva":147512,"/size":0,"/vaddr":6442598456,"@id":"__imp_GetApplicationUserModelId"}
+{"/rva":147528,"/size":0,"/vaddr":6442598472,"@id":"__imp_GetApplicationUserModelId"}

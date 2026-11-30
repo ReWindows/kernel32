@@ -748,6 +748,7 @@ extern "C" {
 // Export: GetSystemInfo (ABI unverified)
 // Export: GetSystemLeapSecondInformation (ABI unverified)
 // Export: GetSystemPowerStatus (ABI unverified)
+// Export: GetSystemPowerStatus2 (ABI unverified)
 // Export: GetSystemPreferredUILanguages (ABI unverified)
 // Export: GetSystemTime (ABI unverified)
 // Export: GetSystemTimeAdjustment (ABI unverified)

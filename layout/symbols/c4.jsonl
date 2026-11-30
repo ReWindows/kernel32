@@ -1,9 +1,9 @@
-{"/rva":52614,"/size":0,"/vaddr":6442503558,"@id":"CreateFileMappingNumaA"}
-{"/rva":54678,"/size":0,"/vaddr":6442505622,"@id":"CreateSemaphoreA"}
-{"/rva":64822,"/size":0,"/vaddr":6442515766,"@id":"FindFirstVolumeMountPointW"}
-{"/rva":83715,"/size":0,"/vaddr":6442534659,"@id":"GetProcessId"}
-{"/rva":85152,"/size":0,"/vaddr":6442536096,"@id":"GetProfileStringA"}
-{"/rva":102300,"/size":0,"/vaddr":6442553244,"@id":"Module32NextW"}
-{"/rva":132680,"/size":0,"/vaddr":6442583624,"@id":"WideCharToMultiByte"}
-{"/rva":133604,"/size":0,"/vaddr":6442584548,"@id":"WriteConsoleOutputCharacterA"}
+{"/rva":52624,"/size":0,"/vaddr":6442503568,"@id":"CreateFileMappingNumaA"}
+{"/rva":54688,"/size":0,"/vaddr":6442505632,"@id":"CreateSemaphoreA"}
+{"/rva":64832,"/size":0,"/vaddr":6442515776,"@id":"FindFirstVolumeMountPointW"}
+{"/rva":83725,"/size":0,"/vaddr":6442534669,"@id":"GetProcessId"}
+{"/rva":85162,"/size":0,"/vaddr":6442536106,"@id":"GetProfileStringA"}
+{"/rva":102393,"/size":0,"/vaddr":6442553337,"@id":"Module32NextW"}
+{"/rva":132773,"/size":0,"/vaddr":6442583717,"@id":"WideCharToMultiByte"}
+{"/rva":133697,"/size":0,"/vaddr":6442584641,"@id":"WriteConsoleOutputCharacterA"}
 {"/rva":31112,"/size":0,"/vaddr":6442482056,"@id":"api-ms-win-appmodel-runtime-l1-1-0_NULL_THUNK_DATA_DLB"}

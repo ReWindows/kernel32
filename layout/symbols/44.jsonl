@@ -1,7 +1,7 @@
-{"/rva":51024,"/size":0,"/vaddr":6442501968,"@id":"CreateActCtxA"}
-{"/rva":56529,"/size":0,"/vaddr":6442507473,"@id":"DebugBreak"}
-{"/rva":86608,"/size":0,"/vaddr":6442537552,"@id":"GetSystemDefaultUILanguage"}
-{"/rva":98619,"/size":0,"/vaddr":6442549563,"@id":"K32GetMappedFileNameA"}
-{"/rva":99326,"/size":0,"/vaddr":6442550270,"@id":"K32GetProcessImageFileNameW"}
-{"/rva":115347,"/size":0,"/vaddr":6442566291,"@id":"SetCommState"}
-{"/rva":136032,"/size":0,"/vaddr":6442586976,"@id":"lstrlenW"}
+{"/rva":51034,"/size":0,"/vaddr":6442501978,"@id":"CreateActCtxA"}
+{"/rva":56539,"/size":0,"/vaddr":6442507483,"@id":"DebugBreak"}
+{"/rva":86618,"/size":0,"/vaddr":6442537562,"@id":"GetSystemDefaultUILanguage"}
+{"/rva":98712,"/size":0,"/vaddr":6442549656,"@id":"K32GetMappedFileNameA"}
+{"/rva":99419,"/size":0,"/vaddr":6442550363,"@id":"K32GetProcessImageFileNameW"}
+{"/rva":115440,"/size":0,"/vaddr":6442566384,"@id":"SetCommState"}
+{"/rva":136125,"/size":0,"/vaddr":6442587069,"@id":"lstrlenW"}

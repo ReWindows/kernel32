@@ -1,10 +1,10 @@
-{"/rva":51091,"/size":0,"/vaddr":6442502035,"@id":"CreateActCtxW"}
-{"/rva":51542,"/size":0,"/vaddr":6442502486,"@id":"CreateDirectoryA"}
-{"/rva":54313,"/size":0,"/vaddr":6442505257,"@id":"CreateProcessA"}
+{"/rva":51101,"/size":0,"/vaddr":6442502045,"@id":"CreateActCtxW"}
+{"/rva":51552,"/size":0,"/vaddr":6442502496,"@id":"CreateDirectoryA"}
+{"/rva":54323,"/size":0,"/vaddr":6442505267,"@id":"CreateProcessA"}
 {"/rva":9168,"/size":128,"/vaddr":6442460112,"@id":"GetCurrentPackageFullName_Forwarder"}
-{"/rva":77022,"/size":0,"/vaddr":6442527966,"@id":"GetFinalPathNameByHandleA"}
-{"/rva":96531,"/size":0,"/vaddr":6442547475,"@id":"IsNLSDefinedString"}
-{"/rva":122898,"/size":0,"/vaddr":6442573842,"@id":"SetThreadIdealProcessor"}
-{"/rva":130491,"/size":0,"/vaddr":6442581435,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":77032,"/size":0,"/vaddr":6442527976,"@id":"GetFinalPathNameByHandleA"}
+{"/rva":96624,"/size":0,"/vaddr":6442547568,"@id":"IsNLSDefinedString"}
+{"/rva":122991,"/size":0,"/vaddr":6442573935,"@id":"SetThreadIdealProcessor"}
+{"/rva":130584,"/size":0,"/vaddr":6442581528,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":25424,"/size":0,"/vaddr":6442476368,"@id":"__guard_eh_cont_table"}
 {"/rva":25104,"/size":0,"/vaddr":6442476048,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
