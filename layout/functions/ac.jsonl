@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53792,"/size":1968,"@id":"CompatCachepLookupExeProcessImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394936,"/size":29,"@id":"CreateDirectoryTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395368,"/size":29,"@id":"CreateDirectoryTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144304,"/size":16,"@id":"EnumResourceNamesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218864,"/size":187,"@id":"FindFirstFileNameTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146288,"/size":16,"@id":"GetConsoleWindow"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268256,"/size":64,"@id":"MapUserPhysicalPagesScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352400,"/size":200,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235584,"/size":32,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492684,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493116,"/size":132,"@id":"SdbpGetMappedTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73280,"/size":208,"@id":"SdbpGetPathAppPatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223664,"/size":64,"@id":"SetSearchPathMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107984,"/size":32,"@id":"VirtualQuery"}

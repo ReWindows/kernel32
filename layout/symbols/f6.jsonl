@@ -4,7 +4,7 @@
 {"/rva":555312,"/size":0,"/vaddr":6443006256,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs@"}
 {"/rva":552672,"/size":0,"/vaddr":6443003616,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":286192,"/size":64,"/vaddr":6442737136,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
-{"/rva":457892,"/size":76,"/vaddr":6442908836,"@id":"AslFileClose"}
+{"/rva":458324,"/size":76,"/vaddr":6442909268,"@id":"AslFileClose"}
 {"/rva":73488,"/size":412,"/vaddr":6442524432,"@id":"AslFileMappingCreate"}
 {"/rva":142592,"/size":16,"/vaddr":6442593536,"@id":"CreateMutexExW"}
 {"/rva":296432,"/size":128,"/vaddr":6442747376,"@id":"GetMinSupportedCalendarYear"}
@@ -13,12 +13,12 @@
 {"/rva":322868,"/size":180,"/vaddr":6442773812,"@id":"GetPersianSupportedDateRange"}
 {"/rva":233808,"/size":0,"/vaddr":6442684752,"@id":"K32EnumPageFilesW"}
 {"/rva":154096,"/size":32,"/vaddr":6442605040,"@id":"LocalUnlockStub"}
-{"/rva":402464,"/size":320,"/vaddr":6442853408,"@id":"Module32First"}
-{"/rva":413744,"/size":304,"/vaddr":6442864688,"@id":"SetFirmwareEnvironmentVariableExA"}
+{"/rva":402896,"/size":320,"/vaddr":6442853840,"@id":"Module32First"}
+{"/rva":414176,"/size":304,"/vaddr":6442865120,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":268224,"/size":16,"/vaddr":6442719168,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":239152,"/size":32,"/vaddr":6442690096,"@id":"WriteProcessMemoryStub"}
-{"/rva":683180,"/size":0,"/vaddr":6443134124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":681440,"/size":0,"/vaddr":6443132384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":683196,"/size":0,"/vaddr":6443134140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":681456,"/size":0,"/vaddr":6443132400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":524208,"/size":0,"/vaddr":6442975152,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":527512,"/size":0,"/vaddr":6442978456,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":761904,"/size":0,"/vaddr":6443212848,"@id":"__imp_RpcBindingFromStringBindingW"}

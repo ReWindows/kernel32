@@ -8,10 +8,10 @@
 {"/rva":153728,"/size":32,"/vaddr":6442604672,"@id":"GetAppContainerNamedObjectPathStub"}
 {"/rva":316980,"/size":128,"/vaddr":6442767924,"@id":"GetHebrewDayOfYear"}
 {"/rva":143808,"/size":16,"/vaddr":6442594752,"@id":"GetTempPathA"}
-{"/rva":659561,"/size":0,"/vaddr":6443110505,"@id":"GetThreadDescription"}
-{"/rva":429128,"/size":88,"/vaddr":6442880072,"@id":"IsCompressed"}
+{"/rva":659577,"/size":0,"/vaddr":6443110521,"@id":"GetThreadDescription"}
+{"/rva":429560,"/size":88,"/vaddr":6442880504,"@id":"IsCompressed"}
 {"/rva":142052,"/size":12,"/vaddr":6442592996,"@id":"RtlInitUnicodeStringEx"}
-{"/rva":424192,"/size":96,"/vaddr":6442875136,"@id":"SetConsoleHardwareState"}
+{"/rva":424624,"/size":96,"/vaddr":6442875568,"@id":"SetConsoleHardwareState"}
 {"/rva":238672,"/size":32,"/vaddr":6442689616,"@id":"WaitForDebugEventStub"}
 {"/rva":238960,"/size":32,"/vaddr":6442689904,"@id":"WerUnregisterRuntimeExceptionModuleStub"}
 {"/rva":524728,"/size":0,"/vaddr":6442975672,"@id":"__imp_CreateFiberEx"}

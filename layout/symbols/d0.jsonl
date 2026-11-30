@@ -5,13 +5,13 @@
 {"/rva":549872,"/size":0,"/vaddr":6443000816,"@id":"??_C@_1JO@JBFLAGAJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":353168,"/size":124,"/vaddr":6442804112,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":222000,"/size":64,"/vaddr":6442672944,"@id":"AddSecureMemoryCacheCallback"}
-{"/rva":467108,"/size":192,"/vaddr":6442918052,"@id":"AslRegWildcardFindClose"}
+{"/rva":467540,"/size":192,"/vaddr":6442918484,"@id":"AslRegWildcardFindClose"}
 {"/rva":67404,"/size":1284,"/vaddr":6442518348,"@id":"BaseDllCaptureIniFileParameters"}
 {"/rva":125344,"/size":32,"/vaddr":6442576288,"@id":"CancelIoExStub"}
 {"/rva":261056,"/size":0,"/vaddr":6442712000,"@id":"ExecuteUmsThread"}
 {"/rva":142752,"/size":16,"/vaddr":6442593696,"@id":"OpenSemaphoreW"}
-{"/rva":666338,"/size":0,"/vaddr":6443117282,"@id":"OpenStateExplicit"}
-{"/procedure_size":94,"/rva":400223,"/size":94,"/vaddr":6442851167,"@id":"PrivMoveFileIdentityW$fin$0"}
+{"/rva":666354,"/size":0,"/vaddr":6443117298,"@id":"OpenStateExplicit"}
+{"/procedure_size":94,"/rva":400655,"/size":94,"/vaddr":6442851599,"@id":"PrivMoveFileIdentityW$fin$0"}
 {"/rva":108048,"/size":0,"/vaddr":6442558992,"@id":"QueryUnbiasedInterruptTime"}
 {"/rva":526984,"/size":0,"/vaddr":6442977928,"@id":"__imp_CreateFileMappingNumaW"}
 {"/rva":524176,"/size":0,"/vaddr":6442975120,"@id":"__imp_GetConsoleCommandHistoryLengthW"}

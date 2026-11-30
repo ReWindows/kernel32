@@ -4,7 +4,7 @@
 {"/rva":569032,"/size":0,"/vaddr":6443019976,"@id":"??_C@_0CO@NGCEPNKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":561896,"/size":0,"/vaddr":6443012840,"@id":"??_C@_17FDPNOLIC@?$AA0?$AA0?$AA1@"}
 {"/rva":327488,"/size":224,"/vaddr":6442778432,"@id":"?EphemerisCorrection@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
-{"/rva":471284,"/size":352,"/vaddr":6442922228,"@id":"AslStringAnsiToUnicode"}
+{"/rva":471716,"/size":352,"/vaddr":6442922660,"@id":"AslStringAnsiToUnicode"}
 {"/rva":229984,"/size":32,"/vaddr":6442680928,"@id":"BaseInitAppcompatCacheSupportStub"}
 {"/rva":113184,"/size":128,"/vaddr":6442564128,"@id":"CreateProcessAsUserWStub"}
 {"/rva":554064,"/size":0,"/vaddr":6443005008,"@id":"DECRYPTFILEW_NAME"}
@@ -15,8 +15,8 @@
 {"/rva":233392,"/size":32,"/vaddr":6442684336,"@id":"IdnToNameprepUnicodeStub"}
 {"/rva":158256,"/size":320,"/vaddr":6442609200,"@id":"Module32Next"}
 {"/rva":131744,"/size":0,"/vaddr":6442582688,"@id":"OpenPrivateNamespaceW"}
-{"/rva":492244,"/size":176,"/vaddr":6442943188,"@id":"SdbGetStringTagPtr"}
-{"/rva":490972,"/size":196,"/vaddr":6442941916,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
+{"/rva":492676,"/size":176,"/vaddr":6442943620,"@id":"SdbGetStringTagPtr"}
+{"/rva":491404,"/size":196,"/vaddr":6442942348,"@id":"SdbGuestTargetPlatformFlagsToRuntimePlatformFlags"}
 {"/rva":293200,"/size":371,"/vaddr":6442744144,"@id":"UpdateResourceA"}
 {"/rva":315856,"/size":84,"/vaddr":6442766800,"@id":"UpdateUmAlQuraDayOfWeek"}
 {"/rva":526704,"/size":0,"/vaddr":6442977648,"@id":"__imp_EnumTimeFormatsW"}

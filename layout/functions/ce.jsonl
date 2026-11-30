@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451584,"/size":752,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480824,"/size":416,"@id":"AslpFileGetHeaderAttributesNE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452016,"/size":752,"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481256,"/size":416,"@id":"AslpFileGetHeaderAttributesNE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316612,"/size":100,"@id":"ConvertHebrewDateTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38056,"/size":380,"@id":"CptpQuirksInitOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142656,"/size":16,"@id":"CreateWaitableTimerExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221712,"/size":288,"@id":"GetEncryptedFileVersionExt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398221,"/size":29,"@id":"GetFileAttributesTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398653,"/size":29,"@id":"GetFileAttributesTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323600,"/size":124,"@id":"IsValidPersianDateTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222810,"/size":32,"@id":"LocalHandle$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142076,"/size":12,"@id":"RtlDestroyEnvironment"}

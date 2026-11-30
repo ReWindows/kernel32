@@ -10,11 +10,11 @@
 {"/rva":119628,"/size":76,"/vaddr":6442570572,"@id":"Load32BitPEHeaders"}
 {"/rva":308740,"/size":428,"/vaddr":6442759684,"@id":"MuiEtwGetStringFromMultiString"}
 {"/rva":142124,"/size":12,"/vaddr":6442593068,"@id":"NtCreateSection"}
-{"/rva":432692,"/size":156,"/vaddr":6442883636,"@id":"ReadFileSync"}
+{"/rva":433124,"/size":156,"/vaddr":6442884068,"@id":"ReadFileSync"}
 {"/rva":73900,"/size":216,"/vaddr":6442524844,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":76028,"/size":120,"/vaddr":6442526972,"@id":"SdbReadWORDTag"}
 {"/rva":108176,"/size":48,"/vaddr":6442559120,"@id":"TermsrvGetWindowsDirectoryW"}
-{"/rva":681580,"/size":0,"/vaddr":6443132524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":681596,"/size":0,"/vaddr":6443132540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":528320,"/size":0,"/vaddr":6442979264,"@id":"__imp_K32EmptyWorkingSet"}
 {"/rva":526256,"/size":0,"/vaddr":6442977200,"@id":"__imp_LCMapStringW"}
 {"/rva":531600,"/size":0,"/vaddr":6442982544,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}

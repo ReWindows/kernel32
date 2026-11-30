@@ -6,7 +6,7 @@
 {"/rva":561784,"/size":0,"/vaddr":6443012728,"@id":"?DaysToMonth365@GregorianCalendar@Calendars@Globalization@Windows@@0QBHB"}
 {"/rva":73148,"/size":132,"/vaddr":6442524092,"@id":"AslPathToSystemPathBuf"}
 {"/rva":231536,"/size":0,"/vaddr":6442682480,"@id":"EnumSystemCodePagesW"}
-{"/rva":426224,"/size":32,"/vaddr":6442877168,"@id":"GetConsoleKeyboardLayoutNameA"}
+{"/rva":426656,"/size":32,"/vaddr":6442877600,"@id":"GetConsoleKeyboardLayoutNameA"}
 {"/rva":120564,"/size":252,"/vaddr":6442571508,"@id":"IsFullTrustIntegrityToken"}
 {"/rva":145552,"/size":16,"/vaddr":6442596496,"@id":"ReadConsoleOutputCharacterA"}
 {"/rva":106192,"/size":96,"/vaddr":6442557136,"@id":"RegisterWaitForSingleObject"}

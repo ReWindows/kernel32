@@ -3,13 +3,13 @@
 {"/rva":564944,"/size":0,"/vaddr":6443015888,"@id":"??_C@_0BB@OCMIJAGO@TermsrvDeleteKey@"}
 {"/rva":582352,"/size":0,"/vaddr":6443033296,"@id":"??_C@_0BJ@DLBDCGBP@VersionBlock?5is?5too?5long@"}
 {"/rva":593264,"/size":0,"/vaddr":6443044208,"@id":"??_C@_0CA@NOHMNGME@Failed?5to?5get?5attribute?5?$CFd?5?$FL?$CFx?$FN@"}
-{"/rva":454784,"/size":96,"/vaddr":6442905728,"@id":"BaseFlushAppcompatCacheWorker"}
+{"/rva":455216,"/size":96,"/vaddr":6442906160,"@id":"BaseFlushAppcompatCacheWorker"}
 {"/rva":521568,"/size":0,"/vaddr":6442972512,"@id":"BasepAppCertTable"}
 {"/procedure_size":29,"/rva":264720,"/size":29,"/vaddr":6442715664,"@id":"ConvertStopBits"}
 {"/rva":144432,"/size":0,"/vaddr":6442595376,"@id":"GetEnvironmentStrings#1"}
 {"/rva":232288,"/size":32,"/vaddr":6442683232,"@id":"GetFileMUIInfoStub"}
 {"/rva":6880,"/size":0,"/vaddr":6442457824,"@id":"GetPhysicallyInstalledSystemMemory"}
-{"/rva":431148,"/size":308,"/vaddr":6442882092,"@id":"GetPolicyState"}
+{"/rva":431580,"/size":308,"/vaddr":6442882524,"@id":"GetPolicyState"}
 {"/rva":153904,"/size":32,"/vaddr":6442604848,"@id":"GetTimeFormatExStub"}
 {"/rva":317844,"/size":84,"/vaddr":6442768788,"@id":"HebrewToAbsolute"}
 {"/rva":297296,"/size":208,"/vaddr":6442748240,"@id":"IsCalendarLeapYear"}

@@ -5,8 +5,8 @@
 {"/rva":229952,"/size":32,"/vaddr":6442680896,"@id":"BaseGetNamedObjectDirectoryStub"}
 {"/rva":142416,"/size":16,"/vaddr":6442593360,"@id":"CloseHandle"}
 {"/rva":231216,"/size":0,"/vaddr":6442682160,"@id":"EnumDateFormatsExEx"}
-{"/rva":663341,"/size":0,"/vaddr":6443114285,"@id":"IsUserCetAvailableInEnvironment"}
-{"/rva":664881,"/size":0,"/vaddr":6443115825,"@id":"LocalFileTimeToLocalSystemTime"}
+{"/rva":663357,"/size":0,"/vaddr":6443114301,"@id":"IsUserCetAvailableInEnvironment"}
+{"/rva":664897,"/size":0,"/vaddr":6443115841,"@id":"LocalFileTimeToLocalSystemTime"}
 {"/rva":110384,"/size":192,"/vaddr":6442561328,"@id":"RegisterWaitUntilOOBECompleted"}
 {"/rva":222256,"/size":32,"/vaddr":6442673200,"@id":"RegisterWowBaseHandlers"}
 {"/rva":75960,"/size":68,"/vaddr":6442526904,"@id":"SdbReadWORDTagRef"}
@@ -14,9 +14,9 @@
 {"/rva":29940,"/size":108,"/vaddr":6442480884,"@id":"StringCchCopyNW"}
 {"/rva":238704,"/size":32,"/vaddr":6442689648,"@id":"WaitNamedPipeWStub"}
 {"/rva":238736,"/size":0,"/vaddr":6442689680,"@id":"WerRegisterAdditionalProcess"}
-{"/rva":443416,"/size":559,"/vaddr":6442894360,"@id":"WerpRegisterRecovery"}
+{"/rva":443848,"/size":559,"/vaddr":6442894792,"@id":"WerpRegisterRecovery"}
 {"/rva":527648,"/size":0,"/vaddr":6442978592,"@id":"__imp_GetExitCodeProcess"}
 {"/rva":595304,"/size":0,"/vaddr":6443046248,"@id":"__real@40b1d18a3d70a3d7"}
 {"/rva":595696,"/size":0,"/vaddr":6443046640,"@id":"__xmm@3f3376d549731099bef4f8b588e368f1"}
 {"/rva":596000,"/size":0,"/vaddr":6443046944,"@id":"__xmm@c010451eb851eb85406892aaa3ad18d2"}
-{"/procedure_size":32,"/rva":447780,"/size":32,"/vaddr":6442898724,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":448212,"/size":32,"/vaddr":6442899156,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}

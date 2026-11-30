@@ -1,12 +1,12 @@
 {"/rva":564384,"/size":0,"/vaddr":6443015328,"@id":"??_C@_0BD@DDLEEPCL@TermsrvCopyIniFile@"}
 {"/rva":584936,"/size":0,"/vaddr":6443035880,"@id":"??_C@_0BD@GMBLCEKJ@ViewFileSize?5?5?3?5?$CFu@"}
 {"/rva":578560,"/size":0,"/vaddr":6443029504,"@id":"??_C@_0CG@NKPKJDBG@AslpPathWildcardInitStack?5faile@"}
-{"/rva":473440,"/size":312,"/vaddr":6442924384,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
-{"/rva":376504,"/size":412,"/vaddr":6442827448,"@id":"BackupWriteGhostedFileExtents"}
+{"/rva":473872,"/size":312,"/vaddr":6442924816,"@id":"AslEnvGetSysNativeDirPathForGuestBuf"}
+{"/rva":376948,"/size":412,"/vaddr":6442827892,"@id":"BackupWriteGhostedFileExtents"}
 {"/rva":68688,"/size":144,"/vaddr":6442519632,"@id":"BaseDllIniFileNameLength"}
 {"/rva":230240,"/size":0,"/vaddr":6442681184,"@id":"ConvertDefaultLocale"}
 {"/rva":232160,"/size":0,"/vaddr":6442683104,"@id":"GetDateFormatEx"}
-{"/rva":654004,"/size":0,"/vaddr":6443104948,"@id":"GetDiskSpaceInformationW"}
+{"/rva":654020,"/size":0,"/vaddr":6443104964,"@id":"GetDiskSpaceInformationW"}
 {"/rva":232192,"/size":32,"/vaddr":6442683136,"@id":"GetDurationFormatExStub"}
 {"/rva":311956,"/size":92,"/vaddr":6442762900,"@id":"GetGregBasedDifferenceInDays"}
 {"/rva":317252,"/size":156,"/vaddr":6442768196,"@id":"GetLunarMonthDay"}

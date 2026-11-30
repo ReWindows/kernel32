@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"AddAtomW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472320,"/size":92,"@id":"AslUnicodeStringFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479484,"/size":396,"@id":"AslpFileGetClrVersionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485840,"/size":257,"@id":"AslpFileQuery16BitDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472752,"/size":92,"@id":"AslUnicodeStringFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479916,"/size":396,"@id":"AslpFileGetClrVersionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486272,"/size":257,"@id":"AslpFileQuery16BitDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266272,"/size":64,"@id":"BasepFinishPackageActivationForSxS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4684,"/size":164,"@id":"GetGregorianDaysInMonth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318384,"/size":100,"@id":"IsHebrewLeapYear"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222928,"/size":48,"@id":"LoadStringBaseW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114272,"/size":164,"@id":"QuirkIsEnabledForPackageWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236464,"/size":144,"@id":"RegQueryInfoKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424720,"/size":144,"@id":"WriteConsoleInputVDMA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425152,"/size":144,"@id":"WriteConsoleInputVDMA"}

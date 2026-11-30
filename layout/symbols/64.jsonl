@@ -19,8 +19,8 @@
 {"/rva":141908,"/size":12,"/vaddr":6442592852,"@id":"RtlAllocateHeap"}
 {"/rva":154288,"/size":80,"/vaddr":6442605232,"@id":"RtlVirtualUnwindStub"}
 {"/rva":144672,"/size":16,"/vaddr":6442595616,"@id":"SetCommTimeouts"}
-{"/rva":414272,"/size":32,"/vaddr":6442865216,"@id":"SetFirmwareEnvironmentVariableW"}
-{"/rva":682640,"/size":0,"/vaddr":6443133584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
+{"/rva":414704,"/size":32,"/vaddr":6442865648,"@id":"SetFirmwareEnvironmentVariableW"}
+{"/rva":682656,"/size":0,"/vaddr":6443133600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-2"}
 {"/rva":525808,"/size":0,"/vaddr":6442976752,"@id":"__imp_DeviceIoControl"}
 {"/rva":524376,"/size":0,"/vaddr":6442975320,"@id":"__imp_GetTimeFormatA"}
 {"/rva":527576,"/size":0,"/vaddr":6442978520,"@id":"__imp_PssWalkMarkerSetPosition"}

@@ -10,9 +10,9 @@
 {"/rva":5952,"/size":112,"/vaddr":6442456896,"@id":"CreateMailslotA"}
 {"/rva":142384,"/size":16,"/vaddr":6442593328,"@id":"GetProcessWorkingSetSize"}
 {"/rva":154032,"/size":32,"/vaddr":6442604976,"@id":"K32EnumProcessModulesExStub"}
-{"/rva":398884,"/size":236,"/vaddr":6442849828,"@id":"MoveFileWithProgressTransactedA"}
+{"/rva":399316,"/size":236,"/vaddr":6442850260,"@id":"MoveFileWithProgressTransactedA"}
 {"/rva":131520,"/size":32,"/vaddr":6442582464,"@id":"RtlAddFunctionTableStub"}
-{"/rva":493364,"/size":356,"/vaddr":6442944308,"@id":"SdbpCreateSearchPathPartsFromPath"}
+{"/rva":493796,"/size":356,"/vaddr":6442944740,"@id":"SdbpCreateSearchPathPartsFromPath"}
 {"/rva":259840,"/size":298,"/vaddr":6442710784,"@id":"SetVDMCurrentDirectories"}
 {"/rva":223728,"/size":144,"/vaddr":6442674672,"@id":"UTRegister"}
 {"/rva":523504,"/size":0,"/vaddr":6442974448,"@id":"__imp_SetCommConfig"}
@@ -20,5 +20,5 @@
 {"/rva":524704,"/size":0,"/vaddr":6442975648,"@id":"__imp_SwitchToFiber"}
 {"/rva":530752,"/size":0,"/vaddr":6442981696,"@id":"__imp_memmove_s"}
 {"/procedure_size":32,"/rva":151242,"/size":32,"/vaddr":6442602186,"@id":"`WerpCurrentPeb'::`1'::filt$0"}
-{"/procedure_size":70,"/rva":446956,"/size":70,"/vaddr":6442897900,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
+{"/procedure_size":70,"/rva":447388,"/size":70,"/vaddr":6442898332,"@id":"`WerpHeapAlloc'::`1'::fin$0"}
 {"/rva":147627,"/size":12,"/vaddr":6442598571,"@id":"cos"}

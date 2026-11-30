@@ -3,14 +3,14 @@
 {"/rva":589376,"/size":0,"/vaddr":6443040320,"@id":"??_C@_0DG@DODPIDEF@SdbFileDetails?5missing?5array?5it@"}
 {"/rva":586616,"/size":0,"/vaddr":6443037560,"@id":"??_C@_0DG@GGNJABMO@PDB?5was?5not?5supplied?5for?5InitOn@"}
 {"/rva":357728,"/size":217,"/vaddr":6442808672,"@id":"BaseCreateThreadPoolThread"}
-{"/rva":381292,"/size":544,"/vaddr":6442832236,"@id":"BaseDllReadApplicationVariables"}
+{"/rva":381724,"/size":544,"/vaddr":6442832668,"@id":"BaseDllReadApplicationVariables"}
 {"/rva":522272,"/size":0,"/vaddr":6442973216,"@id":"BaseDotComSuffixName"}
 {"/rva":153760,"/size":0,"/vaddr":6442604704,"@id":"GetCompressedFileSizeW"}
 {"/rva":107856,"/size":64,"/vaddr":6442558800,"@id":"GetCurrentActCtxWorker"}
 {"/rva":223984,"/size":64,"/vaddr":6442674928,"@id":"GetNamedPipeServerSessionId"}
-{"/rva":656969,"/size":0,"/vaddr":6443107913,"@id":"GetPackageId"}
+{"/rva":656985,"/size":0,"/vaddr":6443107929,"@id":"GetPackageId"}
 {"/rva":89840,"/size":0,"/vaddr":6442540784,"@id":"HeapFree"}
-{"/rva":661965,"/size":0,"/vaddr":6443112909,"@id":"InitializeCriticalSection"}
+{"/rva":661981,"/size":0,"/vaddr":6443112925,"@id":"InitializeCriticalSection"}
 {"/rva":233776,"/size":32,"/vaddr":6442684720,"@id":"K32EnumPageFilesAStub"}
 {"/rva":532912,"/size":0,"/vaddr":6442983856,"@id":"NlsMbCodePageTag"}
 {"/rva":220080,"/size":80,"/vaddr":6442671024,"@id":"SetFileShortNameA"}

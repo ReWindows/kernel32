@@ -5,7 +5,7 @@
 {"/rva":593472,"/size":0,"/vaddr":6443044416,"@id":"??_C@_1BG@PHPBFEKI@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAM?$AAo?$AAd?$AAe@"}
 {"/rva":565776,"/size":0,"/vaddr":6443016720,"@id":"??_C@_1O@NBACDNPA@?$AA?4?$AAL?$AAo?$AAc?$AAa?$AAl@"}
 {"/rva":284560,"/size":504,"/vaddr":6442735504,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
-{"/rva":432884,"/size":60,"/vaddr":6442883828,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":433316,"/size":60,"/vaddr":6442884260,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":290764,"/size":408,"/vaddr":6442741708,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
 {"/rva":731672,"/size":0,"/vaddr":6443182616,"@id":"BaseHeap"}
 {"/procedure_size":38,"/rva":220746,"/size":38,"/vaddr":6442671690,"@id":"BasepCopyEncryption$fin$0"}
@@ -15,7 +15,7 @@
 {"/rva":145152,"/size":16,"/vaddr":6442596096,"@id":"ReadConsoleA"}
 {"/rva":131328,"/size":0,"/vaddr":6442582272,"@id":"RegOpenCurrentUser"}
 {"/rva":77672,"/size":160,"/vaddr":6442528616,"@id":"SdbTagRefToTagID"}
-{"/rva":506260,"/size":396,"/vaddr":6442957204,"@id":"SdbpMatchList"}
+{"/rva":506692,"/size":396,"/vaddr":6442957636,"@id":"SdbpMatchList"}
 {"/rva":522984,"/size":0,"/vaddr":6442973928,"@id":"__imp_Internal_EnumUILanguages"}
 {"/rva":532200,"/size":0,"/vaddr":6442983144,"@id":"__imp_NtQuerySecurityObject"}
 {"/rva":545016,"/size":0,"/vaddr":6442995960,"@id":"surrogateUpperCasing"}

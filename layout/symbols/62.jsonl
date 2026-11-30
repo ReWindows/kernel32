@@ -5,13 +5,13 @@
 {"/rva":239216,"/size":64,"/vaddr":6442690160,"@id":"AddIntegrityLabelToBoundaryDescriptor"}
 {"/rva":366260,"/size":268,"/vaddr":6442817204,"@id":"BasepQueryIoRateControlInformationForAllVolumes"}
 {"/rva":144816,"/size":16,"/vaddr":6442595760,"@id":"ConvertThreadToFiber"}
-{"/rva":646602,"/size":0,"/vaddr":6443097546,"@id":"DecodePointer"}
-{"/procedure_size":55,"/rva":406483,"/size":55,"/vaddr":6442857427,"@id":"FindNextVolumeMountPointA$fin$0"}
+{"/rva":646618,"/size":0,"/vaddr":6443097562,"@id":"DecodePointer"}
+{"/procedure_size":55,"/rva":406915,"/size":55,"/vaddr":6442857859,"@id":"FindNextVolumeMountPointA$fin$0"}
 {"/rva":232480,"/size":0,"/vaddr":6442683424,"@id":"GetNamedPipeHandleStateW"}
 {"/rva":113152,"/size":0,"/vaddr":6442564096,"@id":"GetStartupInfoW"}
 {"/rva":97360,"/size":352,"/vaddr":6442548304,"@id":"GlobalSize"}
 {"/rva":144288,"/size":16,"/vaddr":6442595232,"@id":"MulDiv"}
-{"/rva":681700,"/size":0,"/vaddr":6443132644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":681716,"/size":0,"/vaddr":6443132660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":762000,"/size":0,"/vaddr":6443212944,"@id":"__imp_ActivatePackageVirtualizationContext"}
 {"/rva":529664,"/size":0,"/vaddr":6442980608,"@id":"__imp_DnsHostnameToComputerNameExW"}
 {"/rva":525952,"/size":0,"/vaddr":6442976896,"@id":"__imp_GetModuleHandleExW"}

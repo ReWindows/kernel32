@@ -1,11 +1,11 @@
 {"/rva":586072,"/size":0,"/vaddr":6443037016,"@id":"??_C@_0BC@LOIFPMEN@SdbFindNextTagRef@"}
 {"/rva":546984,"/size":0,"/vaddr":6442997928,"@id":"??_C@_1O@FLJJBOMO@?$AA?2?$AAT?$AAE?$AAM?$AAP?$AA?2@"}
 {"/rva":33008,"/size":32,"/vaddr":6442483952,"@id":"AddAtomW"}
-{"/rva":472320,"/size":92,"/vaddr":6442923264,"@id":"AslUnicodeStringFree"}
-{"/rva":479484,"/size":396,"/vaddr":6442930428,"@id":"AslpFileGetClrVersionAttribute"}
-{"/rva":485840,"/size":257,"/vaddr":6442936784,"@id":"AslpFileQuery16BitDescription"}
+{"/rva":472752,"/size":92,"/vaddr":6442923696,"@id":"AslUnicodeStringFree"}
+{"/rva":479916,"/size":396,"/vaddr":6442930860,"@id":"AslpFileGetClrVersionAttribute"}
+{"/rva":486272,"/size":257,"/vaddr":6442937216,"@id":"AslpFileQuery16BitDescription"}
 {"/rva":266272,"/size":64,"/vaddr":6442717216,"@id":"BasepFinishPackageActivationForSxS"}
-{"/rva":643738,"/size":0,"/vaddr":6443094682,"@id":"CloseThreadpool"}
+{"/rva":643754,"/size":0,"/vaddr":6443094698,"@id":"CloseThreadpool"}
 {"/rva":4684,"/size":164,"/vaddr":6442455628,"@id":"GetGregorianDaysInMonth"}
 {"/rva":318384,"/size":100,"/vaddr":6442769328,"@id":"IsHebrewLeapYear"}
 {"/rva":217728,"/size":256,"/vaddr":6442668672,"@id":"LZCopy"}
@@ -13,8 +13,8 @@
 {"/rva":114272,"/size":164,"/vaddr":6442565216,"@id":"QuirkIsEnabledForPackageWorker"}
 {"/rva":236464,"/size":0,"/vaddr":6442687408,"@id":"RegQueryInfoKeyW"}
 {"/rva":238416,"/size":32,"/vaddr":6442689360,"@id":"TzSpecificLocalTimeToSystemTimeStub"}
-{"/rva":678112,"/size":0,"/vaddr":6443129056,"@id":"UpdateProcThreadAttribute"}
-{"/rva":424720,"/size":144,"/vaddr":6442875664,"@id":"WriteConsoleInputVDMA"}
+{"/rva":678128,"/size":0,"/vaddr":6443129072,"@id":"UpdateProcThreadAttribute"}
+{"/rva":425152,"/size":144,"/vaddr":6442876096,"@id":"WriteConsoleInputVDMA"}
 {"/rva":527120,"/size":0,"/vaddr":6442978064,"@id":"__imp_CreatePipe"}
 {"/rva":524960,"/size":0,"/vaddr":6442975904,"@id":"__imp_FindFirstChangeNotificationW"}
 {"/rva":523040,"/size":0,"/vaddr":6442973984,"@id":"__imp_GetCalendar"}

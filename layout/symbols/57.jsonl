@@ -13,7 +13,7 @@
 {"/rva":96732,"/size":180,"/vaddr":6442547676,"@id":"MapCase"}
 {"/rva":235456,"/size":32,"/vaddr":6442686400,"@id":"RegCreateKeyExWStub"}
 {"/rva":144048,"/size":16,"/vaddr":6442594992,"@id":"RemoveDirectoryW"}
-{"/rva":414544,"/size":176,"/vaddr":6442865488,"@id":"SetVolumeLabelA"}
+{"/rva":414976,"/size":176,"/vaddr":6442865920,"@id":"SetVolumeLabelA"}
 {"/procedure_size":90,"/rva":110112,"/size":90,"/vaddr":6442561056,"@id":"WerpHeapCreate"}
 {"/rva":527904,"/size":0,"/vaddr":6442978848,"@id":"__imp_DeleteProcThreadAttributeList"}
 {"/rva":524968,"/size":0,"/vaddr":6442975912,"@id":"__imp_FindFirstChangeNotificationA"}

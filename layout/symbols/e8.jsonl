@@ -11,7 +11,7 @@
 {"/rva":108112,"/size":32,"/vaddr":6442559056,"@id":"FreeLibraryStub"}
 {"/rva":122928,"/size":0,"/vaddr":6442573872,"@id":"GetFileMUIPath"}
 {"/rva":130816,"/size":0,"/vaddr":6442581760,"@id":"GetProductInfo"}
-{"/rva":388576,"/size":555,"/vaddr":6442839520,"@id":"GetShortPathNameA"}
+{"/rva":389008,"/size":555,"/vaddr":6442839952,"@id":"GetShortPathNameA"}
 {"/rva":6400,"/size":0,"/vaddr":6442457344,"@id":"GetSystemDefaultLocaleName"}
 {"/rva":233360,"/size":0,"/vaddr":6442684304,"@id":"IdnToAscii"}
 {"/rva":234256,"/size":32,"/vaddr":6442685200,"@id":"K32InitializeProcessForWsWatchStub"}

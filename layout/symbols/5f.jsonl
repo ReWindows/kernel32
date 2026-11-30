@@ -7,13 +7,13 @@
 {"/rva":563224,"/size":0,"/vaddr":6443014168,"@id":"??_C@_1CO@LOOBNAHJ@?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt@"}
 {"/rva":546640,"/size":0,"/vaddr":6442997584,"@id":"??_C@_1HI@CIHKIBGG@?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9?$AA?9@"}
 {"/rva":126544,"/size":32,"/vaddr":6442577488,"@id":"ActivateActCtxStub"}
-{"/rva":387120,"/size":272,"/vaddr":6442838064,"@id":"BaseIsDosApplication"}
+{"/rva":387552,"/size":272,"/vaddr":6442838496,"@id":"BaseIsDosApplication"}
 {"/rva":254752,"/size":256,"/vaddr":6442705696,"@id":"BaseUpdateVDMEntry"}
 {"/rva":143712,"/size":16,"/vaddr":6442594656,"@id":"GetFullPathNameW"}
 {"/rva":233520,"/size":0,"/vaddr":6442684464,"@id":"InitializeSynchronizationBarrier"}
 {"/rva":144000,"/size":16,"/vaddr":6442594944,"@id":"ReadFileEx"}
 {"/rva":236128,"/size":0,"/vaddr":6442687072,"@id":"RegGetValueW"}
-{"/rva":395872,"/size":128,"/vaddr":6442846816,"@id":"SetMailslotInfo"}
+{"/rva":396304,"/size":128,"/vaddr":6442847248,"@id":"SetMailslotInfo"}
 {"/rva":142368,"/size":16,"/vaddr":6442593312,"@id":"SetThreadInformation"}
 {"/rva":238208,"/size":0,"/vaddr":6442689152,"@id":"SetThreadpoolStackInformation"}
 {"/rva":238320,"/size":32,"/vaddr":6442689264,"@id":"SetXStateFeaturesMaskStub"}

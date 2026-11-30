@@ -1,9 +1,9 @@
 {"/rva":587960,"/size":0,"/vaddr":6443038904,"@id":"??_C@_0CD@HGLBPPCA@Failed?5to?5create?5file?5mapping?5?$FL@"}
 {"/rva":553736,"/size":0,"/vaddr":6443004680,"@id":"??_C@_1BK@CIGKBGGO@?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAt?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":555000,"/size":0,"/vaddr":6443005944,"@id":"??_C@_1M@NOGLAEIL@?$AAM?$AAO?$AAD?$AAE?$AAM@"}
-{"/rva":430416,"/size":364,"/vaddr":6442881360,"@id":"ConsoleCallServerGeneric"}
+{"/rva":430848,"/size":364,"/vaddr":6442881792,"@id":"ConsoleCallServerGeneric"}
 {"/rva":106720,"/size":0,"/vaddr":6442557664,"@id":"ExpandEnvironmentStringsW"}
-{"/rva":653587,"/size":0,"/vaddr":6443104531,"@id":"GetCurrentThreadStackLimits"}
+{"/rva":653603,"/size":0,"/vaddr":6443104547,"@id":"GetCurrentThreadStackLimits"}
 {"/rva":322404,"/size":176,"/vaddr":6442773348,"@id":"GetPersianDaysInYear"}
 {"/rva":113056,"/size":0,"/vaddr":6442564000,"@id":"GetSystemTime"}
 {"/rva":46296,"/size":308,"/vaddr":6442497240,"@id":"InternalSortGetHandle"}
@@ -14,8 +14,8 @@
 {"/rva":224048,"/size":512,"/vaddr":6442674992,"@id":"SetNamedPipeAttribute"}
 {"/rva":133728,"/size":32,"/vaddr":6442584672,"@id":"TerminateThreadStub"}
 {"/rva":108752,"/size":48,"/vaddr":6442559696,"@id":"TermsrvOpenUserClasses"}
-{"/rva":390400,"/size":80,"/vaddr":6442841344,"@id":"WaitNamedPipeA"}
-{"/rva":445340,"/size":388,"/vaddr":6442896284,"@id":"WerpUnregisterRuntimeExceptionModule"}
+{"/rva":390832,"/size":80,"/vaddr":6442841776,"@id":"WaitNamedPipeA"}
+{"/rva":445772,"/size":388,"/vaddr":6442896716,"@id":"WerpUnregisterRuntimeExceptionModule"}
 {"/rva":533424,"/size":0,"/vaddr":6442984368,"@id":"__guard_check_icall_fptr"}
 {"/rva":525144,"/size":0,"/vaddr":6442976088,"@id":"__imp_SetFilePointer"}
 {"/rva":526768,"/size":0,"/vaddr":6442977712,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

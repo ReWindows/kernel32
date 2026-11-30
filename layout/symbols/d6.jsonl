@@ -7,7 +7,7 @@
 {"/rva":360004,"/size":216,"/vaddr":6442810948,"@id":"BaseGetMultiValueIndex"}
 {"/rva":129216,"/size":32,"/vaddr":6442580160,"@id":"CreatePrivateNamespaceWStub"}
 {"/rva":127744,"/size":80,"/vaddr":6442578688,"@id":"CreateThreadpoolWaitStub"}
-{"/procedure_size":80,"/rva":388271,"/size":80,"/vaddr":6442839215,"@id":"GetBinaryTypeW$fin$0"}
+{"/procedure_size":80,"/rva":388703,"/size":80,"/vaddr":6442839647,"@id":"GetBinaryTypeW$fin$0"}
 {"/rva":146032,"/size":16,"/vaddr":6442596976,"@id":"GetConsoleAliasExesLengthW"}
 {"/rva":232112,"/size":16,"/vaddr":6442683056,"@id":"GetCurrencyFormatWStub"}
 {"/rva":131360,"/size":32,"/vaddr":6442582304,"@id":"GetOEMCPStub"}

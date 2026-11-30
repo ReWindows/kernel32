@@ -16,7 +16,7 @@
 {"/rva":233104,"/size":0,"/vaddr":6442684048,"@id":"GetTimeFormatA"}
 {"/rva":99024,"/size":0,"/vaddr":6442549968,"@id":"LocalFree"}
 {"/rva":237232,"/size":0,"/vaddr":6442688176,"@id":"RtlRestoreContext"}
-{"/rva":672885,"/size":0,"/vaddr":6443123829,"@id":"SetDefaultDllDirectories"}
+{"/rva":672901,"/size":0,"/vaddr":6443123845,"@id":"SetDefaultDllDirectories"}
 {"/rva":523400,"/size":0,"/vaddr":6442974344,"@id":"__imp_BaseReadAppCompatDataForProcess"}
 {"/rva":533280,"/size":0,"/vaddr":6442984224,"@id":"__imp_RtlCreateAcl"}
 {"/rva":531400,"/size":0,"/vaddr":6442982344,"@id":"__imp_RtlQueryPackageIdentity"}

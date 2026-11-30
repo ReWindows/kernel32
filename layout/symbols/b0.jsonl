@@ -12,12 +12,12 @@
 {"/rva":232112,"/size":0,"/vaddr":6442683056,"@id":"GetCurrencyFormatW#1"}
 {"/rva":124960,"/size":32,"/vaddr":6442575904,"@id":"GetExitCodeThreadStub"}
 {"/procedure_size":48,"/rva":245360,"/size":48,"/vaddr":6442696304,"@id":"GetFriendlyUi$fin$0"}
-{"/rva":427152,"/size":240,"/vaddr":6442878096,"@id":"InitGlobalBuffers"}
+{"/rva":427584,"/size":240,"/vaddr":6442878528,"@id":"InitGlobalBuffers"}
 {"/rva":235520,"/size":0,"/vaddr":6442686464,"@id":"RegDeleteKeyExW"}
 {"/rva":125916,"/size":52,"/vaddr":6442576860,"@id":"SbGetProcessSwitchContext"}
 {"/rva":237600,"/size":32,"/vaddr":6442688544,"@id":"SetComputerNameEx2WStub"}
 {"/rva":124624,"/size":32,"/vaddr":6442575568,"@id":"SetUnhandledExceptionFilterStub"}
-{"/rva":681840,"/size":0,"/vaddr":6443132784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-3"}
+{"/rva":681856,"/size":0,"/vaddr":6443132800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-3"}
 {"/rva":526408,"/size":0,"/vaddr":6442977352,"@id":"__imp_EnumSystemLocalesA"}
 {"/rva":526464,"/size":0,"/vaddr":6442977408,"@id":"__imp_GetOEMCP"}
 {"/rva":522944,"/size":0,"/vaddr":6442973888,"@id":"__imp_GetPtrCalData"}

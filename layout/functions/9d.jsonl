@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246256,"/size":480,"@id":"BaseCheckVDM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64232,"/size":432,"@id":"BaseDllFindIniFileNameMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455952,"/size":12,"@id":"BaseQueryModuleData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456384,"/size":12,"@id":"BaseQueryModuleData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153536,"/size":32,"@id":"CopyFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144512,"/size":16,"@id":"GetCommMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258227,"/size":33,"@id":"GetNextVDMCommand$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150898,"/size":32,"@id":"GlobalSize$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318828,"/size":64,"@id":"IsValidHebrewYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234224,"/size":32,"@id":"K32GetWsChanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416928,"/size":52,"@id":"OOBECompleteWnfWaitCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417360,"/size":52,"@id":"OOBECompleteWnfWaitCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142160,"/size":12,"@id":"RtlDoesFileExists_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409072,"/size":128,"@id":"SetVolumeMountPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409504,"/size":128,"@id":"SetVolumeMountPointA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151117,"/size":81,"@id":"`WerpInitPEBStore'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216608,"/size":36,"@id":"uaw_wcsrchr"}

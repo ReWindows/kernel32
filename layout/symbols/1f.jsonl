@@ -3,14 +3,14 @@
 {"/rva":555968,"/size":0,"/vaddr":6443006912,"@id":"??_C@_0CG@IOEFNIJA@SXS?3?5?$CFs?$CI?$CJ?5Bad?5flags?1size?50x?$CFlx?1@"}
 {"/rva":567728,"/size":0,"/vaddr":6443018672,"@id":"??_C@_0EL@BJKDHPDN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Arithmet@"}
 {"/rva":588792,"/size":0,"/vaddr":6443039736,"@id":"??_C@_1BK@ENGFOGPM@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe@"}
-{"/rva":482980,"/size":1515,"/vaddr":6442933924,"@id":"AslpFileGetVersionBlock"}
-{"/rva":372020,"/size":436,"/vaddr":6442822964,"@id":"BackupReadGhostedFileExtents"}
+{"/rva":483412,"/size":1515,"/vaddr":6442934356,"@id":"AslpFileGetVersionBlock"}
+{"/rva":372128,"/size":436,"/vaddr":6442823072,"@id":"BackupReadGhostedFileExtents"}
 {"/rva":359516,"/size":92,"/vaddr":6442810460,"@id":"BaseAddMultiValue"}
 {"/rva":126160,"/size":224,"/vaddr":6442577104,"@id":"DnsHostnameToComputerNameW"}
 {"/rva":143200,"/size":16,"/vaddr":6442594144,"@id":"FindFirstChangeNotificationW"}
-{"/procedure_size":29,"/rva":397873,"/size":29,"/vaddr":6442848817,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
+{"/procedure_size":29,"/rva":398305,"/size":29,"/vaddr":6442849249,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
 {"/procedure_size":32,"/rva":258260,"/size":32,"/vaddr":6442709204,"@id":"GetNextVDMCommand$filt$2"}
-{"/rva":656926,"/size":0,"/vaddr":6443107870,"@id":"GetPackageFullName"}
+{"/rva":656942,"/size":0,"/vaddr":6443107886,"@id":"GetPackageFullName"}
 {"/rva":146960,"/size":12,"/vaddr":6442597904,"@id":"GetProcessesInVirtualizationContext"}
 {"/rva":234224,"/size":32,"/vaddr":6442685168,"@id":"K32GetWsChangesStub"}
 {"/rva":554784,"/size":0,"/vaddr":6443005728,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
@@ -18,7 +18,7 @@
 {"/rva":242540,"/size":100,"/vaddr":6442693484,"@id":"RtlStringCchCopyA"}
 {"/rva":140032,"/size":32,"/vaddr":6442590976,"@id":"SetThreadIdealProcessorStub"}
 {"/rva":90880,"/size":32,"/vaddr":6442541824,"@id":"TlsSetValueStub"}
-{"/rva":682920,"/size":0,"/vaddr":6443133864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-1"}
+{"/rva":682936,"/size":0,"/vaddr":6443133880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-1"}
 {"/rva":527848,"/size":0,"/vaddr":6442978792,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":531056,"/size":0,"/vaddr":6442982000,"@id":"__imp_RtlDeactivateActivationContext"}
 {"/rva":532472,"/size":0,"/vaddr":6442983416,"@id":"__imp_RtlGetThreadErrorMode"}

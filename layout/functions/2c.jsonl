@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352704,"/size":216,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470912,"/size":372,"@id":"AslGuidToString_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471344,"/size":372,"@id":"AslGuidToString_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224848,"/size":176,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239420,"/size":32,"@id":"ConvertDosFHToWin32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391952,"/size":217,"@id":"CopyFileTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392384,"/size":217,"@id":"CopyFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143024,"/size":16,"@id":"CreateFile2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128192,"/size":32,"@id":"FlsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302180,"/size":320,"@id":"GetCalendarYear"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315344,"/size":80,"@id":"IsValidUmAlQuraDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234848,"/size":32,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144032,"/size":16,"@id":"RemoveDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499424,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503860,"/size":140,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499856,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504292,"/size":140,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77020,"/size":72,"@id":"SdbpGetTagHeadSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96976,"/size":48,"@id":"TermsrvOpenRegEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368744,"/size":192,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

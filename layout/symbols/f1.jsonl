@@ -5,14 +5,14 @@
 {"/rva":588824,"/size":0,"/vaddr":6443039768,"@id":"??_C@_1DA@BPGKBCBD@?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe@"}
 {"/rva":229632,"/size":32,"/vaddr":6442680576,"@id":"AddScopedPolicyIDAceStub"}
 {"/procedure_size":70,"/rva":304060,"/size":70,"/vaddr":6442755004,"@id":"CopyLangDataFromReg"}
-{"/procedure_size":29,"/rva":397566,"/size":29,"/vaddr":6442848510,"@id":"DeleteFileTransactedW$fin$0"}
+{"/procedure_size":29,"/rva":397998,"/size":29,"/vaddr":6442848942,"@id":"DeleteFileTransactedW$fin$0"}
 {"/rva":232128,"/size":0,"/vaddr":6442683072,"@id":"GetDateFormatA"}
 {"/rva":234416,"/size":0,"/vaddr":6442685360,"@id":"LocateXStateFeature"}
 {"/rva":141836,"/size":12,"/vaddr":6442592780,"@id":"RtlVirtualUnwind"}
-{"/rva":493968,"/size":208,"/vaddr":6442944912,"@id":"SdbGetPathCustomSdb"}
+{"/rva":494400,"/size":208,"/vaddr":6442945344,"@id":"SdbGetPathCustomSdb"}
 {"/rva":88872,"/size":104,"/vaddr":6442539816,"@id":"StringCbCopyW"}
 {"/rva":238864,"/size":0,"/vaddr":6442689808,"@id":"WerUnregisterAppLocalDump"}
-{"/rva":683100,"/size":0,"/vaddr":6443134044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
+{"/rva":683116,"/size":0,"/vaddr":6443134060,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l3-2-0"}
 {"/rva":527384,"/size":0,"/vaddr":6442978328,"@id":"__imp_ExpandEnvironmentStringsA"}
 {"/rva":525088,"/size":0,"/vaddr":6442976032,"@id":"__imp_ReadFileScatter"}
 {"/rva":529696,"/size":0,"/vaddr":6442980640,"@id":"__imp_SetComputerNameA"}

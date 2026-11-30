@@ -8,13 +8,13 @@
 {"/rva":71240,"/size":276,"/vaddr":6442522184,"@id":"CompatCachepGetFlags"}
 {"/rva":311380,"/size":124,"/vaddr":6442762324,"@id":"ConvertSystemTimeToGregBasedDateTime"}
 {"/rva":143152,"/size":16,"/vaddr":6442594096,"@id":"FindClose"}
-{"/procedure_size":29,"/rva":414500,"/size":29,"/vaddr":6442865444,"@id":"GetFullPathNameTransactedW$fin$0"}
+{"/procedure_size":29,"/rva":414932,"/size":29,"/vaddr":6442865876,"@id":"GetFullPathNameTransactedW$fin$0"}
 {"/rva":79752,"/size":184,"/vaddr":6442530696,"@id":"SdbpGetSystemSdbFilePath"}
 {"/rva":237696,"/size":0,"/vaddr":6442688640,"@id":"SetComputerNameW"}
 {"/rva":293080,"/size":120,"/vaddr":6442744024,"@id":"StringCchLengthW"}
 {"/rva":268192,"/size":32,"/vaddr":6442719136,"@id":"WerpInitiateRemoteRecovery"}
-{"/rva":446176,"/size":132,"/vaddr":6442897120,"@id":"WerpRecoveryInvokedRemotely"}
-{"/rva":444600,"/size":334,"/vaddr":6442895544,"@id":"WerpUnregisterFile"}
+{"/rva":446608,"/size":132,"/vaddr":6442897552,"@id":"WerpRecoveryInvokedRemotely"}
+{"/rva":445032,"/size":334,"/vaddr":6442895976,"@id":"WerpUnregisterFile"}
 {"/rva":528072,"/size":0,"/vaddr":6442979016,"@id":"__imp_GetProcessPriorityBoost"}
 {"/rva":529352,"/size":0,"/vaddr":6442980296,"@id":"__imp_OpenMutexW"}
 {"/rva":528736,"/size":0,"/vaddr":6442979680,"@id":"__imp_RegQueryValueExW"}

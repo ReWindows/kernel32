@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2919970224U || rva >= image_size) return nullptr;
+if (live_timestamp != 2929697814U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "a771524a47dfca22429202480a17b60fcd20feb01d940486a983a03944ebf53e"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "6cc5d33d04a3e617fe322607b4e511eaefcdf0a8b990b6a5aeb984764fb35b30"; }
 
 // RVA 0x115C4; ?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t COMPAT_CACHE_AUTO_EXE_Init(void* self, const void* p0, void* p1) {
@@ -645,206 +645,206 @@ inline void YearMonthCalendar_put_Year(void* self, std::int32_t p0) {
     return target(p0, p1, p2);
 }
 
-// RVA 0x69AD0; ?ERROR_HR_FROM_WIN32@@YAJK@Z; PDB internal.
+// RVA 0x69C80; ?ERROR_HR_FROM_WIN32@@YAJK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_ERROR_HR_FROM_WIN32(std::uint32_t p0) {
     using Fn = std::int32_t (*)(std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69AD0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69C80U)));
     return target(p0);
 }
 
-// RVA 0x69B30; ?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z; PDB internal.
+// RVA 0x69CE0; ?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpAddGatherToPEB(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69B30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69CE0U)));
     return target(p0);
 }
 
-// RVA 0x69C70; ?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z; PDB internal.
+// RVA 0x69E20; ?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpAddRuntimeDllToPEB(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69C70U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69E20U)));
     return target(p0, p1);
 }
 
-// RVA 0x69E48; ?WerpCheckOkToRegister@@YAHXZ; PDB internal.
+// RVA 0x69FF8; ?WerpCheckOkToRegister@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpCheckOkToRegister() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69E48U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69FF8U)));
     return target();
 }
 
-// RVA 0x69F48; ?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z; PDB internal.
+// RVA 0x6A0F8; ?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpGetHeaderFromProcess(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x69F48U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A0F8U)));
     return target(p0, p1);
 }
 
-// RVA 0x6A18C; ?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ; PDB internal.
+// RVA 0x6A33C; ?WerpGetHeapHandle@@YAPEAU_WER_HEAP_MAIN_HEADER@@XZ; PDB internal.
 [[nodiscard]] inline void* global_WerpGetHeapHandle() {
     using Fn = void* (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A18CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A33CU)));
     return target();
 }
 
-// RVA 0x6A290; ?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z; PDB internal.
+// RVA 0x6A440; ?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpGetRecoveryInfoForSelf(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A290U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A440U)));
     return target(p0);
 }
 
-// RVA 0x6A3B8; ?WerpIsProtectedProcess@@YAHPEAX@Z; PDB internal.
+// RVA 0x6A568; ?WerpIsProtectedProcess@@YAHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpIsProtectedProcess(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A3B8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A568U)));
     return target(p0);
 }
 
-// RVA 0x6A444; ?WerpPathTail@@YAPEBGPEBG@Z; PDB internal.
+// RVA 0x6A5F4; ?WerpPathTail@@YAPEBGPEBG@Z; PDB internal.
 [[nodiscard]] inline const void* global_WerpPathTail(const void* p0) {
     using Fn = const void* (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A444U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A5F4U)));
     return target(p0);
 }
 
-// RVA 0x6A49C; ?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z; PDB internal.
+// RVA 0x6A64C; ?WerpReadPeb32FromProcess@@YAJPEAX0KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpReadPeb32FromProcess(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A49CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A64CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6A5F4; ?WerpReadPebFromProcess@@YAJPEAX0KK@Z; PDB internal.
+// RVA 0x6A7A4; ?WerpReadPebFromProcess@@YAJPEAX0KK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpReadPebFromProcess(void* p0, void* p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A5F4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A7A4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6A734; ?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z; PDB internal.
+// RVA 0x6A8E4; ?WerpRegisterMemoryBlockInternal@@YAJPEAXKH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpRegisterMemoryBlockInternal(void* p0, std::uint32_t p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, std::uint32_t, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A734U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A8E4U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6A940; ?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z; PDB internal.
+// RVA 0x6AAF0; ?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__DeleteElement(void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A940U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AAF0U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6A9F8; ?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z; PDB internal.
+// RVA 0x6ABA8; ?_FindFileByPath@@YAJPEBGPEAPEAU_WER_GATHER@@1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__FindFileByPath(const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(const void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6A9F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ABA8U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6AB44; ?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z; PDB internal.
+// RVA 0x6ACF4; ?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1H@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__FindMemBlockByAddress(void* p0, void* p1, void* p2, std::int32_t p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6AB44U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6ACF4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6CD44; ?WerpInitiateRecovery@@YAJPEAUWER_RECOVERY_INFO@@@Z; PDB internal.
+// RVA 0x6CEF4; ?WerpInitiateRecovery@@YAJPEAUWER_RECOVERY_INFO@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpInitiateRecovery(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CD44U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6CEF4U)));
     return target(p0);
 }
 
-// RVA 0x6D238; ?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z; PDB internal.
+// RVA 0x6D3E8; ?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpHeapFree(void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D238U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D3E8U)));
     return target(p0, p1);
 }
 
-// RVA 0x6D424; ?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
+// RVA 0x6D5D4; ?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpHeapLock(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D424U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D5D4U)));
     return target(p0);
 }
 
-// RVA 0x6D470; ?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
+// RVA 0x6D620; ?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpHeapUnLock(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D470U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D620U)));
     return target(p0);
 }
 
-// RVA 0x6D4AC; ?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
+// RVA 0x6D65C; ?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpValidateHeapSignature(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D4ACU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D65CU)));
     return target(p0);
 }
 
-// RVA 0x6D54C; ?AicpAsyncCloseHandle@@YAXPEAU_RPC_ASYNC_STATE@@@Z; PDB internal.
+// RVA 0x6D6FC; ?AicpAsyncCloseHandle@@YAXPEAU_RPC_ASYNC_STATE@@@Z; PDB internal.
 inline void global_AicpAsyncCloseHandle(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D54CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D6FCU)));
     target(p0);
 }
 
-// RVA 0x6D57C; ?AicpAsyncFinishCall@@YAKPEAU_RPC_ASYNC_STATE@@HKK@Z; PDB internal.
+// RVA 0x6D72C; ?AicpAsyncFinishCall@@YAKPEAU_RPC_ASYNC_STATE@@HKK@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_AicpAsyncFinishCall(void* p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3) {
     using Fn = std::uint32_t (*)(void*, std::int32_t, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D57CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D72CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6D614; ?AicpAsyncInitializeHandle@@YAKPEAU_RPC_ASYNC_STATE@@K@Z; PDB internal.
+// RVA 0x6D7C4; ?AicpAsyncInitializeHandle@@YAKPEAU_RPC_ASYNC_STATE@@K@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_AicpAsyncInitializeHandle(void* p0, std::uint32_t p1) {
     using Fn = std::uint32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D614U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D7C4U)));
     return target(p0, p1);
 }
 
-// RVA 0x6D680; ?AicpCreateBindingHandle@@YAKPEAGHPEAPEAX@Z; PDB internal.
+// RVA 0x6D830; ?AicpCreateBindingHandle@@YAKPEAGHPEAPEAX@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_AicpCreateBindingHandle(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::uint32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D680U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D830U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x6D808; ?AicpImpersonatingCrossSession@@YAHXZ; PDB internal.
+// RVA 0x6D9B8; ?AicpImpersonatingCrossSession@@YAHXZ; PDB internal.
 [[nodiscard]] inline std::int32_t global_AicpImpersonatingCrossSession() {
     using Fn = std::int32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D808U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6D9B8U)));
     return target();
 }
 
-// RVA 0x6DDE4; ?GetCrashVerticalPaths@@YAJPEAX00PEAGK1K1K@Z; PDB internal.
+// RVA 0x6DF94; ?GetCrashVerticalPaths@@YAJPEAX00PEAGK1K1K@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_GetCrashVerticalPaths(void* p0, void* p1, void* p2, void* p3, std::uint32_t p4, void* p5, std::uint32_t p6, void* p7, std::uint32_t p8) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t, void*, std::uint32_t, void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DDE4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6DF94U)));
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x6E03C; ?StartCrashVertical@@YAJPEAXPEAPEAXK1@Z; PDB internal.
+// RVA 0x6E1EC; ?StartCrashVertical@@YAJPEAXPEAPEAXK1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StartCrashVertical(void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E03CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E1ECU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x6E400; ?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z; PDB internal.
+// RVA 0x6E5B0; ?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpBuildCreateProcessAttributeList(void* p0, void* p1, void* p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E400U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E5B0U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x6E6F0; ?WerpGetLastError@@YAKXZ; PDB internal.
+// RVA 0x6E8A0; ?WerpGetLastError@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_WerpGetLastError() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E6F0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x6E8A0U)));
     return target();
 }
 

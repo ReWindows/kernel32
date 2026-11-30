@@ -2,9 +2,9 @@
 {"/rva":569416,"/size":0,"/vaddr":6443020360,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
 {"/rva":592768,"/size":0,"/vaddr":6443043712,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
 {"/rva":332272,"/size":96,"/vaddr":6442783216,"@id":"?GetDayOfWeek@YearMonthCalendar@Calendars@Globalization@Windows@@QEBA?AW4DayOfWeek@34@XZ"}
-{"/procedure_size":34,"/rva":449539,"/size":34,"/vaddr":6442900483,"@id":"AicGetPackageActivationTokenForFilePath$filt$0"}
-{"/rva":462612,"/size":1472,"/vaddr":6442913556,"@id":"AslPathWildcardFindFirst"}
-{"/rva":488904,"/size":316,"/vaddr":6442939848,"@id":"AslpFileLargeEnsureLargeFileMapping"}
+{"/procedure_size":34,"/rva":449971,"/size":34,"/vaddr":6442900915,"@id":"AicGetPackageActivationTokenForFilePath$filt$0"}
+{"/rva":463044,"/size":1472,"/vaddr":6442913988,"@id":"AslPathWildcardFindFirst"}
+{"/rva":489336,"/size":316,"/vaddr":6442940280,"@id":"AslpFileLargeEnsureLargeFileMapping"}
 {"/rva":38728,"/size":276,"/vaddr":6442489672,"@id":"BasepSxsCreateResourceStream"}
 {"/rva":321572,"/size":276,"/vaddr":6442772516,"@id":"ConvertPersianDateTimeToSystemTime"}
 {"/rva":129088,"/size":32,"/vaddr":6442580032,"@id":"GetSystemDefaultUILanguageStub"}
@@ -20,4 +20,4 @@
 {"/rva":595600,"/size":0,"/vaddr":6443046544,"@id":"__real@4107d43800000000"}
 {"/rva":595792,"/size":0,"/vaddr":6443046736,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
 {"/rva":141896,"/size":12,"/vaddr":6442592840,"@id":"_wcsicmp"}
-{"/procedure_size":24,"/rva":447354,"/size":24,"/vaddr":6442898298,"@id":"`WerpHeapFree'::`1'::fin$0"}
+{"/procedure_size":24,"/rva":447786,"/size":24,"/vaddr":6442898730,"@id":"`WerpHeapFree'::`1'::fin$0"}

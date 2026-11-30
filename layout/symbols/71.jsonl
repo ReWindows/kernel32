@@ -3,11 +3,11 @@
 {"/rva":547936,"/size":0,"/vaddr":6442998880,"@id":"??_C@_1BM@LELLGBMA@?$AAa?$AAp?$AAp?$AAr?$AAa?$AAi?$AAs?$AAe?$AAr?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":548720,"/size":0,"/vaddr":6442999664,"@id":"??_C@_1CI@JAPAFNLG@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AA?4?$AAS@"}
 {"/rva":229696,"/size":0,"/vaddr":6442680640,"@id":"AllocateUserPhysicalPages"}
-{"/procedure_size":40,"/rva":480019,"/size":40,"/vaddr":6442930963,"@id":"AslpFileGetCrcChecksum$filt$0"}
-{"/procedure_size":40,"/rva":480442,"/size":40,"/vaddr":6442931386,"@id":"AslpFileGetExeWrapper$filt$0"}
+{"/procedure_size":40,"/rva":480451,"/size":40,"/vaddr":6442931395,"@id":"AslpFileGetCrcChecksum$filt$0"}
+{"/procedure_size":40,"/rva":480874,"/size":40,"/vaddr":6442931818,"@id":"AslpFileGetExeWrapper$filt$0"}
 {"/rva":72464,"/size":228,"/vaddr":6442523408,"@id":"AslpFileMappingGetFileKind"}
 {"/rva":266096,"/size":176,"/vaddr":6442717040,"@id":"CreateHardLinkTransactedA"}
-{"/rva":647761,"/size":0,"/vaddr":6443098705,"@id":"EncodePointer"}
+{"/rva":647777,"/size":0,"/vaddr":6443098721,"@id":"EncodePointer"}
 {"/rva":143136,"/size":16,"/vaddr":6442594080,"@id":"FileTimeToLocalFileTime"}
 {"/rva":113312,"/size":32,"/vaddr":6442564256,"@id":"FindActCtxSectionGuidStub"}
 {"/rva":145472,"/size":16,"/vaddr":6442596416,"@id":"GetConsoleTitleA"}
@@ -22,7 +22,7 @@
 {"/rva":142352,"/size":16,"/vaddr":6442593296,"@id":"SetProcessInformation"}
 {"/rva":130368,"/size":0,"/vaddr":6442581312,"@id":"SuspendThread"}
 {"/rva":239088,"/size":0,"/vaddr":6442690032,"@id":"Wow64SetThreadContext"}
-{"/rva":681740,"/size":0,"/vaddr":6443132684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":681756,"/size":0,"/vaddr":6443132700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":523848,"/size":0,"/vaddr":6442974792,"@id":"__imp_FillConsoleOutputCharacterW"}
 {"/rva":529656,"/size":0,"/vaddr":6442980600,"@id":"__imp_GetPhysicallyInstalledSystemMemory"}
 {"/rva":527808,"/size":0,"/vaddr":6442978752,"@id":"__imp_GetProcessId"}

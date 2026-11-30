@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":285128,"/size":472,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286388,"/size":308,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475632,"/size":452,"@id":"AslFileMappingGetFileKindDetail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476064,"/size":452,"@id":"AslFileMappingGetFileKindDetail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142480,"/size":16,"@id":"CancelWaitableTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131040,"/size":32,"@id":"FindActCtxSectionStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":128,"@id":"FindActCtxSectionStringWWorker"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":143488,"/size":16,"@id":"GetDriveTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235168,"/size":32,"@id":"QueryMemoryResourceNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79592,"/size":116,"@id":"SdbpInitializeMatchers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506656,"/size":152,"@id":"SdbpMatchOne"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507088,"/size":152,"@id":"SdbpMatchOne"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144112,"/size":16,"@id":"SetFileInformationByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144176,"/size":16,"@id":"SetFileValidData"}

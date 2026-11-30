@@ -5,11 +5,11 @@
 {"/rva":103216,"/size":32,"/vaddr":6442554160,"@id":"LocalAllocStub"}
 {"/rva":367072,"/size":128,"/vaddr":6442818016,"@id":"OpenJobObjectA"}
 {"/rva":237984,"/size":0,"/vaddr":6442688928,"@id":"SetProcessPreferredUILanguages"}
-{"/rva":675132,"/size":0,"/vaddr":6443126076,"@id":"SetThreadDescription"}
+{"/rva":675148,"/size":0,"/vaddr":6443126092,"@id":"SetThreadDescription"}
 {"/rva":131104,"/size":0,"/vaddr":6442582048,"@id":"SetThreadpoolThreadMinimum"}
-{"/rva":677641,"/size":0,"/vaddr":6443128585,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
+{"/rva":677657,"/size":0,"/vaddr":6443128601,"@id":"TzSpecificLocalTimeToSystemTimeEx"}
 {"/rva":268112,"/size":16,"/vaddr":6442719056,"@id":"WerRegisterMemoryBlockWorker"}
-{"/rva":681640,"/size":0,"/vaddr":6443132584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-2"}
+{"/rva":681656,"/size":0,"/vaddr":6443132600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-2"}
 {"/rva":524224,"/size":0,"/vaddr":6442975168,"@id":"__imp_GetConsoleWindow"}
 {"/rva":525752,"/size":0,"/vaddr":6442976696,"@id":"__imp_GetProcessHeaps"}
 {"/rva":532208,"/size":0,"/vaddr":6442983152,"@id":"__imp_LdrQueryImageFileKeyOption"}

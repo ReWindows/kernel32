@@ -6,11 +6,11 @@
 {"/rva":359888,"/size":116,"/vaddr":6442810832,"@id":"BaseEnumAltDnsFQHostnames"}
 {"/rva":153536,"/size":32,"/vaddr":6442604480,"@id":"CopyFile2Stub"}
 {"/rva":143120,"/size":16,"/vaddr":6442594064,"@id":"DeleteVolumeMountPointW"}
-{"/rva":409712,"/size":361,"/vaddr":6442860656,"@id":"DosPathToSessionPathW"}
+{"/rva":410144,"/size":361,"/vaddr":6442861088,"@id":"DosPathToSessionPathW"}
 {"/rva":128000,"/size":64,"/vaddr":6442578944,"@id":"GetProcessIoCounters"}
 {"/rva":128288,"/size":352,"/vaddr":6442579232,"@id":"GlobalFlags"}
-{"/rva":671421,"/size":0,"/vaddr":6443122365,"@id":"RtlIsEcCode"}
-{"/rva":492128,"/size":116,"/vaddr":6442943072,"@id":"SdbGetBinaryTagData"}
+{"/rva":671437,"/size":0,"/vaddr":6443122381,"@id":"RtlIsEcCode"}
+{"/rva":492560,"/size":116,"/vaddr":6442943504,"@id":"SdbGetBinaryTagData"}
 {"/rva":557056,"/size":0,"/vaddr":6443008000,"@id":"WebBladeDisallowedHashes"}
 {"/rva":529768,"/size":0,"/vaddr":6442980712,"@id":"__imp_ChangeTimerQueueTimer"}
 {"/rva":533312,"/size":0,"/vaddr":6442984256,"@id":"__imp_NtQuerySystemInformation"}

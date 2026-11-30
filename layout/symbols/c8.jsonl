@@ -6,7 +6,7 @@
 {"/rva":233680,"/size":32,"/vaddr":6442684624,"@id":"IsValidNLSVersionStub"}
 {"/rva":111840,"/size":112,"/vaddr":6442562784,"@id":"OpenMutexA"}
 {"/rva":142736,"/size":16,"/vaddr":6442593680,"@id":"OpenMutexW"}
-{"/rva":399120,"/size":1103,"/vaddr":6442850064,"@id":"PrivMoveFileIdentityW"}
+{"/rva":399552,"/size":1103,"/vaddr":6442850496,"@id":"PrivMoveFileIdentityW"}
 {"/rva":235648,"/size":0,"/vaddr":6442686592,"@id":"RegDeleteValueW"}
 {"/rva":145792,"/size":16,"/vaddr":6442596736,"@id":"SetConsoleWindowInfo"}
 {"/rva":147340,"/size":36,"/vaddr":6442598284,"@id":"__GSHandlerCheck"}

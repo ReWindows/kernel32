@@ -8,13 +8,13 @@
 {"/rva":86668,"/size":212,"/vaddr":6442537612,"@id":"BaseDllReadKeywordValue"}
 {"/rva":229888,"/size":0,"/vaddr":6442680832,"@id":"BaseDumpAppcompatCache"}
 {"/rva":37860,"/size":76,"/vaddr":6442488804,"@id":"CptpQuirkInitGlobalOverride"}
-{"/rva":651064,"/size":0,"/vaddr":6443102008,"@id":"GetApplicationUserModelId"}
+{"/rva":651080,"/size":0,"/vaddr":6443102024,"@id":"GetApplicationUserModelId"}
 {"/rva":303568,"/size":128,"/vaddr":6442754512,"@id":"GetCurrencyFormatW"}
-{"/procedure_size":33,"/rva":389958,"/size":33,"/vaddr":6442840902,"@id":"GetNamedPipeClientComputerNameA$fin$0"}
+{"/procedure_size":33,"/rva":390390,"/size":33,"/vaddr":6442841334,"@id":"GetNamedPipeClientComputerNameA$fin$0"}
 {"/rva":140064,"/size":32,"/vaddr":6442591008,"@id":"GetStringTypeExWStub"}
 {"/rva":32832,"/size":32,"/vaddr":6442483776,"@id":"GlobalDeleteAtom"}
-{"/rva":401792,"/size":672,"/vaddr":6442852736,"@id":"Heap32Next"}
-{"/rva":491952,"/size":176,"/vaddr":6442942896,"@id":"InitOnceGetStringTableOffset"}
+{"/rva":402224,"/size":672,"/vaddr":6442853168,"@id":"Heap32Next"}
+{"/rva":492384,"/size":176,"/vaddr":6442943328,"@id":"InitOnceGetStringTableOffset"}
 {"/rva":268384,"/size":96,"/vaddr":6442719328,"@id":"SetTimerQueueTimer"}
 {"/rva":238448,"/size":32,"/vaddr":6442689392,"@id":"UnhandledExceptionFilterStub"}
 {"/rva":326156,"/size":84,"/vaddr":6442777100,"@id":"UpdateHijriDayOfWeek"}

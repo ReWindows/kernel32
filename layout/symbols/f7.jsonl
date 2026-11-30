@@ -5,8 +5,8 @@
 {"/rva":565792,"/size":0,"/vaddr":6443016736,"@id":"??_C@_1GI@PJFADLLG@?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAs?$AAy?$AAs?$AAt?$AAe@"}
 {"/rva":131968,"/size":16,"/vaddr":6442582912,"@id":"?get_NumberOfEras@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":267776,"/size":16,"/vaddr":6442718720,"@id":"ApplicationRecoveryInProgress"}
-{"/rva":468876,"/size":440,"/vaddr":6442919820,"@id":"AslpPathWildcardMakeLeaves"}
-{"/rva":389264,"/size":64,"/vaddr":6442840208,"@id":"BindIoCompletionCallback"}
+{"/rva":469308,"/size":440,"/vaddr":6442920252,"@id":"AslpPathWildcardMakeLeaves"}
+{"/rva":389696,"/size":64,"/vaddr":6442840640,"@id":"BindIoCompletionCallback"}
 {"/rva":230144,"/size":0,"/vaddr":6442681088,"@id":"CheckAllowDecryptedRemoteDestinationPolicy"}
 {"/rva":242640,"/size":129,"/vaddr":6442693584,"@id":"CommConfigDialogA"}
 {"/rva":130560,"/size":32,"/vaddr":6442581504,"@id":"ConnectNamedPipeStub"}
@@ -18,7 +18,7 @@
 {"/rva":235872,"/size":0,"/vaddr":6442686816,"@id":"RegEnumValueA"}
 {"/rva":76908,"/size":112,"/vaddr":6442527852,"@id":"SdbGetNextChild"}
 {"/rva":140240,"/size":32,"/vaddr":6442591184,"@id":"SetProcessAffinityUpdateModeStub"}
-{"/rva":682020,"/size":0,"/vaddr":6443132964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
+{"/rva":682036,"/size":0,"/vaddr":6443132980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-0"}
 {"/rva":525592,"/size":0,"/vaddr":6442976536,"@id":"__imp_CreateHardLinkA"}
 {"/rva":523024,"/size":0,"/vaddr":6442973968,"@id":"__imp_GetUserOverrideWord"}
 {"/rva":526384,"/size":0,"/vaddr":6442977328,"@id":"__imp_LCMapStringEx"}

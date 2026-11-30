@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":229600,"/size":32,"@id":"AddResourceAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229632,"/size":32,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44508,"/size":324,"@id":"BasepSxsCreateStreams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390480,"/size":464,"@id":"CheckForReadOnlyResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390912,"/size":464,"@id":"CheckForReadOnlyResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113184,"/size":128,"@id":"CreateProcessAsUserW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351296,"/size":64,"@id":"GetJamoIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103344,"/size":32,"@id":"GetProcAddress"}

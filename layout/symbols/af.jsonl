@@ -4,7 +4,7 @@
 {"/rva":548016,"/size":0,"/vaddr":6442998960,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":544504,"/size":0,"/vaddr":6442995448,"@id":"??_C@_1BO@LHGDFNDP@?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP?$AAa?$AAt?$AAh?$AAM?$AAo?$AAd?$AAe@"}
 {"/rva":319696,"/size":48,"/vaddr":6442770640,"@id":"?AdjustMonth@PersianCalendar@Calendars@Globalization@Windows@@AEAAHHH@Z"}
-{"/rva":448520,"/size":120,"/vaddr":6442899464,"@id":"?AicpImpersonatingCrossSession@@YAHXZ"}
+{"/rva":448952,"/size":120,"/vaddr":6442899896,"@id":"?AicpImpersonatingCrossSession@@YAHXZ"}
 {"/rva":327712,"/size":752,"/vaddr":6442778656,"@id":"?EquationOfTime@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":37728,"/size":132,"/vaddr":6442488672,"@id":"CompatCacheMapQuirksTable"}
 {"/rva":231184,"/size":32,"/vaddr":6442682128,"@id":"EnumCalendarInfoWStub"}
@@ -12,7 +12,7 @@
 {"/rva":126448,"/size":32,"/vaddr":6442577392,"@id":"GetLocaleInfoWStub"}
 {"/rva":322240,"/size":164,"/vaddr":6442773184,"@id":"GetPersianDaysInMonth"}
 {"/rva":143904,"/size":16,"/vaddr":6442594848,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":663007,"/size":0,"/vaddr":6443113951,"@id":"IsEnclaveTypeSupported"}
+{"/rva":663023,"/size":0,"/vaddr":6443113967,"@id":"IsEnclaveTypeSupported"}
 {"/rva":234352,"/size":32,"/vaddr":6442685296,"@id":"LCMapStringAStub"}
 {"/rva":108288,"/size":0,"/vaddr":6442559232,"@id":"ProcessIdToSessionId"}
 {"/rva":77912,"/size":68,"/vaddr":6442528856,"@id":"SdbpFindLocalDatabaseByPDB"}
@@ -24,4 +24,4 @@
 {"/rva":530120,"/size":0,"/vaddr":6442981064,"@id":"__imp_Wow64DisableWow64FsRedirection"}
 {"/rva":595840,"/size":0,"/vaddr":6443046784,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
 {"/rva":731624,"/size":0,"/vaddr":6443182568,"@id":"g_ExpectedAlgorithm"}
-{"/procedure_size":24,"/rva":423262,"/size":24,"/vaddr":6442874206,"@id":"lstrcatW$filt$0"}
+{"/procedure_size":24,"/rva":423694,"/size":24,"/vaddr":6442874638,"@id":"lstrcatW$filt$0"}

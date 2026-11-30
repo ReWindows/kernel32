@@ -1,11 +1,11 @@
 {"/rva":592088,"/size":0,"/vaddr":6443043032,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding@"}
 {"/rva":579984,"/size":0,"/vaddr":6443030928,"@id":"??_C@_0BP@FBDBOKFK@AslpEnvResolveVars?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":313928,"/size":88,"/vaddr":6442764872,"@id":"AdjustUmAlQuraDays"}
-{"/rva":648895,"/size":0,"/vaddr":6443099839,"@id":"ExitThread"}
-{"/rva":410288,"/size":205,"/vaddr":6442861232,"@id":"FindFirstFileTransactedW"}
+{"/rva":648911,"/size":0,"/vaddr":6443099855,"@id":"ExitThread"}
+{"/rva":410720,"/size":205,"/vaddr":6442861664,"@id":"FindFirstFileTransactedW"}
 {"/rva":143552,"/size":16,"/vaddr":6442594496,"@id":"GetFileAttributesExW"}
 {"/rva":301936,"/size":244,"/vaddr":6442752880,"@id":"SetLocaleInfoA"}
-{"/rva":676657,"/size":0,"/vaddr":6443127601,"@id":"SubmitThreadpoolWork"}
+{"/rva":676673,"/size":0,"/vaddr":6443127617,"@id":"SubmitThreadpoolWork"}
 {"/rva":529752,"/size":0,"/vaddr":6442980696,"@id":"__imp_DeleteTimerQueueTimer"}
 {"/rva":529512,"/size":0,"/vaddr":6442980456,"@id":"__imp_GetComputerNameExW"}
 {"/rva":525664,"/size":0,"/vaddr":6442976608,"@id":"__imp_HeapReAlloc"}

@@ -3,12 +3,12 @@
 {"/rva":562136,"/size":0,"/vaddr":6443013080,"@id":"??_C@_0CJ@BHDOAMKJ@StringCchPrintf?5for?5StoreDirect@"}
 {"/rva":140460,"/size":468,"/vaddr":6442591404,"@id":"CreateThreadpoolIo"}
 {"/rva":218304,"/size":64,"/vaddr":6442669248,"@id":"DebugBreakProcess"}
-{"/rva":662393,"/size":0,"/vaddr":6443113337,"@id":"InstallELAMCertificateInfo"}
+{"/rva":662409,"/size":0,"/vaddr":6443113353,"@id":"InstallELAMCertificateInfo"}
 {"/rva":233968,"/size":0,"/vaddr":6442684912,"@id":"K32GetDeviceDriverFileNameW"}
 {"/rva":554816,"/size":0,"/vaddr":6443005760,"@id":"MUI_ETW_EVENT_NOTIFY_INIT_INFO"}
-{"/rva":398272,"/size":48,"/vaddr":6442849216,"@id":"MoveFileA"}
+{"/rva":398704,"/size":48,"/vaddr":6442849648,"@id":"MoveFileA"}
 {"/rva":302904,"/size":664,"/vaddr":6442753848,"@id":"NumberToHebrewLetter"}
-{"/rva":413248,"/size":32,"/vaddr":6442864192,"@id":"RequestWakeupLatency"}
+{"/rva":413680,"/size":32,"/vaddr":6442864624,"@id":"RequestWakeupLatency"}
 {"/rva":74524,"/size":116,"/vaddr":6442525468,"@id":"SdbReadBinaryTag"}
 {"/rva":237824,"/size":0,"/vaddr":6442688768,"@id":"SetFileApisToANSI"}
 {"/rva":526568,"/size":0,"/vaddr":6442977512,"@id":"__imp_GetFileMUIPath"}

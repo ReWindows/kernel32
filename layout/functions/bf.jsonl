@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":433992,"/size":580,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434424,"/size":580,"@id":"?WerpGetHeaderFromProcess@@YAJPEAXPEAU_WER_PEB_HEADER_BLOCK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291648,"/size":112,"@id":"BeginUpdateResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":48,"@id":"CreateWaitableTimerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153600,"/size":32,"@id":"DisconnectNamedPipe"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344000,"/size":352,"@id":"InitializeSortInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47124,"/size":132,"@id":"LookupSortIdInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143984,"/size":16,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502496,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493720,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502928,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494152,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123440,"/size":176,"@id":"SetThreadAffinityMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268176,"/size":16,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}

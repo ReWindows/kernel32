@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358496,"/size":48,"@id":"GlobalGetAtomNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115508,"/size":188,"@id":"QueryRegValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145520,"/size":16,"@id":"ReadConsoleOutputA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425408,"/size":96,"@id":"RegisterConsoleOS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425840,"/size":96,"@id":"RegisterConsoleOS2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":64,"@id":"SetProcessDEPPolicy"}

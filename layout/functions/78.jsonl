@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125280,"/size":32,"@id":"CreateTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26532,"/size":252,"@id":"GetGeoInfoWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312636,"/size":96,"@id":"GetJapaneseEraItems"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430208,"/size":136,"@id":"LZIsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403472,"/size":544,"@id":"QueryDosDeviceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430640,"/size":136,"@id":"LZIsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403904,"/size":544,"@id":"QueryDosDeviceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106468,"/size":156,"@id":"RtlDownlevelGetNtSystemRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147213,"/size":18,"@id":"__imp_load_RpcAsyncCompleteCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141592,"/size":76,"@id":"__security_init_cookie"}

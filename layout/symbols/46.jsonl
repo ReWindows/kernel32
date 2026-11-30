@@ -3,13 +3,13 @@
 {"/rva":589688,"/size":0,"/vaddr":6443040632,"@id":"??_C@_0BM@KJPBCINA@SdbGetPathSystemSdb?5failed?4@"}
 {"/rva":546120,"/size":0,"/vaddr":6442997064,"@id":"??_C@_1CC@EICOCLMM@?$AA?$FL?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?5?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
 {"/rva":545072,"/size":0,"/vaddr":6442996016,"@id":"??_C@_1GK@NIBGBKLB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":640437,"/size":0,"/vaddr":6443091381,"@id":"AppPolicyGetProcessTerminationMethod"}
+{"/rva":640453,"/size":0,"/vaddr":6443091397,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/rva":732192,"/size":0,"/vaddr":6443183136,"@id":"BaseCSDVersion"}
-{"/rva":454736,"/size":16,"/vaddr":6442905680,"@id":"BaseCheckAppcompatCacheExWorker"}
+{"/rva":455168,"/size":16,"/vaddr":6442906112,"@id":"BaseCheckAppcompatCacheExWorker"}
 {"/rva":221440,"/size":272,"/vaddr":6442672384,"@id":"DuplicateEncryptionInfoFileExt"}
 {"/rva":222064,"/size":0,"/vaddr":6442673008,"@id":"EnumSystemFirmwareTables"}
-{"/rva":425248,"/size":112,"/vaddr":6442876192,"@id":"GetConsoleNlsMode"}
-{"/rva":390000,"/size":400,"/vaddr":6442840944,"@id":"GetNamedPipeHandleStateA"}
+{"/rva":425680,"/size":112,"/vaddr":6442876624,"@id":"GetConsoleNlsMode"}
+{"/rva":390432,"/size":400,"/vaddr":6442841376,"@id":"GetNamedPipeHandleStateA"}
 {"/rva":124336,"/size":176,"/vaddr":6442575280,"@id":"GetPrivateProfileSectionW"}
 {"/rva":143840,"/size":16,"/vaddr":6442594784,"@id":"GetVolumeInformationA"}
 {"/rva":154064,"/size":0,"/vaddr":6442605008,"@id":"LocalLock"}
@@ -17,7 +17,7 @@
 {"/rva":29512,"/size":68,"/vaddr":6442480456,"@id":"SkipPathTypeIndicator_U"}
 {"/rva":112560,"/size":32,"/vaddr":6442563504,"@id":"VirtualUnlockStub"}
 {"/rva":129376,"/size":0,"/vaddr":6442580320,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/procedure_size":54,"/rva":444539,"/size":54,"/vaddr":6442895483,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
+{"/procedure_size":54,"/rva":444971,"/size":54,"/vaddr":6442895915,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
 {"/rva":527232,"/size":0,"/vaddr":6442978176,"@id":"__imp_ClosePrivateNamespace"}
 {"/rva":524736,"/size":0,"/vaddr":6442975680,"@id":"__imp_ConvertThreadToFiberEx"}
 {"/rva":532272,"/size":0,"/vaddr":6442983216,"@id":"__imp_NtEnumerateValueKey"}

@@ -5,7 +5,7 @@
 {"/rva":229600,"/size":0,"/vaddr":6442680544,"@id":"AddResourceAttributeAce"}
 {"/rva":229632,"/size":0,"/vaddr":6442680576,"@id":"AddScopedPolicyIDAce"}
 {"/rva":44508,"/size":324,"/vaddr":6442495452,"@id":"BasepSxsCreateStreams"}
-{"/rva":390480,"/size":464,"/vaddr":6442841424,"@id":"CheckForReadOnlyResource"}
+{"/rva":390912,"/size":464,"/vaddr":6442841856,"@id":"CheckForReadOnlyResource"}
 {"/rva":113184,"/size":0,"/vaddr":6442564128,"@id":"CreateProcessAsUserW"}
 {"/rva":351296,"/size":64,"/vaddr":6442802240,"@id":"GetJamoIndex"}
 {"/rva":103344,"/size":0,"/vaddr":6442554288,"@id":"GetProcAddress"}
