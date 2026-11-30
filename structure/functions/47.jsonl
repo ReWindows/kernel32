@@ -1,1 +1,12 @@
-{"@id":"GetPackagePathByFullName","symbol_ids":["GetPackagePathByFullName","GetPackagePathByFullName_Forwarder"]}
+{"@id":"BaseDllReadWriteIniFile","symbol_ids":["BaseDllReadWriteIniFile"]}
+{"@id":"DebugActiveProcess","symbol_ids":["DebugActiveProcess","DebugActiveProcessStub"]}
+{"@id":"EnumerateLocalComputerNamesW","symbol_ids":["EnumerateLocalComputerNamesW"]}
+{"@id":"Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback","symbol_ids":["Feature_CompatPreallocatedVelocity55922068__private_IsEnabledFallback"]}
+{"@id":"FreeEnvironmentStringsW","symbol_ids":["FreeEnvironmentStringsW","FreeEnvironmentStringsWStub"]}
+{"@id":"GetCurrentConsoleFont","symbol_ids":["GetCurrentConsoleFont"]}
+{"@id":"GetModuleHandleW","symbol_ids":["GetModuleHandleW","GetModuleHandleWStub"]}
+{"@id":"InitAtomTable","symbol_ids":["InitAtomTable"]}
+{"@id":"IsValidGregorianDateTime","symbol_ids":["IsValidGregorianDateTime"]}
+{"@id":"OpenFileMappingW","symbol_ids":["OpenFileMappingW","OpenFileMappingWStub"]}
+{"@id":"ReadConsoleOutputW","symbol_ids":["ReadConsoleOutputW"]}
+{"@id":"VerLanguageNameW","symbol_ids":["VerLanguageNameW","VerLanguageNameWStub"]}
