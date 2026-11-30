@@ -1,6 +1,6 @@
 {"/rva":611800,"/size":0,"/vaddr":6443062744,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
 {"/rva":613832,"/size":0,"/vaddr":6443064776,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
-{"/rva":662228,"/size":0,"/vaddr":6443113172,"@id":"AppXGetOSMaxVersionTested"}
+{"/rva":662244,"/size":0,"/vaddr":6443113188,"@id":"AppXGetOSMaxVersionTested"}
 {"/procedure_size":97,"/rva":90776,"/size":97,"/vaddr":6442541720,"@id":"CheckSetupOrOobeSupport"}
 {"/rva":325304,"/size":76,"/vaddr":6442776248,"@id":"ConvertGregBasedToGregDateTime"}
 {"/procedure_size":59,"/rva":404512,"/size":59,"/vaddr":6442855456,"@id":"CreateFileTransactedW$fin$0"}
@@ -10,7 +10,7 @@
 {"/rva":100400,"/size":0,"/vaddr":6442551344,"@id":"FlsAlloc"}
 {"/rva":134592,"/size":16,"/vaddr":6442585536,"@id":"GetConsoleCommandHistoryW"}
 {"/rva":316448,"/size":92,"/vaddr":6442767392,"@id":"GetUmAlQuraDate"}
-{"/rva":569280,"/size":0,"/vaddr":6443020224,"@id":"IllegalMask"}
+{"/rva":569264,"/size":0,"/vaddr":6443020208,"@id":"IllegalMask"}
 {"/rva":537984,"/size":0,"/vaddr":6442988928,"@id":"__imp_CreateFile2"}
 {"/rva":537856,"/size":0,"/vaddr":6442988800,"@id":"__imp_GetFileAttributesA"}
 {"/rva":543728,"/size":0,"/vaddr":6442994672,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}

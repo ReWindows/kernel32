@@ -3,7 +3,7 @@
 {"/rva":595680,"/size":0,"/vaddr":6443046624,"@id":"??_C@_0BM@DFKMNOKK@AslDoesDirectoryExistNtPath@"}
 {"/rva":596344,"/size":0,"/vaddr":6443047288,"@id":"??_C@_0BN@BPIAEPDK@Failed?5to?5get?5full?5path?5?$FL?$CFx?$FN@"}
 {"/rva":592056,"/size":0,"/vaddr":6443043000,"@id":"??_C@_0CM@GHDKILGC@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCb@"}
-{"/rva":610872,"/size":0,"/vaddr":6443061816,"@id":"??_C@_0DC@PFAPBPOE@SdbFileDetails?5missing?5function@"}
+{"/rva":610784,"/size":0,"/vaddr":6443061728,"@id":"??_C@_0DC@PFAPBPOE@SdbFileDetails?5missing?5function@"}
 {"/rva":576120,"/size":0,"/vaddr":6443027064,"@id":"??_C@_1BK@KPGJEHOP@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAD?$AAi?$AAa?$AAl?$AAo?$AAg@"}
 {"/rva":579120,"/size":0,"/vaddr":6443030064,"@id":"??_C@_1CO@FPKJGHPA@?$AAM?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAl?$AAe?$AAa@"}
 {"/rva":44164,"/size":120,"/vaddr":6442495108,"@id":"AslPackageAliasGetSize"}
@@ -14,7 +14,7 @@
 {"/rva":131072,"/size":16,"/vaddr":6442582016,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/rva":82976,"/size":336,"/vaddr":6442533920,"@id":"Process32NextW"}
 {"/rva":243456,"/size":32,"/vaddr":6442694400,"@id":"PssWalkMarkerSeekToBeginningStub"}
-{"/rva":703956,"/size":0,"/vaddr":6443154900,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":703972,"/size":0,"/vaddr":6443154916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":752048,"/size":0,"/vaddr":6443202992,"@id":"__hmod__ext_ms_win_oobe_query_l1_1_0_dll"}
 {"/rva":540632,"/size":0,"/vaddr":6442991576,"@id":"__imp_CreateProcessA"}
 {"/rva":537080,"/size":0,"/vaddr":6442988024,"@id":"__imp_DebugBreak"}
@@ -22,4 +22,4 @@
 {"/rva":540560,"/size":0,"/vaddr":6442991504,"@id":"__imp_SwitchToThread"}
 {"/rva":543792,"/size":0,"/vaddr":6442994736,"@id":"__imp_TpAllocTimer"}
 {"/rva":541872,"/size":0,"/vaddr":6442992816,"@id":"__imp_WaitForMultipleObjectsEx"}
-{"/rva":615992,"/size":0,"/vaddr":6443066936,"@id":"__real@4046a66666666666"}
+{"/rva":616008,"/size":0,"/vaddr":6443066952,"@id":"__real@4046a66666666666"}

@@ -13,9 +13,9 @@
 {"/procedure_size":36,"/rva":232106,"/size":36,"/vaddr":6442683050,"@id":"LocalHandle$fin$1"}
 {"/rva":577696,"/size":0,"/vaddr":6443028640,"@id":"ManifestDefaultName"}
 {"/rva":5840,"/size":320,"/vaddr":6442456784,"@id":"Module32FirstW"}
-{"/rva":704996,"/size":0,"/vaddr":6443155940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":705012,"/size":0,"/vaddr":6443155956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":535616,"/size":0,"/vaddr":6442986560,"@id":"__imp_Internal_EnumDateFormats"}
 {"/rva":541088,"/size":0,"/vaddr":6442992032,"@id":"__imp_K32GetWsChangesEx"}
 {"/rva":536896,"/size":0,"/vaddr":6442987840,"@id":"__imp_SetConsoleHistoryInfo"}
-{"/rva":616352,"/size":0,"/vaddr":6443067296,"@id":"__real@406e5ccccccccccd"}
-{"/rva":616616,"/size":0,"/vaddr":6443067560,"@id":"__real@40ae660000000000"}
+{"/rva":616368,"/size":0,"/vaddr":6443067312,"@id":"__real@406e5ccccccccccd"}
+{"/rva":616632,"/size":0,"/vaddr":6443067576,"@id":"__real@40ae660000000000"}

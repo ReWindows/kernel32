@@ -5,14 +5,14 @@
 {"/rva":53256,"/size":280,"/vaddr":6442504200,"@id":"BaseDllFindKeyword"}
 {"/rva":328296,"/size":92,"/vaddr":6442779240,"@id":"ConvertSystemTimeToUmAlQuraDateTime"}
 {"/rva":26864,"/size":1540,"/vaddr":6442477808,"@id":"CreateActCtxWWorker"}
-{"/rva":668709,"/size":0,"/vaddr":6443119653,"@id":"DecodeSystemPointer"}
+{"/rva":668725,"/size":0,"/vaddr":6443119669,"@id":"DecodeSystemPointer"}
 {"/rva":240192,"/size":32,"/vaddr":6442691136,"@id":"EnumDateFormatsExExStub"}
 {"/rva":240608,"/size":32,"/vaddr":6442691552,"@id":"EnumSystemLocalesExStub"}
 {"/rva":25696,"/size":812,"/vaddr":6442476640,"@id":"GetComputerNameW"}
 {"/rva":133840,"/size":16,"/vaddr":6442584784,"@id":"GetConsoleScreenBufferInfo"}
 {"/rva":102848,"/size":0,"/vaddr":6442553792,"@id":"GetVersion"}
 {"/rva":154816,"/size":0,"/vaddr":6442605760,"@id":"GetWindowsDirectoryA"}
-{"/rva":686732,"/size":0,"/vaddr":6443137676,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
+{"/rva":686748,"/size":0,"/vaddr":6443137692,"@id":"LeaveCriticalSectionWhenCallbackReturns"}
 {"/rva":104800,"/size":32,"/vaddr":6442555744,"@id":"LocalSizeStub"}
 {"/rva":157040,"/size":48,"/vaddr":6442607984,"@id":"MoveFileExA"}
 {"/rva":314932,"/size":352,"/vaddr":6442765876,"@id":"NlsAnsiToUnicode"}
@@ -20,7 +20,7 @@
 {"/rva":155584,"/size":32,"/vaddr":6442606528,"@id":"RegOpenKeyExAStub"}
 {"/rva":518020,"/size":348,"/vaddr":6442968964,"@id":"SdbpInitializeSearchDBContext"}
 {"/rva":103872,"/size":32,"/vaddr":6442554816,"@id":"SetPriorityClassStub"}
-{"/rva":696775,"/size":0,"/vaddr":6443147719,"@id":"SetProcessDynamicEHContinuationTargets"}
+{"/rva":696791,"/size":0,"/vaddr":6443147735,"@id":"SetProcessDynamicEHContinuationTargets"}
 {"/rva":102400,"/size":0,"/vaddr":6442553344,"@id":"SetProcessShutdownParameters"}
 {"/rva":273888,"/size":128,"/vaddr":6442724832,"@id":"SetTapePosition"}
 {"/rva":754256,"/size":0,"/vaddr":6443205200,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUoryUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcache"}
@@ -30,5 +30,5 @@
 {"/rva":541040,"/size":0,"/vaddr":6442991984,"@id":"__imp_K32GetDeviceDriverBaseNameW"}
 {"/rva":543600,"/size":0,"/vaddr":6442994544,"@id":"__imp_NtUnmapViewOfSection"}
 {"/rva":544032,"/size":0,"/vaddr":6442994976,"@id":"__imp_RtlInitUnicodeStringEx"}
-{"/rva":615968,"/size":0,"/vaddr":6443066912,"@id":"__real@4042800000000000"}
+{"/rva":615984,"/size":0,"/vaddr":6443066928,"@id":"__real@4042800000000000"}
 {"/rva":753208,"/size":0,"/vaddr":6443204152,"@id":"gpTermsrvBuildSysIniPath"}

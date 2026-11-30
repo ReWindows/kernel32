@@ -18,8 +18,8 @@
 {"/rva":426496,"/size":304,"/vaddr":6442877440,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/rva":276160,"/size":16,"/vaddr":6442727104,"@id":"WerpNotifyLoadStringResourceWorker"}
 {"/rva":4560,"/size":32,"/vaddr":6442455504,"@id":"WriteProcessMemoryStub"}
-{"/rva":705676,"/size":0,"/vaddr":6443156620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":703916,"/size":0,"/vaddr":6443154860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":705692,"/size":0,"/vaddr":6443156636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":703932,"/size":0,"/vaddr":6443154876,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":536736,"/size":0,"/vaddr":6442987680,"@id":"__imp_GetConsoleCommandHistoryLengthA"}
 {"/rva":540224,"/size":0,"/vaddr":6442991168,"@id":"__imp_NeedCurrentDirectoryForExePathW"}
 {"/rva":782384,"/size":0,"/vaddr":6443233328,"@id":"__imp_RpcBindingFromStringBindingW"}

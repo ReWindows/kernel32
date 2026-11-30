@@ -13,4 +13,4 @@
 {"/rva":68832,"/size":32,"/vaddr":6442519776,"@id":"WideCharToMultiByteStub"}
 {"/rva":539760,"/size":0,"/vaddr":6442990704,"@id":"__imp_AllocateUserPhysicalPages"}
 {"/rva":538032,"/size":0,"/vaddr":6442988976,"@id":"__imp_FindNextFileNameW"}
-{"/rva":615832,"/size":0,"/vaddr":6443066776,"@id":"__real@4028000000000000"}
+{"/rva":615848,"/size":0,"/vaddr":6443066792,"@id":"__real@4028000000000000"}

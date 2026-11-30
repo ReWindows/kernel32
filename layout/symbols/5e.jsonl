@@ -12,7 +12,7 @@
 {"/rva":132800,"/size":16,"/vaddr":6442583744,"@id":"GetCalendarInfoEx"}
 {"/rva":307616,"/size":252,"/vaddr":6442758560,"@id":"GetCalendarWeekNumber"}
 {"/procedure_size":29,"/rva":411779,"/size":29,"/vaddr":6442862723,"@id":"MoveFileTransactedW$fin$0"}
-{"/rva":688263,"/size":0,"/vaddr":6443139207,"@id":"OpenPackageInfoByFullName"}
+{"/rva":688279,"/size":0,"/vaddr":6443139223,"@id":"OpenPackageInfoByFullName"}
 {"/rva":244928,"/size":0,"/vaddr":6442695872,"@id":"RegQueryValueExA"}
 {"/rva":87056,"/size":0,"/vaddr":6442538000,"@id":"RtlLookupFunctionEntry#1"}
 {"/rva":61464,"/size":136,"/vaddr":6442512408,"@id":"SdbpGetNextTagId"}

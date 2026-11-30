@@ -1,6 +1,6 @@
 {"/rva":613168,"/size":0,"/vaddr":6443064112,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type@"}
 {"/rva":590760,"/size":0,"/vaddr":6443041704,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
-{"/rva":614112,"/size":0,"/vaddr":6443065056,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
+{"/rva":614160,"/size":0,"/vaddr":6443065104,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
 {"/rva":346320,"/size":96,"/vaddr":6442797264,"@id":"?GetDayOfWeek@YearMonthCalendar@Calendars@Globalization@Windows@@QEBA?AW4DayOfWeek@34@XZ"}
 {"/procedure_size":34,"/rva":462575,"/size":34,"/vaddr":6442913519,"@id":"AicGetPackageActivationTokenForFilePath$filt$0"}
 {"/rva":474820,"/size":1480,"/vaddr":6442925764,"@id":"AslPathWildcardFindFirst"}
@@ -18,7 +18,7 @@
 {"/rva":537528,"/size":0,"/vaddr":6442988472,"@id":"__imp_FindFirstFileW"}
 {"/rva":542696,"/size":0,"/vaddr":6442993640,"@id":"__imp_GetApplicationRecoveryCallback"}
 {"/rva":545488,"/size":0,"/vaddr":6442996432,"@id":"__imp_NtQueryTimerResolution"}
-{"/rva":616936,"/size":0,"/vaddr":6443067880,"@id":"__real@4107d43800000000"}
-{"/rva":617136,"/size":0,"/vaddr":6443068080,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
+{"/rva":616952,"/size":0,"/vaddr":6443067896,"@id":"__real@4107d43800000000"}
+{"/rva":617152,"/size":0,"/vaddr":6443068096,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
 {"/rva":130296,"/size":12,"/vaddr":6442581240,"@id":"_wcsicmp"}
 {"/procedure_size":24,"/rva":461709,"/size":24,"/vaddr":6442912653,"@id":"`WerpHeapFree'::`1'::fin$0"}

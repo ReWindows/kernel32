@@ -3,7 +3,7 @@
 {"/rva":133376,"/size":16,"/vaddr":6442584320,"@id":"AllocConsole"}
 {"/rva":396164,"/size":460,"/vaddr":6442847108,"@id":"BaseDllWriteVariableValue"}
 {"/rva":239760,"/size":0,"/vaddr":6442690704,"@id":"CreateRemoteThread"}
-{"/rva":668992,"/size":0,"/vaddr":6443119936,"@id":"DeleteProcThreadAttributeList"}
+{"/rva":669008,"/size":0,"/vaddr":6443119952,"@id":"DeleteProcThreadAttributeList"}
 {"/rva":70844,"/size":348,"/vaddr":6442521788,"@id":"FindLFNorSFN_U"}
 {"/rva":240864,"/size":32,"/vaddr":6442691808,"@id":"GetAppContainerAceStub"}
 {"/rva":437408,"/size":128,"/vaddr":6442888352,"@id":"GetConsoleHardwareState"}
@@ -16,7 +16,7 @@
 {"/rva":246016,"/size":0,"/vaddr":6442696960,"@id":"SetLocalTime"}
 {"/rva":439616,"/size":48,"/vaddr":6442890560,"@id":"UnregisterConsoleIME"}
 {"/rva":99872,"/size":32,"/vaddr":6442550816,"@id":"UnregisterWaitExStub"}
-{"/rva":705036,"/size":0,"/vaddr":6443155980,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
+{"/rva":705052,"/size":0,"/vaddr":6443155996,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
 {"/rva":9712,"/size":80,"/vaddr":6442460656,"@id":"__delayLoadHelper2"}
 {"/rva":540672,"/size":0,"/vaddr":6442991616,"@id":"__imp_FlushInstructionCache"}
 {"/rva":539128,"/size":0,"/vaddr":6442990072,"@id":"__imp_IsNLSDefinedString"}

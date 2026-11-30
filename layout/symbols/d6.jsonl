@@ -26,7 +26,7 @@
 {"/rva":536232,"/size":0,"/vaddr":6442987176,"@id":"__imp_SetConsoleMode"}
 {"/rva":536912,"/size":0,"/vaddr":6442987856,"@id":"__imp_SetConsoleNumberOfCommandsW"}
 {"/rva":545832,"/size":0,"/vaddr":6442996776,"@id":"__imp_ZwMapViewOfSection"}
-{"/rva":616968,"/size":0,"/vaddr":6443067912,"@id":"__real@418392cd00000000"}
+{"/rva":616984,"/size":0,"/vaddr":6443067928,"@id":"__real@418392cd00000000"}
 {"/rva":379684,"/size":12,"/vaddr":6442830628,"@id":"_tlgDefineProvider_annotation__Tlgg_hNTVDMProviderProv"}
 {"/rva":536032,"/size":0,"/vaddr":6442986976,"@id":"api-ms-win-core-appcompat-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":542928,"/size":0,"/vaddr":6442993872,"@id":"api-ms-win-core-wow64-l1-1-3_NULL_THUNK_DATA"}
