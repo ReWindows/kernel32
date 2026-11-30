@@ -3,7 +3,7 @@
 What `kernel32` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-85 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+86 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -128,3 +128,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `2090605000-E5E9EEFD6D805F163D5C9C500712ECC1-1` | Windows 10.0.17763.292 | 3 |
 | `2850281592-3B92DED9912D874A2BD08735BC0199A3-1` | Windows 10.0.17763.437 | 3 |
 | `621413926-07EFA0465AFB4214CBD5328B0B5ED084-1` | Windows 10.0.17763.439 | 3 |
+| `1634764121-DFB18E846C0774FE7B6FC26CF31D85A2-1` | Windows 10.0.17763.1131 | 3 |

@@ -1,13 +1,1 @@
-{"@id":"?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z","symbol_ids":["?WerpValidatePebHeader@@YAJPEAU_WER_PEB_HEADER_BLOCK@@@Z","WerpValidatePebHeader"]}
-{"@id":"AslGuidToString","symbol_ids":["AslGuidToString"]}
-{"@id":"BaseCreateThreadPoolThread$fin$0","symbol_ids":["BaseCreateThreadPoolThread$fin$0"]}
-{"@id":"CreateThreadpoolIo#1","symbol_ids":["CreateThreadpoolIo"]}
-{"@id":"FileTimeToSystemTime","symbol_ids":["FileTimeToSystemTime"]}
-{"@id":"FindFirstVolumeW","symbol_ids":["FindFirstVolumeW"]}
-{"@id":"FreeBuffer","symbol_ids":["FreeBuffer"]}
-{"@id":"FreeResource","symbol_ids":["FreeResource","FreeResourceStub"]}
-{"@id":"GetSystemRegistryQuota","symbol_ids":["GetSystemRegistryQuota"]}
-{"@id":"InternalAddAtom$fin$1","symbol_ids":["InternalAddAtom$fin$1"]}
-{"@id":"SetThreadContext","symbol_ids":["SetThreadContext","SetThreadContextStub"]}
-{"@id":"WaitForDebugEvent","symbol_ids":["WaitForDebugEvent","WaitForDebugEventStub"]}
-{"@id":"_hwrite","symbol_ids":["_hwrite","_lwrite"]}
+{"@id":"WerpNotifyUseStringResourceWorker","symbol_ids":["WerpNotifyUseStringResourceWorker","WerpNotifyUseStringResourceWorker_Forwarder"]}

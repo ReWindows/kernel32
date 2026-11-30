@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":316992,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":16,"@id":"CreateSemaphoreExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282928,"/size":16,"@id":"EnumSystemLanguageGroupsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375664,"/size":96,"@id":"GetFileAttributesTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105680,"/size":12,"@id":"GetSystemDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120384,"/size":124,"@id":"PowerCreateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225680,"/size":32,"@id":"RtlCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16288,"/size":288,"@id":"AppPolicyGetShowDeveloperDiagnostic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9472,"/size":272,"@id":"VerifyPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28041,"/size":18,"@id":"__imp_load_GetCurrentApplicationUserModelId"}

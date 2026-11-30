@@ -1,11 +1,2 @@
-{"@id":"BaseGetVdmLuid","symbol_ids":["BaseGetVdmLuid"]}
-{"@id":"BaseUpdateAppcompatCacheWorker","symbol_ids":["BaseUpdateAppcompatCacheWorker"]}
-{"@id":"BasepGetComputerNameFromNtPath","symbol_ids":["BasepGetComputerNameFromNtPath"]}
-{"@id":"CreateThreadpool","symbol_ids":["CreateThreadpool","CreateThreadpoolStub"]}
-{"@id":"EnumResourceLanguagesExW","symbol_ids":["EnumResourceLanguagesExW","EnumResourceLanguagesExWStub"]}
-{"@id":"EnumTimeFormatsW","symbol_ids":["EnumTimeFormatsW","EnumTimeFormatsWStub"]}
-{"@id":"GetHebrewDate","symbol_ids":["GetHebrewDate"]}
-{"@id":"IsValidUmAlQuraYear","symbol_ids":["IsValidUmAlQuraYear"]}
-{"@id":"RegisterConsoleVDM","symbol_ids":["RegisterConsoleVDM"]}
-{"@id":"VerifyScripts","symbol_ids":["VerifyScripts","VerifyScriptsStub"]}
-{"@id":"WriteConsoleOutputW","symbol_ids":["WriteConsoleOutputW"]}
+{"@id":"GetCurrentPackageFullName","symbol_ids":["GetCurrentPackageFullName","GetCurrentPackageFullName_Forwarder"]}
+{"@id":"__imp_load_GetCurrentPackageFamilyName","symbol_ids":["__imp_load_GetCurrentPackageFamilyName"]}
