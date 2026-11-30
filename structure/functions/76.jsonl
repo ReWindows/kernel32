@@ -4,7 +4,6 @@
 {"@id":"GetTickCount","symbol_ids":["GetTickCount","GetTickCountKernel32"]}
 {"@id":"OpenSortIdKey","symbol_ids":["OpenSortIdKey"]}
 {"@id":"RegEnumKeyExW","symbol_ids":["RegEnumKeyExW","RegEnumKeyExWStub"]}
-{"@id":"RtlULongLongSub","symbol_ids":["RtlULongLongSub"]}
 {"@id":"RtlUnwindEx","symbol_ids":["RtlUnwindEx","RtlUnwindExStub"]}
 {"@id":"SdbFindNextTag","symbol_ids":["SdbFindNextTag"]}
 {"@id":"VirtualFreeEx","symbol_ids":["VirtualFreeEx","VirtualFreeExStub"]}
