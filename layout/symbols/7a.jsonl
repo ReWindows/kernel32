@@ -1,10 +1,10 @@
-{"/rva":67434,"/size":0,"/vaddr":6442518378,"@id":"DeleteFileW"}
-{"/rva":71290,"/size":0,"/vaddr":6442522234,"@id":"EnumSystemLanguageGroupsW"}
-{"/rva":92589,"/size":0,"/vaddr":6442543533,"@id":"GetProcessAffinityMask"}
-{"/rva":92991,"/size":0,"/vaddr":6442543935,"@id":"GetProcessHeaps"}
-{"/rva":130854,"/size":0,"/vaddr":6442581798,"@id":"SetThreadExecutionState"}
-{"/rva":133581,"/size":0,"/vaddr":6442584525,"@id":"SleepConditionVariableCS"}
-{"/rva":134451,"/size":0,"/vaddr":6442585395,"@id":"TerminateProcess"}
+{"/rva":67454,"/size":0,"/vaddr":6442518398,"@id":"DeleteFileW"}
+{"/rva":71310,"/size":0,"/vaddr":6442522254,"@id":"EnumSystemLanguageGroupsW"}
+{"/rva":92609,"/size":0,"/vaddr":6442543553,"@id":"GetProcessAffinityMask"}
+{"/rva":93011,"/size":0,"/vaddr":6442543955,"@id":"GetProcessHeaps"}
+{"/rva":130986,"/size":0,"/vaddr":6442581930,"@id":"SetThreadExecutionState"}
+{"/rva":133713,"/size":0,"/vaddr":6442584657,"@id":"SleepConditionVariableCS"}
+{"/rva":134583,"/size":0,"/vaddr":6442585527,"@id":"TerminateProcess"}
 {"/rva":29240,"/size":0,"/vaddr":6442480184,"@id":"__imp_LoadLibraryW"}
 {"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"__xi_z"}
 {"/rva":40864,"/size":0,"/vaddr":6442491808,"@id":"ext-ms-win-kernel32-process-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,7 +1,7 @@
-{"/rva":70808,"/size":0,"/vaddr":6442521752,"@id":"EnumSystemCodePagesA"}
-{"/rva":75409,"/size":0,"/vaddr":6442526353,"@id":"FindNextVolumeW"}
+{"/rva":70828,"/size":0,"/vaddr":6442521772,"@id":"EnumSystemCodePagesA"}
+{"/rva":75429,"/size":0,"/vaddr":6442526373,"@id":"FindNextVolumeW"}
 {"/rva":5264,"/size":0,"/vaddr":6442456208,"@id":"GetCurrentPackageFamilyName"}
-{"/rva":88203,"/size":0,"/vaddr":6442539147,"@id":"GetLogicalDriveStringsA"}
-{"/rva":89258,"/size":0,"/vaddr":6442540202,"@id":"GetModuleFileNameW"}
-{"/rva":106764,"/size":0,"/vaddr":6442557708,"@id":"K32EnumDeviceDrivers"}
+{"/rva":88223,"/size":0,"/vaddr":6442539167,"@id":"GetLogicalDriveStringsA"}
+{"/rva":89278,"/size":0,"/vaddr":6442540222,"@id":"GetModuleFileNameW"}
+{"/rva":106896,"/size":0,"/vaddr":6442557840,"@id":"K32EnumDeviceDrivers"}
 {"/rva":29032,"/size":0,"/vaddr":6442479976,"@id":"__imp_ApiSetQueryApiSetPresence"}

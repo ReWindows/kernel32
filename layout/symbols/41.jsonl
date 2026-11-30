@@ -1,7 +1,7 @@
 {"/rva":11120,"/size":304,"/vaddr":6442462064,"@id":"GetCurrentPackageInfo_Forwarder"}
-{"/rva":94504,"/size":0,"/vaddr":6442545448,"@id":"GetProfileStringW"}
-{"/rva":108151,"/size":0,"/vaddr":6442559095,"@id":"K32GetProcessImageFileNameA"}
-{"/rva":118604,"/size":0,"/vaddr":6442569548,"@id":"ReadFileScatter"}
-{"/rva":129671,"/size":0,"/vaddr":6442580615,"@id":"SetProcessPriorityBoost"}
+{"/rva":94524,"/size":0,"/vaddr":6442545468,"@id":"GetProfileStringW"}
+{"/rva":108283,"/size":0,"/vaddr":6442559227,"@id":"K32GetProcessImageFileNameA"}
+{"/rva":118736,"/size":0,"/vaddr":6442569680,"@id":"ReadFileScatter"}
+{"/rva":129803,"/size":0,"/vaddr":6442580747,"@id":"SetProcessPriorityBoost"}
 {"/rva":40444,"/size":0,"/vaddr":6442491388,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_kernel32_localization_l1_1_0_dll"}
 {"/rva":147528,"/size":0,"/vaddr":6442598472,"@id":"__security_cookie_complement"}

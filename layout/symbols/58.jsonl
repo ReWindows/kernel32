@@ -1,8 +1,8 @@
 {"/rva":35008,"/size":0,"/vaddr":6442485952,"@id":"??_C@_0BO@NDLDCFBC@GetUmsSystemThreadInformation@"}
-{"/rva":59988,"/size":0,"/vaddr":6442510932,"@id":"CloseThreadpoolWork"}
-{"/rva":107612,"/size":0,"/vaddr":6442558556,"@id":"K32GetMappedFileNameW"}
-{"/rva":119170,"/size":0,"/vaddr":6442570114,"@id":"RegNotifyChangeKeyValue"}
-{"/rva":127077,"/size":0,"/vaddr":6442578021,"@id":"SetFileCompletionNotificationModes"}
-{"/rva":142034,"/size":0,"/vaddr":6442592978,"@id":"WritePrivateProfileSectionA"}
+{"/rva":60008,"/size":0,"/vaddr":6442510952,"@id":"CloseThreadpoolWork"}
+{"/rva":107744,"/size":0,"/vaddr":6442558688,"@id":"K32GetMappedFileNameW"}
+{"/rva":119302,"/size":0,"/vaddr":6442570246,"@id":"RegNotifyChangeKeyValue"}
+{"/rva":127209,"/size":0,"/vaddr":6442578153,"@id":"SetFileCompletionNotificationModes"}
+{"/rva":142166,"/size":0,"/vaddr":6442593110,"@id":"WritePrivateProfileSectionA"}
 {"/rva":26990,"/size":18,"/vaddr":6442477934,"@id":"__imp_load_GetPackageApplicationIds"}
 {"/rva":27098,"/size":142,"/vaddr":6442478042,"@id":"__imp_load_NotifyUILanguageChange"}

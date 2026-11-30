@@ -1,6 +1,6 @@
 {"/rva":14448,"/size":304,"/vaddr":6442465392,"@id":"AppPolicyGetProcessTerminationMethod_Forwarder"}
-{"/rva":60199,"/size":0,"/vaddr":6442511143,"@id":"CompareStringA"}
-{"/rva":81800,"/size":0,"/vaddr":6442532744,"@id":"GetConsoleOriginalTitleW"}
-{"/rva":85386,"/size":0,"/vaddr":6442536330,"@id":"GetErrorMode"}
+{"/rva":60219,"/size":0,"/vaddr":6442511163,"@id":"CompareStringA"}
+{"/rva":81820,"/size":0,"/vaddr":6442532764,"@id":"GetConsoleOriginalTitleW"}
+{"/rva":85406,"/size":0,"/vaddr":6442536350,"@id":"GetErrorMode"}
 {"/rva":29208,"/size":0,"/vaddr":6442480152,"@id":"__imp_EnumResourceLanguagesExW"}
 {"/rva":27110,"/size":0,"/vaddr":6442478054,"@id":"__tailMerge_ext_ms_win_kernel32_localization_l1_1_0_dll"}

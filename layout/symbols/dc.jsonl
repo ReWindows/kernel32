@@ -1,6 +1,6 @@
-{"/rva":84235,"/size":0,"/vaddr":6442535179,"@id":"GetDiskFreeSpaceExW"}
+{"/rva":84255,"/size":0,"/vaddr":6442535199,"@id":"GetDiskFreeSpaceExW"}
 {"/rva":27324,"/size":0,"/vaddr":6442478268,"@id":"IsWerRegisterRuntimeExceptionModuleWorkerPresent"}
-{"/rva":111583,"/size":0,"/vaddr":6442562527,"@id":"MoveFileWithProgressA"}
-{"/rva":113370,"/size":0,"/vaddr":6442564314,"@id":"OpenWaitableTimerA"}
-{"/rva":139400,"/size":0,"/vaddr":6442590344,"@id":"WerRegisterMemoryBlock"}
+{"/rva":111715,"/size":0,"/vaddr":6442562659,"@id":"MoveFileWithProgressA"}
+{"/rva":113502,"/size":0,"/vaddr":6442564446,"@id":"OpenWaitableTimerA"}
+{"/rva":139532,"/size":0,"/vaddr":6442590476,"@id":"WerRegisterMemoryBlock"}
 {"/rva":156024,"/size":0,"/vaddr":6442606968,"@id":"__imp_WerpNotifyUseStringResourceWorker"}

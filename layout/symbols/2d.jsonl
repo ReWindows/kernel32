@@ -1,7 +1,7 @@
-{"/rva":62389,"/size":0,"/vaddr":6442513333,"@id":"CreateFiberEx"}
-{"/rva":73029,"/size":0,"/vaddr":6442523973,"@id":"FillConsoleOutputAttribute"}
-{"/rva":77463,"/size":0,"/vaddr":6442528407,"@id":"FreeUserPhysicalPages"}
+{"/rva":62409,"/size":0,"/vaddr":6442513353,"@id":"CreateFiberEx"}
+{"/rva":73049,"/size":0,"/vaddr":6442523993,"@id":"FillConsoleOutputAttribute"}
+{"/rva":77483,"/size":0,"/vaddr":6442528427,"@id":"FreeUserPhysicalPages"}
 {"/rva":149432,"/size":0,"/vaddr":6442600376,"@id":"HotPatchSpareGlobal11"}
-{"/rva":120822,"/size":0,"/vaddr":6442571766,"@id":"RemoveDllDirectory"}
+{"/rva":120954,"/size":0,"/vaddr":6442571898,"@id":"RemoveDllDirectory"}
 {"/rva":15872,"/size":256,"/vaddr":6442466816,"@id":"WerpNotifyLoadStringResourceWorker_Forwarder"}
 {"/rva":26684,"/size":18,"/vaddr":6442477628,"@id":"__imp_load_PackageNameAndPublisherIdFromFamilyName"}

@@ -1,7 +1,7 @@
-{"/rva":55714,"/size":0,"/vaddr":6442506658,"@id":"AcquireSRWLockExclusive"}
-{"/rva":59839,"/size":0,"/vaddr":6442510783,"@id":"CloseThreadpoolTimer"}
-{"/rva":67911,"/size":0,"/vaddr":6442518855,"@id":"DeleteVolumeMountPointA"}
-{"/rva":78589,"/size":0,"/vaddr":6442529533,"@id":"GetCPInfo"}
-{"/rva":89404,"/size":0,"/vaddr":6442540348,"@id":"GetModuleHandleExA"}
-{"/rva":109811,"/size":0,"/vaddr":6442560755,"@id":"LocalAlloc"}
-{"/rva":138591,"/size":0,"/vaddr":6442589535,"@id":"WaitNamedPipeW"}
+{"/rva":55734,"/size":0,"/vaddr":6442506678,"@id":"AcquireSRWLockExclusive"}
+{"/rva":59859,"/size":0,"/vaddr":6442510803,"@id":"CloseThreadpoolTimer"}
+{"/rva":67931,"/size":0,"/vaddr":6442518875,"@id":"DeleteVolumeMountPointA"}
+{"/rva":78609,"/size":0,"/vaddr":6442529553,"@id":"GetCPInfo"}
+{"/rva":89424,"/size":0,"/vaddr":6442540368,"@id":"GetModuleHandleExA"}
+{"/rva":109943,"/size":0,"/vaddr":6442560887,"@id":"LocalAlloc"}
+{"/rva":138723,"/size":0,"/vaddr":6442589667,"@id":"WaitNamedPipeW"}
