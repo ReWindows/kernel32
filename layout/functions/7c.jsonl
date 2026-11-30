@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":215888,"/size":16,"@id":"BaseCleanupAppcompatCacheSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344688,"/size":224,"@id":"BasepQueryIoRateControlInformationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290672,"/size":380,"@id":"GetGregorianWeekOfYearFullDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217712,"/size":16,"@id":"GetProcessShutdownParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":16,"@id":"GetThreadUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117344,"/size":16,"@id":"QueryActCtxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399088,"/size":80,"@id":"SetConsoleFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384928,"/size":160,"@id":"SetDllDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133136,"/size":32,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5824,"/size":272,"@id":"GetStagedPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":32,"@id":"__security_check_cookie"}
