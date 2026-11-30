@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":275404,"/size":204,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275420,"/size":204,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423992,"/size":340,"@id":"?PopulateModuleInformation@CMessageMapper@FSPErrorMessages@@AEAAJPEBGKPEAUtagWerpMessageId@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418164,"/size":620,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446124,"/size":216,"@id":"AslpFileGetImageNtHeader"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141488,"/size":16,"@id":"GetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131888,"/size":32,"@id":"GetFirmwareEnvironmentVariableW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363808,"/size":48,"@id":"GetPrivateProfileSectionNamesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286656,"/size":16,"@id":"GetStringTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":16,"@id":"GetStringTypeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311196,"/size":64,"@id":"HijriToAbsolute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304680,"/size":92,"@id":"IsHebrewLeapMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231008,"/size":160,"@id":"LZOpenFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231024,"/size":160,"@id":"LZOpenFileW"}

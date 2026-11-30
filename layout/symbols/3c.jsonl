@@ -7,11 +7,11 @@
 {"/rva":224976,"/size":16,"/vaddr":6442675920,"@id":"GetCompressedFileSizeWStub"}
 {"/rva":84608,"/size":16,"/vaddr":6442535552,"@id":"GetCurrentThread"}
 {"/rva":286672,"/size":560,"/vaddr":6442737616,"@id":"GetTimeFormatAWorker"}
-{"/rva":225616,"/size":16,"/vaddr":6442676560,"@id":"HeapCompactStub"}
-{"/rva":225904,"/size":16,"/vaddr":6442676848,"@id":"K32EnumDeviceDriversStub"}
-{"/rva":218816,"/size":145,"/vaddr":6442669760,"@id":"LocalHandle"}
+{"/rva":225632,"/size":16,"/vaddr":6442676576,"@id":"HeapCompactStub"}
+{"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"K32EnumDeviceDriversStub"}
+{"/rva":218848,"/size":145,"/vaddr":6442669792,"@id":"LocalHandle"}
 {"/rva":404200,"/size":156,"/vaddr":6442855144,"@id":"ReadInBuf"}
 {"/rva":124848,"/size":0,"/vaddr":6442575792,"@id":"SetStdHandle"}
-{"/rva":228704,"/size":0,"/vaddr":6442679648,"@id":"ZombifyActCtx"}
+{"/rva":228720,"/size":0,"/vaddr":6442679664,"@id":"ZombifyActCtx"}
 {"/rva":485912,"/size":0,"/vaddr":6442936856,"@id":"__imp_GetTimeZoneInformationForYear"}
 {"/rva":480128,"/size":0,"/vaddr":6442931072,"@id":"__imp_WriteConsoleW"}

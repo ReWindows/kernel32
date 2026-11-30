@@ -5,11 +5,11 @@
 {"/rva":406956,"/size":268,"/vaddr":6442857900,"@id":"?WerpAddGatherToPEB@@YAJPEAU_WER_GATHER@@@Z"}
 {"/rva":419400,"/size":107,"/vaddr":6442870344,"@id":"?WerpValidateHeapSignature@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/rva":139120,"/size":0,"/vaddr":6442590064,"@id":"BaseDumpAppcompatCacheWorker"}
-{"/rva":280560,"/size":240,"/vaddr":6442731504,"@id":"ConvertCalDateTimeToSystemTime"}
+{"/rva":280576,"/size":240,"/vaddr":6442731520,"@id":"ConvertCalDateTimeToSystemTime"}
 {"/rva":115488,"/size":0,"/vaddr":6442566432,"@id":"IsProcessorFeaturePresent"}
 {"/rva":134824,"/size":436,"/vaddr":6442585768,"@id":"IsThisAVolumeName"}
-{"/rva":226592,"/size":0,"/vaddr":6442677536,"@id":"PssWalkMarkerSeekToBeginning"}
-{"/rva":228096,"/size":16,"/vaddr":6442679040,"@id":"SetEnvironmentStringsWStub"}
+{"/rva":226608,"/size":0,"/vaddr":6442677552,"@id":"PssWalkMarkerSeekToBeginning"}
+{"/rva":228112,"/size":16,"/vaddr":6442679056,"@id":"SetEnvironmentStringsWStub"}
 {"/rva":393308,"/size":1172,"/vaddr":6442844252,"@id":"TermsrvPutSyncTime"}
 {"/rva":66800,"/size":32,"/vaddr":6442517744,"@id":"TermsrvSyncUserIniFileExt"}
 {"/rva":142080,"/size":16,"/vaddr":6442593024,"@id":"UnlockFile"}

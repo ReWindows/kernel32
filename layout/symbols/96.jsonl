@@ -7,7 +7,7 @@
 {"/rva":141472,"/size":16,"/vaddr":6442592416,"@id":"GetFileAttributesExW"}
 {"/rva":287456,"/size":228,"/vaddr":6442738400,"@id":"SetLocaleInfoA"}
 {"/rva":624768,"/size":0,"/vaddr":6443075712,"@id":"SubmitThreadpoolWork"}
-{"/rva":255072,"/size":112,"/vaddr":6442706016,"@id":"WerpStringLookup"}
+{"/rva":255088,"/size":112,"/vaddr":6442706032,"@id":"WerpStringLookup"}
 {"/rva":485824,"/size":0,"/vaddr":6442936768,"@id":"__imp_DeleteTimerQueueTimer"}
 {"/rva":479280,"/size":0,"/vaddr":6442930224,"@id":"__imp_GetCPHashNode"}
 {"/rva":485576,"/size":0,"/vaddr":6442936520,"@id":"__imp_GetComputerNameExW"}

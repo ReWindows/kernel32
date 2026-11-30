@@ -7,7 +7,7 @@
 {"/rva":125920,"/size":16,"/vaddr":6442576864,"@id":"K32EnumProcessModulesStub"}
 {"/rva":617807,"/size":0,"/vaddr":6443068751,"@id":"ReclaimVirtualMemory"}
 {"/rva":56500,"/size":212,"/vaddr":6442507444,"@id":"RtlStringCchCatW"}
-{"/rva":228064,"/size":16,"/vaddr":6442679008,"@id":"SetComputerNameWStub"}
+{"/rva":228080,"/size":16,"/vaddr":6442679024,"@id":"SetComputerNameWStub"}
 {"/rva":142544,"/size":16,"/vaddr":6442593488,"@id":"SetupComm"}
 {"/rva":629952,"/size":0,"/vaddr":6443080896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-datetime-l1-1-1"}
 {"/rva":487224,"/size":0,"/vaddr":6442938168,"@id":"__imp_CsrAllocateCaptureBuffer"}

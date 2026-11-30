@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369424,"/size":48,"@id":"BasepOfShareToWin32Share"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369232,"/size":112,"@id":"CreatePrivateNamespaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344096,"/size":224,"@id":"DnsHostnameToComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227664,"/size":16,"@id":"RegSaveKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398464,"/size":96,"@id":"SetConsoleMenuClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227680,"/size":16,"@id":"RegSaveKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398432,"/size":96,"@id":"SetConsoleMenuClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386352,"/size":192,"@id":"SetFirmwareEnvironmentVariableExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89844,"/size":684,"@id":"ThpProcessToSnap"}

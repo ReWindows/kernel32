@@ -5,9 +5,9 @@
 {"/rva":104376,"/size":184,"/vaddr":6442555320,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/rva":127856,"/size":48,"/vaddr":6442578800,"@id":"CreateThreadpoolCleanupGroupStub"}
 {"/rva":127536,"/size":64,"/vaddr":6442578480,"@id":"CreateThreadpoolStub"}
-{"/rva":248128,"/size":48,"/vaddr":6442699072,"@id":"EnterUmsSchedulingMode"}
-{"/rva":218720,"/size":32,"/vaddr":6442669664,"@id":"GlobalUnfix"}
-{"/rva":230064,"/size":304,"/vaddr":6442681008,"@id":"LZCreateFileW"}
+{"/rva":248144,"/size":48,"/vaddr":6442699088,"@id":"EnterUmsSchedulingMode"}
+{"/rva":218752,"/size":32,"/vaddr":6442669696,"@id":"GlobalUnfix"}
+{"/rva":230080,"/size":304,"/vaddr":6442681024,"@id":"LZCreateFileW"}
 {"/rva":141808,"/size":16,"/vaddr":6442592752,"@id":"LocalFileTimeToFileTime"}
 {"/rva":126880,"/size":16,"/vaddr":6442577824,"@id":"SetHandleCount"}
 {"/rva":113488,"/size":0,"/vaddr":6442564432,"@id":"SetThreadErrorMode"}

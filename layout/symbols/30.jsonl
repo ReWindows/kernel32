@@ -10,7 +10,7 @@
 {"/rva":611538,"/size":0,"/vaddr":6443062482,"@id":"InitializeSListHead"}
 {"/rva":130048,"/size":0,"/vaddr":6442580992,"@id":"IsDBCSLeadByte"}
 {"/rva":7568,"/size":16,"/vaddr":6442458512,"@id":"K32EnumProcessesStub"}
-{"/rva":231792,"/size":180,"/vaddr":6442682736,"@id":"LZSeek"}
+{"/rva":231808,"/size":180,"/vaddr":6442682752,"@id":"LZSeek"}
 {"/rva":91296,"/size":284,"/vaddr":6442542240,"@id":"LoadAppInitDllsImplementation"}
 {"/rva":140128,"/size":6,"/vaddr":6442591072,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/rva":130864,"/size":32,"/vaddr":6442581808,"@id":"TermsrvAppInstallMode"}

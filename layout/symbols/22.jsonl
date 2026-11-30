@@ -8,12 +8,12 @@
 {"/procedure_size":33,"/rva":373494,"/size":33,"/vaddr":6442824438,"@id":"BasepOpenFileForMove$fin$0"}
 {"/rva":367744,"/size":160,"/vaddr":6442818688,"@id":"CreateNamedPipeA"}
 {"/rva":141312,"/size":16,"/vaddr":6442592256,"@id":"FindVolumeClose"}
-{"/procedure_size":147,"/rva":232592,"/size":147,"/vaddr":6442683536,"@id":"GetConfigDialogName"}
+{"/procedure_size":147,"/rva":232608,"/size":147,"/vaddr":6442683552,"@id":"GetConfigDialogName"}
 {"/rva":126192,"/size":16,"/vaddr":6442577136,"@id":"GetNativeSystemInfoStub"}
 {"/rva":128528,"/size":16,"/vaddr":6442579472,"@id":"GetPhysicallyInstalledSystemMemoryStub"}
 {"/rva":123744,"/size":16,"/vaddr":6442574688,"@id":"GetThreadContextStub"}
 {"/rva":124288,"/size":16,"/vaddr":6442575232,"@id":"LoadLibraryExAStub"}
-{"/rva":227776,"/size":0,"/vaddr":6442678720,"@id":"ReplaceFileW"}
+{"/rva":227792,"/size":0,"/vaddr":6442678736,"@id":"ReplaceFileW"}
 {"/rva":389264,"/size":204,"/vaddr":6442840208,"@id":"SetEnvironmentStringsA"}
 {"/rva":506716,"/size":0,"/vaddr":6442957660,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":479640,"/size":0,"/vaddr":6442930584,"@id":"__imp_BaseGetNamedObjectDirectory"}

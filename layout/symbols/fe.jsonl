@@ -5,9 +5,9 @@
 {"/rva":672192,"/size":0,"/vaddr":6443123136,"@id":"BasepBlockedServiceSids"}
 {"/rva":223664,"/size":16,"/vaddr":6442674608,"@id":"CheckAllowDecryptedRemoteDestinationPolicyStub"}
 {"/rva":126576,"/size":16,"/vaddr":6442577520,"@id":"CreatePipeStub"}
-{"/procedure_size":30,"/rva":234426,"/size":30,"/vaddr":6442685370,"@id":"GetFriendlyUi$fin$1"}
+{"/procedure_size":30,"/rva":234442,"/size":30,"/vaddr":6442685386,"@id":"GetFriendlyUi$fin$1"}
 {"/rva":103392,"/size":0,"/vaddr":6442554336,"@id":"GetProcessTimes"}
-{"/rva":286656,"/size":16,"/vaddr":6442737600,"@id":"GetStringTypeExA"}
+{"/rva":225408,"/size":16,"/vaddr":6442676352,"@id":"GetStringTypeExA"}
 {"/rva":112656,"/size":0,"/vaddr":6442563600,"@id":"GetSystemDirectoryA"}
 {"/rva":615670,"/size":0,"/vaddr":6443066614,"@id":"ParseApplicationUserModelId"}
 {"/rva":127456,"/size":0,"/vaddr":6442578400,"@id":"ResolveLocaleName"}

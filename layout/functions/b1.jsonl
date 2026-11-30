@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277608,"/size":472,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277624,"/size":472,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309624,"/size":368,"@id":"AbsoluteToHijri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436620,"/size":200,"@id":"AslStringPatternMatchW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446340,"/size":40,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363632,"/size":176,"@id":"GetPrivateProfileSectionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225520,"/size":16,"@id":"GetThreadPriorityBoost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282572,"/size":244,"@id":"GetWeekOfYearFullDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225536,"/size":16,"@id":"GetThreadPriorityBoost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282588,"/size":244,"@id":"GetWeekOfYearFullDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124928,"/size":16,"@id":"LocalUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458308,"/size":126,"@id":"RtlStringVPrintfWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135260,"/size":468,"@id":"SetVolumeNameForRoot"}

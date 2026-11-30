@@ -1,7 +1,7 @@
 {"/rva":536120,"/size":0,"/vaddr":6442987064,"@id":"??_C@_0BP@MGGGHBBL@AslpFileGetClrVersionAttribute?$AA@"}
 {"/rva":518656,"/size":0,"/vaddr":6442969600,"@id":"??_C@_0EG@JPHIEAAP@WER?1CrashAPI?3?$CFu?3?5ERROR?5Unable?5to@"}
 {"/rva":527200,"/size":0,"/vaddr":6442978144,"@id":"??_C@_0FG@CHPPKDNP@CACHE?3?5Purging?5node?5from?5the?5cac@"}
-{"/rva":273348,"/size":144,"/vaddr":6442724292,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
+{"/rva":273364,"/size":144,"/vaddr":6442724308,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
 {"/rva":24592,"/size":128,"/vaddr":6442475536,"@id":"AdjustCalendarDate"}
 {"/rva":358436,"/size":144,"/vaddr":6442809380,"@id":"BackupWriteReparseData"}
 {"/rva":131056,"/size":48,"/vaddr":6442582000,"@id":"CreateWaitableTimerW"}
@@ -9,14 +9,14 @@
 {"/rva":126720,"/size":0,"/vaddr":6442577664,"@id":"EnumTimeFormatsEx"}
 {"/rva":112928,"/size":96,"/vaddr":6442563872,"@id":"GetActiveProcessorGroupCount"}
 {"/rva":142256,"/size":16,"/vaddr":6442593200,"@id":"GetCalendarInfoEx"}
-{"/rva":282080,"/size":228,"/vaddr":6442733024,"@id":"GetCalendarWeekNumber"}
+{"/rva":282096,"/size":228,"/vaddr":6442733040,"@id":"GetCalendarWeekNumber"}
 {"/procedure_size":24,"/rva":375284,"/size":24,"/vaddr":6442826228,"@id":"MoveFileTransactedW$fin$0"}
 {"/rva":614858,"/size":0,"/vaddr":6443065802,"@id":"OpenPackageInfoByFullName"}
 {"/procedure_size":39,"/rva":121316,"/size":39,"/vaddr":6442572260,"@id":"ReadInterruptTick"}
 {"/rva":136960,"/size":0,"/vaddr":6442587904,"@id":"RegQueryValueExA"}
 {"/rva":120960,"/size":0,"/vaddr":6442571904,"@id":"RtlLookupFunctionEntry#1"}
 {"/rva":59680,"/size":224,"/vaddr":6442510624,"@id":"SdbpGetNextTagId"}
-{"/rva":234464,"/size":110,"/vaddr":6442685408,"@id":"SetDefaultCommConfigA"}
+{"/rva":234480,"/size":110,"/vaddr":6442685424,"@id":"SetDefaultCommConfigA"}
 {"/rva":128320,"/size":48,"/vaddr":6442579264,"@id":"TrySubmitThreadpoolCallbackStub"}
 {"/rva":78164,"/size":208,"/vaddr":6442529108,"@id":"_Kernel32LegacyLib_BaseDllInitialize"}
 {"/rva":482872,"/size":0,"/vaddr":6442933816,"@id":"__imp_NlsUpdateSystemLocale"}

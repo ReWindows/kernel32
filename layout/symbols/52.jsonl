@@ -1,4 +1,4 @@
-{"/rva":268320,"/size":616,"/vaddr":6442719264,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
+{"/rva":268336,"/size":616,"/vaddr":6442719280,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
 {"/rva":508816,"/size":0,"/vaddr":6442959760,"@id":"??_C@_07NDPNILME@XON?$DNOFF?$AA@"}
 {"/rva":543832,"/size":0,"/vaddr":6442994776,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute?$AA@"}
 {"/rva":530344,"/size":0,"/vaddr":6442981288,"@id":"??_C@_0CN@CDMGIAFG@AslPathBuildSignatureForInternet@"}
@@ -12,10 +12,10 @@
 {"/rva":141184,"/size":16,"/vaddr":6442592128,"@id":"FindFirstFileNameW"}
 {"/rva":602939,"/size":0,"/vaddr":6443053883,"@id":"GetCurrentApplicationUserModelId"}
 {"/rva":225024,"/size":16,"/vaddr":6442675968,"@id":"GetDateFormatAStub"}
-{"/procedure_size":24,"/rva":243551,"/size":24,"/vaddr":6442694495,"@id":"GetLongPathNameTransactedA$fin$0"}
+{"/procedure_size":24,"/rva":243567,"/size":24,"/vaddr":6442694511,"@id":"GetLongPathNameTransactedA$fin$0"}
 {"/rva":103008,"/size":0,"/vaddr":6442553952,"@id":"GetSystemDirectoryW#1"}
 {"/rva":126320,"/size":0,"/vaddr":6442577264,"@id":"IsProcessInJob"}
-{"/rva":225984,"/size":16,"/vaddr":6442676928,"@id":"K32GetDeviceDriverBaseNameWStub"}
+{"/rva":226000,"/size":16,"/vaddr":6442676944,"@id":"K32GetDeviceDriverBaseNameWStub"}
 {"/rva":140038,"/size":6,"/vaddr":6442590982,"@id":"NtWaitForSingleObject"}
 {"/rva":59208,"/size":120,"/vaddr":6442510152,"@id":"SdbpReadTagData"}
 {"/rva":112816,"/size":0,"/vaddr":6442563760,"@id":"SetThreadLocale"}

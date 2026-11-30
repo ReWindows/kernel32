@@ -8,11 +8,11 @@
 {"/rva":337744,"/size":88,"/vaddr":6442788688,"@id":"BasepTpIoFinalizationCallback"}
 {"/rva":7648,"/size":16,"/vaddr":6442458592,"@id":"CancelSynchronousIoStub"}
 {"/rva":132224,"/size":16,"/vaddr":6442583168,"@id":"EnumSystemLanguageGroupsWStub"}
-{"/rva":225456,"/size":0,"/vaddr":6442676400,"@id":"GetThreadErrorMode"}
+{"/rva":225472,"/size":0,"/vaddr":6442676416,"@id":"GetThreadErrorMode"}
 {"/rva":378784,"/size":240,"/vaddr":6442829728,"@id":"Process32Next"}
-{"/rva":226496,"/size":0,"/vaddr":6442677440,"@id":"PssDuplicateSnapshot"}
+{"/rva":226512,"/size":0,"/vaddr":6442677456,"@id":"PssDuplicateSnapshot"}
 {"/rva":142928,"/size":16,"/vaddr":6442593872,"@id":"ReadConsoleInputA"}
-{"/rva":227328,"/size":16,"/vaddr":6442678272,"@id":"RegLoadMUIStringWStub"}
+{"/rva":227344,"/size":16,"/vaddr":6442678288,"@id":"RegLoadMUIStringWStub"}
 {"/procedure_size":77,"/rva":102888,"/size":77,"/vaddr":6442553832,"@id":"RtlStringCopyWorkerW"}
 {"/rva":115968,"/size":16,"/vaddr":6442566912,"@id":"RtlUnwindExStub"}
 {"/rva":459616,"/size":656,"/vaddr":6442910560,"@id":"SdbpGetStandardDatabasePath"}

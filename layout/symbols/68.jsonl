@@ -10,11 +10,11 @@
 {"/rva":307600,"/size":260,"/vaddr":6442758544,"@id":"ConvertPersianDateTimeToSystemTime"}
 {"/rva":126352,"/size":16,"/vaddr":6442577296,"@id":"GetSystemDefaultUILanguageStub"}
 {"/rva":97532,"/size":244,"/vaddr":6442548476,"@id":"InstallDetectInternal"}
-{"/rva":226080,"/size":0,"/vaddr":6442677024,"@id":"K32GetModuleFileNameExA"}
-{"/rva":226480,"/size":0,"/vaddr":6442677424,"@id":"PssCaptureSnapshot"}
+{"/rva":226096,"/size":0,"/vaddr":6442677040,"@id":"K32GetModuleFileNameExA"}
+{"/rva":226496,"/size":0,"/vaddr":6442677440,"@id":"PssCaptureSnapshot"}
 {"/rva":128272,"/size":16,"/vaddr":6442579216,"@id":"RegOpenKeyExWStub"}
 {"/rva":141952,"/size":16,"/vaddr":6442592896,"@id":"SetEndOfFile"}
-{"/rva":228128,"/size":16,"/vaddr":6442679072,"@id":"SetFileApisToOEMStub"}
+{"/rva":228144,"/size":16,"/vaddr":6442679088,"@id":"SetFileApisToOEMStub"}
 {"/rva":481416,"/size":0,"/vaddr":6442932360,"@id":"__imp_FindFirstFileW"}
 {"/rva":485976,"/size":0,"/vaddr":6442936920,"@id":"__imp_GetApplicationRecoveryCallback"}
 {"/rva":488880,"/size":0,"/vaddr":6442939824,"@id":"__imp_NtQueryTimerResolution"}

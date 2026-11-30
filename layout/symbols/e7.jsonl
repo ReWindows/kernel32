@@ -20,11 +20,11 @@
 {"/rva":103808,"/size":0,"/vaddr":6442554752,"@id":"OpenProcess"}
 {"/rva":616813,"/size":0,"/vaddr":6443067757,"@id":"QueryProtectedPolicy"}
 {"/rva":136528,"/size":16,"/vaddr":6442587472,"@id":"RegCloseKeyStub"}
-{"/rva":227248,"/size":0,"/vaddr":6442678192,"@id":"RegGetKeySecurity"}
+{"/rva":227264,"/size":0,"/vaddr":6442678208,"@id":"RegGetKeySecurity"}
 {"/rva":140752,"/size":16,"/vaddr":6442591696,"@id":"ReleaseSemaphore"}
 {"/rva":128768,"/size":16,"/vaddr":6442579712,"@id":"SetProcessPriorityBoostStub"}
 {"/rva":116608,"/size":0,"/vaddr":6442567552,"@id":"UnmapViewOfFile"}
-{"/rva":228528,"/size":0,"/vaddr":6442679472,"@id":"WerRegisterCustomMetadata"}
+{"/rva":228544,"/size":0,"/vaddr":6442679488,"@id":"WerRegisterCustomMetadata"}
 {"/rva":479872,"/size":0,"/vaddr":6442930816,"@id":"__imp_BasepAdjustObjectAttributesForPrivateNamespace"}
 {"/rva":485928,"/size":0,"/vaddr":6442936872,"@id":"__imp_GetTimeZoneInformation"}
 {"/rva":487128,"/size":0,"/vaddr":6442938072,"@id":"__imp_RtlExpandEnvironmentStrings_U"}

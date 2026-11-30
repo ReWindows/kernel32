@@ -1,6 +1,6 @@
 {"/rva":537792,"/size":0,"/vaddr":6442988736,"@id":"??_C@_0BK@BHKCJLNO@Can?8t?5get?5the?5name?5string?$AA@"}
 {"/rva":504656,"/size":0,"/vaddr":6442955600,"@id":"??_C@_1BM@ICJKBJCJ@?$AAJ?$AAR?$AA?4?$AAI?$AAn?$AAn?$AAo?$AA?4?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?$AA@"}
-{"/rva":269892,"/size":1600,"/vaddr":6442720836,"@id":"?AddResource@@YAJPEAUMY_STRING@@0GPEAU_UPDATEDATA@@PEAX2K@Z"}
+{"/rva":269908,"/size":1600,"/vaddr":6442720852,"@id":"?AddResource@@YAJPEAUMY_STRING@@0GPEAU_UPDATEDATA@@PEAX2K@Z"}
 {"/rva":223344,"/size":0,"/vaddr":6442674288,"@id":"AddResourceAttributeAce"}
 {"/rva":223360,"/size":0,"/vaddr":6442674304,"@id":"AddScopedPolicyIDAce"}
 {"/rva":37336,"/size":316,"/vaddr":6442488280,"@id":"BasepSxsCreateStreams"}
@@ -10,9 +10,9 @@
 {"/rva":103616,"/size":0,"/vaddr":6442554560,"@id":"GetProcAddress"}
 {"/rva":135728,"/size":16,"/vaddr":6442586672,"@id":"GetSystemTimesStub"}
 {"/rva":125296,"/size":16,"/vaddr":6442576240,"@id":"GetUserDefaultLocaleNameStub"}
-{"/rva":227648,"/size":0,"/vaddr":6442678592,"@id":"RegSaveKeyExA"}
+{"/rva":227664,"/size":0,"/vaddr":6442678608,"@id":"RegSaveKeyExA"}
 {"/rva":61032,"/size":112,"/vaddr":6442511976,"@id":"SdbpGetCurrentOSKind"}
-{"/rva":228272,"/size":0,"/vaddr":6442679216,"@id":"SetThreadGroupAffinity"}
+{"/rva":228288,"/size":0,"/vaddr":6442679232,"@id":"SetThreadGroupAffinity"}
 {"/procedure_size":91,"/rva":425348,"/size":91,"/vaddr":6442876292,"@id":"StringVPrintfWorkerA"}
 {"/rva":488648,"/size":0,"/vaddr":6442939592,"@id":"__imp_LdrFindResource_U"}
 {"/rva":487880,"/size":0,"/vaddr":6442938824,"@id":"__imp_LdrSetDllManifestProber"}

@@ -1,12 +1,12 @@
 {"/rva":311936,"/size":88,"/vaddr":6442762880,"@id":"??$PolynomialSum@PEBNN@CalendricalCalculations@Calendars@Globalization@Windows@@YANPEBN0N@Z"}
 {"/rva":540800,"/size":0,"/vaddr":6442991744,"@id":"??_C@_1BC@INJHFFBP@?$AA?2?$AAC?$AAU?$AAS?$AAT?$AAO?$AAM?$AA?2?$AA?$AA@"}
-{"/rva":242240,"/size":48,"/vaddr":6442693184,"@id":"BaseDestroyVDMEnvironment"}
+{"/rva":242256,"/size":48,"/vaddr":6442693200,"@id":"BaseDestroyVDMEnvironment"}
 {"/procedure_size":32,"/rva":148324,"/size":32,"/vaddr":6442599268,"@id":"BaseDllMapResourceIdA$filt$1"}
 {"/rva":74552,"/size":564,"/vaddr":6442525496,"@id":"BaseDllReadVariableValue"}
 {"/rva":53568,"/size":1128,"/vaddr":6442504512,"@id":"BasepCheckWinSaferRestrictions"}
-{"/rva":243264,"/size":144,"/vaddr":6442694208,"@id":"ExitVDM"}
+{"/rva":243280,"/size":144,"/vaddr":6442694224,"@id":"ExitVDM"}
 {"/rva":141424,"/size":16,"/vaddr":6442592368,"@id":"GetDriveTypeW"}
-{"/rva":225424,"/size":16,"/vaddr":6442676368,"@id":"GetSystemFileCacheSizeStub"}
+{"/rva":225440,"/size":16,"/vaddr":6442676384,"@id":"GetSystemFileCacheSizeStub"}
 {"/rva":111440,"/size":0,"/vaddr":6442562384,"@id":"GetThreadPriority"}
 {"/procedure_size":32,"/rva":148640,"/size":32,"/vaddr":6442599584,"@id":"GlobalLock$filt$0"}
 {"/rva":127632,"/size":8,"/vaddr":6442578576,"@id":"HeapDestroyStub"}

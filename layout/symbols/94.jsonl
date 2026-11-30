@@ -11,7 +11,7 @@
 {"/rva":131136,"/size":16,"/vaddr":6442582080,"@id":"ClosePrivateNamespaceStub"}
 {"/rva":594060,"/size":0,"/vaddr":6443045004,"@id":"CloseThreadpoolCleanupGroup"}
 {"/rva":396472,"/size":168,"/vaddr":6442847416,"@id":"GetConsoleCommandHistoryInternal"}
-{"/rva":228256,"/size":16,"/vaddr":6442679200,"@id":"SetSystemTimeStub"}
+{"/rva":228272,"/size":16,"/vaddr":6442679216,"@id":"SetSystemTimeStub"}
 {"/rva":91024,"/size":224,"/vaddr":6442541968,"@id":"Thread32Next"}
 {"/rva":508000,"/size":0,"/vaddr":6442958944,"@id":"UserLoaderGuid"}
 {"/rva":482272,"/size":0,"/vaddr":6442933216,"@id":"__imp_FindResourceW"}

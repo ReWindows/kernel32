@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141376,"/size":16,"@id":"GetDiskFreeSpaceExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375328,"/size":28,"@id":"MoveFileWithProgressA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372992,"/size":96,"@id":"OpenWaitableTimerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226864,"/size":16,"@id":"RegDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226880,"/size":16,"@id":"RegDeleteValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":16,"@id":"WerRegisterMemoryBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145420,"/size":36,"@id":"wcscmp"}

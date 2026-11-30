@@ -12,12 +12,12 @@
 {"/rva":144068,"/size":72,"/vaddr":6442595012,"@id":"GetMaxJapanYears"}
 {"/rva":130848,"/size":0,"/vaddr":6442581792,"@id":"GetStringTypeExW"}
 {"/rva":91248,"/size":48,"/vaddr":6442542192,"@id":"GetTickCount64Kernel32"}
-{"/rva":225584,"/size":16,"/vaddr":6442676528,"@id":"GetUILanguageInfoStub"}
+{"/rva":225600,"/size":16,"/vaddr":6442676544,"@id":"GetUILanguageInfoStub"}
 {"/rva":104560,"/size":288,"/vaddr":6442555504,"@id":"LocalSize"}
 {"/rva":131008,"/size":0,"/vaddr":6442581952,"@id":"OutputDebugStringA"}
 {"/rva":124320,"/size":16,"/vaddr":6442575264,"@id":"QueueUserAPCStub"}
-{"/rva":227312,"/size":0,"/vaddr":6442678256,"@id":"RegLoadMUIStringA"}
-{"/rva":227840,"/size":0,"/vaddr":6442678784,"@id":"RtlDeleteFunctionTable"}
+{"/rva":227328,"/size":0,"/vaddr":6442678272,"@id":"RegLoadMUIStringA"}
+{"/rva":227856,"/size":0,"/vaddr":6442678800,"@id":"RtlDeleteFunctionTable"}
 {"/rva":97936,"/size":128,"/vaddr":6442548880,"@id":"StringTable"}
 {"/rva":674128,"/size":0,"/vaddr":6443125072,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhdrgxsyzxpUxlmgvcgUoryUlyquivUznwGEUkivxlnkOlyq@SwitchContext"}
 {"/rva":482184,"/size":0,"/vaddr":6442933128,"@id":"__imp_EnumResourceTypesExA"}

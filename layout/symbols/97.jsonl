@@ -1,12 +1,12 @@
 {"/rva":532472,"/size":0,"/vaddr":6442983416,"@id":"??_C@_0CK@IADOKJDF@AslpFileMappingGetFileKind?5faile@"}
-{"/rva":271492,"/size":480,"/vaddr":6442722436,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
+{"/rva":271508,"/size":480,"/vaddr":6442722452,"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"}
 {"/rva":425592,"/size":252,"/vaddr":6442876536,"@id":"?GetCurrentUserSID@CConfig@FSPErrorMessages@@AEAAHPEAU_UNICODE_STRING@@@Z"}
 {"/rva":406768,"/size":68,"/vaddr":6442857712,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":277224,"/size":384,"/vaddr":6442728168,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
+{"/rva":277240,"/size":384,"/vaddr":6442728184,"@id":"?WriteResFile@@YAJPEAXPEAG@Z"}
 {"/rva":674288,"/size":0,"/vaddr":6443125232,"@id":"BaseHeap"}
 {"/procedure_size":32,"/rva":217053,"/size":32,"/vaddr":6442667997,"@id":"BasepCopyEncryption$fin$0"}
 {"/rva":103760,"/size":0,"/vaddr":6442554704,"@id":"FlushInstructionCache"}
-{"/rva":225552,"/size":0,"/vaddr":6442676496,"@id":"GetTimeFormatEx"}
+{"/rva":225568,"/size":0,"/vaddr":6442676512,"@id":"GetTimeFormatEx"}
 {"/rva":91296,"/size":0,"/vaddr":6442542240,"@id":"LoadAppInitDlls"}
 {"/rva":142912,"/size":16,"/vaddr":6442593856,"@id":"ReadConsoleA"}
 {"/rva":131248,"/size":0,"/vaddr":6442582192,"@id":"RegOpenCurrentUser"}

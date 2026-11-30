@@ -5,12 +5,12 @@
 {"/rva":407248,"/size":413,"/vaddr":6442858192,"@id":"?WerpAddRuntimeDllToPEB@@YAJPEAU_WER_RUNTIME_DLL@@PEAH@Z"}
 {"/rva":223584,"/size":0,"/vaddr":6442674528,"@id":"BaseInitAppcompatCacheSupport"}
 {"/rva":381808,"/size":96,"/vaddr":6442832752,"@id":"FindVolumeMountPointClose"}
-{"/rva":225472,"/size":0,"/vaddr":6442676416,"@id":"GetThreadGroupAffinity"}
-{"/rva":226352,"/size":16,"/vaddr":6442677296,"@id":"NeedCurrentDirectoryForExePathWStub"}
+{"/rva":225488,"/size":0,"/vaddr":6442676432,"@id":"GetThreadGroupAffinity"}
+{"/rva":226368,"/size":16,"/vaddr":6442677312,"@id":"NeedCurrentDirectoryForExePathWStub"}
 {"/procedure_size":24,"/rva":372231,"/size":24,"/vaddr":6442823175,"@id":"RemoveDirectoryTransactedW$fin$0"}
 {"/rva":61688,"/size":76,"/vaddr":6442512632,"@id":"SdbCloseDatabaseRead"}
 {"/rva":128544,"/size":16,"/vaddr":6442579488,"@id":"SetCurrentDirectoryWStub"}
-{"/rva":228416,"/size":16,"/vaddr":6442679360,"@id":"UnregisterBadMemoryNotificationStub"}
+{"/rva":228432,"/size":16,"/vaddr":6442679376,"@id":"UnregisterBadMemoryNotificationStub"}
 {"/rva":105904,"/size":0,"/vaddr":6442556848,"@id":"VirtualAlloc"}
 {"/rva":145244,"/size":134,"/vaddr":6442596188,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":630272,"/size":0,"/vaddr":6443081216,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268320,"/size":616,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268336,"/size":616,"@id":"??$PatchDebug@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@000PEAU_IMAGE_NT_HEADERS@@1KPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56220,"/size":280,"@id":"AslPathToSystemPath_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223504,"/size":16,"@id":"BaseCheckAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471956,"/size":436,"@id":"BasepGetNameNonVolatile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":64,"@id":"CheckForReadOnlyResourceFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141008,"/size":16,"@id":"DeleteFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141184,"/size":16,"@id":"FindFirstFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243551,"/size":24,"@id":"GetLongPathNameTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243567,"/size":24,"@id":"GetLongPathNameTransactedA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340204,"/size":104,"@id":"GetSystemDirectoryW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126320,"/size":16,"@id":"IsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140038,"/size":6,"@id":"NtWaitForSingleObject"}

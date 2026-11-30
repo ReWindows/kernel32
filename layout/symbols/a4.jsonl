@@ -3,12 +3,12 @@
 {"/rva":401744,"/size":240,"/vaddr":6442852688,"@id":"ExpandOrCopyFile"}
 {"/rva":141088,"/size":16,"/vaddr":6442592032,"@id":"FindCloseChangeNotification"}
 {"/rva":141280,"/size":16,"/vaddr":6442592224,"@id":"FindNextFileW"}
-{"/procedure_size":27,"/rva":232862,"/size":27,"/vaddr":6442683806,"@id":"GetDefaultCommConfigA$fin$0"}
+{"/procedure_size":27,"/rva":232878,"/size":27,"/vaddr":6442683822,"@id":"GetDefaultCommConfigA$fin$0"}
 {"/rva":80256,"/size":16,"/vaddr":6442531200,"@id":"GetLastErrorStub"}
 {"/rva":225344,"/size":16,"/vaddr":6442676288,"@id":"GetProcessShutdownParametersStub"}
 {"/rva":122064,"/size":16,"/vaddr":6442573008,"@id":"GetSystemDefaultLCIDStub"}
 {"/rva":115440,"/size":0,"/vaddr":6442566384,"@id":"GetThreadPreferredUILanguages"}
-{"/rva":227712,"/size":0,"/vaddr":6442678656,"@id":"RegSetValueExW"}
+{"/rva":227728,"/size":0,"/vaddr":6442678672,"@id":"RegSetValueExW"}
 {"/rva":140816,"/size":16,"/vaddr":6442591760,"@id":"SleepEx"}
 {"/rva":115856,"/size":16,"/vaddr":6442566800,"@id":"TlsFreeStub"}
 {"/rva":629912,"/size":0,"/vaddr":6443080856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-2"}

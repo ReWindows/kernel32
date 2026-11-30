@@ -14,9 +14,9 @@
 {"/rva":25008,"/size":72,"/vaddr":6442475952,"@id":"GetCalendarDaysInMonth"}
 {"/rva":311116,"/size":80,"/vaddr":6442762060,"@id":"GetHijriDaysInMonth"}
 {"/rva":387968,"/size":108,"/vaddr":6442838912,"@id":"GetNumaNodeProcessorMask"}
-{"/rva":225472,"/size":16,"/vaddr":6442676416,"@id":"GetThreadGroupAffinityStub"}
-{"/rva":225648,"/size":0,"/vaddr":6442676592,"@id":"HeapQueryInformation"}
-{"/rva":221200,"/size":32,"/vaddr":6442672144,"@id":"IsSystemResumeAutomatic"}
+{"/rva":225488,"/size":16,"/vaddr":6442676432,"@id":"GetThreadGroupAffinityStub"}
+{"/rva":225664,"/size":0,"/vaddr":6442676608,"@id":"HeapQueryInformation"}
+{"/rva":221168,"/size":32,"/vaddr":6442672112,"@id":"IsSystemResumeAutomatic"}
 {"/rva":143344,"/size":16,"/vaddr":6442594288,"@id":"ScrollConsoleScreenBufferA"}
 {"/rva":110432,"/size":16,"/vaddr":6442561376,"@id":"SetErrorModeStub"}
 {"/rva":392432,"/size":876,"/vaddr":6442843376,"@id":"TermsrvIniSyncLoop"}

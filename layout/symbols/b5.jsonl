@@ -6,11 +6,11 @@
 {"/rva":126624,"/size":64,"/vaddr":6442577568,"@id":"CreateThreadpoolWorkStub"}
 {"/rva":126592,"/size":16,"/vaddr":6442577536,"@id":"FindActCtxSectionStringWStub"}
 {"/rva":225264,"/size":0,"/vaddr":6442676208,"@id":"GetProcessGroupAffinity"}
-{"/rva":286656,"/size":0,"/vaddr":6442737600,"@id":"GetStringTypeAStub"}
+{"/rva":225408,"/size":0,"/vaddr":6442676352,"@id":"GetStringTypeAStub"}
 {"/rva":130800,"/size":0,"/vaddr":6442581744,"@id":"QueryThreadCycleTime"}
 {"/rva":87036,"/size":616,"/vaddr":6442537980,"@id":"SbpCreateSwitchContext"}
-{"/procedure_size":32,"/rva":247460,"/size":32,"/vaddr":6442698404,"@id":"SetVDMCurrentDirectories$filt$1"}
-{"/rva":254960,"/size":16,"/vaddr":6442705904,"@id":"WerpNotifyLoadStringResourceEx"}
+{"/procedure_size":32,"/rva":247476,"/size":32,"/vaddr":6442698420,"@id":"SetVDMCurrentDirectories$filt$1"}
+{"/rva":254976,"/size":16,"/vaddr":6442705920,"@id":"WerpNotifyLoadStringResourceEx"}
 {"/rva":629872,"/size":0,"/vaddr":6443080816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":480360,"/size":0,"/vaddr":6442931304,"@id":"__imp_GetConsoleScreenBufferInfo"}
 {"/rva":489208,"/size":0,"/vaddr":6442940152,"@id":"__imp_RtlGetNativeSystemInformation"}

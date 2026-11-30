@@ -4,7 +4,7 @@
 {"/rva":525136,"/size":0,"/vaddr":6442976080,"@id":"??_C@_0EK@MDBKGMDO@WER?1ReportFault?3?$CFu?3?5INFO?5Snapsho@"}
 {"/rva":305872,"/size":56,"/vaddr":6442756816,"@id":"?AdjustDate@PersianCalendar@Calendars@Globalization@Windows@@UEAAXXZ"}
 {"/rva":418848,"/size":291,"/vaddr":6442869792,"@id":"?WerpHeapFree@@YAHPEAU_WER_HEAP_MAIN_HEADER@@PEAX@Z"}
-{"/procedure_size":18,"/rva":248628,"/size":18,"/vaddr":6442699572,"@id":"Advance"}
+{"/procedure_size":18,"/rva":248644,"/size":18,"/vaddr":6442699588,"@id":"Advance"}
 {"/rva":223920,"/size":128,"/vaddr":6442674864,"@id":"CreateProcessInternalAStub"}
 {"/rva":224928,"/size":0,"/vaddr":6442675872,"@id":"GetCPInfoExW"}
 {"/rva":368560,"/size":64,"/vaddr":6442819504,"@id":"GetNamedPipeServerProcessId"}
@@ -13,13 +13,13 @@
 {"/rva":44464,"/size":116,"/vaddr":6442495408,"@id":"GetSystemWindowsDirectoryW"}
 {"/rva":611157,"/size":0,"/vaddr":6443062101,"@id":"InitOnceInitialize"}
 {"/rva":116592,"/size":0,"/vaddr":6442567536,"@id":"IsWow64Process"}
-{"/rva":226992,"/size":80,"/vaddr":6442677936,"@id":"RegEnumKeyExWStub"}
-{"/rva":227280,"/size":0,"/vaddr":6442678224,"@id":"RegLoadKeyA"}
+{"/rva":227008,"/size":80,"/vaddr":6442677952,"@id":"RegEnumKeyExWStub"}
+{"/rva":227296,"/size":0,"/vaddr":6442678240,"@id":"RegLoadKeyA"}
 {"/rva":61964,"/size":56,"/vaddr":6442512908,"@id":"SdbpCleanupLocalDatabaseSupport"}
 {"/rva":397232,"/size":16,"/vaddr":6442848176,"@id":"SetConsoleNumberOfCommandsW"}
-{"/procedure_size":79,"/rva":234892,"/size":79,"/vaddr":6442685836,"@id":"SetDefaultCommConfigW$fin$0"}
+{"/procedure_size":79,"/rva":234908,"/size":79,"/vaddr":6442685852,"@id":"SetDefaultCommConfigW$fin$0"}
 {"/rva":110432,"/size":0,"/vaddr":6442561376,"@id":"SetErrorMode"}
-{"/rva":228288,"/size":16,"/vaddr":6442679232,"@id":"SetThreadIdealProcessorExStub"}
+{"/rva":228304,"/size":16,"/vaddr":6442679248,"@id":"SetThreadIdealProcessorExStub"}
 {"/rva":124832,"/size":0,"/vaddr":6442575776,"@id":"SetThreadStackGuarantee"}
 {"/rva":110416,"/size":0,"/vaddr":6442561360,"@id":"SetThreadUILanguage"}
 {"/rva":486192,"/size":0,"/vaddr":6442937136,"@id":"__imp_GetEnabledXStateFeatures"}

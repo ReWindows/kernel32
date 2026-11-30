@@ -4,13 +4,13 @@
 {"/rva":424480,"/size":136,"/vaddr":6442875424,"@id":"?ReportMessageFromStringId@CMessageMapper@FSPErrorMessages@@AEAAJPEAUHINSTANCE__@@IK@Z"}
 {"/rva":301068,"/size":92,"/vaddr":6442752012,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
 {"/rva":224944,"/size":16,"/vaddr":6442675888,"@id":"GetCachedSigningLevelStub"}
-{"/rva":254256,"/size":80,"/vaddr":6442705200,"@id":"GetComPlusPackageInstallStatus"}
+{"/rva":254272,"/size":80,"/vaddr":6442705216,"@id":"GetComPlusPackageInstallStatus"}
 {"/rva":298608,"/size":212,"/vaddr":6442749552,"@id":"GetEraOffsets"}
 {"/rva":71056,"/size":32,"/vaddr":6442522000,"@id":"GlobalGetAtomNameW"}
 {"/rva":128464,"/size":0,"/vaddr":6442579408,"@id":"InitializeContext"}
 {"/rva":122448,"/size":16,"/vaddr":6442573392,"@id":"RaiseExceptionStub"}
 {"/rva":115792,"/size":0,"/vaddr":6442566736,"@id":"SetEnvironmentVariableA"}
-{"/rva":228368,"/size":16,"/vaddr":6442679312,"@id":"SetVolumeMountPointWStub"}
+{"/rva":228384,"/size":16,"/vaddr":6442679328,"@id":"SetVolumeMountPointWStub"}
 {"/rva":330592,"/size":6308,"/vaddr":6442781536,"@id":"SortGetHashCode"}
 {"/rva":130816,"/size":16,"/vaddr":6442581760,"@id":"SystemTimeToTzSpecificLocalTimeStub"}
 {"/rva":479304,"/size":0,"/vaddr":6442930248,"@id":"__imp_GetCurrentPackageFullName"}

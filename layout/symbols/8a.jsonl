@@ -6,10 +6,10 @@
 {"/rva":99092,"/size":148,"/vaddr":6442550036,"@id":"ByteMatchGetAppendedDataOffset"}
 {"/rva":224256,"/size":16,"/vaddr":6442675200,"@id":"CreateSymbolicLinkWStub"}
 {"/rva":396784,"/size":16,"/vaddr":6442847728,"@id":"GetConsoleCommandHistoryLengthW"}
-{"/rva":232896,"/size":268,"/vaddr":6442683840,"@id":"GetDefaultCommConfigW"}
+{"/rva":232912,"/size":268,"/vaddr":6442683856,"@id":"GetDefaultCommConfigW"}
 {"/rva":125120,"/size":0,"/vaddr":6442576064,"@id":"IsDebuggerPresent"}
 {"/rva":305004,"/size":68,"/vaddr":6442755948,"@id":"IsValidHebrewDay"}
-{"/rva":226560,"/size":0,"/vaddr":6442677504,"@id":"PssWalkMarkerFree"}
+{"/rva":226576,"/size":0,"/vaddr":6442677520,"@id":"PssWalkMarkerFree"}
 {"/rva":360028,"/size":48,"/vaddr":6442810972,"@id":"ResetAccessDate"}
 {"/rva":60444,"/size":72,"/vaddr":6442511388,"@id":"SdbTagIDToTagRef"}
 {"/rva":394480,"/size":32,"/vaddr":6442845424,"@id":"TermsrvRestoreKey"}

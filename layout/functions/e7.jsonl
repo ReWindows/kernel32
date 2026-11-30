@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347652,"/size":348,"@id":"BasepQueryIoRateControlInformationForVolume"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116368,"/size":32,"@id":"ExitProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103808,"/size":16,"@id":"OpenProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227248,"/size":16,"@id":"RegGetKeySecurity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227264,"/size":16,"@id":"RegGetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140752,"/size":16,"@id":"ReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116608,"/size":16,"@id":"UnmapViewOfFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228528,"/size":16,"@id":"WerRegisterCustomMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228544,"/size":16,"@id":"WerRegisterCustomMetadata"}

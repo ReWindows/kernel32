@@ -5,7 +5,7 @@
 {"/rva":341080,"/size":384,"/vaddr":6442792024,"@id":"BaseAddMultiNameInReg"}
 {"/rva":342012,"/size":208,"/vaddr":6442792956,"@id":"BaseIsAltDnsFQHostname"}
 {"/rva":119376,"/size":176,"/vaddr":6442570320,"@id":"BasepGetPebFromProcess"}
-{"/rva":252352,"/size":64,"/vaddr":6442703296,"@id":"EraseTape"}
+{"/rva":252368,"/size":64,"/vaddr":6442703312,"@id":"EraseTape"}
 {"/rva":4128,"/size":880,"/vaddr":6442455072,"@id":"GetParentAppContainerMoniker"}
 {"/rva":111440,"/size":16,"/vaddr":6442562384,"@id":"GetThreadPriorityStub"}
 {"/rva":92304,"/size":80,"/vaddr":6442543248,"@id":"LCMapStringExStub"}

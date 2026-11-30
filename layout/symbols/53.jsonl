@@ -14,7 +14,7 @@
 {"/rva":140720,"/size":16,"/vaddr":6442591664,"@id":"OpenWaitableTimerW"}
 {"/rva":617330,"/size":0,"/vaddr":6443068274,"@id":"RaiseFailFastException"}
 {"/rva":143504,"/size":16,"/vaddr":6442594448,"@id":"SetConsoleTitleW"}
-{"/rva":228544,"/size":0,"/vaddr":6442679488,"@id":"WerRegisterExcludedMemoryBlock"}
+{"/rva":228560,"/size":0,"/vaddr":6442679504,"@id":"WerRegisterExcludedMemoryBlock"}
 {"/rva":629632,"/size":0,"/vaddr":6443080576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":482000,"/size":0,"/vaddr":6442932944,"@id":"__imp_CancelIo"}
 {"/rva":485816,"/size":0,"/vaddr":6442936760,"@id":"__imp_DeleteTimerQueueEx"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125472,"/size":16,"@id":"GetFileMUIPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":16,"@id":"GetProductInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366960,"/size":489,"@id":"GetShortPathNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":16,"@id":"GetSystemDefaultLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225712,"/size":16,"@id":"IdnToAscii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225424,"/size":16,"@id":"GetSystemDefaultLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225728,"/size":16,"@id":"IdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98064,"/size":128,"@id":"ResourceDataMatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216208,"/size":288,"@id":"SetFileBandwidthReservation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43796,"/size":212,"@id":"StringCchCatW"}

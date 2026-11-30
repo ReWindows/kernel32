@@ -13,14 +13,14 @@
 {"/rva":225056,"/size":16,"/vaddr":6442676000,"@id":"GetDurationFormatExStub"}
 {"/rva":298996,"/size":84,"/vaddr":6442749940,"@id":"GetGregBasedDifferenceInDays"}
 {"/rva":303716,"/size":152,"/vaddr":6442754660,"@id":"GetLunarMonthDay"}
-{"/rva":248272,"/size":48,"/vaddr":6442699216,"@id":"GetNextUmsListItem"}
+{"/rva":248288,"/size":48,"/vaddr":6442699232,"@id":"GetNextUmsListItem"}
 {"/rva":126688,"/size":0,"/vaddr":6442577632,"@id":"GetUserDefaultUILanguage"}
 {"/rva":613452,"/size":0,"/vaddr":6443064396,"@id":"LeaveCriticalSection"}
-{"/rva":226256,"/size":0,"/vaddr":6442677200,"@id":"LoadStringBaseExW"}
+{"/rva":226272,"/size":0,"/vaddr":6442677216,"@id":"LoadStringBaseExW"}
 {"/procedure_size":32,"/rva":148825,"/size":32,"/vaddr":6442599769,"@id":"LocalSize$filt$0"}
 {"/rva":113488,"/size":16,"/vaddr":6442564432,"@id":"SetThreadErrorModeStub"}
 {"/rva":115072,"/size":0,"/vaddr":6442566016,"@id":"TlsAlloc"}
-{"/rva":228400,"/size":0,"/vaddr":6442679344,"@id":"UnhandledExceptionFilter"}
+{"/rva":228416,"/size":0,"/vaddr":6442679360,"@id":"UnhandledExceptionFilter"}
 {"/rva":630412,"/size":0,"/vaddr":6443081356,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processtopology-l1-2-0"}
 {"/rva":481936,"/size":0,"/vaddr":6442932880,"@id":"__imp_LocalFree"}
 {"/rva":488216,"/size":0,"/vaddr":6442939160,"@id":"__imp_NtAssignProcessToJobObject"}

@@ -10,7 +10,7 @@
 {"/rva":141520,"/size":16,"/vaddr":6442592464,"@id":"GetFileSize"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"GetNumberFormatW#1"}
 {"/rva":125104,"/size":0,"/vaddr":6442576048,"@id":"HeapSetInformation"}
-{"/rva":226000,"/size":16,"/vaddr":6442676944,"@id":"K32GetDeviceDriverFileNameAStub"}
+{"/rva":226016,"/size":16,"/vaddr":6442676960,"@id":"K32GetDeviceDriverFileNameAStub"}
 {"/rva":142976,"/size":16,"/vaddr":6442593920,"@id":"SetConsoleCtrlHandler"}
 {"/rva":116640,"/size":212,"/vaddr":6442567584,"@id":"SetInformationJobObject"}
 {"/rva":480120,"/size":0,"/vaddr":6442931064,"@id":"__imp_AllocConsole"}

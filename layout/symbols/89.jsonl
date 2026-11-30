@@ -9,7 +9,7 @@
 {"/rva":72032,"/size":208,"/vaddr":6442522976,"@id":"DosDateTimeToFileTime"}
 {"/rva":224624,"/size":0,"/vaddr":6442675568,"@id":"EnumResourceTypesExA"}
 {"/rva":224832,"/size":0,"/vaddr":6442675776,"@id":"FoldStringW"}
-{"/rva":281216,"/size":336,"/vaddr":6442732160,"@id":"GetCalendarDaysInYear"}
+{"/rva":281232,"/size":336,"/vaddr":6442732176,"@id":"GetCalendarDaysInYear"}
 {"/rva":400224,"/size":12,"/vaddr":6442851168,"@id":"GetConsoleKeyboardLayoutNameW"}
 {"/rva":472912,"/size":300,"/vaddr":6442923856,"@id":"IsCSVDisk"}
 {"/rva":103648,"/size":0,"/vaddr":6442554592,"@id":"LoadLibraryExW"}

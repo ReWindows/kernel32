@@ -13,10 +13,10 @@
 {"/rva":214416,"/size":256,"/vaddr":6442665360,"@id":"LZCopy"}
 {"/rva":219072,"/size":32,"/vaddr":6442670016,"@id":"LoadStringBaseW"}
 {"/rva":26768,"/size":148,"/vaddr":6442477712,"@id":"QuirkIsEnabledForPackageWorker"}
-{"/rva":227472,"/size":0,"/vaddr":6442678416,"@id":"RegQueryInfoKeyW"}
+{"/rva":227488,"/size":0,"/vaddr":6442678432,"@id":"RegQueryInfoKeyW"}
 {"/rva":137200,"/size":16,"/vaddr":6442588144,"@id":"TzSpecificLocalTimeToSystemTimeStub"}
 {"/rva":626223,"/size":0,"/vaddr":6443077167,"@id":"UpdateProcThreadAttribute"}
-{"/rva":398720,"/size":128,"/vaddr":6442849664,"@id":"WriteConsoleInputVDMA"}
+{"/rva":398688,"/size":128,"/vaddr":6442849632,"@id":"WriteConsoleInputVDMA"}
 {"/rva":483208,"/size":0,"/vaddr":6442934152,"@id":"__imp_CreatePipe"}
 {"/rva":481448,"/size":0,"/vaddr":6442932392,"@id":"__imp_FindFirstChangeNotificationW"}
 {"/rva":479400,"/size":0,"/vaddr":6442930344,"@id":"__imp_GetCalendar"}

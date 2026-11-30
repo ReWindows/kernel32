@@ -4,7 +4,7 @@
 {"/rva":128944,"/size":16,"/vaddr":6442579888,"@id":"?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":77248,"/size":64,"/vaddr":6442528192,"@id":"BaseDllInitialize"}
 {"/rva":476448,"/size":0,"/vaddr":6442927392,"@id":"BaseDotPifSuffixName"}
-{"/rva":255264,"/size":48,"/vaddr":6442706208,"@id":"CancelTimerQueueTimer"}
+{"/rva":255280,"/size":48,"/vaddr":6442706224,"@id":"CancelTimerQueueTimer"}
 {"/rva":223776,"/size":0,"/vaddr":6442674720,"@id":"CreateFileMappingNumaW"}
 {"/rva":111520,"/size":160,"/vaddr":6442562464,"@id":"CreateSemaphoreExA"}
 {"/rva":124512,"/size":0,"/vaddr":6442575456,"@id":"DeleteBoundaryDescriptor"}
@@ -18,8 +18,8 @@
 {"/rva":309292,"/size":148,"/vaddr":6442760236,"@id":"IsPersianLeapYear"}
 {"/rva":124304,"/size":16,"/vaddr":6442575248,"@id":"LocaleNameToLCIDStub"}
 {"/rva":507904,"/size":0,"/vaddr":6442958848,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_LOAD_FAILURE"}
-{"/rva":226784,"/size":0,"/vaddr":6442677728,"@id":"RegCreateKeyExA"}
-{"/rva":227296,"/size":0,"/vaddr":6442678240,"@id":"RegLoadKeyW"}
+{"/rva":226800,"/size":0,"/vaddr":6442677744,"@id":"RegCreateKeyExA"}
+{"/rva":227312,"/size":0,"/vaddr":6442678256,"@id":"RegLoadKeyW"}
 {"/rva":463032,"/size":984,"/vaddr":6442913976,"@id":"SdbpCheckMatchingTextEntry"}
 {"/rva":103504,"/size":48,"/vaddr":6442554448,"@id":"TermsrvGetPreSetValue"}
 {"/rva":629892,"/size":0,"/vaddr":6443080836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l2-1-0"}

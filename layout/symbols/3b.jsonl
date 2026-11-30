@@ -15,8 +15,8 @@
 {"/rva":611868,"/size":0,"/vaddr":6443062812,"@id":"InterlockedPushEntrySList"}
 {"/rva":134080,"/size":144,"/vaddr":6442585024,"@id":"IsBadWritePtr"}
 {"/rva":615406,"/size":0,"/vaddr":6443066350,"@id":"PackageFamilyNameFromId"}
-{"/rva":226624,"/size":16,"/vaddr":6442677568,"@id":"PssWalkSnapshotStub"}
-{"/rva":221088,"/size":32,"/vaddr":6442672032,"@id":"SetMessageWaitingIndicator"}
+{"/rva":226640,"/size":16,"/vaddr":6442677584,"@id":"PssWalkSnapshotStub"}
+{"/rva":221200,"/size":32,"/vaddr":6442672144,"@id":"SetMessageWaitingIndicator"}
 {"/rva":623662,"/size":0,"/vaddr":6443074606,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":66432,"/size":32,"/vaddr":6442517376,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":486176,"/size":0,"/vaddr":6442937120,"@id":"__imp_CopyContext"}

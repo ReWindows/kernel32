@@ -5,11 +5,11 @@
 {"/rva":92384,"/size":192,"/vaddr":6442543328,"@id":"CompatCachepSetFlags"}
 {"/rva":224736,"/size":16,"/vaddr":6442675680,"@id":"EnumSystemLocalesWStub"}
 {"/rva":395352,"/size":120,"/vaddr":6442846296,"@id":"ExpungeConsoleCommandHistoryInternal"}
-{"/rva":225872,"/size":16,"/vaddr":6442676816,"@id":"IsValidNLSVersionStub"}
+{"/rva":225888,"/size":16,"/vaddr":6442676832,"@id":"IsValidNLSVersionStub"}
 {"/rva":112288,"/size":96,"/vaddr":6442563232,"@id":"OpenMutexA"}
 {"/rva":140688,"/size":16,"/vaddr":6442591632,"@id":"OpenMutexW"}
 {"/rva":375552,"/size":1012,"/vaddr":6442826496,"@id":"PrivMoveFileIdentityW"}
-{"/rva":226880,"/size":0,"/vaddr":6442677824,"@id":"RegDeleteValueW"}
+{"/rva":226896,"/size":0,"/vaddr":6442677840,"@id":"RegDeleteValueW"}
 {"/rva":143520,"/size":16,"/vaddr":6442594464,"@id":"SetConsoleWindowInfo"}
 {"/rva":145120,"/size":32,"/vaddr":6442596064,"@id":"__GSHandlerCheck"}
 {"/rva":482016,"/size":0,"/vaddr":6442932960,"@id":"__imp_CancelSynchronousIo"}

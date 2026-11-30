@@ -10,13 +10,13 @@
 {"/rva":306148,"/size":76,"/vaddr":6442757092,"@id":"?GetDaysInMonth@PersianCalendar@Calendars@Globalization@Windows@@AEBAHHH@Z"}
 {"/rva":422072,"/size":34,"/vaddr":6442873016,"@id":"?WerpGetLastError@@YAKXZ"}
 {"/rva":50448,"/size":400,"/vaddr":6442501392,"@id":"AslPathIsOnRemovableMedia"}
-{"/rva":234972,"/size":168,"/vaddr":6442685916,"@id":"BaseCheckForVDM"}
+{"/rva":234988,"/size":168,"/vaddr":6442685932,"@id":"BaseCheckForVDM"}
 {"/rva":106240,"/size":80,"/vaddr":6442557184,"@id":"CreateThreadStub"}
 {"/rva":71488,"/size":32,"/vaddr":6442522432,"@id":"FindAtomA"}
 {"/rva":380080,"/size":358,"/vaddr":6442831024,"@id":"FindFirstVolumeMountPointA"}
 {"/rva":142352,"/size":16,"/vaddr":6442593296,"@id":"GetCommConfig"}
-{"/procedure_size":79,"/rva":233164,"/size":79,"/vaddr":6442684108,"@id":"GetDefaultCommConfigW$fin$0"}
-{"/rva":226064,"/size":0,"/vaddr":6442677008,"@id":"K32GetModuleBaseNameA"}
+{"/procedure_size":79,"/rva":233180,"/size":79,"/vaddr":6442684124,"@id":"GetDefaultCommConfigW$fin$0"}
+{"/rva":226080,"/size":0,"/vaddr":6442677024,"@id":"K32GetModuleBaseNameA"}
 {"/rva":140044,"/size":6,"/vaddr":6442590988,"@id":"NtOpenKey"}
 {"/rva":128512,"/size":16,"/vaddr":6442579456,"@id":"ReleaseActCtxStub"}
 {"/rva":478056,"/size":0,"/vaddr":6442929000,"@id":"SxsPolicySuffix"}

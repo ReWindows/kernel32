@@ -3,13 +3,13 @@
 {"/rva":114176,"/size":208,"/vaddr":6442565120,"@id":"DnsHostnameToComputerNameW"}
 {"/rva":141120,"/size":16,"/vaddr":6442592064,"@id":"FindFirstChangeNotificationW"}
 {"/procedure_size":24,"/rva":374498,"/size":24,"/vaddr":6442825442,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
-{"/procedure_size":32,"/rva":245951,"/size":32,"/vaddr":6442696895,"@id":"GetNextVDMCommand$filt$2"}
+{"/procedure_size":32,"/rva":245967,"/size":32,"/vaddr":6442696911,"@id":"GetNextVDMCommand$filt$2"}
 {"/rva":606582,"/size":0,"/vaddr":6443057526,"@id":"GetPackageFullName"}
-{"/rva":226176,"/size":16,"/vaddr":6442677120,"@id":"K32GetWsChangesStub"}
+{"/rva":226192,"/size":16,"/vaddr":6442677136,"@id":"K32GetWsChangesStub"}
 {"/rva":507888,"/size":0,"/vaddr":6442958832,"@id":"MUI_ETW_EVENT_CALLBACK_FUNCTION_NOT_FOUND"}
 {"/rva":422240,"/size":120,"/vaddr":6442873184,"@id":"RealWerpNotifyLoadStringResourceEx"}
 {"/rva":136528,"/size":0,"/vaddr":6442587472,"@id":"RegCloseKey"}
-{"/rva":231972,"/size":108,"/vaddr":6442682916,"@id":"RtlStringCchCopyA"}
+{"/rva":231988,"/size":108,"/vaddr":6442682932,"@id":"RtlStringCchCopyA"}
 {"/rva":118608,"/size":16,"/vaddr":6442569552,"@id":"SetThreadIdealProcessorStub"}
 {"/rva":85168,"/size":16,"/vaddr":6442536112,"@id":"TlsSetValueStub"}
 {"/rva":630652,"/size":0,"/vaddr":6443081596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-1"}

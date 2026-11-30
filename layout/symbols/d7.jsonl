@@ -1,4 +1,4 @@
-{"/rva":255572,"/size":6048,"/vaddr":6442706516,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
+{"/rva":255588,"/size":6048,"/vaddr":6442706532,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
 {"/rva":532576,"/size":0,"/vaddr":6442983520,"@id":"??_C@_0CB@GHEHFDAF@AslFileMappingEnsure?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":508464,"/size":0,"/vaddr":6442959408,"@id":"??_C@_1BK@JPGHJFHI@?$AAh?$AAo?$AAt?$AAk?$AAe?$AAy?$AA?4?$AA?$CF?$AAu?$AA?5?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":423168,"/size":100,"/vaddr":6442874112,"@id":"?HashStringToDwordCaseInsensitive@@YAKPEBG@Z"}
@@ -10,7 +10,7 @@
 {"/rva":301364,"/size":48,"/vaddr":6442752308,"@id":"GetUmAlQuraDaysInYearHelper"}
 {"/rva":140624,"/size":16,"/vaddr":6442591568,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/rva":103824,"/size":320,"/vaddr":6442554768,"@id":"Process32NextW"}
-{"/rva":226592,"/size":16,"/vaddr":6442677536,"@id":"PssWalkMarkerSeekToBeginningStub"}
+{"/rva":226608,"/size":16,"/vaddr":6442677552,"@id":"PssWalkMarkerSeekToBeginningStub"}
 {"/rva":483704,"/size":0,"/vaddr":6442934648,"@id":"__imp_CreateProcessA"}
 {"/rva":480688,"/size":0,"/vaddr":6442931632,"@id":"__imp_DebugBreak"}
 {"/rva":483248,"/size":0,"/vaddr":6442934192,"@id":"__imp_GetNamedPipeClientComputerNameW"}

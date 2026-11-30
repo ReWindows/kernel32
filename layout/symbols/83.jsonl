@@ -13,13 +13,13 @@
 {"/rva":71472,"/size":16,"/vaddr":6442522416,"@id":"GlobalDeleteAtom"}
 {"/rva":137216,"/size":492,"/vaddr":6442588160,"@id":"Heap32Next"}
 {"/rva":455744,"/size":168,"/vaddr":6442906688,"@id":"InitOnceGetStringTableOffset"}
-{"/rva":255312,"/size":80,"/vaddr":6442706256,"@id":"SetTimerQueueTimer"}
-{"/rva":228400,"/size":16,"/vaddr":6442679344,"@id":"UnhandledExceptionFilterStub"}
+{"/rva":255328,"/size":80,"/vaddr":6442706272,"@id":"SetTimerQueueTimer"}
+{"/rva":228416,"/size":16,"/vaddr":6442679360,"@id":"UnhandledExceptionFilterStub"}
 {"/rva":311792,"/size":76,"/vaddr":6442762736,"@id":"UpdateHijriDayOfWeek"}
 {"/rva":481512,"/size":0,"/vaddr":6442932456,"@id":"__imp_DeleteFileW"}
 {"/rva":482552,"/size":0,"/vaddr":6442933496,"@id":"__imp_FindNLSString"}
 {"/rva":483104,"/size":0,"/vaddr":6442934048,"@id":"__imp_FreeUserPhysicalPages"}
 {"/rva":482088,"/size":0,"/vaddr":6442933032,"@id":"__imp_GetProcAddress"}
 {"/rva":487976,"/size":0,"/vaddr":6442938920,"@id":"__imp_RtlInitAnsiString"}
-{"/rva":228720,"/size":16,"/vaddr":6442679664,"@id":"lstrcpynStub"}
+{"/rva":228736,"/size":16,"/vaddr":6442679680,"@id":"lstrcpynStub"}
 {"/rva":483696,"/size":0,"/vaddr":6442934640,"@id":"api-ms-win-core-processsnapshot-l1-1-0_NULL_THUNK_DATA"}

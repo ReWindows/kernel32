@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340308,"/size":140,"@id":"GetSystemWindowsDirectoryA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80272,"/size":32,"@id":"GetTickCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43116,"/size":144,"@id":"OpenSortIdKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226992,"/size":80,"@id":"RegEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227008,"/size":80,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115968,"/size":16,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57988,"/size":124,"@id":"SdbFindNextTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228464,"/size":16,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228480,"/size":16,"@id":"VirtualFreeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":2180,"@id":"WerpReportFaultInternal"}

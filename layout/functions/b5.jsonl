@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225264,"/size":16,"@id":"GetProcessGroupAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":16,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87036,"/size":616,"@id":"SbpCreateSwitchContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247460,"/size":32,"@id":"SetVDMCurrentDirectories$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254960,"/size":16,"@id":"WerpNotifyLoadStringResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247476,"/size":32,"@id":"SetVDMCurrentDirectories$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254976,"/size":16,"@id":"WerpNotifyLoadStringResourceEx"}

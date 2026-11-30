@@ -5,7 +5,7 @@
 {"/rva":76704,"/size":28,"/vaddr":6442527648,"@id":"BasepMapModuleHandle"}
 {"/rva":126112,"/size":0,"/vaddr":6442577056,"@id":"CreateThreadpoolWait"}
 {"/rva":113120,"/size":156,"/vaddr":6442564064,"@id":"GetActiveProcessorCount"}
-{"/rva":254448,"/size":176,"/vaddr":6442705392,"@id":"GetApplicationRecoveryCallbackWorker"}
+{"/rva":254464,"/size":176,"/vaddr":6442705408,"@id":"GetApplicationRecoveryCallbackWorker"}
 {"/rva":374624,"/size":152,"/vaddr":6442825568,"@id":"GetFileAttributesTransactedW"}
 {"/rva":113024,"/size":96,"/vaddr":6442563968,"@id":"GetMaximumProcessorGroupCount"}
 {"/rva":225232,"/size":16,"/vaddr":6442676176,"@id":"GetNumberFormatExStub"}

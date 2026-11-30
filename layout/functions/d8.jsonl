@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149152,"/size":37,"@id":"BasepSetFileEncryptionCompression$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136992,"/size":16,"@id":"GetNumaNodeProcessorMaskEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363856,"/size":48,"@id":"GetPrivateProfileSectionNamesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226752,"/size":16,"@id":"ReOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227744,"/size":16,"@id":"RegUnLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226768,"/size":16,"@id":"ReOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227760,"/size":16,"@id":"RegUnLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143456,"/size":16,"@id":"SetConsoleScreenBufferInfoEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":208,"@id":"Thread32First"}

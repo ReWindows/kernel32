@@ -8,9 +8,9 @@
 {"/rva":140512,"/size":16,"/vaddr":6442591456,"@id":"CreateMutexA"}
 {"/rva":402944,"/size":204,"/vaddr":6442853888,"@id":"MakeCompressedNameW"}
 {"/rva":116560,"/size":16,"/vaddr":6442567504,"@id":"PrivCopyFileExWStub"}
-{"/rva":227232,"/size":16,"/vaddr":6442678176,"@id":"RegFlushKeyStub"}
+{"/rva":227248,"/size":16,"/vaddr":6442678192,"@id":"RegFlushKeyStub"}
 {"/rva":140152,"/size":24,"/vaddr":6442591096,"@id":"RtlSizeHeap"}
-{"/rva":228032,"/size":0,"/vaddr":6442678976,"@id":"SetComputerNameExA"}
+{"/rva":228048,"/size":0,"/vaddr":6442678992,"@id":"SetComputerNameExA"}
 {"/rva":134224,"/size":600,"/vaddr":6442585168,"@id":"SetVolumeMountPointW"}
 {"/rva":487336,"/size":0,"/vaddr":6442938280,"@id":"__imp_EtwEventWriteNoRegistration"}
 {"/rva":481336,"/size":0,"/vaddr":6442932280,"@id":"__imp_GetDiskFreeSpaceExW"}

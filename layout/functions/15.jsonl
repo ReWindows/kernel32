@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128944,"/size":16,"@id":"?get_Year@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77248,"/size":64,"@id":"BaseDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255264,"/size":48,"@id":"CancelTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255280,"/size":48,"@id":"CancelTimerQueueTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223776,"/size":16,"@id":"CreateFileMappingNumaW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111520,"/size":160,"@id":"CreateSemaphoreExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124512,"/size":16,"@id":"DeleteBoundaryDescriptor"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125056,"/size":16,"@id":"GetLogicalProcessorInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88880,"/size":964,"@id":"GlobalReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309292,"/size":148,"@id":"IsPersianLeapYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226784,"/size":16,"@id":"RegCreateKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227296,"/size":16,"@id":"RegLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226800,"/size":16,"@id":"RegCreateKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227312,"/size":16,"@id":"RegLoadKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463032,"/size":984,"@id":"SdbpCheckMatchingTextEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103504,"/size":48,"@id":"TermsrvGetPreSetValue"}

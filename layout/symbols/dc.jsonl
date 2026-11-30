@@ -9,7 +9,7 @@
 {"/rva":102976,"/size":16,"/vaddr":6442553920,"@id":"GetSystemTimeStub"}
 {"/rva":375328,"/size":28,"/vaddr":6442826272,"@id":"MoveFileWithProgressA"}
 {"/rva":372992,"/size":96,"/vaddr":6442823936,"@id":"OpenWaitableTimerA"}
-{"/rva":226864,"/size":0,"/vaddr":6442677808,"@id":"RegDeleteValueA"}
+{"/rva":226880,"/size":0,"/vaddr":6442677824,"@id":"RegDeleteValueA"}
 {"/rva":124912,"/size":0,"/vaddr":6442575856,"@id":"WerRegisterMemoryBlock"}
 {"/rva":483080,"/size":0,"/vaddr":6442934024,"@id":"__imp_UnregisterBadMemoryNotification"}
 {"/rva":544536,"/size":0,"/vaddr":6442995480,"@id":"__real@3f967154d6f1e9bd"}

@@ -11,12 +11,12 @@
 {"/rva":374272,"/size":96,"/vaddr":6442825216,"@id":"GetCompressedFileSizeTransactedA"}
 {"/rva":140400,"/size":16,"/vaddr":6442591344,"@id":"GetHandleInformation"}
 {"/rva":611023,"/size":0,"/vaddr":6443061967,"@id":"InitOnceComplete"}
-{"/rva":226032,"/size":16,"/vaddr":6442676976,"@id":"K32GetMappedFileNameAStub"}
+{"/rva":226048,"/size":16,"/vaddr":6442676992,"@id":"K32GetMappedFileNameAStub"}
 {"/rva":115840,"/size":16,"/vaddr":6442566784,"@id":"PostQueuedCompletionStatusStub"}
-{"/rva":226480,"/size":16,"/vaddr":6442677424,"@id":"PssCaptureSnapshotStub"}
+{"/rva":226496,"/size":16,"/vaddr":6442677440,"@id":"PssCaptureSnapshotStub"}
 {"/rva":126704,"/size":0,"/vaddr":6442577648,"@id":"QueueUserWorkItem"}
-{"/rva":227728,"/size":0,"/vaddr":6442678672,"@id":"RegUnLoadKeyA"}
-{"/rva":228624,"/size":16,"/vaddr":6442679568,"@id":"WerpNotifyLoadStringResourceStub"}
+{"/rva":227744,"/size":0,"/vaddr":6442678688,"@id":"RegUnLoadKeyA"}
+{"/rva":228640,"/size":16,"/vaddr":6442679584,"@id":"WerpNotifyLoadStringResourceStub"}
 {"/rva":485216,"/size":0,"/vaddr":6442936160,"@id":"__imp_CreateEventA"}
 {"/rva":481368,"/size":0,"/vaddr":6442932312,"@id":"__imp_FindVolumeClose"}
 {"/rva":486216,"/size":0,"/vaddr":6442937160,"@id":"__imp_LocateXStateFeature"}

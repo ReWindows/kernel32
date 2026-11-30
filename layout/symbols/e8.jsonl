@@ -12,9 +12,9 @@
 {"/rva":125472,"/size":0,"/vaddr":6442576416,"@id":"GetFileMUIPath"}
 {"/rva":127504,"/size":0,"/vaddr":6442578448,"@id":"GetProductInfo"}
 {"/rva":366960,"/size":489,"/vaddr":6442817904,"@id":"GetShortPathNameA"}
-{"/rva":225408,"/size":0,"/vaddr":6442676352,"@id":"GetSystemDefaultLocaleName"}
-{"/rva":225712,"/size":0,"/vaddr":6442676656,"@id":"IdnToAscii"}
-{"/rva":226192,"/size":16,"/vaddr":6442677136,"@id":"K32InitializeProcessForWsWatchStub"}
+{"/rva":225424,"/size":0,"/vaddr":6442676368,"@id":"GetSystemDefaultLocaleName"}
+{"/rva":225728,"/size":0,"/vaddr":6442676672,"@id":"IdnToAscii"}
+{"/rva":226208,"/size":16,"/vaddr":6442677152,"@id":"K32InitializeProcessForWsWatchStub"}
 {"/rva":98064,"/size":128,"/vaddr":6442549008,"@id":"ResourceDataMatch"}
 {"/rva":116336,"/size":16,"/vaddr":6442567280,"@id":"RtlPcToFileHeaderStub"}
 {"/rva":216208,"/size":288,"/vaddr":6442667152,"@id":"SetFileBandwidthReservation"}

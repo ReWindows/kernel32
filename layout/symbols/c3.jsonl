@@ -8,7 +8,7 @@
 {"/rva":224560,"/size":0,"/vaddr":6442675504,"@id":"EnumResourceNamesExA"}
 {"/rva":600418,"/size":0,"/vaddr":6443051362,"@id":"FlushProcessWriteBuffers"}
 {"/rva":340308,"/size":140,"/vaddr":6442791252,"@id":"GetSystemWindowsDirectoryA"}
-{"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"RegSetValueExWStub"}
+{"/rva":227728,"/size":16,"/vaddr":6442678672,"@id":"RegSetValueExWStub"}
 {"/rva":140784,"/size":16,"/vaddr":6442591728,"@id":"SetEvent"}
 {"/rva":128672,"/size":0,"/vaddr":6442579616,"@id":"VerLanguageNameA"}
 {"/rva":415416,"/size":731,"/vaddr":6442866360,"@id":"WerpRegisterFile"}

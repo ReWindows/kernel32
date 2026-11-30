@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115824,"/size":16,"@id":"GetStdHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148608,"/size":29,"@id":"GlobalUnlock$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":8,"@id":"HeapDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226352,"/size":16,"@id":"NeedCurrentDirectoryForExePathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226368,"/size":16,"@id":"NeedCurrentDirectoryForExePathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139990,"/size":6,"@id":"__C_specific_handler"}

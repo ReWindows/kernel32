@@ -2,7 +2,7 @@
 {"/rva":118880,"/size":496,"/vaddr":6442569824,"@id":"BaseReadAppCompatDataForProcessWorker"}
 {"/rva":594306,"/size":0,"/vaddr":6443045250,"@id":"CloseThreadpoolWork"}
 {"/rva":125104,"/size":16,"/vaddr":6442576048,"@id":"HeapSetInformationStub"}
-{"/rva":226048,"/size":0,"/vaddr":6442676992,"@id":"K32GetMappedFileNameW"}
+{"/rva":226064,"/size":0,"/vaddr":6442677008,"@id":"K32GetMappedFileNameW"}
 {"/rva":128752,"/size":0,"/vaddr":6442579696,"@id":"RegNotifyChangeKeyValue"}
 {"/rva":116112,"/size":96,"/vaddr":6442567056,"@id":"SetFileCompletionNotificationModes"}
 {"/rva":42904,"/size":212,"/vaddr":6442493848,"@id":"StringCchCopyExW"}

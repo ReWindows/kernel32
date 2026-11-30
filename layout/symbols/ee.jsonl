@@ -9,8 +9,8 @@
 {"/rva":113472,"/size":16,"/vaddr":6442564416,"@id":"LoadResourceStub"}
 {"/rva":672184,"/size":0,"/vaddr":6443123128,"@id":"LockFileKey"}
 {"/rva":38208,"/size":52,"/vaddr":6442489152,"@id":"QuirksLookupById"}
-{"/rva":227264,"/size":16,"/vaddr":6442678208,"@id":"RegGetValueAStub"}
-{"/rva":227616,"/size":16,"/vaddr":6442678560,"@id":"RegRestoreKeyAStub"}
+{"/rva":227280,"/size":16,"/vaddr":6442678224,"@id":"RegGetValueAStub"}
+{"/rva":227632,"/size":16,"/vaddr":6442678576,"@id":"RegRestoreKeyAStub"}
 {"/rva":131264,"/size":32,"/vaddr":6442582208,"@id":"TermsrvGetWindowsDirectoryA"}
 {"/rva":482240,"/size":0,"/vaddr":6442933184,"@id":"__imp_FindResourceExW"}
 {"/rva":484288,"/size":0,"/vaddr":6442935232,"@id":"__imp_K32GetDeviceDriverBaseNameA"}

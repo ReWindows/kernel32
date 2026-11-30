@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25008,"/size":72,"@id":"GetCalendarDaysInMonth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311116,"/size":80,"@id":"GetHijriDaysInMonth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387968,"/size":108,"@id":"GetNumaNodeProcessorMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225648,"/size":16,"@id":"HeapQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221200,"/size":32,"@id":"IsSystemResumeAutomatic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225664,"/size":16,"@id":"HeapQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221168,"/size":32,"@id":"IsSystemResumeAutomatic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143344,"/size":16,"@id":"ScrollConsoleScreenBufferA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392432,"/size":876,"@id":"TermsrvIniSyncLoop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350100,"/size":156,"@id":"_TlgWrite"}

@@ -3,14 +3,14 @@
 {"/rva":535560,"/size":0,"/vaddr":6442986504,"@id":"??_C@_0BO@CLFDFHEN@RtlStringCchCopyA?5failed?5?$FL?$CFx?$FN?$AA@"}
 {"/rva":530272,"/size":0,"/vaddr":6442981216,"@id":"??_C@_0CA@FFNDHPE@RtlStringCchPrintfW?5failed?5?$FL?$CFx?$FN?$AA@"}
 {"/rva":430412,"/size":120,"/vaddr":6442881356,"@id":"?Deintern@CResourceModuleInfoTable@FSPErrorMessages@@QEAAJPEBG@Z"}
-{"/rva":242924,"/size":84,"/vaddr":6442693868,"@id":"BaseIsConsoleHandle"}
+{"/rva":242940,"/size":84,"/vaddr":6442693884,"@id":"BaseIsConsoleHandle"}
 {"/rva":111984,"/size":304,"/vaddr":6442562928,"@id":"CreateMailslotW"}
 {"/rva":140528,"/size":16,"/vaddr":6442591472,"@id":"CreateMutexExA"}
 {"/rva":606664,"/size":0,"/vaddr":6443057608,"@id":"GetPackageInfo"}
 {"/rva":126336,"/size":16,"/vaddr":6442577280,"@id":"GetThreadIdStub"}
-{"/rva":226208,"/size":0,"/vaddr":6442677152,"@id":"K32QueryWorkingSetEx"}
+{"/rva":226224,"/size":0,"/vaddr":6442677168,"@id":"K32QueryWorkingSetEx"}
 {"/procedure_size":32,"/rva":385812,"/size":32,"/vaddr":6442836756,"@id":"LoadModule$filt$1"}
-{"/rva":227312,"/size":16,"/vaddr":6442678256,"@id":"RegLoadMUIStringAStub"}
+{"/rva":227328,"/size":16,"/vaddr":6442678272,"@id":"RegLoadMUIStringAStub"}
 {"/rva":348716,"/size":128,"/vaddr":6442799660,"@id":"RtlStringCbCopyUnicodeString"}
 {"/rva":128368,"/size":16,"/vaddr":6442579312,"@id":"SetNamedPipeHandleStateStub"}
 {"/rva":630732,"/size":0,"/vaddr":6443081676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}

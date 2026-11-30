@@ -3,8 +3,8 @@
 {"/rva":123200,"/size":48,"/vaddr":6442574144,"@id":"BasepSxsActivationContextNotification"}
 {"/rva":512912,"/size":0,"/vaddr":6442963856,"@id":"HebrewTable"}
 {"/rva":113520,"/size":48,"/vaddr":6442564464,"@id":"InitializeFusionPolicy"}
-{"/rva":226672,"/size":16,"/vaddr":6442677616,"@id":"QueryIdleProcessorCycleTimeExStub"}
-{"/rva":227936,"/size":16,"/vaddr":6442678880,"@id":"RtlRestoreContextStub"}
+{"/rva":226688,"/size":16,"/vaddr":6442677632,"@id":"QueryIdleProcessorCycleTimeExStub"}
+{"/rva":227952,"/size":16,"/vaddr":6442678896,"@id":"RtlRestoreContextStub"}
 {"/rva":143024,"/size":16,"/vaddr":6442593968,"@id":"WriteConsoleW"}
 {"/rva":486240,"/size":0,"/vaddr":6442937184,"@id":"__imp_EventRegister"}
 {"/rva":481352,"/size":0,"/vaddr":6442932296,"@id":"__imp_GetDiskFreeSpaceA"}

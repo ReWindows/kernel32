@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320608,"/size":3728,"@id":"FindFirstIndexOfString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84608,"/size":16,"@id":"GetCurrentThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286672,"/size":560,"@id":"GetTimeFormatAWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218816,"/size":145,"@id":"LocalHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218848,"/size":145,"@id":"LocalHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404200,"/size":156,"@id":"ReadInBuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124848,"/size":16,"@id":"SetStdHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228704,"/size":16,"@id":"ZombifyActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228720,"/size":16,"@id":"ZombifyActCtx"}

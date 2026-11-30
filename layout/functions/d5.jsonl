@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369963,"/size":24,"@id":"CopyFileTransactedA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278704,"/size":16,"@id":"EndUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278720,"/size":16,"@id":"EndUpdateResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365888,"/size":80,"@id":"GetBinaryType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220576,"/size":48,"@id":"GetNumaProximityNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118576,"/size":16,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225568,"/size":16,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218752,"/size":16,"@id":"GlobalWire"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225584,"/size":16,"@id":"GetTimeZoneInformationForYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218784,"/size":16,"@id":"GlobalWire"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398112,"/size":80,"@id":"SetConsoleCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399472,"/size":176,"@id":"SetConsoleLocalEUDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399440,"/size":176,"@id":"SetConsoleLocalEUDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126064,"/size":16,"@id":"SetPriorityClass"}

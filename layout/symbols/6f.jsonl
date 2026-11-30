@@ -12,7 +12,7 @@
 {"/rva":304856,"/size":148,"/vaddr":6442755800,"@id":"IsValidHebrewDateTime"}
 {"/rva":90912,"/size":0,"/vaddr":6442541856,"@id":"LocalAlloc"}
 {"/rva":507856,"/size":0,"/vaddr":6442958800,"@id":"MUI_ETW_EVENT_CALLBACK_DLL_NOT_FOUND"}
-{"/rva":227648,"/size":16,"/vaddr":6442678592,"@id":"RegSaveKeyExAStub"}
+{"/rva":227664,"/size":16,"/vaddr":6442678608,"@id":"RegSaveKeyExAStub"}
 {"/rva":115792,"/size":16,"/vaddr":6442566736,"@id":"SetEnvironmentVariableAStub"}
 {"/rva":478072,"/size":0,"/vaddr":6442929016,"@id":"SxsManifestSuffix"}
 {"/rva":139088,"/size":0,"/vaddr":6442590032,"@id":"WaitNamedPipeW"}

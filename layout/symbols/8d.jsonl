@@ -9,9 +9,9 @@
 {"/rva":71680,"/size":16,"/vaddr":6442522624,"@id":"GlobalAddAtomW"}
 {"/rva":126032,"/size":16,"/vaddr":6442576976,"@id":"GlobalMemoryStatusExStub"}
 {"/rva":301412,"/size":404,"/vaddr":6442752356,"@id":"GregorianToUmAlQura"}
-{"/rva":226064,"/size":16,"/vaddr":6442677008,"@id":"K32GetModuleBaseNameAStub"}
+{"/rva":226080,"/size":16,"/vaddr":6442677024,"@id":"K32GetModuleBaseNameAStub"}
 {"/rva":507096,"/size":0,"/vaddr":6442958040,"@id":"QUERYFILEPROTECTORS_NAME"}
-{"/rva":247056,"/size":96,"/vaddr":6442698000,"@id":"RegisterWowExec"}
+{"/rva":247072,"/size":96,"/vaddr":6442698016,"@id":"RegisterWowExec"}
 {"/rva":120960,"/size":16,"/vaddr":6442571904,"@id":"RtlLookupFunctionEntryStub"}
 {"/rva":468824,"/size":456,"/vaddr":6442919768,"@id":"SdbpOpenCompressedDatabase"}
 {"/rva":625508,"/size":0,"/vaddr":6443076452,"@id":"TryAcquireSRWLockExclusive"}

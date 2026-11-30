@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112576,"/size":64,"@id":"CreateThreadpoolTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143120,"/size":16,"@id":"FlushConsoleInputBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224912,"/size":16,"@id":"GetApplicationRestartSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225536,"/size":16,"@id":"GetTimeFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225552,"/size":16,"@id":"GetTimeFormatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90880,"/size":16,"@id":"LocalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227936,"/size":16,"@id":"RtlRestoreContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227952,"/size":16,"@id":"RtlRestoreContext"}

@@ -9,7 +9,7 @@
 {"/rva":24352,"/size":192,"/vaddr":6442475296,"@id":"GetCalendarSupportedDateRange"}
 {"/rva":115184,"/size":0,"/vaddr":6442566128,"@id":"GetProcessId"}
 {"/rva":364736,"/size":48,"/vaddr":6442815680,"@id":"GetProfileStringA"}
-{"/rva":226224,"/size":16,"/vaddr":6442677168,"@id":"K32QueryWorkingSetStub"}
+{"/rva":226240,"/size":16,"/vaddr":6442677184,"@id":"K32QueryWorkingSetStub"}
 {"/rva":90544,"/size":320,"/vaddr":6442541488,"@id":"Module32NextW"}
 {"/rva":70272,"/size":320,"/vaddr":6442521216,"@id":"QueryActCtxWWorker"}
 {"/rva":410672,"/size":960,"/vaddr":6442861616,"@id":"WerpGetDebugger"}

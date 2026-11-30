@@ -10,9 +10,9 @@
 {"/procedure_size":60,"/rva":383125,"/size":60,"/vaddr":6442834069,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/rva":140640,"/size":16,"/vaddr":6442591584,"@id":"InitializeCriticalSectionEx"}
 {"/rva":299972,"/size":160,"/vaddr":6442750916,"@id":"IsValidGregBasedDateTime"}
-{"/rva":226496,"/size":16,"/vaddr":6442677440,"@id":"PssDuplicateSnapshotStub"}
+{"/rva":226512,"/size":16,"/vaddr":6442677456,"@id":"PssDuplicateSnapshotStub"}
 {"/rva":130688,"/size":16,"/vaddr":6442581632,"@id":"QueryProcessCycleTimeStub"}
-{"/rva":399648,"/size":80,"/vaddr":6442850592,"@id":"SetConsoleNlsMode"}
+{"/rva":399616,"/size":80,"/vaddr":6442850560,"@id":"SetConsoleNlsMode"}
 {"/rva":215088,"/size":112,"/vaddr":6442666032,"@id":"Wow64GetThreadSelectorEntry"}
 {"/rva":629692,"/size":0,"/vaddr":6443080636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":479408,"/size":0,"/vaddr":6442930352,"@id":"__imp_BaseDllFreeResourceId"}

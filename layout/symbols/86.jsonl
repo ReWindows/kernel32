@@ -2,10 +2,10 @@
 {"/rva":542368,"/size":0,"/vaddr":6442993312,"@id":"??_C@_0BO@OFDLBECN@SdbpGetMatchingTextAttributes?$AA@"}
 {"/rva":529784,"/size":0,"/vaddr":6442980728,"@id":"??_C@_0DM@LGFBMPAB@RtlAppendUnicodeToString?5failed?5@"}
 {"/rva":674176,"/size":0,"/vaddr":6443125120,"@id":"BaseAnsiStartupInfo"}
-{"/rva":221088,"/size":0,"/vaddr":6442672032,"@id":"CancelDeviceWakeupRequest"}
+{"/rva":221200,"/size":0,"/vaddr":6442672144,"@id":"CancelDeviceWakeupRequest"}
 {"/rva":141744,"/size":16,"/vaddr":6442592688,"@id":"GetVolumeInformationByHandleW"}
 {"/rva":120944,"/size":0,"/vaddr":6442571888,"@id":"IsValidLocale"}
-{"/rva":226144,"/size":16,"/vaddr":6442677088,"@id":"K32GetProcessMemoryInfoStub"}
+{"/rva":226160,"/size":16,"/vaddr":6442677104,"@id":"K32GetProcessMemoryInfoStub"}
 {"/rva":123792,"/size":0,"/vaddr":6442574736,"@id":"LoadLibraryW"}
 {"/rva":375120,"/size":164,"/vaddr":6442826064,"@id":"MoveFileTransactedW"}
 {"/rva":29360,"/size":60,"/vaddr":6442480304,"@id":"QuirkIsEnabledForPackage3Worker"}

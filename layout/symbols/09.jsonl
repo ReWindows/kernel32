@@ -7,7 +7,7 @@
 {"/rva":127488,"/size":16,"/vaddr":6442578432,"@id":"CreateActCtxWStub"}
 {"/rva":126912,"/size":0,"/vaddr":6442577856,"@id":"GetCurrentDirectoryA"}
 {"/rva":225360,"/size":0,"/vaddr":6442676304,"@id":"GetProcessWorkingSetSizeEx"}
-{"/rva":226128,"/size":16,"/vaddr":6442677072,"@id":"K32GetProcessImageFileNameAStub"}
+{"/rva":226144,"/size":16,"/vaddr":6442677088,"@id":"K32GetProcessImageFileNameAStub"}
 {"/rva":125520,"/size":16,"/vaddr":6442576464,"@id":"LoadLibraryAStub"}
 {"/rva":124304,"/size":0,"/vaddr":6442575248,"@id":"LocaleNameToLCID"}
 {"/rva":348304,"/size":176,"/vaddr":6442799248,"@id":"OpenJobObjectW"}
@@ -16,7 +16,7 @@
 {"/rva":464096,"/size":576,"/vaddr":6442915040,"@id":"SdbpCheckPackageAttributes"}
 {"/rva":456348,"/size":100,"/vaddr":6442907292,"@id":"SdbpGetMappedStringFromTable"}
 {"/rva":56992,"/size":76,"/vaddr":6442507936,"@id":"SdbpValidateAndApplyCompatFlags"}
-{"/rva":228352,"/size":16,"/vaddr":6442679296,"@id":"SetTimeZoneInformationStub"}
+{"/rva":228368,"/size":16,"/vaddr":6442679312,"@id":"SetTimeZoneInformationStub"}
 {"/rva":76112,"/size":48,"/vaddr":6442527056,"@id":"Wow64EnableWow64FsRedirection"}
 {"/rva":486304,"/size":0,"/vaddr":6442937248,"@id":"__imp_CheckTokenCapability"}
 {"/rva":479696,"/size":0,"/vaddr":6442930640,"@id":"__imp_CreateProcessInternalW"}

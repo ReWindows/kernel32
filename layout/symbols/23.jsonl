@@ -3,13 +3,13 @@
 {"/rva":70048,"/size":144,"/vaddr":6442520992,"@id":"BaseDllGetVariableName"}
 {"/procedure_size":34,"/rva":148290,"/size":34,"/vaddr":6442599234,"@id":"BaseDllMapResourceIdA$fin$0"}
 {"/rva":224400,"/size":16,"/vaddr":6442675344,"@id":"EnumCalendarInfoExWStub"}
-{"/rva":398976,"/size":96,"/vaddr":6442849920,"@id":"GetConsoleCharType"}
-{"/rva":226368,"/size":16,"/vaddr":6442677312,"@id":"NlsEventDataDescCreateStub"}
+{"/rva":398944,"/size":96,"/vaddr":6442849888,"@id":"GetConsoleCharType"}
+{"/rva":226384,"/size":16,"/vaddr":6442677328,"@id":"NlsEventDataDescCreateStub"}
 {"/rva":460272,"/size":208,"/vaddr":6442911216,"@id":"SdbpCheckMatchingDevice"}
 {"/rva":143408,"/size":16,"/vaddr":6442594352,"@id":"SetConsoleCursorInfo"}
-{"/rva":399376,"/size":96,"/vaddr":6442850320,"@id":"SetConsoleCursorMode"}
+{"/rva":399344,"/size":96,"/vaddr":6442850288,"@id":"SetConsoleCursorMode"}
 {"/rva":143568,"/size":16,"/vaddr":6442594512,"@id":"WriteConsoleOutputA"}
-{"/rva":254208,"/size":48,"/vaddr":6442705152,"@id":"ZombifyActCtxWorker"}
+{"/rva":254224,"/size":48,"/vaddr":6442705168,"@id":"ZombifyActCtxWorker"}
 {"/rva":145664,"/size":80,"/vaddr":6442596608,"@id":"__guard_ss_verify_failure_default"}
 {"/rva":483744,"/size":0,"/vaddr":6442934688,"@id":"__imp_GetExitCodeThread"}
 {"/rva":482744,"/size":0,"/vaddr":6442933688,"@id":"__imp_GetNLSVersionEx"}

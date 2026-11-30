@@ -16,9 +16,9 @@
 {"/rva":606705,"/size":0,"/vaddr":6443057649,"@id":"GetPackagePath"}
 {"/rva":128656,"/size":0,"/vaddr":6442579600,"@id":"GetProcessVersion"}
 {"/rva":126496,"/size":0,"/vaddr":6442577440,"@id":"GetSystemDefaultLangID"}
-{"/rva":225520,"/size":16,"/vaddr":6442676464,"@id":"GetThreadPriorityBoostStub"}
+{"/rva":225536,"/size":16,"/vaddr":6442676480,"@id":"GetThreadPriorityBoostStub"}
 {"/rva":125024,"/size":0,"/vaddr":6442575968,"@id":"HeapCreate"}
-{"/rva":229696,"/size":176,"/vaddr":6442680640,"@id":"LZClose"}
+{"/rva":229712,"/size":176,"/vaddr":6442680656,"@id":"LZClose"}
 {"/rva":139984,"/size":0,"/vaddr":6442590928,"@id":"RtlMoveMemory"}
 {"/rva":623051,"/size":0,"/vaddr":6443073995,"@id":"SetProtectedPolicy"}
 {"/rva":142096,"/size":16,"/vaddr":6442593040,"@id":"UnlockFileEx"}

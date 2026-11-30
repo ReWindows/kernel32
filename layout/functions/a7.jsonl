@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140912,"/size":16,"@id":"CreateDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112464,"/size":96,"@id":"CreateProcessA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141584,"/size":16,"@id":"GetFinalPathNameByHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225776,"/size":16,"@id":"IsNLSDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225792,"/size":16,"@id":"IsNLSDefinedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340448,"/size":128,"@id":"IsThisARootDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129408,"/size":40,"@id":"RegisterApplicationRecoveryCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465104,"/size":576,"@id":"SdbpGetMatchingTextAttributes"}

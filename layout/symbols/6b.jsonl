@@ -5,12 +5,12 @@
 {"/rva":52912,"/size":308,"/vaddr":6442503856,"@id":"CompatCachepGetPackageAlias"}
 {"/rva":128688,"/size":8,"/vaddr":6442579632,"@id":"CreateHardLinkWStub"}
 {"/procedure_size":24,"/rva":215596,"/size":24,"/vaddr":6442666540,"@id":"FindFirstFileNameTransactedW$fin$0"}
-{"/rva":282308,"/size":148,"/vaddr":6442733252,"@id":"GetFirstDayWeekOfYear"}
+{"/rva":282324,"/size":148,"/vaddr":6442733268,"@id":"GetFirstDayWeekOfYear"}
 {"/rva":79464,"/size":100,"/vaddr":6442530408,"@id":"IsTSAppCompatEnabled"}
-{"/rva":226160,"/size":16,"/vaddr":6442677104,"@id":"K32GetWsChangesExStub"}
+{"/rva":226176,"/size":16,"/vaddr":6442677120,"@id":"K32GetWsChangesExStub"}
 {"/rva":456932,"/size":164,"/vaddr":6442907876,"@id":"SdbpReadStringRef"}
 {"/procedure_size":58,"/rva":110064,"/size":58,"/vaddr":6442561008,"@id":"StringCchCopyW"}
-{"/rva":247824,"/size":32,"/vaddr":6442698768,"@id":"VDMOperationStarted"}
+{"/rva":247840,"/size":32,"/vaddr":6442698784,"@id":"VDMOperationStarted"}
 {"/rva":142128,"/size":16,"/vaddr":6442593072,"@id":"WriteFileEx"}
 {"/rva":629532,"/size":0,"/vaddr":6443080476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":145644,"/size":0,"/vaddr":6442596588,"@id":"__guard_ss_verify_failure_r9"}

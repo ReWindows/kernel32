@@ -12,7 +12,7 @@
 {"/rva":132112,"/size":96,"/vaddr":6442583056,"@id":"InitAtomTable"}
 {"/rva":27568,"/size":128,"/vaddr":6442478512,"@id":"IsValidGregorianDateTime"}
 {"/rva":122176,"/size":0,"/vaddr":6442573120,"@id":"OpenFileMappingW"}
-{"/rva":226640,"/size":16,"/vaddr":6442677584,"@id":"QueryActCtxSettingsWStub"}
+{"/rva":226656,"/size":16,"/vaddr":6442677600,"@id":"QueryActCtxSettingsWStub"}
 {"/rva":143328,"/size":16,"/vaddr":6442594272,"@id":"ReadConsoleOutputW"}
 {"/rva":464976,"/size":128,"/vaddr":6442915920,"@id":"SdbpFindMatcher"}
 {"/rva":115456,"/size":16,"/vaddr":6442566400,"@id":"SetThreadPriorityStub"}

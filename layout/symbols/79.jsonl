@@ -9,7 +9,7 @@
 {"/rva":135744,"/size":0,"/vaddr":6442586688,"@id":"RegCreateKeyExW"}
 {"/rva":140104,"/size":6,"/vaddr":6442591048,"@id":"RtlpEnsureBufferSize"}
 {"/rva":218336,"/size":32,"/vaddr":6442669280,"@id":"SetFirmwareEnvironmentVariableA"}
-{"/rva":248544,"/size":48,"/vaddr":6442699488,"@id":"SetUmsThreadInformation"}
+{"/rva":248560,"/size":48,"/vaddr":6442699504,"@id":"SetUmsThreadInformation"}
 {"/procedure_size":63,"/rva":391348,"/size":63,"/vaddr":6442842292,"@id":"StringLengthWorkerW"}
 {"/rva":507328,"/size":0,"/vaddr":6442958272,"@id":"WNF_NLS_GEOID_CHANGED"}
 {"/rva":482248,"/size":0,"/vaddr":6442933192,"@id":"__imp_EnumResourceLanguagesExA"}

@@ -14,10 +14,10 @@
 {"/rva":318656,"/size":1196,"/vaddr":6442769600,"@id":"GetGeoInfoW"}
 {"/rva":225136,"/size":0,"/vaddr":6442676080,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":301160,"/size":132,"/vaddr":6442752104,"@id":"GetUmAlQuraDayOfYear"}
-{"/rva":225840,"/size":16,"/vaddr":6442676784,"@id":"IsValidLanguageGroupStub"}
-{"/rva":229872,"/size":192,"/vaddr":6442680816,"@id":"LZCloseFile"}
+{"/rva":225856,"/size":16,"/vaddr":6442676800,"@id":"IsValidLanguageGroupStub"}
+{"/rva":229888,"/size":192,"/vaddr":6442680832,"@id":"LZCloseFile"}
 {"/rva":88848,"/size":0,"/vaddr":6442539792,"@id":"MultiByteToWideChar"}
-{"/rva":226640,"/size":0,"/vaddr":6442677584,"@id":"QueryActCtxSettingsW"}
+{"/rva":226656,"/size":0,"/vaddr":6442677600,"@id":"QueryActCtxSettingsW"}
 {"/rva":480008,"/size":0,"/vaddr":6442930952,"@id":"__imp_EscapeCommFunction"}
 {"/rva":479272,"/size":0,"/vaddr":6442930216,"@id":"__imp_Internal_EnumSystemLanguageGroups"}
 {"/rva":480312,"/size":0,"/vaddr":6442931256,"@id":"__imp_ReadConsoleOutputAttribute"}

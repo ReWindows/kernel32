@@ -7,11 +7,11 @@
 {"/rva":224448,"/size":16,"/vaddr":6442675392,"@id":"EnumDateFormatsExWStub"}
 {"/rva":118592,"/size":16,"/vaddr":6442569536,"@id":"FormatMessageWStub"}
 {"/rva":84176,"/size":240,"/vaddr":6442535120,"@id":"GlobalLock"}
-{"/rva":225664,"/size":0,"/vaddr":6442676608,"@id":"HeapSummary"}
+{"/rva":225680,"/size":0,"/vaddr":6442676624,"@id":"HeapSummary"}
 {"/rva":311656,"/size":88,"/vaddr":6442762600,"@id":"IsValidHijriMonth"}
-{"/rva":225856,"/size":0,"/vaddr":6442676800,"@id":"IsValidLocaleName"}
-{"/rva":226000,"/size":0,"/vaddr":6442676944,"@id":"K32GetDeviceDriverFileNameA"}
-{"/rva":227696,"/size":16,"/vaddr":6442678640,"@id":"RegSetValueExAStub"}
+{"/rva":225872,"/size":0,"/vaddr":6442676816,"@id":"IsValidLocaleName"}
+{"/rva":226016,"/size":0,"/vaddr":6442676960,"@id":"K32GetDeviceDriverFileNameA"}
+{"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"RegSetValueExAStub"}
 {"/rva":469280,"/size":772,"/vaddr":6442920224,"@id":"SdbpCheckAllAttributes"}
 {"/rva":320016,"/size":592,"/vaddr":6442770960,"@id":"SetUserGeoID"}
 {"/rva":415240,"/size":176,"/vaddr":6442866184,"@id":"WerpRecoveryInProgress"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343624,"/size":52,"@id":"BaseSetAltDnsFQHostname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":72,"@id":"BasepSxsCloseHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284128,"/size":624,"@id":"FoldStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280848,"/size":132,"@id":"GetCalendarDateFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284144,"/size":624,"@id":"FoldStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280864,"/size":132,"@id":"GetCalendarDateFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220480,"/size":16,"@id":"GetNumaAvailableMemoryNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226368,"/size":16,"@id":"NlsEventDataDescCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226624,"/size":16,"@id":"PssWalkSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398192,"/size":32,"@id":"RegisterConsoleIME"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247426,"/size":34,"@id":"SetVDMCurrentDirectories$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226384,"/size":16,"@id":"NlsEventDataDescCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226640,"/size":16,"@id":"PssWalkSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399792,"/size":32,"@id":"RegisterConsoleIME"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247442,"/size":34,"@id":"SetVDMCurrentDirectories$fin$0"}
