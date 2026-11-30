@@ -2,6 +2,7 @@
 {"@id":"AslpFileGetChecksumAttributes","symbol_ids":["AslpFileGetChecksumAttributes"]}
 {"@id":"AslpFileGetImageCodeSectionHeader","symbol_ids":["AslpFileGetImageCodeSectionHeader"]}
 {"@id":"CptpQuirkSendEtwEvent","symbol_ids":["CptpQuirkSendEtwEvent"]}
+{"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback","symbol_ids":["Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledFallback"]}
 {"@id":"GetCommandLineA","symbol_ids":["GetCommandLineA","GetCommandLineAStub"]}
 {"@id":"GetFileBandwidthReservation","symbol_ids":["GetFileBandwidthReservation"]}
 {"@id":"GetFileInformationByHandleEx","symbol_ids":["GetFileInformationByHandleEx","GetFileInformationByHandleExStub"]}

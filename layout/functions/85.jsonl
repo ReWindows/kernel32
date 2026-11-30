@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":401940,"/size":1580,"@id":"?AddResource@@YAJPEAUMY_STRING@@0GPEAU_UPDATEDATA@@PEAX2K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370768,"/size":32,"@id":"AddResourceAttributeAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370800,"/size":32,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401572,"/size":1580,"@id":"?AddResource@@YAJPEAUMY_STRING@@0GPEAU_UPDATEDATA@@PEAX2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370400,"/size":32,"@id":"AddResourceAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370432,"/size":32,"@id":"AddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160760,"/size":596,"@id":"BasepSxsCreateStreams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448480,"/size":496,"@id":"CheckForReadOnlyResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448048,"/size":496,"@id":"CheckForReadOnlyResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241712,"/size":116,"@id":"CreateProcessAsUserW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337944,"/size":72,"@id":"GetJamoIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337576,"/size":72,"@id":"GetJamoIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212080,"/size":32,"@id":"GetProcAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375600,"/size":32,"@id":"RegSaveKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375232,"/size":32,"@id":"RegSaveKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107824,"/size":124,"@id":"SdbpGetCurrentOSKind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278208,"/size":32,"@id":"SetThreadGroupAffinity"}

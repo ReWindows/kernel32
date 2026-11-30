@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":517308,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495116,"/size":192,"@id":"CompatCacheRemoveExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516956,"/size":72,"@id":"AslpMemorySpanCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494764,"/size":192,"@id":"CompatCacheRemoveExe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526520,"/size":48,"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87672,"/size":164,"@id":"IsValidGregorianMonthAndDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374672,"/size":32,"@id":"QueryIdleProcessorCycleTimeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533848,"/size":620,"@id":"SdbpGetVelocityState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359232,"/size":16,"@id":"SetConsoleMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374304,"/size":32,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533560,"/size":620,"@id":"SdbpGetVelocityState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358864,"/size":16,"@id":"SetConsoleMode"}

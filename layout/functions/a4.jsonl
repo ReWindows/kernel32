@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":160200,"/size":228,"@id":"BasepSxsGetLanguageFallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314892,"/size":264,"@id":"ExpandOrCopyFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428156,"/size":48,"@id":"Feature_FixBug32772476__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357088,"/size":16,"@id":"FindCloseChangeNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":16,"@id":"FindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314812,"/size":264,"@id":"ExpandOrCopyFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427788,"/size":48,"@id":"Feature_FixBug32772476__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356720,"/size":16,"@id":"FindCloseChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356912,"/size":16,"@id":"FindNextFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280880,"/size":32,"@id":"GetThreadPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328480,"/size":32,"@id":"RegSetValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356704,"/size":16,"@id":"SleepEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479184,"/size":646,"@id":"WerpGetHeaderFromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328544,"/size":32,"@id":"RegSetValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356336,"/size":16,"@id":"SleepEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478828,"/size":646,"@id":"WerpGetHeaderFromProcess"}

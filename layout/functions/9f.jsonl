@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":477932,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362848,"/size":176,"@id":"CreateDirectoryTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517428,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526852,"/size":20,"@id":"Feature_FoxitScreenRecorderArm64Fix__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477500,"/size":100,"@id":"ConsoleCallServerWithBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362480,"/size":176,"@id":"CreateDirectoryTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517076,"/size":20,"@id":"Feature_Arm64XMatching__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526500,"/size":20,"@id":"Feature_FoxitScreenRecorderArm64Fix__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53744,"/size":256,"@id":"GetFirmwareEnvironmentVariableExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228992,"/size":32,"@id":"HeapWalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353088,"/size":32,"@id":"QueryIdleProcessorCycleTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356304,"/size":16,"@id":"SetHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352720,"/size":32,"@id":"QueryIdleProcessorCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355936,"/size":16,"@id":"SetHandleInformation"}

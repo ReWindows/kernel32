@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281840,"/size":32,"@id":"CancelDeviceWakeupRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525696,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357776,"/size":16,"@id":"GetVolumeInformationByHandleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525344,"/size":20,"@id":"Feature_CompatPreallocatedVelocity55922063__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357408,"/size":16,"@id":"GetVolumeInformationByHandleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277488,"/size":32,"@id":"IsValidLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260032,"/size":32,"@id":"LoadLibraryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453408,"/size":208,"@id":"MoveFileTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452976,"/size":208,"@id":"MoveFileTransactedW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109936,"/size":80,"@id":"QuirkIsEnabledForPackage3Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370592,"/size":144,"@id":"ReplacePartitionUnit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360400,"/size":133,"@id":"SetCurrentConsoleFontEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370224,"/size":144,"@id":"ReplacePartitionUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360032,"/size":133,"@id":"SetCurrentConsoleFontEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226688,"/size":32,"@id":"SetThreadPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270160,"/size":32,"@id":"WerUnregisterFile"}

@@ -1,5 +1,6 @@
 {"@id":"AslpMemorySpanCheckBounds","symbol_ids":["AslpMemorySpanCheckBounds"]}
 {"@id":"CompatCacheRemoveExe","symbol_ids":["CompatCacheRemoveExe"]}
+{"@id":"Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_MissingMatcherBehaviorIgnoreAndDoNotCache__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"IsValidGregorianMonthAndDay","symbol_ids":["IsValidGregorianMonthAndDay"]}
 {"@id":"QueryIdleProcessorCycleTimeEx","symbol_ids":["QueryIdleProcessorCycleTimeEx","QueryIdleProcessorCycleTimeExStub"]}
 {"@id":"SdbpGetVelocityState","symbol_ids":["SdbpGetVelocityState"]}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236220,"/size":516,"@id":"BackupWriteLinkData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138640,"/size":136,"@id":"BasepCheckForElevatedCaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154620,"/size":64,"@id":"IsFusionFullySupported"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358896,"/size":16,"@id":"NlsUpdateLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357952,"/size":16,"@id":"RemoveDirectory2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537628,"/size":72,"@id":"SdbpCheckFromVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376400,"/size":32,"@id":"SetFileIoOverlappedRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397760,"/size":80,"@id":"SetTapeParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358528,"/size":16,"@id":"NlsUpdateLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357584,"/size":16,"@id":"RemoveDirectory2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537756,"/size":72,"@id":"SdbpCheckFromVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376032,"/size":32,"@id":"SetFileIoOverlappedRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397392,"/size":80,"@id":"SetTapeParameters"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":333136,"/size":64,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499576,"/size":152,"@id":"AslStringSearchA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333200,"/size":64,"@id":"?AssignResourceToSection@@YAKPEAPEAU_RESNAME@@KKJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499224,"/size":152,"@id":"AslStringSearchA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216496,"/size":772,"@id":"BasepIsServiceSidBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450656,"/size":160,"@id":"CreateDirectoryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450224,"/size":160,"@id":"CreateDirectoryExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273200,"/size":20,"@id":"GetCurrentActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341232,"/size":32,"@id":"InitializeContext2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374240,"/size":32,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340864,"/size":32,"@id":"InitializeContext2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373872,"/size":32,"@id":"NeedCurrentDirectoryForExePathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290640,"/size":32,"@id":"RegOpenKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427392,"/size":140,"@id":"SetUserGeoName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427024,"/size":140,"@id":"SetUserGeoName"}
