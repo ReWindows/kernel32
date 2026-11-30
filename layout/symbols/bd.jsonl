@@ -1,10 +1,10 @@
-{"/rva":576456,"/size":0,"/vaddr":6443027400,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF@"}
-{"/rva":594376,"/size":0,"/vaddr":6443045320,"@id":"??_C@_0O@NALGGDJF@Out?5of?5memory@"}
+{"/rva":576504,"/size":0,"/vaddr":6443027448,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF@"}
+{"/rva":594440,"/size":0,"/vaddr":6443045384,"@id":"??_C@_0O@NALGGDJF@Out?5of?5memory@"}
 {"/rva":375608,"/size":420,"/vaddr":6442826552,"@id":"BaseAddMultiNameInReg"}
 {"/rva":376732,"/size":264,"/vaddr":6442827676,"@id":"BaseIsAltDnsFQHostname"}
 {"/rva":130060,"/size":180,"/vaddr":6442581004,"@id":"BasepGetPebFromProcess"}
 {"/rva":281792,"/size":64,"/vaddr":6442732736,"@id":"EraseTape"}
-{"/rva":537920,"/size":0,"/vaddr":6442988864,"@id":"Feature_CompatBuildInVb__private_requiresFeatures"}
+{"/rva":537936,"/size":0,"/vaddr":6442988880,"@id":"Feature_CompatBuildInVb__private_requiresFeatures"}
 {"/rva":38480,"/size":936,"/vaddr":6442489424,"@id":"GetParentAppContainerMoniker"}
 {"/rva":113600,"/size":20,"/vaddr":6442564544,"@id":"GetThreadPriorityStub"}
 {"/rva":90128,"/size":96,"/vaddr":6442541072,"@id":"LCMapStringExStub"}
@@ -15,8 +15,8 @@
 {"/rva":66820,"/size":220,"/vaddr":6442517764,"@id":"RtlFileMapInitializeByNtPath"}
 {"/rva":69152,"/size":120,"/vaddr":6442520096,"@id":"SdbReadWORDTag"}
 {"/rva":117344,"/size":32,"/vaddr":6442568288,"@id":"TermsrvGetWindowsDirectoryW"}
-{"/rva":699448,"/size":0,"/vaddr":6443150392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
-{"/rva":544712,"/size":0,"/vaddr":6442995656,"@id":"__imp_K32EmptyWorkingSet"}
-{"/rva":542912,"/size":0,"/vaddr":6442993856,"@id":"__imp_LCMapStringW"}
-{"/rva":548112,"/size":0,"/vaddr":6442999056,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}
-{"/rva":612736,"/size":0,"/vaddr":6443063680,"@id":"__real@40e5fd9c49ba5e35"}
+{"/rva":699544,"/size":0,"/vaddr":6443150488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":544728,"/size":0,"/vaddr":6442995672,"@id":"__imp_K32EmptyWorkingSet"}
+{"/rva":542928,"/size":0,"/vaddr":6442993872,"@id":"__imp_LCMapStringW"}
+{"/rva":548128,"/size":0,"/vaddr":6442999072,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}
+{"/rva":612784,"/size":0,"/vaddr":6443063728,"@id":"__real@40e5fd9c49ba5e35"}

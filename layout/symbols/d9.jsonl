@@ -1,6 +1,6 @@
-{"/rva":582536,"/size":0,"/vaddr":6443033480,"@id":"??_C@_0BK@ONMPEAAB@RegLoadAppKey?5failed?5?$FL?$CFd?$FN@"}
-{"/rva":602576,"/size":0,"/vaddr":6443053520,"@id":"??_C@_0DD@FHOOCCGJ@Invalid?5COR20?5Metadata?5virtual?5@"}
-{"/rva":578288,"/size":0,"/vaddr":6443029232,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":582584,"/size":0,"/vaddr":6443033528,"@id":"??_C@_0BK@ONMPEAAB@RegLoadAppKey?5failed?5?$FL?$CFd?$FN@"}
+{"/rva":602736,"/size":0,"/vaddr":6443053680,"@id":"??_C@_0DD@FHOOCCGJ@Invalid?5COR20?5Metadata?5virtual?5@"}
+{"/rva":578192,"/size":0,"/vaddr":6443029136,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":395800,"/size":68,"/vaddr":6442846744,"@id":"ComputeRequestSize"}
 {"/rva":403088,"/size":799,"/vaddr":6442854032,"@id":"GetBinaryTypeW"}
 {"/rva":121712,"/size":32,"/vaddr":6442572656,"@id":"GetStartupInfoWStub"}
@@ -11,8 +11,8 @@
 {"/rva":411760,"/size":112,"/vaddr":6442862704,"@id":"OpenSemaphoreA"}
 {"/rva":369232,"/size":96,"/vaddr":6442820176,"@id":"SortIsDefinedString"}
 {"/rva":254608,"/size":0,"/vaddr":6442705552,"@id":"WerUnregisterCustomMetadata"}
-{"/rva":539560,"/size":0,"/vaddr":6442990504,"@id":"__imp_CheckAllowDecryptedRemoteDestinationPolicy"}
-{"/rva":545040,"/size":0,"/vaddr":6442995984,"@id":"__imp_RegGetKeySecurity"}
-{"/rva":541584,"/size":0,"/vaddr":6442992528,"@id":"__imp_RemoveDirectoryW"}
-{"/rva":549896,"/size":0,"/vaddr":6443000840,"@id":"__imp_memcmp"}
-{"/rva":612504,"/size":0,"/vaddr":6443063448,"@id":"__real@40a1d18bc6a7ef9e"}
+{"/rva":539576,"/size":0,"/vaddr":6442990520,"@id":"__imp_CheckAllowDecryptedRemoteDestinationPolicy"}
+{"/rva":545056,"/size":0,"/vaddr":6442996000,"@id":"__imp_RegGetKeySecurity"}
+{"/rva":541600,"/size":0,"/vaddr":6442992544,"@id":"__imp_RemoveDirectoryW"}
+{"/rva":549912,"/size":0,"/vaddr":6443000856,"@id":"__imp_memcmp"}
+{"/rva":612552,"/size":0,"/vaddr":6443063496,"@id":"__real@40a1d18bc6a7ef9e"}

@@ -1,5 +1,5 @@
-{"/rva":602400,"/size":0,"/vaddr":6443053344,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
-{"/rva":582728,"/size":0,"/vaddr":6443033672,"@id":"??_C@_1O@ONAHBNDH@?$AAF?$AAi?$AAl?$AAe?$AAI?$AAd@"}
+{"/rva":602392,"/size":0,"/vaddr":6443053336,"@id":"??_C@_0BF@KONLMBL@File?5mapping?5invalid@"}
+{"/rva":582776,"/size":0,"/vaddr":6443033720,"@id":"??_C@_1O@ONAHBNDH@?$AAF?$AAi?$AAl?$AAe?$AAI?$AAd@"}
 {"/rva":450276,"/size":262,"/vaddr":6442901220,"@id":"?WerpGetRecoveryInfoForSelf@@YAJPEAPEAUWER_RECOVERY_INFO@@@Z"}
 {"/rva":480416,"/size":124,"/vaddr":6442931360,"@id":"AslRegWildcardFindNext"}
 {"/procedure_size":40,"/rva":496117,"/size":40,"/vaddr":6442947061,"@id":"AslpFileGetNtHeaderAttributes$filt$0"}
@@ -14,11 +14,11 @@
 {"/rva":252944,"/size":48,"/vaddr":6442703888,"@id":"RtlFillMemoryStub"}
 {"/procedure_size":33,"/rva":261345,"/size":33,"/vaddr":6442712289,"@id":"SetDefaultCommConfigA$fin$0"}
 {"/rva":123712,"/size":32,"/vaddr":6442574656,"@id":"UnmapViewOfFileStub"}
-{"/rva":700488,"/size":0,"/vaddr":6443151432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
-{"/rva":542128,"/size":0,"/vaddr":6442993072,"@id":"__imp_HeapWalk"}
-{"/rva":545656,"/size":0,"/vaddr":6442996600,"@id":"__imp_ResetEvent"}
-{"/rva":547424,"/size":0,"/vaddr":6442998368,"@id":"__imp_RtlGetFullPathName_U"}
+{"/rva":700584,"/size":0,"/vaddr":6443151528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":542144,"/size":0,"/vaddr":6442993088,"@id":"__imp_HeapWalk"}
+{"/rva":545672,"/size":0,"/vaddr":6442996616,"@id":"__imp_ResetEvent"}
+{"/rva":547440,"/size":0,"/vaddr":6442998384,"@id":"__imp_RtlGetFullPathName_U"}
 {"/rva":149860,"/size":156,"/vaddr":6442600804,"@id":"__security_init_cookie_ex"}
-{"/rva":576296,"/size":0,"/vaddr":6443027240,"@id":"dwBinaryMap"}
+{"/rva":576344,"/size":0,"/vaddr":6443027288,"@id":"dwBinaryMap"}
 {"/rva":232672,"/size":48,"/vaddr":6442683616,"@id":"uaw_wcschr"}
-{"/rva":540504,"/size":0,"/vaddr":6442991448,"@id":"api-ms-win-core-console-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":540520,"/size":0,"/vaddr":6442991464,"@id":"api-ms-win-core-console-l2-1-0_NULL_THUNK_DATA"}

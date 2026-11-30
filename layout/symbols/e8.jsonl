@@ -1,6 +1,6 @@
-{"/rva":577872,"/size":0,"/vaddr":6443028816,"@id":"??_C@_0BB@DGDDHAAA@PADDINGXXPADDING@"}
-{"/rva":603888,"/size":0,"/vaddr":6443054832,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
-{"/rva":607744,"/size":0,"/vaddr":6443058688,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
+{"/rva":577920,"/size":0,"/vaddr":6443028864,"@id":"??_C@_0BB@DGDDHAAA@PADDINGXXPADDING@"}
+{"/rva":603872,"/size":0,"/vaddr":6443054816,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
+{"/rva":607560,"/size":0,"/vaddr":6443058504,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
 {"/rva":245104,"/size":0,"/vaddr":6442696048,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":71548,"/size":120,"/vaddr":6442522492,"@id":"AslFileMappingDelete"}
 {"/rva":65572,"/size":140,"/vaddr":6442516516,"@id":"AslFileMappingEnsureMappedAs"}
@@ -22,10 +22,10 @@
 {"/rva":253792,"/size":32,"/vaddr":6442704736,"@id":"SetThreadContextStub"}
 {"/rva":122032,"/size":32,"/vaddr":6442572976,"@id":"SetThreadPreferredUILanguagesStub"}
 {"/rva":46648,"/size":220,"/vaddr":6442497592,"@id":"StringCchCatW"}
-{"/rva":545392,"/size":0,"/vaddr":6442996336,"@id":"__imp_FindActCtxSectionGuid"}
-{"/rva":544688,"/size":0,"/vaddr":6442995632,"@id":"__imp_K32GetModuleBaseNameW"}
-{"/rva":547784,"/size":0,"/vaddr":6442998728,"@id":"__imp_RtlAddIntegrityLabelToBoundaryDescriptor"}
-{"/rva":547096,"/size":0,"/vaddr":6442998040,"@id":"__imp_RtlSubAuthorityCountSid"}
-{"/rva":541648,"/size":0,"/vaddr":6442992592,"@id":"__imp_SetFileValidData"}
-{"/rva":549552,"/size":0,"/vaddr":6443000496,"@id":"__imp_ZwOpenFile"}
-{"/rva":612712,"/size":0,"/vaddr":6443063656,"@id":"__real@40e1940b6eac8605"}
+{"/rva":545408,"/size":0,"/vaddr":6442996352,"@id":"__imp_FindActCtxSectionGuid"}
+{"/rva":544704,"/size":0,"/vaddr":6442995648,"@id":"__imp_K32GetModuleBaseNameW"}
+{"/rva":547800,"/size":0,"/vaddr":6442998744,"@id":"__imp_RtlAddIntegrityLabelToBoundaryDescriptor"}
+{"/rva":547112,"/size":0,"/vaddr":6442998056,"@id":"__imp_RtlSubAuthorityCountSid"}
+{"/rva":541664,"/size":0,"/vaddr":6442992608,"@id":"__imp_SetFileValidData"}
+{"/rva":549568,"/size":0,"/vaddr":6443000512,"@id":"__imp_ZwOpenFile"}
+{"/rva":612760,"/size":0,"/vaddr":6443063704,"@id":"__real@40e1940b6eac8605"}

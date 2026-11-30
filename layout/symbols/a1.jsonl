@@ -1,6 +1,6 @@
-{"/rva":608112,"/size":0,"/vaddr":6443059056,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
-{"/rva":567808,"/size":0,"/vaddr":6443018752,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
-{"/rva":659693,"/size":0,"/vaddr":6443110637,"@id":"AppXGetOSMaxVersionTested"}
+{"/rva":608192,"/size":0,"/vaddr":6443059136,"@id":"??_C@_0BK@MOBDPHHJ@Invalid?5match?5file?5length@"}
+{"/rva":567760,"/size":0,"/vaddr":6443018704,"@id":"??_C@_0CA@GEALLKGN@Failed?5to?5resolve?5matching?5file@"}
+{"/rva":659789,"/size":0,"/vaddr":6443110733,"@id":"AppXGetOSMaxVersionTested"}
 {"/procedure_size":95,"/rva":126664,"/size":95,"/vaddr":6442577608,"@id":"CheckSetupOrOobeSupport"}
 {"/rva":329580,"/size":76,"/vaddr":6442780524,"@id":"ConvertGregBasedToGregDateTime"}
 {"/procedure_size":59,"/rva":408400,"/size":59,"/vaddr":6442859344,"@id":"CreateFileTransactedW$fin$0"}
@@ -10,8 +10,8 @@
 {"/rva":132368,"/size":0,"/vaddr":6442583312,"@id":"FlsAlloc"}
 {"/rva":154256,"/size":16,"/vaddr":6442605200,"@id":"GetConsoleCommandHistoryW"}
 {"/rva":318388,"/size":92,"/vaddr":6442769332,"@id":"GetUmAlQuraDate"}
-{"/rva":568160,"/size":0,"/vaddr":6443019104,"@id":"IllegalMask"}
-{"/rva":541816,"/size":0,"/vaddr":6442992760,"@id":"__imp_CreateFile2"}
-{"/rva":541736,"/size":0,"/vaddr":6442992680,"@id":"__imp_GetFileAttributesA"}
-{"/rva":547344,"/size":0,"/vaddr":6442998288,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
-{"/rva":546312,"/size":0,"/vaddr":6442997256,"@id":"__imp_TzSpecificLocalTimeToSystemTime"}
+{"/rva":568192,"/size":0,"/vaddr":6443019136,"@id":"IllegalMask"}
+{"/rva":541832,"/size":0,"/vaddr":6442992776,"@id":"__imp_CreateFile2"}
+{"/rva":541752,"/size":0,"/vaddr":6442992696,"@id":"__imp_GetFileAttributesA"}
+{"/rva":547360,"/size":0,"/vaddr":6442998304,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
+{"/rva":546328,"/size":0,"/vaddr":6442997272,"@id":"__imp_TzSpecificLocalTimeToSystemTime"}

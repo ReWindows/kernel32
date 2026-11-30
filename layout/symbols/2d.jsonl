@@ -1,4 +1,4 @@
-{"/rva":571168,"/size":0,"/vaddr":6443022112,"@id":"??_C@_0BA@EJOHPCHF@SdbQueryContext@"}
+{"/rva":571200,"/size":0,"/vaddr":6443022144,"@id":"??_C@_0BA@EJOHPCHF@SdbQueryContext@"}
 {"/rva":462364,"/size":76,"/vaddr":6442913308,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/rva":394260,"/size":168,"/vaddr":6442845204,"@id":"BackupWriteObjectId"}
 {"/rva":152928,"/size":16,"/vaddr":6442603872,"@id":"CreateFiberEx"}
@@ -11,13 +11,13 @@
 {"/rva":748792,"/size":0,"/vaddr":6443199736,"@id":"HotPatchSpareGlobal11"}
 {"/rva":40400,"/size":140,"/vaddr":6442491344,"@id":"QuirkIsEnabledForPackage4Worker"}
 {"/rva":251536,"/size":80,"/vaddr":6442702480,"@id":"RegEnumKeyExAStub"}
-{"/rva":688740,"/size":0,"/vaddr":6443139684,"@id":"RemoveDllDirectory"}
+{"/rva":688836,"/size":0,"/vaddr":6443139780,"@id":"RemoveDllDirectory"}
 {"/rva":253088,"/size":32,"/vaddr":6442704032,"@id":"RtlUnwindStub"}
 {"/rva":516124,"/size":244,"/vaddr":6442967068,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
-{"/rva":540696,"/size":0,"/vaddr":6442991640,"@id":"__imp_AddConsoleAliasW"}
-{"/rva":546568,"/size":0,"/vaddr":6442997512,"@id":"__imp_GetSystemWow64DirectoryA"}
-{"/rva":541936,"/size":0,"/vaddr":6442992880,"@id":"__imp_MoveFileWithProgressW"}
-{"/rva":549240,"/size":0,"/vaddr":6443000184,"@id":"__imp_NtQueryAttributesFile"}
-{"/rva":612232,"/size":0,"/vaddr":6443063176,"@id":"__real@406cdccccccccccd"}
-{"/rva":612880,"/size":0,"/vaddr":6443063824,"@id":"__real@4126481100000000"}
-{"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":540712,"/size":0,"/vaddr":6442991656,"@id":"__imp_AddConsoleAliasW"}
+{"/rva":546584,"/size":0,"/vaddr":6442997528,"@id":"__imp_GetSystemWow64DirectoryA"}
+{"/rva":541952,"/size":0,"/vaddr":6442992896,"@id":"__imp_MoveFileWithProgressW"}
+{"/rva":549256,"/size":0,"/vaddr":6443000200,"@id":"__imp_NtQueryAttributesFile"}
+{"/rva":612280,"/size":0,"/vaddr":6443063224,"@id":"__real@406cdccccccccccd"}
+{"/rva":612928,"/size":0,"/vaddr":6443063872,"@id":"__real@4126481100000000"}
+{"/rva":543752,"/size":0,"/vaddr":6442994696,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}

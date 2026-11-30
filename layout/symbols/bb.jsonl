@@ -1,6 +1,6 @@
 {"/rva":567440,"/size":0,"/vaddr":6443018384,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
-{"/rva":561872,"/size":0,"/vaddr":6443012816,"@id":"??_C@_1BO@JHOBKEAA@?$AAO?$AAO?$AAB?$AAE?$AAI?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAe?$AAs?$AAs@"}
-{"/rva":658423,"/size":0,"/vaddr":6443109367,"@id":"AcquireSRWLockShared"}
+{"/rva":561888,"/size":0,"/vaddr":6443012832,"@id":"??_C@_1BO@JHOBKEAA@?$AAO?$AAO?$AAB?$AAE?$AAI?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAe?$AAs?$AAs@"}
+{"/rva":658519,"/size":0,"/vaddr":6443109463,"@id":"AcquireSRWLockShared"}
 {"/rva":131968,"/size":0,"/vaddr":6442582912,"@id":"CancelIoEx"}
 {"/rva":53900,"/size":908,"/vaddr":6442504844,"@id":"CompatCacheLookupPackage"}
 {"/rva":284192,"/size":16,"/vaddr":6442735136,"@id":"GetApplicationRestartSettingsWorker"}
@@ -9,9 +9,9 @@
 {"/rva":129392,"/size":32,"/vaddr":6442580336,"@id":"GetModuleHandleExWStub"}
 {"/rva":415920,"/size":672,"/vaddr":6442866864,"@id":"Heap32First"}
 {"/rva":100240,"/size":80,"/vaddr":6442551184,"@id":"VerifyVersionInfoW"}
-{"/rva":700328,"/size":0,"/vaddr":6443151272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
-{"/rva":539816,"/size":0,"/vaddr":6442990760,"@id":"__imp_BaseDumpAppcompatCache"}
-{"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"__imp_GetUILanguageInfo"}
-{"/rva":548616,"/size":0,"/vaddr":6442999560,"@id":"__imp_NtQueryInformationJobObject"}
-{"/rva":545048,"/size":0,"/vaddr":6442995992,"@id":"__imp_RegGetValueA"}
-{"/rva":549512,"/size":0,"/vaddr":6443000456,"@id":"__imp_RtlGetDeviceFamilyInfoEnum"}
+{"/rva":700424,"/size":0,"/vaddr":6443151368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":539832,"/size":0,"/vaddr":6442990776,"@id":"__imp_BaseDumpAppcompatCache"}
+{"/rva":542672,"/size":0,"/vaddr":6442993616,"@id":"__imp_GetUILanguageInfo"}
+{"/rva":548632,"/size":0,"/vaddr":6442999576,"@id":"__imp_NtQueryInformationJobObject"}
+{"/rva":545064,"/size":0,"/vaddr":6442996008,"@id":"__imp_RegGetValueA"}
+{"/rva":549528,"/size":0,"/vaddr":6443000472,"@id":"__imp_RtlGetDeviceFamilyInfoEnum"}

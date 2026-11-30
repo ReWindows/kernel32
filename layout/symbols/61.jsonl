@@ -1,9 +1,9 @@
-{"/rva":570720,"/size":0,"/vaddr":6443021664,"@id":"??_C@_0BB@IPNJNBB@HEROSOFTSOUTHERN@"}
-{"/rva":574516,"/size":0,"/vaddr":6443025460,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
-{"/rva":558088,"/size":0,"/vaddr":6443009032,"@id":"??_C@_1M@EKPKBKOI@?$AA?2?$AAT?$AAe?$AAm?$AAp@"}
+{"/rva":570752,"/size":0,"/vaddr":6443021696,"@id":"??_C@_0BB@IPNJNBB@HEROSOFTSOUTHERN@"}
+{"/rva":574564,"/size":0,"/vaddr":6443025508,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
+{"/rva":558104,"/size":0,"/vaddr":6443009048,"@id":"??_C@_1M@EKPKBKOI@?$AA?2?$AAT?$AAe?$AAm?$AAp@"}
 {"/rva":337456,"/size":0,"/vaddr":6442788400,"@id":"??_EYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
 {"/rva":372244,"/size":604,"/vaddr":6442823188,"@id":"?Hash@MetroHash64@@SAXPEBE_KQEAE1@Z"}
-{"/rva":351176,"/size":0,"/vaddr":6442802120,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
+{"/rva":351176,"/size":104,"/vaddr":6442802120,"@id":"?IsGregorianLeapYear@GregorianCalendar@Calendars@Globalization@Windows@@CA_NH@Z"}
 {"/rva":338816,"/size":44,"/vaddr":6442789760,"@id":"?Pack@PersianCalendar@Calendars@Globalization@Windows@@UEBA?AUFixedDate@234@XZ"}
 {"/rva":60076,"/size":220,"/vaddr":6442511020,"@id":"AslStringDuplicate"}
 {"/rva":36708,"/size":156,"/vaddr":6442487652,"@id":"BaseDllReadWriteIniFileViaMapping"}
@@ -20,8 +20,8 @@
 {"/rva":468912,"/size":192,"/vaddr":6442919856,"@id":"QuirkGetDataWorker"}
 {"/rva":150388,"/size":12,"/vaddr":6442601332,"@id":"RtlUnhandledExceptionFilter"}
 {"/rva":441072,"/size":96,"/vaddr":6442892016,"@id":"SetConsoleOS2OemFormat"}
-{"/rva":539208,"/size":0,"/vaddr":6442990152,"@id":"__imp_CreateProcessInternalA"}
-{"/rva":542816,"/size":0,"/vaddr":6442993760,"@id":"__imp_GetSystemDefaultLCID"}
-{"/rva":547928,"/size":0,"/vaddr":6442998872,"@id":"__imp_RtlInitializeSid"}
-{"/rva":545312,"/size":0,"/vaddr":6442996256,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":545840,"/size":0,"/vaddr":6442996784,"@id":"__imp_WaitForMultipleObjects"}
+{"/rva":539224,"/size":0,"/vaddr":6442990168,"@id":"__imp_CreateProcessInternalA"}
+{"/rva":542832,"/size":0,"/vaddr":6442993776,"@id":"__imp_GetSystemDefaultLCID"}
+{"/rva":547944,"/size":0,"/vaddr":6442998888,"@id":"__imp_RtlInitializeSid"}
+{"/rva":545328,"/size":0,"/vaddr":6442996272,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":545856,"/size":0,"/vaddr":6442996800,"@id":"__imp_WaitForMultipleObjects"}

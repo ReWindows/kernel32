@@ -1,5 +1,5 @@
-{"/rva":608688,"/size":0,"/vaddr":6443059632,"@id":"??_C@_0BP@IOIMNEOA@SdbpCheckMatchingRegistryValue@"}
-{"/rva":562512,"/size":0,"/vaddr":6443013456,"@id":"??_C@_1EO@FIHMJCLF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":608800,"/size":0,"/vaddr":6443059744,"@id":"??_C@_0BP@IOIMNEOA@SdbpCheckMatchingRegistryValue@"}
+{"/rva":562528,"/size":0,"/vaddr":6443013472,"@id":"??_C@_1EO@FIHMJCLF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":163868,"/size":696,"/vaddr":6442614812,"@id":"AslpFileGetVersionBlockImageOnly"}
 {"/procedure_size":119,"/rva":269493,"/size":119,"/vaddr":6442720437,"@id":"BaseCreateVDMEnvironment$fin$0"}
 {"/rva":447076,"/size":356,"/vaddr":6442898020,"@id":"BasepCheckDotLocalExists"}
@@ -14,10 +14,10 @@
 {"/rva":252592,"/size":32,"/vaddr":6442703536,"@id":"RegSetKeySecurityStub"}
 {"/rva":253376,"/size":0,"/vaddr":6442704320,"@id":"SetCurrentDirectoryA"}
 {"/rva":401936,"/size":368,"/vaddr":6442852880,"@id":"WritePrivateProfileStructA"}
-{"/rva":539856,"/size":0,"/vaddr":6442990800,"@id":"__imp_BaseCheckAppcompatCacheEx"}
-{"/rva":541512,"/size":0,"/vaddr":6442992456,"@id":"__imp_GetVolumePathNameW"}
-{"/rva":545256,"/size":0,"/vaddr":6442996200,"@id":"__imp_RtlAddFunctionTable"}
-{"/rva":548224,"/size":0,"/vaddr":6442999168,"@id":"__imp_RtlFreeUnicodeString"}
-{"/rva":546864,"/size":0,"/vaddr":6442997808,"@id":"__imp_SetCachedSigningLevel"}
-{"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"__imp_SetConsoleCtrlHandler"}
+{"/rva":539872,"/size":0,"/vaddr":6442990816,"@id":"__imp_BaseCheckAppcompatCacheEx"}
+{"/rva":541528,"/size":0,"/vaddr":6442992472,"@id":"__imp_GetVolumePathNameW"}
+{"/rva":545272,"/size":0,"/vaddr":6442996216,"@id":"__imp_RtlAddFunctionTable"}
+{"/rva":548240,"/size":0,"/vaddr":6442999184,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":546880,"/size":0,"/vaddr":6442997824,"@id":"__imp_SetCachedSigningLevel"}
+{"/rva":540144,"/size":0,"/vaddr":6442991088,"@id":"__imp_SetConsoleCtrlHandler"}
 {"/rva":160444,"/size":136,"/vaddr":6442611388,"@id":"wil_details_IsEnabledFallback"}

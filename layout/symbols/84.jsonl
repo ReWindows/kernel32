@@ -1,4 +1,4 @@
-{"/rva":562768,"/size":0,"/vaddr":6443013712,"@id":"??_C@_1BE@PCIFMCPP@?$AA?4?$AAM?$AAa?$AAn?$AAi?$AAf?$AAe?$AAs?$AAt@"}
+{"/rva":562784,"/size":0,"/vaddr":6443013728,"@id":"??_C@_1BE@PCIFMCPP@?$AA?4?$AAM?$AAa?$AAn?$AAi?$AAf?$AAe?$AAs?$AAt@"}
 {"/rva":496456,"/size":284,"/vaddr":6442947400,"@id":"AslpFileGetVersionAttributes"}
 {"/rva":135840,"/size":0,"/vaddr":6442586784,"@id":"BaseIsAppcompatInfrastructureDisabledStub"}
 {"/rva":241024,"/size":32,"/vaddr":6442691968,"@id":"BasepConfigureAppCertDlls"}
@@ -9,12 +9,12 @@
 {"/rva":748704,"/size":0,"/vaddr":6443199648,"@id":"HotPatchSpareGlobal12"}
 {"/rva":150340,"/size":12,"/vaddr":6442601284,"@id":"NtMapViewOfSection"}
 {"/rva":244480,"/size":288,"/vaddr":6442695424,"@id":"RaiseInvalid16BitExeError"}
-{"/rva":750292,"/size":0,"/vaddr":6443201236,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUuzfogivkUoryUlyquivUznwGEUkivxlnkOlyq@FaultRepLib"}
-{"/rva":700608,"/size":0,"/vaddr":6443151552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
-{"/rva":539128,"/size":0,"/vaddr":6442990072,"@id":"__imp_GlobalFree"}
-{"/rva":542216,"/size":0,"/vaddr":6442993160,"@id":"__imp_HeapSetInformation"}
-{"/rva":540440,"/size":0,"/vaddr":6442991384,"@id":"__imp_SetConsoleScreenBufferInfoEx"}
-{"/rva":546416,"/size":0,"/vaddr":6442997360,"@id":"__imp_WerRegisterCustomMetadata"}
-{"/rva":613152,"/size":0,"/vaddr":6443064096,"@id":"__xmm@befbf1601a96051a3f6b545a52e55dc6"}
+{"/rva":750308,"/size":0,"/vaddr":6443201252,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUuzfogivkUoryUlyquivUznwGEUkivxlnkOlyq@FaultRepLib"}
+{"/rva":700704,"/size":0,"/vaddr":6443151648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-normalization-l1-1-0"}
+{"/rva":539144,"/size":0,"/vaddr":6442990088,"@id":"__imp_GlobalFree"}
+{"/rva":542232,"/size":0,"/vaddr":6442993176,"@id":"__imp_HeapSetInformation"}
+{"/rva":540456,"/size":0,"/vaddr":6442991400,"@id":"__imp_SetConsoleScreenBufferInfoEx"}
+{"/rva":546432,"/size":0,"/vaddr":6442997376,"@id":"__imp_WerRegisterCustomMetadata"}
+{"/rva":613200,"/size":0,"/vaddr":6443064144,"@id":"__xmm@befbf1601a96051a3f6b545a52e55dc6"}
 {"/rva":139664,"/size":48,"/vaddr":6442590608,"@id":"lstrcpyW"}
-{"/rva":544504,"/size":0,"/vaddr":6442995448,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":544520,"/size":0,"/vaddr":6442995464,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

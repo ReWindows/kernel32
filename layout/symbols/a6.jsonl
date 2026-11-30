@@ -1,5 +1,5 @@
-{"/rva":598056,"/size":0,"/vaddr":6443049000,"@id":"??_C@_0BH@FBHBCBNC@AslPathToSystemPathBuf@"}
-{"/rva":562976,"/size":0,"/vaddr":6443013920,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
+{"/rva":598016,"/size":0,"/vaddr":6443048960,"@id":"??_C@_0BH@FBHBCBNC@AslPathToSystemPathBuf@"}
+{"/rva":562992,"/size":0,"/vaddr":6443013936,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fai@"}
 {"/rva":378640,"/size":60,"/vaddr":6442829584,"@id":"BaseSetAltDnsFQHostname"}
 {"/rva":85892,"/size":76,"/vaddr":6442536836,"@id":"BasepSxsCloseHandles"}
 {"/rva":245808,"/size":32,"/vaddr":6442696752,"@id":"CreateDirectoryExWStub"}
@@ -13,8 +13,8 @@
 {"/rva":440528,"/size":0,"/vaddr":6442891472,"@id":"RegisterConsoleIME"}
 {"/rva":252784,"/size":32,"/vaddr":6442703728,"@id":"RegisterWaitForSingleObjectExStub"}
 {"/procedure_size":40,"/rva":275866,"/size":40,"/vaddr":6442726810,"@id":"SetVDMCurrentDirectories$fin$0"}
-{"/rva":545584,"/size":0,"/vaddr":6442996528,"@id":"__imp_EnterCriticalSection"}
-{"/rva":546648,"/size":0,"/vaddr":6442997592,"@id":"__imp_InitializeContext"}
-{"/rva":611592,"/size":0,"/vaddr":6443062536,"@id":"__real@3ed80816651a0203"}
-{"/rva":611976,"/size":0,"/vaddr":6443062920,"@id":"__real@4052000000000000"}
-{"/rva":573520,"/size":0,"/vaddr":6443024464,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/rva":545600,"/size":0,"/vaddr":6442996544,"@id":"__imp_EnterCriticalSection"}
+{"/rva":546664,"/size":0,"/vaddr":6442997608,"@id":"__imp_InitializeContext"}
+{"/rva":611640,"/size":0,"/vaddr":6443062584,"@id":"__real@3ed80816651a0203"}
+{"/rva":612024,"/size":0,"/vaddr":6443062968,"@id":"__real@4052000000000000"}
+{"/rva":573568,"/size":0,"/vaddr":6443024512,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}

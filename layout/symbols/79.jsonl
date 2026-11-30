@@ -1,6 +1,6 @@
-{"/rva":576344,"/size":0,"/vaddr":6443027288,"@id":"??_C@_01EOFPKCAF@?$EA@"}
-{"/rva":576664,"/size":0,"/vaddr":6443027608,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchite@"}
-{"/rva":570032,"/size":0,"/vaddr":6443020976,"@id":"??_C@_1EM@NJFPDGIO@?$AAE?$AAX?$AAE?$AA?5?$AAd?$AA?8?$AAa?$AAu?$AAt?$AAo?$AA?9?$AAe?$AAx?$AAt?$AAr@"}
+{"/rva":576392,"/size":0,"/vaddr":6443027336,"@id":"??_C@_01EOFPKCAF@?$EA@"}
+{"/rva":576712,"/size":0,"/vaddr":6443027656,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchite@"}
+{"/rva":570064,"/size":0,"/vaddr":6443021008,"@id":"??_C@_1EM@NJFPDGIO@?$AAE?$AAX?$AAE?$AA?5?$AAd?$AA?8?$AAa?$AAu?$AAt?$AAo?$AA?9?$AAe?$AAx?$AAt?$AAr@"}
 {"/rva":372896,"/size":112,"/vaddr":6442823840,"@id":"BasepAnsiStringToDynamicUnicodeString"}
 {"/rva":151120,"/size":16,"/vaddr":6442602064,"@id":"CompareFileTime"}
 {"/rva":140688,"/size":0,"/vaddr":6442591632,"@id":"ExpandEnvironmentStringsA"}
@@ -12,8 +12,8 @@
 {"/rva":429008,"/size":32,"/vaddr":6442879952,"@id":"SetFirmwareEnvironmentVariableA"}
 {"/rva":277584,"/size":64,"/vaddr":6442728528,"@id":"SetUmsThreadInformation"}
 {"/procedure_size":65,"/rva":434632,"/size":65,"/vaddr":6442885576,"@id":"StringLengthWorkerW"}
-{"/rva":571232,"/size":0,"/vaddr":6443022176,"@id":"WNF_NLS_GEOID_CHANGED"}
-{"/rva":542512,"/size":0,"/vaddr":6442993456,"@id":"__imp_EnumResourceLanguagesExA"}
-{"/rva":547384,"/size":0,"/vaddr":6442998328,"@id":"__imp_RtlReleaseActivationContext"}
-{"/rva":698670,"/size":0,"/vaddr":6443149614,"@id":"__misaligned_access"}
-{"/rva":612392,"/size":0,"/vaddr":6443063336,"@id":"__real@4073a00000000000"}
+{"/rva":571264,"/size":0,"/vaddr":6443022208,"@id":"WNF_NLS_GEOID_CHANGED"}
+{"/rva":542528,"/size":0,"/vaddr":6442993472,"@id":"__imp_EnumResourceLanguagesExA"}
+{"/rva":547400,"/size":0,"/vaddr":6442998344,"@id":"__imp_RtlReleaseActivationContext"}
+{"/rva":698766,"/size":0,"/vaddr":6443149710,"@id":"__misaligned_access"}
+{"/rva":612440,"/size":0,"/vaddr":6443063384,"@id":"__real@4073a00000000000"}
