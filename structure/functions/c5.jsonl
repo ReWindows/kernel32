@@ -1,11 +1,1 @@
-{"@id":"?EphemerisCorrection1800to1899@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z","symbol_ids":["?EphemerisCorrection1800to1899@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"]}
-{"@id":"BackupReadReparseData","symbol_ids":["BackupReadReparseData"]}
-{"@id":"CompareStringOrdinal","symbol_ids":["CompareStringOrdinal","CompareStringOrdinalStub"]}
-{"@id":"GetEnabledXStateFeatures","symbol_ids":["GetEnabledXStateFeatures","GetEnabledXStateFeaturesStub"]}
-{"@id":"NotifyMountMgr","symbol_ids":["NotifyMountMgr","NotifyMountMgrStub"]}
-{"@id":"PrepareTape","symbol_ids":["PrepareTape"]}
-{"@id":"RegDeleteKeyExA","symbol_ids":["RegDeleteKeyExA","RegDeleteKeyExAStub"]}
-{"@id":"SdbpCheckMatchingText","symbol_ids":["SdbpCheckMatchingText"]}
-{"@id":"SetConsolePalette","symbol_ids":["SetConsolePalette"]}
-{"@id":"SetDynamicTimeZoneInformation","symbol_ids":["SetDynamicTimeZoneInformation","SetDynamicTimeZoneInformationStub"]}
-{"@id":"SortFindString","symbol_ids":["SortFindString"]}
+{"@id":"GetCurrentUmsThread","symbol_ids":["GetCurrentUmsThread","GetCurrentUmsThread_Forwarder"]}

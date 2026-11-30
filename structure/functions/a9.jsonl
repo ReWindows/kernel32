@@ -1,12 +1,3 @@
-{"@id":"AslPathWildcardFindNext","symbol_ids":["AslPathWildcardFindNext"]}
-{"@id":"GetGregBasedSupportedDateRange","symbol_ids":["GetGregBasedSupportedDateRange"]}
-{"@id":"GetHijriDate","symbol_ids":["GetHijriDate"]}
-{"@id":"OpenPrivateNamespaceA","symbol_ids":["OpenPrivateNamespaceA"]}
-{"@id":"RtlStringCbCopyUnicodeStringEx","symbol_ids":["RtlStringCbCopyUnicodeStringEx"]}
-{"@id":"SdbpGetPathSystem","symbol_ids":["SdbpGetPathSystem"]}
-{"@id":"SetComputerNameExW","symbol_ids":["SetComputerNameExW","SetComputerNameExWStub"]}
-{"@id":"SetConsoleOutputCP","symbol_ids":["SetConsoleOutputCP"]}
-{"@id":"SetFilePointerEx","symbol_ids":["SetFilePointerEx"]}
-{"@id":"UpdateResourceW","symbol_ids":["UpdateResourceW"]}
-{"@id":"WerpGetFlags","symbol_ids":["WerpGetFlags"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}
+{"@id":"GetUmsCompletionListEvent","symbol_ids":["GetUmsCompletionListEvent","GetUmsCompletionListEvent_Forwarder"]}
+{"@id":"UpdateResourceW","symbol_ids":["UpdateResourceW","UpdateResourceW_Forwarder"]}
+{"@id":"WerSetFlagsWorker","symbol_ids":["WerSetFlagsWorker","WerSetFlagsWorker_Forwarder"]}
