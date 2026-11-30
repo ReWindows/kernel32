@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":131920,"/size":16,"@id":"AddRefActCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425932,"/size":220,"@id":"AslRegistryGetUInt32_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142816,"/size":16,"@id":"ClearCommError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142880,"/size":16,"@id":"GetCommModemStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141856,"/size":16,"@id":"GetDiskFreeSpaceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73120,"/size":384,"@id":"InternalGetAtomName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226816,"/size":16,"@id":"PssFreeSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140678,"/size":6,"@id":"wcsncmp"}

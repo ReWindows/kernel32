@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":224,"@id":"WerSetFlagsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299136,"/size":288,"@id":"GetGregBasedSupportedDateRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249568,"/size":48,"@id":"GetUmsCompletionListEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369088,"/size":80,"@id":"OpenPrivateNamespaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349156,"/size":260,"@id":"RtlStringCbCopyUnicodeStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453200,"/size":160,"@id":"SdbpGetPathSystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228384,"/size":16,"@id":"SetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143936,"/size":16,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142528,"/size":16,"@id":"SetFilePointerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280544,"/size":544,"@id":"UpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412468,"/size":173,"@id":"WerpGetFlags"}
