@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":274156,"/size":408,"@id":"?InsertResourceIntoLangList@@YAHPEAU_UPDATEDATA@@PEAUMY_STRING@@1PEAU_RESTYPE@@PEAU_RESNAME@@HHHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58128,"/size":400,"@id":"BaseDllReadWriteIniFileOnDisk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118576,"/size":16,"@id":"CreateTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133708,"/size":224,"@id":"GetGeoInfoWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145064,"/size":76,"@id":"GetJapaneseEraItems"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405128,"/size":112,"@id":"LZIsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378816,"/size":480,"@id":"QueryDosDeviceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295956,"/size":936,"@id":"ValidateFileSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140900,"/size":68,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266624,"/size":408,"@id":"?InsertResourceIntoLangList@@YAHPEAU_UPDATEDATA@@PEAUMY_STRING@@1PEAU_RESTYPE@@PEAU_RESNAME@@HHHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63168,"/size":400,"@id":"BaseDllReadWriteIniFileOnDisk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110736,"/size":16,"@id":"CreateTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5532,"/size":224,"@id":"GetGeoInfoWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402888,"/size":112,"@id":"LZIsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378640,"/size":480,"@id":"QueryDosDeviceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289012,"/size":936,"@id":"ValidateFileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132244,"/size":68,"@id":"__security_init_cookie"}

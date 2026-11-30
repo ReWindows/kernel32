@@ -4,5 +4,6 @@
 {"@id":"MoveFileWithProgressA","symbol_ids":["MoveFileWithProgressA"]}
 {"@id":"OpenWaitableTimerA","symbol_ids":["OpenWaitableTimerA"]}
 {"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA","RegDeleteValueAStub"]}
+{"@id":"RtlUnicodeStringValidateDestWorker","symbol_ids":["RtlUnicodeStringValidateDestWorker"]}
 {"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock","WerRegisterMemoryBlockStub"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}

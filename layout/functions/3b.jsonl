@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":343016,"/size":312,"@id":"BaseRemoveAltNetBiosName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359852,"/size":164,"@id":"BaseRevertToSelf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128944,"/size":16,"@id":"CreateBoundaryDescriptorW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144256,"/size":16,"@id":"FreeConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":16,"@id":"GetFileInformationByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115680,"/size":16,"@id":"HeapValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136992,"/size":144,"@id":"IsBadWritePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61488,"/size":28,"@id":"TermsrvConvertSysRootToUserDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340920,"/size":312,"@id":"BaseRemoveAltNetBiosName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357716,"/size":172,"@id":"BaseRevertToSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123888,"/size":16,"@id":"CreateBoundaryDescriptorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135312,"/size":16,"@id":"FreeConsole"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133968,"/size":16,"@id":"GetFileInformationByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104512,"/size":16,"@id":"HeapValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385504,"/size":144,"@id":"IsBadWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66208,"/size":32,"@id":"TermsrvConvertSysRootToUserDir"}

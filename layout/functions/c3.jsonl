@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87392,"/size":288,"@id":"BasepProbeForDllManifest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48256,"/size":704,"@id":"BasepQueryAppCompat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224832,"/size":32,"@id":"EnumResourceNamesExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225728,"/size":16,"@id":"GetSystemWindowsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141888,"/size":16,"@id":"SetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130720,"/size":16,"@id":"VerLanguageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415960,"/size":702,"@id":"WerpRegisterFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435964,"/size":236,"@id":"AslpPathWildcardFreeFindContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85904,"/size":288,"@id":"BasepProbeForDllManifest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41792,"/size":740,"@id":"BasepQueryAppCompat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216800,"/size":32,"@id":"EnumResourceNamesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217696,"/size":16,"@id":"GetSystemWindowsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133232,"/size":16,"@id":"SetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125504,"/size":16,"@id":"VerLanguageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414280,"/size":702,"@id":"WerpRegisterFile"}

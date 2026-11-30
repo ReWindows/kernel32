@@ -1,9 +1,8 @@
-{"@id":"AddConsoleAliasInternal","symbol_ids":["AddConsoleAliasInternal"]}
 {"@id":"AslComputeCrc32","symbol_ids":["AslComputeCrc32"]}
 {"@id":"EnumCalendarInfoW","symbol_ids":["EnumCalendarInfoW","EnumCalendarInfoWStub"]}
 {"@id":"GetVolumeNameForVolumeMountPointW","symbol_ids":["GetVolumeNameForVolumeMountPointW"]}
 {"@id":"K32EnumProcessModulesEx","symbol_ids":["K32EnumProcessModulesEx","K32EnumProcessModulesExStub"]}
-{"@id":"MachinePrefersNumericFirstYear","symbol_ids":["MachinePrefersNumericFirstYear"]}
+{"@id":"RtlUnicodeStringCatString","symbol_ids":["RtlUnicodeStringCatString"]}
 {"@id":"StringCopyWorkerW#1","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"`WerpAcquirePebLock'::`1'::filt$0","symbol_ids":["`WerpAcquirePebLock'::`1'::filt$0"]}
 {"@id":"floor","symbol_ids":["floor"]}

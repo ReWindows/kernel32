@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125088,"/size":16,"@id":"CompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397200,"/size":32,"@id":"GetConsoleOriginalTitleW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130832,"/size":16,"@id":"GetErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42888,"/size":84,"@id":"GetSortkeyInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447632,"/size":440,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114480,"/size":16,"@id":"CompareStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135680,"/size":16,"@id":"GetConsoleOriginalTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":16,"@id":"GetErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458036,"/size":440,"@id":"SdbpOpenLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438012,"/size":32,"@id":"ULongLongMult"}

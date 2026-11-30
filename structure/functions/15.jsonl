@@ -10,5 +10,6 @@
 {"@id":"IsPersianLeapYear","symbol_ids":["IsPersianLeapYear"]}
 {"@id":"RegCreateKeyExA","symbol_ids":["RegCreateKeyExA","RegCreateKeyExAStub"]}
 {"@id":"RegLoadKeyW","symbol_ids":["RegLoadKeyW","RegLoadKeyWStub"]}
+{"@id":"RtlUnicodeStringValidateWorker","symbol_ids":["RtlUnicodeStringValidateWorker"]}
 {"@id":"SdbpCheckMatchingTextEntry","symbol_ids":["SdbpCheckMatchingTextEntry"]}
 {"@id":"TermsrvGetPreSetValue","symbol_ids":["TermsrvGetPreSetValue"]}

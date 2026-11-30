@@ -3,7 +3,6 @@
 {"@id":"CreateHardLinkA","symbol_ids":["CreateHardLinkA","CreateHardLinkAStub"]}
 {"@id":"DeviceNameCompare","symbol_ids":["DeviceNameCompare"]}
 {"@id":"FlsGetValue","symbol_ids":["FlsGetValue","FlsGetValueStub"]}
-{"@id":"GetConsoleAliasesInternal","symbol_ids":["GetConsoleAliasesInternal"]}
 {"@id":"GetFileAttributesA","symbol_ids":["GetFileAttributesA"]}
 {"@id":"GetFriendlyMatchComm","symbol_ids":["GetFriendlyMatchComm"]}
 {"@id":"PssWalkMarkerRewind","symbol_ids":["PssWalkMarkerRewind","PssWalkMarkerSeekToBeginning","PssWalkMarkerSeekToBeginningStub"]}

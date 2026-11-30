@@ -5,6 +5,7 @@
 {"@id":"GetExitCodeProcess","symbol_ids":["GetExitCodeProcess","GetExitCodeProcessImplementation"]}
 {"@id":"GetLongPathNameA$fin$0","symbol_ids":["GetLongPathNameA$fin$0"]}
 {"@id":"GetTapeParameters","symbol_ids":["GetTapeParameters"]}
+{"@id":"NlsGetCodePageFromLocale","symbol_ids":["NlsGetCodePageFromLocale"]}
 {"@id":"RegRestoreKeyW","symbol_ids":["RegRestoreKeyW","RegRestoreKeyWStub"]}
 {"@id":"SetCurrentDirectoryA","symbol_ids":["SetCurrentDirectoryA","SetCurrentDirectoryAStub"]}
 {"@id":"WritePrivateProfileStructA","symbol_ids":["WritePrivateProfileStructA"]}

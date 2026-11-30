@@ -7,6 +7,7 @@
 {"@id":"InitializeSortInfo","symbol_ids":["InitializeSortInfo"]}
 {"@id":"LookupSortIdInfo","symbol_ids":["LookupSortIdInfo"]}
 {"@id":"ReadFile","symbol_ids":["ReadFile"]}
+{"@id":"SdbpCheckMatchingWildcardRegistry","symbol_ids":["SdbpCheckMatchingWildcardRegistry"]}
 {"@id":"SdbpOpenDatabaseInMemory","symbol_ids":["SdbpOpenDatabaseInMemory"]}
 {"@id":"SetThreadAffinityMask","symbol_ids":["SetThreadAffinityMask"]}
 {"@id":"WerUnregisterRuntimeExceptionModuleWorker","symbol_ids":["WerUnregisterRuntimeExceptionModuleWorker"]}

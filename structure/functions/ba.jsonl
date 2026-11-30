@@ -2,3 +2,4 @@
 {"@id":"GetOldHangulWeight","symbol_ids":["GetOldHangulWeight"]}
 {"@id":"GetProcessIdOfThread","symbol_ids":["GetProcessIdOfThread","GetProcessIdOfThreadStub"]}
 {"@id":"QueryProcessCycleTime","symbol_ids":["QueryProcessCycleTime","QueryProcessCycleTimeStub"]}
+{"@id":"SetConsoleDisplayMode","symbol_ids":["SetConsoleDisplayMode"]}

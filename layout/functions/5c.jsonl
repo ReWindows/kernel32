@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":301012,"/size":92,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255376,"/size":80,"@id":"GetComPlusPackageInstallStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298552,"/size":212,"@id":"GetEraOffsets"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73712,"/size":32,"@id":"GlobalGetAtomNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":16,"@id":"InitializeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118512,"/size":16,"@id":"SetEnvironmentVariableA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228672,"/size":16,"@id":"SetVolumeMountPointWStub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329616,"/size":6408,"@id":"SortGetHashCode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294324,"/size":92,"@id":"ConvertUmAlQuraDateTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247616,"/size":80,"@id":"GetComPlusPackageInstallStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291592,"/size":212,"@id":"GetEraOffsets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67472,"/size":32,"@id":"GlobalGetAtomNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":16,"@id":"InitializeContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108816,"/size":16,"@id":"SetEnvironmentVariableA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220720,"/size":16,"@id":"SetVolumeMountPointWStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327136,"/size":6392,"@id":"SortGetHashCode"}

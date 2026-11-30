@@ -4,6 +4,5 @@
 {"@id":"GetDefaultSortFileMapping","symbol_ids":["GetDefaultSortFileMapping"]}
 {"@id":"GetDynamicTimeZoneInformation","symbol_ids":["GetDynamicTimeZoneInformation","GetDynamicTimeZoneInformationStub"]}
 {"@id":"GlobalCompact","symbol_ids":["GlobalCompact","LocalCompact","LocalShrink"]}
-{"@id":"NlsGetACPFromLocale","symbol_ids":["NlsGetACPFromLocale"]}
 {"@id":"QuirkIsEnabledWorker","symbol_ids":["QuirkIsEnabledWorker"]}
 {"@id":"WaitForSingleObject","symbol_ids":["WaitForSingleObject"]}

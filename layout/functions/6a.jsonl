@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":445857,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221680,"/size":448,"@id":"BasepSaveAppCertRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43096,"/size":356,"@id":"FindSortId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47040,"/size":192,"@id":"GetDefaultSortFileMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130128,"/size":16,"@id":"GetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219024,"/size":32,"@id":"GlobalCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110388,"/size":76,"@id":"NlsGetACPFromLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27856,"/size":348,"@id":"QuirkIsEnabledWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":16,"@id":"WaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456263,"/size":40,"@id":"AslpFileLargeGetChecksum$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213668,"/size":444,"@id":"BasepSaveAppCertRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36692,"/size":380,"@id":"FindSortId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40968,"/size":192,"@id":"GetDefaultSortFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124208,"/size":16,"@id":"GetDynamicTimeZoneInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209488,"/size":32,"@id":"GlobalCompact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":348,"@id":"QuirkIsEnabledWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"WaitForSingleObject"}

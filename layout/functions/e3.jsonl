@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":276968,"/size":824,"@id":"?UpdateRCManifestName@@YAHPEAGJPEBGJ1HPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25084,"/size":184,"@id":"BaseDllFindVarNameMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78648,"/size":248,"@id":"BaseDllGetVariableValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215175,"/size":24,"@id":"GetFullPathNameTransactedA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226352,"/size":16,"@id":"K32GetModuleBaseNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96612,"/size":136,"@id":"LUAGetUserType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117632,"/size":16,"@id":"VirtualUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269456,"/size":796,"@id":"?UpdateRCManifestName@@YAHPEAGJPEBGJ1HPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75604,"/size":184,"@id":"BaseDllFindVarNameMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5112,"/size":200,"@id":"BaseDllGetVariableValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205831,"/size":24,"@id":"GetFullPathNameTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218272,"/size":16,"@id":"K32GetModuleBaseNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121316,"/size":136,"@id":"LUAGetUserType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437908,"/size":102,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":16,"@id":"VirtualUnlock"}
