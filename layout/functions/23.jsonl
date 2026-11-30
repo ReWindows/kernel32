@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48916,"/size":140,"@id":"BaseDllGetVariableName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145348,"/size":34,"@id":"BaseDllMapResourceIdA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398432,"/size":96,"@id":"GetConsoleCharType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465168,"/size":208,"@id":"SdbpCheckMatchingDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141280,"/size":16,"@id":"SetConsoleCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398864,"/size":96,"@id":"SetConsoleCursorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141456,"/size":16,"@id":"WriteConsoleOutputA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251408,"/size":48,"@id":"ZombifyActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396624,"/size":112,"@id":"_lopen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207952,"/size":32,"@id":"uaw_wcslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18016,"/size":16,"@id":"?BackupSeek@@YAHPEAXKKPEAK10@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25668,"/size":18,"@id":"__imp_load_GetPackagePathByFullName"}
