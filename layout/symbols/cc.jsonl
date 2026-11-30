@@ -2,16 +2,16 @@
 {"/rva":535328,"/size":0,"/vaddr":6442986272,"@id":"??_C@_0EJ@OJACHLNP@RtlImageDirectoryEntryToData?5ret@"}
 {"/rva":507336,"/size":0,"/vaddr":6442958280,"@id":"??_C@_1BI@PGNEOILN@?$AAA?$AAp?$AAp?$AAC?$AAe?$AAr?$AAt?$AAD?$AAl?$AAl?$AAs?$AA?$AA@"}
 {"/rva":500992,"/size":0,"/vaddr":6442951936,"@id":"??_C@_1BK@LNFEFIJC@?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
-{"/rva":355056,"/size":472,"/vaddr":6442806000,"@id":"BackupSeek"}
+{"/rva":355120,"/size":472,"/vaddr":6442806064,"@id":"BackupSeek"}
 {"/rva":68752,"/size":1160,"/vaddr":6442519696,"@id":"BaseDllAdvanceTextPointer"}
 {"/rva":112384,"/size":80,"/vaddr":6442563328,"@id":"Basep8BitStringToDynamicUnicodeString"}
-{"/procedure_size":250,"/rva":251128,"/size":250,"/vaddr":6442702072,"@id":"ConvertRtsControl"}
+{"/procedure_size":250,"/rva":251448,"/size":250,"/vaddr":6442702392,"@id":"ConvertRtsControl"}
 {"/rva":140480,"/size":16,"/vaddr":6442591424,"@id":"CreateEventExW"}
 {"/procedure_size":117,"/rva":78728,"/size":117,"/vaddr":6442529672,"@id":"FSPErrorMessages::CMessageMapper::NotifyLoadStringResource"}
 {"/rva":124992,"/size":32,"/vaddr":6442575936,"@id":"FreeLibraryAndExitThreadStub"}
 {"/rva":124960,"/size":0,"/vaddr":6442575904,"@id":"GetLocaleInfoW"}
 {"/rva":133792,"/size":80,"/vaddr":6442584736,"@id":"GetNumaProcessorNode"}
-{"/procedure_size":82,"/rva":385666,"/size":82,"/vaddr":6442836610,"@id":"LoadModule$fin$0"}
+{"/procedure_size":82,"/rva":385730,"/size":82,"/vaddr":6442836674,"@id":"LoadModule$fin$0"}
 {"/rva":142496,"/size":16,"/vaddr":6442593440,"@id":"SetCommMask"}
 {"/rva":142560,"/size":16,"/vaddr":6442593504,"@id":"TransmitCommChar"}
 {"/rva":481912,"/size":0,"/vaddr":6442932856,"@id":"__imp_HeapUnlock"}
@@ -20,4 +20,4 @@
 {"/rva":483096,"/size":0,"/vaddr":6442934040,"@id":"__imp_RegisterBadMemoryNotification"}
 {"/rva":488392,"/size":0,"/vaddr":6442939336,"@id":"__imp_RtlMultiByteToUnicodeSize"}
 {"/rva":485864,"/size":0,"/vaddr":6442936808,"@id":"__imp_SystemTimeToTzSpecificLocalTime"}
-{"/rva":145078,"/size":6,"/vaddr":6442596022,"@id":"sin"}
+{"/rva":145414,"/size":6,"/vaddr":6442596358,"@id":"sin"}

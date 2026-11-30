@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450476,"/size":450,"@id":"AslpFileQueryExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144656,"/size":122,"@id":"CheckWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450540,"/size":450,"@id":"AslpFileQueryExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144984,"/size":122,"@id":"CheckWnfStateName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128688,"/size":8,"@id":"CreateHardLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373952,"/size":24,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374016,"/size":24,"@id":"CreateSymbolicLinkTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125216,"/size":16,"@id":"DisableThreadLibraryCalls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123744,"/size":16,"@id":"GetThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377424,"/size":240,"@id":"Heap32ListFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377488,"/size":240,"@id":"Heap32ListFirst"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140026,"/size":6,"@id":"NtClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397008,"/size":8,"@id":"SetConsoleNumberOfCommandsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397072,"/size":8,"@id":"SetConsoleNumberOfCommandsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115520,"/size":32,"@id":"TermsrvCreateRegEntry"}

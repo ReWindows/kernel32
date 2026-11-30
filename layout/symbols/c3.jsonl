@@ -5,13 +5,13 @@
 {"/rva":501160,"/size":0,"/vaddr":6442952104,"@id":"??_C@_1BE@PCIFMCPP@?$AA?4?$AAM?$AAa?$AAn?$AAi?$AAf?$AAe?$AAs?$AAt?$AA?$AA@"}
 {"/rva":85264,"/size":304,"/vaddr":6442536208,"@id":"BasepProbeForDllManifest"}
 {"/rva":45488,"/size":704,"/vaddr":6442496432,"@id":"BasepQueryAppCompat"}
-{"/rva":224224,"/size":0,"/vaddr":6442675168,"@id":"EnumResourceNamesExA"}
-{"/rva":600402,"/size":0,"/vaddr":6443051346,"@id":"FlushProcessWriteBuffers"}
-{"/rva":340244,"/size":140,"/vaddr":6442791188,"@id":"GetSystemWindowsDirectoryA"}
-{"/rva":227392,"/size":16,"/vaddr":6442678336,"@id":"RegSetValueExWStub"}
+{"/rva":224560,"/size":0,"/vaddr":6442675504,"@id":"EnumResourceNamesExA"}
+{"/rva":600418,"/size":0,"/vaddr":6443051362,"@id":"FlushProcessWriteBuffers"}
+{"/rva":340308,"/size":140,"/vaddr":6442791252,"@id":"GetSystemWindowsDirectoryA"}
+{"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"RegSetValueExWStub"}
 {"/rva":140784,"/size":16,"/vaddr":6442591728,"@id":"SetEvent"}
 {"/rva":128672,"/size":0,"/vaddr":6442579616,"@id":"VerLanguageNameA"}
-{"/rva":415352,"/size":731,"/vaddr":6442866296,"@id":"WerpRegisterFile"}
+{"/rva":415416,"/size":731,"/vaddr":6442866360,"@id":"WerpRegisterFile"}
 {"/rva":485208,"/size":0,"/vaddr":6442936152,"@id":"__imp_CreateEventExA"}
 {"/rva":483816,"/size":0,"/vaddr":6442934760,"@id":"__imp_GetThreadId"}
 {"/rva":479192,"/size":0,"/vaddr":6442930136,"@id":"__imp_InternalLcidToName"}
@@ -19,4 +19,4 @@
 {"/rva":481080,"/size":0,"/vaddr":6442932024,"@id":"__imp_UnlockFileEx"}
 {"/rva":489160,"/size":0,"/vaddr":6442940104,"@id":"__imp_ZwOpenKey"}
 {"/rva":545672,"/size":0,"/vaddr":6442996616,"@id":"__real@40f0188ef3b645a2"}
-{"/rva":394672,"/size":80,"/vaddr":6442845616,"@id":"_lwrite"}
+{"/rva":394736,"/size":80,"/vaddr":6442845680,"@id":"_lwrite"}

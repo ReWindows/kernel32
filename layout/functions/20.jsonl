@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":220448,"/size":304,"@id":"CheckNameLegalDOS8Dot3W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389404,"/size":616,"@id":"GetCompatFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308588,"/size":128,"@id":"GetPersianMonthsInYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364224,"/size":432,"@id":"GetPrivateProfileStructW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220784,"/size":304,"@id":"CheckNameLegalDOS8Dot3W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389468,"/size":616,"@id":"GetCompatFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308652,"/size":128,"@id":"GetPersianMonthsInYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364288,"/size":432,"@id":"GetPrivateProfileStructW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126464,"/size":16,"@id":"LCIDToLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226336,"/size":16,"@id":"QueryFullProcessImageNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147658,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426701,"/size":55,"@id":"`FSPErrorMessages::CConfig::OpenPerUserKey'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401920,"/size":244,"@id":"lz_CopyFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":16,"@id":"QueryFullProcessImageNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147994,"/size":22,"@id":"SdbReleaseDatabase$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426765,"/size":55,"@id":"`FSPErrorMessages::CConfig::OpenPerUserKey'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401984,"/size":244,"@id":"lz_CopyFile"}

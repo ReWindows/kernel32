@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":273276,"/size":400,"@id":"?InsertResourceIntoLangList@@YAHPEAU_UPDATEDATA@@PEAUMY_STRING@@1PEAU_RESTYPE@@PEAU_RESNAME@@HHHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273596,"/size":400,"@id":"?InsertResourceIntoLangList@@YAHPEAU_UPDATEDATA@@PEAUMY_STRING@@1PEAU_RESTYPE@@PEAU_RESNAME@@HHHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63280,"/size":400,"@id":"BaseDllReadWriteIniFileOnDisk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115904,"/size":16,"@id":"CreateTimerQueueTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404584,"/size":112,"@id":"LZIsCharUpperA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379104,"/size":480,"@id":"QueryDosDeviceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295676,"/size":920,"@id":"ValidateFileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143944,"/size":76,"@id":"GetJapaneseEraItems"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404648,"/size":112,"@id":"LZIsCharUpperA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379168,"/size":480,"@id":"QueryDosDeviceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296028,"/size":920,"@id":"ValidateFileSignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139732,"/size":68,"@id":"__security_init_cookie"}

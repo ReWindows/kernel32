@@ -3,14 +3,14 @@
 {"/rva":542824,"/size":0,"/vaddr":6442993768,"@id":"??_C@_0CA@KOPMFGGJ@Overflow?5doing?5pointer?5addition?$AA@"}
 {"/rva":526856,"/size":0,"/vaddr":6442977800,"@id":"??_C@_1BM@DLCCOKJC@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/rva":67944,"/size":344,"/vaddr":6442518888,"@id":"BaseDllReadSection"}
-{"/rva":223344,"/size":16,"/vaddr":6442674288,"@id":"CheckTokenCapabilityStub"}
-{"/rva":255072,"/size":48,"/vaddr":6442706016,"@id":"DisableThreadProfiling"}
+{"/rva":223680,"/size":16,"/vaddr":6442674624,"@id":"CheckTokenCapabilityStub"}
+{"/rva":255392,"/size":48,"/vaddr":6442706336,"@id":"DisableThreadProfiling"}
 {"/rva":507256,"/size":0,"/vaddr":6442958200,"@id":"ENCRYPTFILEW_NAME"}
-{"/rva":224288,"/size":32,"/vaddr":6442675232,"@id":"EnumResourceTypesExAStub"}
+{"/rva":224624,"/size":32,"/vaddr":6442675568,"@id":"EnumResourceTypesExAStub"}
 {"/rva":99036,"/size":56,"/vaddr":6442549980,"@id":"FreeImageInfo"}
-{"/rva":298540,"/size":104,"/vaddr":6442749484,"@id":"GetGregBasedDaysInMonth"}
-{"/rva":224960,"/size":16,"/vaddr":6442675904,"@id":"GetProcessHeapsStub"}
-{"/rva":225184,"/size":0,"/vaddr":6442676128,"@id":"GetThreadIdealProcessorEx"}
+{"/rva":298892,"/size":104,"/vaddr":6442749836,"@id":"GetGregBasedDaysInMonth"}
+{"/rva":225296,"/size":16,"/vaddr":6442676240,"@id":"GetProcessHeapsStub"}
+{"/rva":225504,"/size":0,"/vaddr":6442676448,"@id":"GetThreadIdealProcessorEx"}
 {"/rva":125232,"/size":16,"/vaddr":6442576176,"@id":"GetVersionExAStub"}
 {"/rva":92304,"/size":0,"/vaddr":6442543248,"@id":"LCMapStringEx"}
 {"/rva":142048,"/size":16,"/vaddr":6442592992,"@id":"SetFileTime"}
@@ -18,4 +18,4 @@
 {"/rva":481952,"/size":0,"/vaddr":6442932896,"@id":"__imp_GetQueuedCompletionStatusEx"}
 {"/rva":482984,"/size":0,"/vaddr":6442933928,"@id":"__imp_MapViewOfFileEx"}
 {"/rva":487256,"/size":0,"/vaddr":6442938200,"@id":"__imp_RtlWow64SetThreadContext"}
-{"/rva":675136,"/size":0,"/vaddr":6443126080,"@id":"pfnTermsrvGetWindowsDirectoryW"}
+{"/rva":675152,"/size":0,"/vaddr":6443126096,"@id":"pfnTermsrvGetWindowsDirectoryW"}

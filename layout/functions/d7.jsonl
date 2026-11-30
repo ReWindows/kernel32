@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":255252,"/size":6048,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423104,"/size":100,"@id":"?HashStringToDwordCaseInsensitive@@YAKPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255572,"/size":6048,"@id":"??$PEWriteResource@U_IMAGE_NT_HEADERS64@@@@YAJHHKPEAU_UPDATEDATA@@PEAU_IMAGE_NT_HEADERS64@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423168,"/size":100,"@id":"?HashStringToDwordCaseInsensitive@@YAKPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109968,"/size":93,"@id":"?WerpHeapCreate@@YAJPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53440,"/size":128,"@id":"AslPackageAliasGetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337536,"/size":112,"@id":"BasepTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337600,"/size":112,"@id":"BasepTpIoCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127856,"/size":48,"@id":"CreateThreadpoolCleanupGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218944,"/size":32,"@id":"EnumResourceTypesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301288,"/size":48,"@id":"GetUmAlQuraDaysInYearHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219280,"/size":32,"@id":"EnumResourceTypesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301364,"/size":48,"@id":"GetUmAlQuraDaysInYearHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140624,"/size":16,"@id":"InitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103824,"/size":320,"@id":"Process32NextW"}

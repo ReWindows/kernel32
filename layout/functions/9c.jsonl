@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93884,"/size":55,"@id":"??1COMPAT_CACHE_AUTO_EXE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143088,"/size":16,"@id":"FillConsoleOutputCharacterA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384064,"/size":160,"@id":"FindActCtxSectionStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404468,"/size":116,"@id":"LZIsCharLowerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384128,"/size":160,"@id":"FindActCtxSectionStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404532,"/size":116,"@id":"LZIsCharLowerA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":200,"@id":"NlsPadIntToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98580,"/size":140,"@id":"TestByteMatchEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115856,"/size":16,"@id":"TlsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337428,"/size":108,"@id":"UpdateJamoState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228240,"/size":16,"@id":"WerUnregisterAdditionalProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337492,"/size":108,"@id":"UpdateJamoState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228560,"/size":16,"@id":"WerUnregisterAdditionalProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128400,"/size":64,"@id":"lstrcatW"}
