@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":458020,"/size":988,"@id":"AslFileAllocAndGetAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136400,"/size":16,"@id":"DeleteTimerQueueEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129824,"/size":32,"@id":"FreeLibraryAndExitThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7204,"/size":240,"@id":"GetAbsoluteDateFromGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407040,"/size":32,"@id":"GetConsoleInputWaitHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253888,"/size":143,"@id":"GetLongPathNameTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374848,"/size":143,"@id":"GetLongPathNameTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127808,"/size":16,"@id":"GetModuleHandleExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235760,"/size":16,"@id":"GetNLSVersionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153856,"/size":16,"@id":"ReturnMem16Data"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":37,"@id":"__DllMainCRTStartup$filt$4"}
