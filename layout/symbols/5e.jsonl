@@ -1,5 +1,5 @@
 {"/rva":568160,"/size":0,"/vaddr":6443019104,"@id":"??_C@_0BH@PEIOPMEE@SdbpCheckSdbCapability@"}
-{"/rva":605504,"/size":0,"/vaddr":6443056448,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
+{"/rva":605488,"/size":0,"/vaddr":6443056432,"@id":"??_C@_0ED@DCMDCLGF@RtlRunOnceExecuteOnce?5failed?5fo@"}
 {"/rva":303032,"/size":172,"/vaddr":6442753976,"@id":"?FreeOne@@YAXPEAU_RESNAME@@@Z"}
 {"/rva":29184,"/size":136,"/vaddr":6442480128,"@id":"AdjustCalendarDate"}
 {"/rva":156996,"/size":451,"/vaddr":6442607940,"@id":"AicFinishPackageActivation"}
@@ -8,12 +8,12 @@
 {"/rva":4272,"/size":48,"/vaddr":6442455216,"@id":"CreateWaitableTimerW"}
 {"/rva":151216,"/size":16,"/vaddr":6442602160,"@id":"DefineDosDeviceW"}
 {"/rva":132992,"/size":0,"/vaddr":6442583936,"@id":"EnumTimeFormatsEx"}
-{"/rva":642280,"/size":0,"/vaddr":6443093224,"@id":"Feature_Standalone_24_06_NonSec__private_descriptor"}
+{"/rva":642264,"/size":0,"/vaddr":6443093208,"@id":"Feature_Standalone_24_06_NonSec__private_descriptor"}
 {"/rva":426208,"/size":96,"/vaddr":6442877152,"@id":"GetActiveProcessorGroupCount"}
 {"/rva":152480,"/size":16,"/vaddr":6442603424,"@id":"GetCalendarInfoEx"}
 {"/rva":312400,"/size":228,"/vaddr":6442763344,"@id":"GetCalendarWeekNumber"}
 {"/procedure_size":29,"/rva":172032,"/size":29,"/vaddr":6442622976,"@id":"MoveFileTransactedW$fin$0"}
-{"/rva":686188,"/size":0,"/vaddr":6443137132,"@id":"OpenPackageInfoByFullName"}
+{"/rva":686172,"/size":0,"/vaddr":6443137116,"@id":"OpenPackageInfoByFullName"}
 {"/procedure_size":40,"/rva":114120,"/size":40,"/vaddr":6442565064,"@id":"ReadInterruptTick"}
 {"/rva":252400,"/size":0,"/vaddr":6442703344,"@id":"RegQueryValueExA"}
 {"/rva":120368,"/size":0,"/vaddr":6442571312,"@id":"RtlLookupFunctionEntry#1"}

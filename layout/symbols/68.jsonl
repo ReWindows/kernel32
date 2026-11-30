@@ -1,7 +1,7 @@
-{"/rva":610080,"/size":0,"/vaddr":6443061024,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type@"}
-{"/rva":589744,"/size":0,"/vaddr":6443040688,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
-{"/rva":610632,"/size":0,"/vaddr":6443061576,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
-{"/rva":584592,"/size":0,"/vaddr":6443035536,"@id":"??_C@_1EE@PKOFMFAH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":610064,"/size":0,"/vaddr":6443061008,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type@"}
+{"/rva":589728,"/size":0,"/vaddr":6443040672,"@id":"??_C@_0DN@KBALCDPG@WER?1CrashAPI?3?$CFu?3?5ERROR?5RtlInitU@"}
+{"/rva":610616,"/size":0,"/vaddr":6443061560,"@id":"??_C@_1CE@DAGHINBE@?$AA_?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AA_?$AAH?$AAI?$AAS?$AAT?$AAO@"}
+{"/rva":584528,"/size":0,"/vaddr":6443035472,"@id":"??_C@_1EE@PKOFMFAH@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":350448,"/size":80,"/vaddr":6442801392,"@id":"?GetDayOfWeek@YearMonthCalendar@Calendars@Globalization@Windows@@QEBA?AW4DayOfWeek@34@XZ"}
 {"/rva":475396,"/size":1516,"/vaddr":6442926340,"@id":"AslPathWildcardFindFirst"}
 {"/rva":502252,"/size":328,"/vaddr":6442953196,"@id":"AslpFileLargeEnsureLargeFileMapping"}
@@ -20,7 +20,7 @@
 {"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"__imp_FindFirstFileW"}
 {"/rva":546880,"/size":0,"/vaddr":6442997824,"@id":"__imp_GetApplicationRecoveryCallback"}
 {"/rva":549832,"/size":0,"/vaddr":6443000776,"@id":"__imp_NtQueryTimerResolution"}
-{"/rva":613400,"/size":0,"/vaddr":6443064344,"@id":"__real@4107d43800000000"}
-{"/rva":613600,"/size":0,"/vaddr":6443064544,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
+{"/rva":613384,"/size":0,"/vaddr":6443064328,"@id":"__real@4107d43800000000"}
+{"/rva":613584,"/size":0,"/vaddr":6443064528,"@id":"__xmm@40e193e19c0ebee040765877318fc505"}
 {"/rva":150088,"/size":12,"/vaddr":6442601032,"@id":"_wcsicmp"}
 {"/procedure_size":24,"/rva":462194,"/size":24,"/vaddr":6442913138,"@id":"`WerpHeapFree'::`1'::fin$0"}

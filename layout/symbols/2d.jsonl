@@ -11,13 +11,13 @@
 {"/rva":752888,"/size":0,"/vaddr":6443203832,"@id":"HotPatchSpareGlobal11"}
 {"/rva":40400,"/size":140,"/vaddr":6442491344,"@id":"QuirkIsEnabledForPackage4Worker"}
 {"/rva":251536,"/size":80,"/vaddr":6442702480,"@id":"RegEnumKeyExAStub"}
-{"/rva":690662,"/size":0,"/vaddr":6443141606,"@id":"RemoveDllDirectory"}
+{"/rva":690646,"/size":0,"/vaddr":6443141590,"@id":"RemoveDllDirectory"}
 {"/rva":253088,"/size":32,"/vaddr":6442704032,"@id":"RtlUnwindStub"}
 {"/rva":516124,"/size":244,"/vaddr":6442967068,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
 {"/rva":541224,"/size":0,"/vaddr":6442992168,"@id":"__imp_AddConsoleAliasW"}
 {"/rva":547096,"/size":0,"/vaddr":6442998040,"@id":"__imp_GetSystemWow64DirectoryA"}
 {"/rva":542464,"/size":0,"/vaddr":6442993408,"@id":"__imp_MoveFileWithProgressW"}
 {"/rva":549768,"/size":0,"/vaddr":6443000712,"@id":"__imp_NtQueryAttributesFile"}
-{"/rva":612776,"/size":0,"/vaddr":6443063720,"@id":"__real@406cdccccccccccd"}
-{"/rva":613424,"/size":0,"/vaddr":6443064368,"@id":"__real@4126481100000000"}
+{"/rva":612760,"/size":0,"/vaddr":6443063704,"@id":"__real@406cdccccccccccd"}
+{"/rva":613408,"/size":0,"/vaddr":6443064352,"@id":"__real@4126481100000000"}
 {"/rva":544264,"/size":0,"/vaddr":6442995208,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}

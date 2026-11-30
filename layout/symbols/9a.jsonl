@@ -1,5 +1,5 @@
-{"/rva":584912,"/size":0,"/vaddr":6443035856,"@id":"??_C@_0BH@KFFDFILH@TermsrvBuildSysIniPath@"}
-{"/rva":601240,"/size":0,"/vaddr":6443052184,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
+{"/rva":584904,"/size":0,"/vaddr":6443035848,"@id":"??_C@_0BH@KFFDFILH@TermsrvBuildSysIniPath@"}
+{"/rva":601224,"/size":0,"/vaddr":6443052168,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
 {"/rva":563472,"/size":0,"/vaddr":6443014416,"@id":"??_C@_19BHIGINDB@?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":560240,"/size":0,"/vaddr":6443011184,"@id":"??_C@_1GM@MBFKIMOI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":72724,"/size":44,"/vaddr":6442523668,"@id":"AslImageFileToArchitecture"}
@@ -13,9 +13,9 @@
 {"/rva":424064,"/size":438,"/vaddr":6442875008,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/rva":752808,"/size":0,"/vaddr":6443203752,"@id":"HotPatchSpareGlobal1"}
 {"/rva":149040,"/size":0,"/vaddr":6442599984,"@id":"K32GetModuleFileNameExW"}
-{"/rva":685953,"/size":0,"/vaddr":6443136897,"@id":"OfferVirtualMemory"}
+{"/rva":685937,"/size":0,"/vaddr":6443136881,"@id":"OfferVirtualMemory"}
 {"/rva":252432,"/size":0,"/vaddr":6442703376,"@id":"RegQueryValueExW"}
-{"/rva":690918,"/size":0,"/vaddr":6443141862,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":690902,"/size":0,"/vaddr":6443141846,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":153680,"/size":16,"/vaddr":6442604624,"@id":"ScrollConsoleScreenBufferW"}
 {"/rva":520728,"/size":136,"/vaddr":6442971672,"@id":"ShimExceptionHandler"}
 {"/rva":541488,"/size":0,"/vaddr":6442992432,"@id":"__imp_ContinueDebugEvent"}

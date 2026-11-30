@@ -1,5 +1,5 @@
-{"/rva":584936,"/size":0,"/vaddr":6443035880,"@id":"??_C@_0BJ@DADJHEHA@TermsrvLogInstallIniFile@"}
-{"/rva":592032,"/size":0,"/vaddr":6443042976,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
+{"/rva":584928,"/size":0,"/vaddr":6443035872,"@id":"??_C@_0BJ@DADJHEHA@TermsrvLogInstallIniFile@"}
+{"/rva":592016,"/size":0,"/vaddr":6443042960,"@id":"??_C@_0EE@MJNCCMHN@WER?1Heap?3?$CFu?3?5ERROR?5Arithmetic?5o@"}
 {"/rva":559664,"/size":0,"/vaddr":6443010608,"@id":"??_C@_17OAIDBDBP@?$AAc?$AA?3?$AA?2@"}
 {"/rva":569040,"/size":0,"/vaddr":6443019984,"@id":"??_C@_1BI@HCAFFIGB@?$AAd?$AAr?$AAv?$AAm?$AAa?$AAi?$AAn?$AA?4?$AAs?$AAd?$AAb@"}
 {"/rva":561464,"/size":0,"/vaddr":6443012408,"@id":"??_C@_1BO@LHGDFNDP@?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP?$AAa?$AAt?$AAh?$AAM?$AAo?$AAd?$AAe@"}
@@ -14,7 +14,7 @@
 {"/rva":131424,"/size":32,"/vaddr":6442582368,"@id":"GetLocaleInfoWStub"}
 {"/rva":340472,"/size":164,"/vaddr":6442791416,"@id":"GetPersianDaysInMonth"}
 {"/rva":152016,"/size":16,"/vaddr":6442602960,"@id":"GetVolumePathNamesForVolumeNameW"}
-{"/rva":683124,"/size":0,"/vaddr":6443134068,"@id":"IsEnclaveTypeSupported"}
+{"/rva":683108,"/size":0,"/vaddr":6443134052,"@id":"IsEnclaveTypeSupported"}
 {"/rva":250144,"/size":32,"/vaddr":6442701088,"@id":"LCMapStringAStub"}
 {"/rva":117552,"/size":0,"/vaddr":6442568496,"@id":"ProcessIdToSessionId"}
 {"/rva":71040,"/size":68,"/vaddr":6442521984,"@id":"SdbpFindLocalDatabaseByPDB"}
@@ -24,7 +24,7 @@
 {"/rva":543216,"/size":0,"/vaddr":6442994160,"@id":"__imp_GetCPInfo"}
 {"/rva":545040,"/size":0,"/vaddr":6442995984,"@id":"__imp_SetProcessInformation"}
 {"/rva":547048,"/size":0,"/vaddr":6442997992,"@id":"__imp_Wow64DisableWow64FsRedirection"}
-{"/rva":613648,"/size":0,"/vaddr":6443064592,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
+{"/rva":613632,"/size":0,"/vaddr":6443064576,"@id":"__xmm@52bc33fedbe4cbb552bc33fedbe4cbb5"}
 {"/rva":752212,"/size":0,"/vaddr":6443203156,"@id":"g_ExpectedAlgorithm"}
 {"/rva":752904,"/size":0,"/vaddr":6443203848,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
 {"/procedure_size":24,"/rva":438462,"/size":24,"/vaddr":6442889406,"@id":"lstrcatW$filt$0"}

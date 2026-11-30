@@ -1,10 +1,10 @@
-{"/rva":595232,"/size":0,"/vaddr":6443046176,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
+{"/rva":595216,"/size":0,"/vaddr":6443046160,"@id":"??_C@_0BC@FAHHPEFC@AslRegistryGetKey@"}
 {"/rva":583056,"/size":0,"/vaddr":6443034000,"@id":"??_C@_0BG@BICCCHJP@StringCchPrintf?5?$FL?$CF?$CDx?$FN@"}
 {"/rva":583320,"/size":0,"/vaddr":6443034264,"@id":"??_C@_0BN@EEOFOFNM@RtlGetPersistedStateLocation@"}
-{"/rva":605320,"/size":0,"/vaddr":6443056264,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
-{"/rva":590152,"/size":0,"/vaddr":6443041096,"@id":"??_C@_0DI@MBLEPHJK@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
+{"/rva":605304,"/size":0,"/vaddr":6443056248,"@id":"??_C@_0BN@JIAHKIEA@InitOnceGetStringTableOffset@"}
+{"/rva":590136,"/size":0,"/vaddr":6443041080,"@id":"??_C@_0DI@MBLEPHJK@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEB@"}
 {"/rva":584208,"/size":0,"/vaddr":6443035152,"@id":"??_C@_0O@IGJNKHBG@CreateActCtxA@"}
-{"/rva":604928,"/size":0,"/vaddr":6443055872,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
+{"/rva":604912,"/size":0,"/vaddr":6443055856,"@id":"??_C@_0P@KECMDAMD@SdbReadWORDTag@"}
 {"/rva":301468,"/size":468,"/vaddr":6442752412,"@id":"?DeleteResourceFromList@@YAHPEAU_UPDATEDATA@@PEAXPEAU_RESTYPE@@PEAU_RESNAME@@HHH@Z"}
 {"/rva":302724,"/size":308,"/vaddr":6442753668,"@id":"?FreeData@@YAXPEAU_UPDATEDATA@@@Z"}
 {"/rva":488608,"/size":452,"/vaddr":6442939552,"@id":"AslFileMappingGetFileKindDetail"}
@@ -21,7 +21,7 @@
 {"/rva":519696,"/size":200,"/vaddr":6442970640,"@id":"SdbpMatchOne"}
 {"/rva":152224,"/size":16,"/vaddr":6442603168,"@id":"SetFileInformationByHandle"}
 {"/rva":152288,"/size":16,"/vaddr":6442603232,"@id":"SetFileValidData"}
-{"/rva":698112,"/size":0,"/vaddr":6443149056,"@id":"VerSetConditionMask"}
+{"/rva":698096,"/size":0,"/vaddr":6443149040,"@id":"VerSetConditionMask"}
 {"/rva":550472,"/size":0,"/vaddr":6443001416,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":542408,"/size":0,"/vaddr":6442993352,"@id":"__imp_GetVolumeInformationA"}
 {"/rva":549792,"/size":0,"/vaddr":6443000736,"@id":"__imp_NtQueryFullAttributesFile"}

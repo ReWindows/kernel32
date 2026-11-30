@@ -23,5 +23,5 @@
 {"/rva":541568,"/size":0,"/vaddr":6442992512,"@id":"__imp_GetLastError"}
 {"/rva":544504,"/size":0,"/vaddr":6442995448,"@id":"__imp_PssWalkSnapshot"}
 {"/rva":549448,"/size":0,"/vaddr":6443000392,"@id":"__imp_RtlDeregisterWait"}
-{"/rva":612480,"/size":0,"/vaddr":6443063424,"@id":"__real@404ff592b7fe08af"}
+{"/rva":612464,"/size":0,"/vaddr":6443063408,"@id":"__real@404ff592b7fe08af"}
 {"/rva":754232,"/size":0,"/vaddr":6443205176,"@id":"gpTermsrvCopyIniFile"}

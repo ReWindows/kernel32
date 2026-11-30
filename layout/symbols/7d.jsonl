@@ -1,7 +1,7 @@
-{"/rva":604720,"/size":0,"/vaddr":6443055664,"@id":"??_C@_0BD@JHCOCPMA@SdbFindFirstTagRef@"}
-{"/rva":607104,"/size":0,"/vaddr":6443058048,"@id":"??_C@_0BM@KAMLNOAN@AslGuidToString?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":604704,"/size":0,"/vaddr":6443055648,"@id":"??_C@_0BD@JHCOCPMA@SdbFindFirstTagRef@"}
+{"/rva":607088,"/size":0,"/vaddr":6443058032,"@id":"??_C@_0BM@KAMLNOAN@AslGuidToString?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":563432,"/size":0,"/vaddr":6443014376,"@id":"??_C@_0CC@EDNCKK@SXS?3?5?$CFs?$CI?$CJ?5NtOpenFile?$CI?$CFwZ?$CJ?5faile@"}
-{"/rva":609000,"/size":0,"/vaddr":6443059944,"@id":"??_C@_0CH@BOKKFDNE@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
+{"/rva":608984,"/size":0,"/vaddr":6443059928,"@id":"??_C@_0CH@BOKKFDNE@Failed?5to?5get?5TAG_REG_VALUE_DAT@"}
 {"/rva":245456,"/size":0,"/vaddr":6442696400,"@id":"BaseUpdateAppcompatCache"}
 {"/rva":133632,"/size":0,"/vaddr":6442584576,"@id":"CopyFileExW"}
 {"/rva":276784,"/size":64,"/vaddr":6442727728,"@id":"DeleteUmsThreadContext"}
@@ -12,13 +12,13 @@
 {"/rva":317184,"/size":208,"/vaddr":6442768128,"@id":"GetGeoInfoA"}
 {"/rva":128224,"/size":32,"/vaddr":6442579168,"@id":"GetModuleFileNameAStub"}
 {"/rva":136336,"/size":32,"/vaddr":6442587280,"@id":"GetProductInfoStub"}
-{"/rva":680100,"/size":0,"/vaddr":6443131044,"@id":"GetThreadSelectedCpuSets"}
+{"/rva":680084,"/size":0,"/vaddr":6443131028,"@id":"GetThreadSelectedCpuSets"}
 {"/rva":132928,"/size":0,"/vaddr":6442583872,"@id":"GetVersionExA"}
-{"/rva":682201,"/size":0,"/vaddr":6443133145,"@id":"InitializeEnclave"}
+{"/rva":682185,"/size":0,"/vaddr":6443133129,"@id":"InitializeEnclave"}
 {"/rva":250176,"/size":32,"/vaddr":6442701120,"@id":"LoadStringBaseExWStub"}
 {"/rva":250576,"/size":32,"/vaddr":6442701520,"@id":"PeekNamedPipeStub"}
 {"/rva":152080,"/size":16,"/vaddr":6442603024,"@id":"QueryDosDeviceW"}
-{"/rva":691183,"/size":0,"/vaddr":6443142127,"@id":"ResolveDelayLoadsFromDll"}
+{"/rva":691167,"/size":0,"/vaddr":6443142111,"@id":"ResolveDelayLoadsFromDll"}
 {"/rva":134240,"/size":160,"/vaddr":6442585184,"@id":"SXSManifest"}
 {"/rva":129552,"/size":0,"/vaddr":6442580496,"@id":"SystemTimeToFileTime"}
 {"/rva":543264,"/size":0,"/vaddr":6442994208,"@id":"__imp_GetLocaleInfoA"}

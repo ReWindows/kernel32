@@ -1,12 +1,12 @@
-{"/rva":603336,"/size":0,"/vaddr":6443054280,"@id":"??_C@_0CE@HKAOIBJK@CLR?5version?5string?5null?5or?5too?5@"}
-{"/rva":599496,"/size":0,"/vaddr":6443050440,"@id":"??_C@_0CG@LPADCGAM@RtlUnicodeStringCatString?5faile@"}
+{"/rva":603320,"/size":0,"/vaddr":6443054264,"@id":"??_C@_0CE@HKAOIBJK@CLR?5version?5string?5null?5or?5too?5@"}
+{"/rva":599480,"/size":0,"/vaddr":6443050424,"@id":"??_C@_0CG@LPADCGAM@RtlUnicodeStringCatString?5faile@"}
 {"/rva":573528,"/size":0,"/vaddr":6443024472,"@id":"??_C@_1BI@CJGIOPAN@?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAN?$AAa?$AAm?$AAe@"}
 {"/rva":470304,"/size":196,"/vaddr":6442921248,"@id":"AslDoesFileExistNtPath"}
 {"/rva":4688,"/size":32,"/vaddr":6442455632,"@id":"CheckRemoteDebuggerPresentStub"}
 {"/rva":114640,"/size":0,"/vaddr":6442565584,"@id":"FindActCtxSectionGuid"}
 {"/rva":315328,"/size":224,"/vaddr":6442766272,"@id":"GetCPInfoExA"}
 {"/rva":152624,"/size":16,"/vaddr":6442603568,"@id":"GetCommProperties"}
-{"/rva":673927,"/size":0,"/vaddr":6443124871,"@id":"GetCurrentProcessorNumber"}
+{"/rva":673911,"/size":0,"/vaddr":6443124855,"@id":"GetCurrentProcessorNumber"}
 {"/rva":136112,"/size":32,"/vaddr":6442587056,"@id":"GetLogicalProcessorInformationStub"}
 {"/procedure_size":94,"/rva":170314,"/size":94,"/vaddr":6442621258,"@id":"GetLongPathNameW$fin$0"}
 {"/rva":243760,"/size":16,"/vaddr":6442694704,"@id":"IsBadHugeWritePtr"}
@@ -23,6 +23,6 @@
 {"/rva":541984,"/size":0,"/vaddr":6442992928,"@id":"__imp_GetFinalPathNameByHandleW"}
 {"/rva":544680,"/size":0,"/vaddr":6442995624,"@id":"__imp_QueueUserAPC"}
 {"/rva":550448,"/size":0,"/vaddr":6443001392,"@id":"__imp_wcscmp"}
-{"/rva":612384,"/size":0,"/vaddr":6443063328,"@id":"__real@4039000000000000"}
-{"/rva":612440,"/size":0,"/vaddr":6443063384,"@id":"__real@4043000000000000"}
+{"/rva":612368,"/size":0,"/vaddr":6443063312,"@id":"__real@4039000000000000"}
+{"/rva":612424,"/size":0,"/vaddr":6443063368,"@id":"__real@4043000000000000"}
 {"/rva":276376,"/size":44,"/vaddr":6442727320,"@id":"_tlgKeywordOn"}

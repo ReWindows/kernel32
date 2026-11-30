@@ -1,9 +1,9 @@
-{"/rva":610576,"/size":0,"/vaddr":6443061520,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
+{"/rva":610560,"/size":0,"/vaddr":6443061504,"@id":"??_C@_07PANBMHCG@Bad?5PDB@"}
 {"/rva":564448,"/size":0,"/vaddr":6443015392,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":568280,"/size":0,"/vaddr":6443019224,"@id":"??_C@_0BH@LIJAOKPH@SdbpCheckMatchingFiles@"}
 {"/rva":583424,"/size":0,"/vaddr":6443034368,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5activ@"}
-{"/rva":611152,"/size":0,"/vaddr":6443062096,"@id":"??_C@_1HA@JIGPIEMF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":586672,"/size":0,"/vaddr":6443037616,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":611136,"/size":0,"/vaddr":6443062080,"@id":"??_C@_1HA@JIGPIEMF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":586656,"/size":0,"/vaddr":6443037600,"@id":"??_C@_1ME@FIFPGPIC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":558968,"/size":0,"/vaddr":6443009912,"@id":"AE_LOG"}
 {"/rva":165716,"/size":60,"/vaddr":6442616660,"@id":"AslpMemoryCheckBounds"}
 {"/rva":61292,"/size":320,"/vaddr":6442512236,"@id":"CompatCachepGetPackageAlias"}
@@ -16,7 +16,7 @@
 {"/procedure_size":59,"/rva":119408,"/size":59,"/vaddr":6442570352,"@id":"StringCchCopyW"}
 {"/rva":276288,"/size":24,"/vaddr":6442727232,"@id":"VDMOperationStarted"}
 {"/rva":152352,"/size":16,"/vaddr":6442603296,"@id":"WriteFileEx"}
-{"/rva":701188,"/size":0,"/vaddr":6443152132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":701172,"/size":0,"/vaddr":6443152116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":545912,"/size":0,"/vaddr":6442996856,"@id":"__imp_FindActCtxSectionStringW"}
 {"/rva":541168,"/size":0,"/vaddr":6442992112,"@id":"__imp_GetConsoleAliasExesW"}
 {"/rva":546400,"/size":0,"/vaddr":6442997344,"@id":"__imp_GetLocalTime"}

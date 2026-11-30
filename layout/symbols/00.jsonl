@@ -1,12 +1,12 @@
-{"/rva":585592,"/size":0,"/vaddr":6443036536,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
-{"/rva":601272,"/size":0,"/vaddr":6443052216,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
+{"/rva":585576,"/size":0,"/vaddr":6443036520,"@id":"??_C@_0BG@MAPKKDNL@TermsrvGetPreSetValue@"}
+{"/rva":601256,"/size":0,"/vaddr":6443052200,"@id":"??_C@_0BP@GNNEOEPF@Failed?5to?5find?5the?5Cor20Header@"}
 {"/rva":568304,"/size":0,"/vaddr":6443019248,"@id":"??_C@_0BP@NOHLMOFK@SdbpCheckMatchingWildcardFiles@"}
 {"/rva":565592,"/size":0,"/vaddr":6443016536,"@id":"??_C@_0CG@FALEELPF@AslpFileGetImageResourceDirecto@"}
-{"/rva":601520,"/size":0,"/vaddr":6443052464,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
+{"/rva":601504,"/size":0,"/vaddr":6443052448,"@id":"??_C@_0DC@DPKBOOEO@Re?9mapped?5file?5as?5image?5to?5get?5@"}
 {"/rva":571776,"/size":0,"/vaddr":6443022720,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":347364,"/size":240,"/vaddr":6442798308,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":136992,"/size":0,"/vaddr":6442587936,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":661059,"/size":0,"/vaddr":6443112003,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":661043,"/size":0,"/vaddr":6443111987,"@id":"AppPolicyGetLifecycleManagement"}
 {"/rva":162576,"/size":452,"/vaddr":6442613520,"@id":"AslpFileGetImageResourceDirectoryRoot"}
 {"/procedure_size":88,"/rva":280628,"/size":88,"/vaddr":6442731572,"@id":"ConvertParity"}
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"DeleteFiber"}
@@ -18,7 +18,7 @@
 {"/rva":136928,"/size":0,"/vaddr":6442587872,"@id":"RtlAddFunctionTable"}
 {"/rva":532960,"/size":0,"/vaddr":6442983904,"@id":"SbSupportedOsList"}
 {"/rva":518076,"/size":804,"/vaddr":6442969020,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":702328,"/size":0,"/vaddr":6443153272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":702312,"/size":0,"/vaddr":6443153256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":543680,"/size":0,"/vaddr":6442994624,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":543928,"/size":0,"/vaddr":6442994872,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":544232,"/size":0,"/vaddr":6442995176,"@id":"__imp_IsNormalizedString"}
