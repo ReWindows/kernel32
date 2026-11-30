@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":437464,"/size":168,"@id":"?Lookup@CResourceModuleInfoTable@FSPErrorMessages@@AEAAPEAUBucket@12@PEBGPEAIPEAPEAU312@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441560,"/size":96,"@id":"AslLogCallPrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30092,"/size":1060,"@id":"BaseDllWriteKeywordValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284776,"/size":120,"@id":"ConvertWin32FHToDos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":32,"@id":"FindResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373532,"/size":196,"@id":"GetGregorianYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273088,"/size":16,"@id":"GetProcessHandleCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141632,"/size":16,"@id":"GetWindowsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112656,"/size":16,"@id":"GlobalAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273744,"/size":16,"@id":"K32GetDeviceDriverBaseNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243104,"/size":119,"@id":"RemoveDirectoryTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98620,"/size":440,"@id":"RtlFileMapMapView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143616,"/size":16,"@id":"SetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275520,"/size":16,"@id":"SetComputerNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129968,"/size":12,"@id":"WerGetFlags"}
