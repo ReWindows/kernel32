@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18848,"/size":336,"@id":"ParseApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70616,"/size":96,"@id":"BaseDllReadSectionNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526348,"/size":48,"@id":"Feature_DoYouCopyFix__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428004,"/size":20,"@id":"Feature_FixBug32793759__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544789,"/size":33,"@id":"GetFriendlyUi$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230096,"/size":32,"@id":"GetProcessTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276944,"/size":16,"@id":"GetSystemDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281776,"/size":32,"@id":"ResolveLocaleName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413328,"/size":240,"@id":"SetCalendarInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":64,"@id":"TermsrvSetValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484204,"/size":644,"@id":"WerpIsProcessInAeDebugExclusionList"}

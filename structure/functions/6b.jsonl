@@ -1,4 +1,11 @@
-{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["__imp_load_AppPolicyGetShowDeveloperDiagnostic"]}
-{"@id":"__imp_load_GetPackagePath","symbol_ids":["__imp_load_GetPackagePath"]}
+{"@id":"AslpMemoryCheckBounds","symbol_ids":["AslpMemoryCheckBounds"]}
+{"@id":"CompatCachepGetPackageAlias","symbol_ids":["CompatCachepGetPackageAlias"]}
+{"@id":"GetFirstDayWeekOfYear","symbol_ids":["GetFirstDayWeekOfYear"]}
+{"@id":"IsTSAppCompatEnabled","symbol_ids":["IsTSAppCompatEnabled"]}
+{"@id":"ReleasePackageVirtualizationContext","symbol_ids":["ReleasePackageVirtualizationContext"]}
+{"@id":"SdbpReadStringRef","symbol_ids":["SdbpReadStringRef"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"VDMOperationStarted","symbol_ids":["VDMOperationStarted"]}
+{"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}
+{"@id":"_local_unwind","symbol_ids":["_local_unwind"]}
 {"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
