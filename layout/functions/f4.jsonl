@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":512060,"/size":720,"@id":"AslpFileGetVersionBlockImageOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546020,"/size":119,"@id":"BaseCreateVDMEnvironment$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284228,"/size":360,"@id":"BasepCheckDotLocalExists"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241728,"/size":32,"@id":"CreateFileMappingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372224,"/size":32,"@id":"EnumSystemLocalesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167504,"/size":108,"@id":"GetExitCodeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542502,"/size":114,"@id":"GetLongPathNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464464,"/size":96,"@id":"GetTapeParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329772,"/size":172,"@id":"NlsGetCodePageFromLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375328,"/size":32,"@id":"RegRestoreKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376000,"/size":32,"@id":"SetCurrentDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447216,"/size":368,"@id":"WritePrivateProfileStructA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400480,"/size":156,"@id":"wil_details_IsEnabledFallback"}

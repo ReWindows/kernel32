@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":541300,"/size":180,"@id":"AslHashFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":16,"@id":"GetConsoleMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360080,"/size":16,"@id":"GetNumberOfConsoleMouseButtons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373008,"/size":32,"@id":"GetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168996,"/size":264,"@id":"MakeSortNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229984,"/size":20,"@id":"MapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273200,"/size":32,"@id":"ReplaceFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340280,"/size":376,"@id":"SbpMergeApphackContexts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543313,"/size":22,"@id":"SdbGetItemFromItemRef$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203840,"/size":32,"@id":"SwitchToThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359568,"/size":16,"@id":"WriteConsoleInputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360939,"/size":18,"@id":"__imp_load_I_RpcExceptionFilter"}
