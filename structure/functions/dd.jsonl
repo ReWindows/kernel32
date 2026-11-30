@@ -1,13 +1,2 @@
-{"@id":"?AicpAsyncInitializeHandle@@YAKPEAU_RPC_ASYNC_STATE@@K@Z","symbol_ids":["?AicpAsyncInitializeHandle@@YAKPEAU_RPC_ASYNC_STATE@@K@Z"]}
-{"@id":"BasepGetPreferExternalManifestConfig","symbol_ids":["BasepGetPreferExternalManifestConfig"]}
-{"@id":"Feature_CompatMatchingContainment__private_IsEnabledFallback","symbol_ids":["Feature_CompatMatchingContainment__private_IsEnabledFallback"]}
-{"@id":"Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_CompatPreallocatedVelocity55922077__private_IsEnabledDeviceUsageNoInline"]}
-{"@id":"Feature_FixBug32498229__private_IsEnabledFallback","symbol_ids":["Feature_FixBug32498229__private_IsEnabledFallback"]}
-{"@id":"FindFirstVolumeA","symbol_ids":["FindFirstVolumeA"]}
-{"@id":"GetGeoInfoFromGeoId","symbol_ids":["GetGeoInfoFromGeoId"]}
-{"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx","GetNumberFormatExStub"]}
-{"@id":"MapViewOfFileExNuma","symbol_ids":["MapViewOfFileExNuma","MapViewOfFileExNumaStub"]}
-{"@id":"QueryThreadpoolStackInformation","symbol_ids":["QueryThreadpoolStackInformation","QueryThreadpoolStackInformationStub"]}
-{"@id":"RegDeleteTreeA","symbol_ids":["RegDeleteTreeA","RegDeleteTreeAStub"]}
-{"@id":"SXSEnumProc","symbol_ids":["SXSEnumProc"]}
-{"@id":"WerpGetRestartCommandLine","symbol_ids":["WerpGetRestartCommandLine"]}
+{"@id":"UmsThreadYield","symbol_ids":["UmsThreadYield","UmsThreadYield_Forwarder"]}
+{"@id":"__imp_load_PackageFamilyNameFromId","symbol_ids":["__imp_load_PackageFamilyNameFromId"]}
