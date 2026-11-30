@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133912,"/size":536,"@id":"BaseDllWriteSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224016,"/size":16,"@id":"ContinueDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83488,"/size":1168,"@id":"GetShortPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143104,"/size":16,"@id":"GetSystemWow64DirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82000,"/size":128,"@id":"PowerClearRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":160,"@id":"SetDllDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130352,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134536,"/size":536,"@id":"BaseDllWriteSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223648,"/size":16,"@id":"ContinueDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84112,"/size":1168,"@id":"GetShortPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":16,"@id":"GetSystemWow64DirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82624,"/size":128,"@id":"PowerClearRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129200,"/size":160,"@id":"SetDllDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130976,"/size":3,"@id":"_TlgDefineProvider_annotation__Tlgg_BaseWin32JobProviderProv"}

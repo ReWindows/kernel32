@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243340,"/size":68,"@id":"BaseIsConsoleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114176,"/size":304,"@id":"CreateMailslotW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141008,"/size":16,"@id":"CreateMutexExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226512,"/size":16,"@id":"K32QueryWorkingSetEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386804,"/size":32,"@id":"LoadModule$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349028,"/size":128,"@id":"RtlStringCbCopyUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242956,"/size":68,"@id":"BaseIsConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114800,"/size":304,"@id":"CreateMailslotW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141632,"/size":16,"@id":"CreateMutexExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226128,"/size":16,"@id":"K32QueryWorkingSetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386436,"/size":32,"@id":"LoadModule$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348660,"/size":128,"@id":"RtlStringCbCopyUnicodeString"}
