@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405800,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350304,"/size":132,"@id":"BackupReadBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422988,"/size":164,"@id":"BasepGetPeb32FromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409928,"/size":32,"@id":"?ERROR_HR_FROM_WIN32@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353956,"/size":132,"@id":"BackupReadBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427116,"/size":164,"@id":"BasepGetPeb32FromProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122576,"/size":16,"@id":"GetCommandLineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141440,"/size":16,"@id":"GetConsoleOutputCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140288,"/size":16,"@id":"GetVolumePathNameW"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140336,"/size":16,"@id":"LockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136576,"/size":16,"@id":"PeekNamedPipe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121952,"/size":153,"@id":"RegQueryDWordW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370704,"/size":288,"@id":"ReplaceFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374832,"/size":288,"@id":"ReplaceFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103508,"/size":140,"@id":"RtlStringCbCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376079,"/size":24,"@id":"SetFileAttributesTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380207,"/size":24,"@id":"SetFileAttributesTransactedW$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89744,"/size":16,"@id":"TlsGetValue"}
