@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25187,"/size":18,"@id":"__imp_load_GetPackageId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364272,"/size":240,"@id":"BaseIsDosApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238832,"/size":248,"@id":"BaseUpdateVDMEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140064,"/size":16,"@id":"GetFullPathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221088,"/size":16,"@id":"InitializeSynchronizationBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140320,"/size":16,"@id":"ReadFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222736,"/size":16,"@id":"RegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372144,"/size":128,"@id":"SetMailslotInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138752,"/size":16,"@id":"SetThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223872,"/size":48,"@id":"SetThreadpoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132000,"/size":160,"@id":"VerifyVersionInfoA"}

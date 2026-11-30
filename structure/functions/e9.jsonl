@@ -1,1 +1,15 @@
-{"@id":"GetCurrentPackageInfo","symbol_ids":["GetCurrentPackageInfo","GetCurrentPackageInfo_Forwarder"]}
+{"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z","symbol_ids":["?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"]}
+{"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory","BaseGetNamedObjectDirectoryStub"]}
+{"@id":"BasepLoadAppInitDlls","symbol_ids":["BasepLoadAppInitDlls"]}
+{"@id":"BasepPostSuccessAppXExtension","symbol_ids":["BasepPostSuccessAppXExtension"]}
+{"@id":"CreateEventExA","symbol_ids":["CreateEventExA"]}
+{"@id":"FindFirstChangeNotificationA","symbol_ids":["FindFirstChangeNotificationA"]}
+{"@id":"GetQueuedCompletionStatus","symbol_ids":["GetQueuedCompletionStatus","GetQueuedCompletionStatusStub"]}
+{"@id":"GetSystemTimeAsFileTime","symbol_ids":["GetSystemTimeAsFileTime","GetSystemTimeAsFileTimeStub"]}
+{"@id":"GetVolumeInformationW","symbol_ids":["GetVolumeInformationW"]}
+{"@id":"Internal_GetPrevInstallLanguage","symbol_ids":["Internal_GetPrevInstallLanguage"]}
+{"@id":"IsPersianLeapMonth","symbol_ids":["IsPersianLeapMonth"]}
+{"@id":"IsShortName_U","symbol_ids":["IsShortName_U"]}
+{"@id":"SwitchToFiber","symbol_ids":["SwitchToFiber"]}
+{"@id":"TermsrvCheckIniSync","symbol_ids":["TermsrvCheckIniSync"]}
+{"@id":"WaitForMultipleObjectsEx","symbol_ids":["WaitForMultipleObjectsEx"]}

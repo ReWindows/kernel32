@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27006,"/size":34,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357800,"/size":68,"@id":"ComputeRequestSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364592,"/size":738,"@id":"GetBinaryTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123120,"/size":252,"@id":"GetUserGeoID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92720,"/size":16,"@id":"GetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401868,"/size":776,"@id":"LZDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221776,"/size":16,"@id":"NormalizeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372448,"/size":112,"@id":"OpenSemaphoreA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333616,"/size":92,"@id":"SortIsDefinedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224256,"/size":16,"@id":"WerUnregisterCustomMetadata"}
