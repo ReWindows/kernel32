@@ -1,8 +1,8 @@
-{"/rva":577984,"/size":0,"/vaddr":6443028928,"@id":"??_C@_05JAKGACJN@?4rsrc@"}
-{"/rva":564304,"/size":0,"/vaddr":6443015248,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN@"}
-{"/rva":582792,"/size":0,"/vaddr":6443033736,"@id":"??_C@_0BL@NNAPJGGL@Failed?5to?5get?5file?5id?5?$FL?$CFd?$FN@"}
-{"/rva":564056,"/size":0,"/vaddr":6443015000,"@id":"??_C@_0CI@FJNDACIF@RtlArrayGet?5failed?5to?5get?5the?5n@"}
-{"/rva":565184,"/size":0,"/vaddr":6443016128,"@id":"??_C@_0FH@FMJDEOLH@AslpFileGetImageNtHeader?5failed@"}
+{"/rva":578480,"/size":0,"/vaddr":6443029424,"@id":"??_C@_05JAKGACJN@?4rsrc@"}
+{"/rva":564816,"/size":0,"/vaddr":6443015760,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN@"}
+{"/rva":583288,"/size":0,"/vaddr":6443034232,"@id":"??_C@_0BL@NNAPJGGL@Failed?5to?5get?5file?5id?5?$FL?$CFd?$FN@"}
+{"/rva":564568,"/size":0,"/vaddr":6443015512,"@id":"??_C@_0CI@FJNDACIF@RtlArrayGet?5failed?5to?5get?5the?5n@"}
+{"/rva":565616,"/size":0,"/vaddr":6443016560,"@id":"??_C@_0FH@FMJDEOLH@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":156484,"/size":392,"/vaddr":6442607428,"@id":"?AicpCreateBindingHandle@@YAKPEAGHPEAPEAX@Z"}
 {"/rva":247984,"/size":32,"/vaddr":6442698928,"@id":"GetMemoryErrorHandlingCapabilitiesStub"}
 {"/rva":248048,"/size":32,"/vaddr":6442698992,"@id":"GetNamedPipeAttributeStub"}
@@ -13,8 +13,8 @@
 {"/rva":252816,"/size":32,"/vaddr":6442703760,"@id":"ReplaceFileWStub"}
 {"/rva":154416,"/size":16,"/vaddr":6442605360,"@id":"SetConsoleDisplayMode"}
 {"/rva":254896,"/size":32,"/vaddr":6442705840,"@id":"ZombifyActCtxStub"}
-{"/rva":542480,"/size":0,"/vaddr":6442993424,"@id":"__imp_GetModuleHandleA"}
-{"/rva":539528,"/size":0,"/vaddr":6442990472,"@id":"__imp_GetNamedLocaleHashNode"}
-{"/rva":539400,"/size":0,"/vaddr":6442990344,"@id":"__imp_GetStringTableEntry"}
-{"/rva":544568,"/size":0,"/vaddr":6442995512,"@id":"__imp_GetThreadGroupAffinity"}
-{"/rva":749264,"/size":0,"/vaddr":6443200208,"@id":"gpTermsrvGetComputerName"}
+{"/rva":542992,"/size":0,"/vaddr":6442993936,"@id":"__imp_GetModuleHandleA"}
+{"/rva":540040,"/size":0,"/vaddr":6442990984,"@id":"__imp_GetNamedLocaleHashNode"}
+{"/rva":539912,"/size":0,"/vaddr":6442990856,"@id":"__imp_GetStringTableEntry"}
+{"/rva":545080,"/size":0,"/vaddr":6442996024,"@id":"__imp_GetThreadGroupAffinity"}
+{"/rva":753856,"/size":0,"/vaddr":6443204800,"@id":"gpTermsrvGetComputerName"}

@@ -1,9 +1,9 @@
-{"/rva":575648,"/size":0,"/vaddr":6443026592,"@id":"??_C@_0BD@EJKGELNO@CM_Locate_DevNodeW@"}
-{"/rva":563048,"/size":0,"/vaddr":6443013992,"@id":"??_C@_0CF@OLHNHGL@SXS?3?5?$CFs?$CI?$CJ?5NtMapViewOfSection?5fa@"}
+{"/rva":576144,"/size":0,"/vaddr":6443027088,"@id":"??_C@_0BD@EJKGELNO@CM_Locate_DevNodeW@"}
+{"/rva":563560,"/size":0,"/vaddr":6443014504,"@id":"??_C@_0CF@OLHNHGL@SXS?3?5?$CFs?$CI?$CJ?5NtMapViewOfSection?5fa@"}
 {"/rva":153040,"/size":16,"/vaddr":6442603984,"@id":"AllocConsole"}
 {"/rva":400180,"/size":460,"/vaddr":6442851124,"@id":"BaseDllWriteVariableValue"}
 {"/rva":246320,"/size":0,"/vaddr":6442697264,"@id":"CreateRemoteThread"}
-{"/rva":665797,"/size":0,"/vaddr":6443116741,"@id":"DeleteProcThreadAttributeList"}
+{"/rva":667525,"/size":0,"/vaddr":6443118469,"@id":"DeleteProcThreadAttributeList"}
 {"/rva":28040,"/size":360,"/vaddr":6442478984,"@id":"FindLFNorSFN_U"}
 {"/rva":247456,"/size":32,"/vaddr":6442698400,"@id":"GetAppContainerAceStub"}
 {"/rva":438976,"/size":128,"/vaddr":6442889920,"@id":"GetConsoleHardwareState"}
@@ -16,9 +16,9 @@
 {"/rva":253568,"/size":0,"/vaddr":6442704512,"@id":"SetLocalTime"}
 {"/rva":440528,"/size":48,"/vaddr":6442891472,"@id":"UnregisterConsoleIME"}
 {"/rva":136368,"/size":32,"/vaddr":6442587312,"@id":"UnregisterWaitExStub"}
-{"/rva":700484,"/size":0,"/vaddr":6443151428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
+{"/rva":702212,"/size":0,"/vaddr":6443153156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
 {"/rva":524592,"/size":68,"/vaddr":6442975536,"@id":"__delayLoadHelper2"}
-{"/rva":544440,"/size":0,"/vaddr":6442995384,"@id":"__imp_FlushInstructionCache"}
-{"/rva":542880,"/size":0,"/vaddr":6442993824,"@id":"__imp_IsNLSDefinedString"}
-{"/rva":548368,"/size":0,"/vaddr":6442999312,"@id":"__imp_TpSetPoolMinThreads"}
+{"/rva":544952,"/size":0,"/vaddr":6442995896,"@id":"__imp_FlushInstructionCache"}
+{"/rva":543392,"/size":0,"/vaddr":6442994336,"@id":"__imp_IsNLSDefinedString"}
+{"/rva":548880,"/size":0,"/vaddr":6442999824,"@id":"__imp_TpSetPoolMinThreads"}
 {"/rva":95040,"/size":32,"/vaddr":6442545984,"@id":"lstrlenWStub"}

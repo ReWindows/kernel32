@@ -1,9 +1,9 @@
-{"/rva":605968,"/size":0,"/vaddr":6443056912,"@id":"??_C@_0CD@HGLBPPCA@Failed?5to?5create?5file?5mapping?5?$FL@"}
-{"/rva":610784,"/size":0,"/vaddr":6443061728,"@id":"??_C@_1BK@CIGKBGGO@?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAt?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":575696,"/size":0,"/vaddr":6443026640,"@id":"??_C@_1M@NOGLAEIL@?$AAM?$AAO?$AAD?$AAE?$AAM@"}
+{"/rva":606560,"/size":0,"/vaddr":6443057504,"@id":"??_C@_0CD@HGLBPPCA@Failed?5to?5create?5file?5mapping?5?$FL@"}
+{"/rva":611320,"/size":0,"/vaddr":6443062264,"@id":"??_C@_1BK@CIGKBGGO@?$AAT?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAt?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":576192,"/size":0,"/vaddr":6443027136,"@id":"??_C@_1M@NOGLAEIL@?$AAM?$AAO?$AAD?$AAE?$AAM@"}
 {"/rva":445836,"/size":364,"/vaddr":6442896780,"@id":"ConsoleCallServerGeneric"}
 {"/rva":113360,"/size":0,"/vaddr":6442564304,"@id":"ExpandEnvironmentStringsW"}
-{"/rva":672343,"/size":0,"/vaddr":6443123287,"@id":"GetCurrentThreadStackLimits"}
+{"/rva":674071,"/size":0,"/vaddr":6443125015,"@id":"GetCurrentThreadStackLimits"}
 {"/rva":340636,"/size":168,"/vaddr":6442791580,"@id":"GetPersianDaysInYear"}
 {"/rva":112832,"/size":0,"/vaddr":6442563776,"@id":"GetSystemTime"}
 {"/rva":41528,"/size":308,"/vaddr":6442492472,"@id":"InternalSortGetHandle"}
@@ -16,6 +16,6 @@
 {"/rva":120480,"/size":32,"/vaddr":6442571424,"@id":"TermsrvOpenUserClasses"}
 {"/rva":406064,"/size":80,"/vaddr":6442857008,"@id":"WaitNamedPipeA"}
 {"/rva":460188,"/size":388,"/vaddr":6442911132,"@id":"WerpUnregisterRuntimeExceptionModule"}
-{"/rva":549952,"/size":0,"/vaddr":6443000896,"@id":"__guard_check_icall_fptr"}
-{"/rva":541640,"/size":0,"/vaddr":6442992584,"@id":"__imp_SetFilePointer"}
-{"/rva":543224,"/size":0,"/vaddr":6442994168,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":550464,"/size":0,"/vaddr":6443001408,"@id":"__guard_check_icall_fptr"}
+{"/rva":542152,"/size":0,"/vaddr":6442993096,"@id":"__imp_SetFilePointer"}
+{"/rva":543736,"/size":0,"/vaddr":6442994680,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}
