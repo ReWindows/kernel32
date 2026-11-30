@@ -1,11 +1,11 @@
 {"/rva":337292,"/size":508,"/vaddr":6442788236,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS@@K@Z"}
-{"/rva":536296,"/size":0,"/vaddr":6442987240,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":518240,"/size":0,"/vaddr":6442969184,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
-{"/rva":530096,"/size":0,"/vaddr":6442981040,"@id":"??_C@_1BG@JABPABAA@?$AA?2?$AAC?$AAU?$AAS?$AAT?$AAO?$AAM?$AA6?$AA4?$AA?2?$AA?$AA@"}
+{"/rva":536664,"/size":0,"/vaddr":6442987608,"@id":"??_C@_0BL@NAHDDPEI@Exception?5encountered?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":518688,"/size":0,"/vaddr":6442969632,"@id":"??_C@_0CK@BIELIPLJ@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5P@"}
+{"/rva":530496,"/size":0,"/vaddr":6442981440,"@id":"??_C@_1BG@JABPABAA@?$AA?2?$AAC?$AAU?$AAS?$AAT?$AAO?$AAM?$AA6?$AA4?$AA?2?$AA?$AA@"}
 {"/rva":433488,"/size":88,"/vaddr":6442884432,"@id":"?Alloc@CMessageTagCache@FSPErrorMessages@@AEAAPEAX_K@Z"}
 {"/rva":381856,"/size":64,"/vaddr":6442832800,"@id":"?get_LastEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":98216,"/size":24,"/vaddr":6442549160,"@id":"AslFileMappingGetViewBase"}
-{"/rva":472088,"/size":876,"/vaddr":6442923032,"@id":"AslpFileVerQueryValue"}
+{"/rva":472116,"/size":876,"/vaddr":6442923060,"@id":"AslpFileVerQueryValue"}
 {"/rva":260816,"/size":48,"/vaddr":6442711760,"@id":"EnumResourceLanguagesA"}
 {"/procedure_size":49,"/rva":307192,"/size":49,"/vaddr":6442758136,"@id":"FindNextVolumeA$fin$0"}
 {"/rva":411232,"/size":80,"/vaddr":6442862176,"@id":"GetConsoleAliasExesLengthInternal"}
@@ -16,9 +16,9 @@
 {"/rva":273984,"/size":0,"/vaddr":6442724928,"@id":"K32QueryWorkingSet"}
 {"/rva":274000,"/size":0,"/vaddr":6442724944,"@id":"LCMapStringA"}
 {"/procedure_size":30,"/rva":260513,"/size":30,"/vaddr":6442711457,"@id":"LocalHandle$fin$1"}
-{"/rva":509592,"/size":0,"/vaddr":6442960536,"@id":"ManifestDefaultName"}
+{"/rva":510040,"/size":0,"/vaddr":6442960984,"@id":"ManifestDefaultName"}
 {"/rva":128048,"/size":304,"/vaddr":6442578992,"@id":"Module32FirstW"}
-{"/rva":625736,"/size":0,"/vaddr":6443076680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
+{"/rva":625752,"/size":0,"/vaddr":6443076696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-0"}
 {"/rva":475608,"/size":0,"/vaddr":6442926552,"@id":"__imp_Internal_EnumDateFormats"}
 {"/rva":480272,"/size":0,"/vaddr":6442931216,"@id":"__imp_K32GetWsChangesEx"}
 {"/rva":540824,"/size":0,"/vaddr":6442991768,"@id":"__real@406e5ccccccccccd"}

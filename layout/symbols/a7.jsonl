@@ -1,9 +1,9 @@
-{"/rva":507328,"/size":0,"/vaddr":6442958272,"@id":"??_C@_0BG@HHJLNODP@TermsrvCreateRegEntry?$AA@"}
-{"/rva":533760,"/size":0,"/vaddr":6442984704,"@id":"??_C@_0BL@MDKIPEHO@Failed?5to?5get?5key?5path?5tag?$AA@"}
+{"/rva":507776,"/size":0,"/vaddr":6442958720,"@id":"??_C@_0BG@HHJLNODP@TermsrvCreateRegEntry?$AA@"}
+{"/rva":534160,"/size":0,"/vaddr":6442985104,"@id":"??_C@_0BL@MDKIPEHO@Failed?5to?5get?5key?5path?5tag?$AA@"}
 {"/rva":539848,"/size":0,"/vaddr":6442990792,"@id":"??_C@_0DD@KHMBBCFA@Invalid?5COM?5Descriptor?5virtual?5a@"}
-{"/rva":515944,"/size":0,"/vaddr":6442966888,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
-{"/rva":511248,"/size":0,"/vaddr":6442962192,"@id":"??_C@_1CA@HNCMOGDF@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
-{"/rva":529608,"/size":0,"/vaddr":6442980552,"@id":"??_C@_1CK@KKONAJDD@?$AA?$CF?$AAp?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAf?$AAi?$AAl?$AAe?$AAs?$AAn?$AAa?$AAt?$AAi?$AAv?$AAe?$AA?$CF?$AA?$AA@"}
+{"/rva":516392,"/size":0,"/vaddr":6442967336,"@id":"??_C@_1BE@JPMOBOFH@?$AAN?$AAV?$AA?5?$AAD?$AAo?$AAm?$AAa?$AAi?$AAn?$AA?$AA@"}
+{"/rva":511696,"/size":0,"/vaddr":6442962640,"@id":"??_C@_1CA@HNCMOGDF@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":530008,"/size":0,"/vaddr":6442980952,"@id":"??_C@_1CK@KKONAJDD@?$AA?$CF?$AAp?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAf?$AAi?$AAl?$AAe?$AAs?$AAn?$AAa?$AAt?$AAi?$AAv?$AAe?$AA?$CF?$AA?$AA@"}
 {"/rva":231056,"/size":240,"/vaddr":6442682000,"@id":"BackupTestRestartStream"}
 {"/rva":271568,"/size":16,"/vaddr":6442722512,"@id":"BaseUpdateAppcompatCacheStub"}
 {"/rva":137680,"/size":1456,"/vaddr":6442588624,"@id":"BasepSetFileEncryptionCompression"}
@@ -18,7 +18,7 @@
 {"/rva":454280,"/size":580,"/vaddr":6442905224,"@id":"SdbpGetMatchingTextAttributes"}
 {"/rva":250816,"/size":288,"/vaddr":6442701760,"@id":"SetFileShortNameW"}
 {"/rva":109072,"/size":0,"/vaddr":6442560016,"@id":"SetThreadIdealProcessor"}
-{"/rva":622666,"/size":0,"/vaddr":6443073610,"@id":"WaitForThreadpoolWorkCallbacks"}
+{"/rva":622682,"/size":0,"/vaddr":6443073626,"@id":"WaitForThreadpoolWorkCallbacks"}
 {"/rva":475936,"/size":0,"/vaddr":6442926880,"@id":"__imp_BaseUpdateAppcompatCache"}
 {"/rva":483000,"/size":0,"/vaddr":6442933944,"@id":"__imp_LdrUnloadDll"}
 {"/rva":484192,"/size":0,"/vaddr":6442935136,"@id":"__imp_RtlAnsiStringToUnicodeString"}

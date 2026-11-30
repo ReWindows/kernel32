@@ -1,5 +1,5 @@
-{"/rva":533680,"/size":0,"/vaddr":6442984624,"@id":"??_C@_0BC@IOBBHNBA@Invalid?5path?5size?$AA@"}
-{"/rva":524584,"/size":0,"/vaddr":6442975528,"@id":"??_C@_0DB@CADMPJLJ@WER?1ReportFault?3?$CFu?3?5ERROR?5Invali@"}
+{"/rva":534080,"/size":0,"/vaddr":6442985024,"@id":"??_C@_0BC@IOBBHNBA@Invalid?5path?5size?$AA@"}
+{"/rva":525032,"/size":0,"/vaddr":6442975976,"@id":"??_C@_0DB@CADMPJLJ@WER?1ReportFault?3?$CFu?3?5ERROR?5Invali@"}
 {"/rva":385960,"/size":136,"/vaddr":6442836904,"@id":"?Pack@GregorianCalendar@Calendars@Globalization@Windows@@SA?AUFixedDate@234@HHH@Z"}
 {"/rva":410752,"/size":112,"/vaddr":6442861696,"@id":"AddConsoleAliasW"}
 {"/rva":466184,"/size":688,"/vaddr":6442917128,"@id":"AslpFileGetHeaderAttributesPE"}
@@ -13,10 +13,10 @@
 {"/rva":108912,"/size":0,"/vaddr":6442559856,"@id":"OpenThread"}
 {"/rva":109472,"/size":16,"/vaddr":6442560416,"@id":"OutputDebugStringWStub"}
 {"/rva":274512,"/size":16,"/vaddr":6442725456,"@id":"RegCopyTreeWStub"}
-{"/rva":615474,"/size":0,"/vaddr":6443066418,"@id":"RestoreLastError"}
+{"/rva":615490,"/size":0,"/vaddr":6443066434,"@id":"RestoreLastError"}
 {"/rva":275392,"/size":0,"/vaddr":6442726336,"@id":"RtlUnwind"}
 {"/rva":154848,"/size":16,"/vaddr":6442605792,"@id":"SetCommConfig"}
-{"/rva":621207,"/size":0,"/vaddr":6443072151,"@id":"TryEnterCriticalSection"}
+{"/rva":621223,"/size":0,"/vaddr":6443072167,"@id":"TryEnterCriticalSection"}
 {"/rva":48688,"/size":12,"/vaddr":6442499632,"@id":"WerUnregisterMemoryBlockWorker"}
 {"/procedure_size":175,"/rva":130428,"/size":175,"/vaddr":6442581372,"@id":"WerpReadPebFromProcess"}
 {"/rva":478904,"/size":0,"/vaddr":6442929848,"@id":"__imp_GetLargePageMinimum"}

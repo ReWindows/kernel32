@@ -1,11 +1,11 @@
 {"/rva":382940,"/size":32,"/vaddr":6442833884,"@id":"??0SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@QEAA@VMomentInUniversalTime@1234@@Z"}
-{"/rva":508572,"/size":0,"/vaddr":6442959516,"@id":"??_C@_06GKPCPPND@DATA?$DN?$CD?$AA@"}
-{"/rva":505408,"/size":0,"/vaddr":6442956352,"@id":"??_C@_0BM@DFPBFFPM@DuplicateEncryptionInfoFile?$AA@"}
-{"/rva":531160,"/size":0,"/vaddr":6442982104,"@id":"??_C@_0CC@JDMDHJFJ@Pulled?5out?5a?5non?9stringtable?5ite@"}
-{"/rva":526216,"/size":0,"/vaddr":6442977160,"@id":"??_C@_0DE@KIBFCCNO@RtlDosPathNameToNtPathName_U_Wit@"}
-{"/rva":515968,"/size":0,"/vaddr":6442966912,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB?$AA?$AC?$AA?$AD?$AA?$AE?$AA?$AF?$AA?$AG?$AA?$AH?$AA?$AI?$AA?7?$AA?6?$AA?$AL?$AA?$AM?$AA?$AN?$AA?$AO?$AA?$AP?$AA?$BA?$AA?$BB?$AA?$BC@"}
+{"/rva":509020,"/size":0,"/vaddr":6442959964,"@id":"??_C@_06GKPCPPND@DATA?$DN?$CD?$AA@"}
+{"/rva":505856,"/size":0,"/vaddr":6442956800,"@id":"??_C@_0BM@DFPBFFPM@DuplicateEncryptionInfoFile?$AA@"}
+{"/rva":531560,"/size":0,"/vaddr":6442982504,"@id":"??_C@_0CC@JDMDHJFJ@Pulled?5out?5a?5non?9stringtable?5ite@"}
+{"/rva":526616,"/size":0,"/vaddr":6442977560,"@id":"??_C@_0DE@KIBFCCNO@RtlDosPathNameToNtPathName_U_Wit@"}
+{"/rva":516416,"/size":0,"/vaddr":6442967360,"@id":"??_C@_1FM@LABAJIGL@?$AA?$CC?$AA?1?$AA?2?$AA?$FL?$AA?$FN?$AA?3?$AA?$HM?$AA?$DM?$AA?$DO?$AA?$CL?$AA?$DN?$AA?$DL?$AA?0?$AA?$DP?$AA?$AB?$AA?$AC?$AA?$AD?$AA?$AE?$AA?$AF?$AA?$AG?$AA?$AH?$AA?$AI?$AA?7?$AA?6?$AA?$AL?$AA?$AM?$AA?$AN?$AA?$AO?$AA?$AP?$AA?$BA?$AA?$BB?$AA?$BC@"}
 {"/rva":385492,"/size":56,"/vaddr":6442836436,"@id":"?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z"}
-{"/rva":586954,"/size":0,"/vaddr":6443037898,"@id":"AddVectoredExceptionHandler"}
+{"/rva":586970,"/size":0,"/vaddr":6443037914,"@id":"AddVectoredExceptionHandler"}
 {"/rva":460608,"/size":188,"/vaddr":6442911552,"@id":"AslFileMappingEnsure"}
 {"/rva":272176,"/size":16,"/vaddr":6442723120,"@id":"DebugActiveProcessStopStub"}
 {"/rva":131392,"/size":16,"/vaddr":6442582336,"@id":"GetCommandLineAStub"}
@@ -14,7 +14,7 @@
 {"/rva":367468,"/size":52,"/vaddr":6442818412,"@id":"IsValidHijriYear"}
 {"/rva":374392,"/size":372,"/vaddr":6442825336,"@id":"IsValidJapanDate"}
 {"/rva":493880,"/size":0,"/vaddr":6442944824,"@id":"MS_Windows_Kernel_AppCompat_Provider"}
-{"/rva":616440,"/size":0,"/vaddr":6443067384,"@id":"SetConsoleInputExeNameA"}
+{"/rva":616456,"/size":0,"/vaddr":6443067400,"@id":"SetConsoleInputExeNameA"}
 {"/rva":265328,"/size":838,"/vaddr":6442716272,"@id":"SetVolumeLabelW"}
 {"/procedure_size":175,"/rva":162042,"/size":175,"/vaddr":6442612986,"@id":"WerpReportFaultInternal$fin$0"}
 {"/rva":479120,"/size":0,"/vaddr":6442930064,"@id":"__imp_CreateNamedPipeW"}

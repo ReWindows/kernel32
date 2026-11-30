@@ -4,9 +4,9 @@
 {"/rva":143728,"/size":16,"/vaddr":6442594672,"@id":"GetTimeZoneInformationForYearStub"}
 {"/rva":275264,"/size":32,"/vaddr":6442726208,"@id":"RtlCopyMemoryStub"}
 {"/rva":140720,"/size":0,"/vaddr":6442591664,"@id":"SystemTimeToTzSpecificLocalTime"}
-{"/rva":621150,"/size":0,"/vaddr":6443072094,"@id":"TryAcquireSRWLockShared"}
+{"/rva":621166,"/size":0,"/vaddr":6443072110,"@id":"TryAcquireSRWLockShared"}
 {"/rva":142768,"/size":0,"/vaddr":6442593712,"@id":"VerifyConsoleIoHandle"}
-{"/rva":506064,"/size":0,"/vaddr":6442957008,"@id":"WNF_PO_ENERGY_SAVER_STATE"}
+{"/rva":506512,"/size":0,"/vaddr":6442957456,"@id":"WNF_PO_ENERGY_SAVER_STATE"}
 {"/procedure_size":162,"/rva":51132,"/size":162,"/vaddr":6442502076,"@id":"WerpGetHeapHandle"}
 {"/rva":475928,"/size":0,"/vaddr":6442926872,"@id":"__imp_BaseFreeAppCompatDataForProcess"}
 {"/rva":478672,"/size":0,"/vaddr":6442929616,"@id":"__imp_EnumDateFormatsExW"}

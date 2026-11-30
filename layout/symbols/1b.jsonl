@@ -1,12 +1,12 @@
-{"/rva":535760,"/size":0,"/vaddr":6442986704,"@id":"??_C@_0BP@NLPCOOD@SdbpCheckAttribute?5failed?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":531648,"/size":0,"/vaddr":6442982592,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past?5@"}
-{"/rva":508136,"/size":0,"/vaddr":6442959080,"@id":"??_C@_1BI@EOAOKDFG@?$AAw?$AAo?$AAw?$AAe?$AAx?$AAe?$AAc?$AA?4?$AAp?$AAi?$AAf?$AA?$AA@"}
+{"/rva":536160,"/size":0,"/vaddr":6442987104,"@id":"??_C@_0BP@NLPCOOD@SdbpCheckAttribute?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":532048,"/size":0,"/vaddr":6442982992,"@id":"??_C@_0EO@JEMFMFJL@Trying?5to?5read?5mapped?5data?5past?5@"}
+{"/rva":508584,"/size":0,"/vaddr":6442959528,"@id":"??_C@_1BI@EOAOKDFG@?$AAw?$AAo?$AAw?$AAe?$AAx?$AAe?$AAc?$AA?4?$AAp?$AAi?$AAf?$AA?$AA@"}
 {"/rva":497936,"/size":0,"/vaddr":6442948880,"@id":"??_C@_1BK@OADCIHHB@?$AAC?$AAo?$AAm?$AAp?$AAu?$AAt?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":79424,"/size":0,"/vaddr":6442530368,"@id":"?NotifyLoadStringResource@CMessageMapper@FSPErrorMessages@@QEAAJPEAUHINSTANCE__@@IPEBGKPEAPEAX@Z"}
-{"/rva":470752,"/size":285,"/vaddr":6442921696,"@id":"AslpFileQuery16BitModuleName"}
+{"/rva":470780,"/size":285,"/vaddr":6442921724,"@id":"AslpFileQuery16BitModuleName"}
 {"/procedure_size":24,"/rva":320904,"/size":24,"/vaddr":6442771848,"@id":"CreateHardLinkTransactedW$fin$0"}
-{"/rva":592362,"/size":0,"/vaddr":6443043306,"@id":"CtrlRoutine"}
-{"/rva":499664,"/size":0,"/vaddr":6442950608,"@id":"DoubleNulString"}
+{"/rva":592378,"/size":0,"/vaddr":6443043322,"@id":"CtrlRoutine"}
+{"/rva":500112,"/size":0,"/vaddr":6442951056,"@id":"DoubleNulString"}
 {"/rva":272656,"/size":0,"/vaddr":6442723600,"@id":"FatalAppExitA"}
 {"/rva":153600,"/size":16,"/vaddr":6442604544,"@id":"FindFirstFileA"}
 {"/rva":153664,"/size":16,"/vaddr":6442604608,"@id":"FindFirstFileW"}
@@ -18,7 +18,7 @@
 {"/rva":139760,"/size":28,"/vaddr":6442590704,"@id":"RegisterApplicationRestart"}
 {"/rva":275344,"/size":0,"/vaddr":6442726288,"@id":"RtlInstallFunctionTableCallback"}
 {"/rva":275632,"/size":0,"/vaddr":6442726576,"@id":"SetEnvironmentStringsW"}
-{"/rva":617392,"/size":0,"/vaddr":6443068336,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":617408,"/size":0,"/vaddr":6443068352,"@id":"SetEventWhenCallbackReturns"}
 {"/rva":137664,"/size":16,"/vaddr":6442588608,"@id":"WTSGetActiveConsoleSessionId"}
 {"/rva":481624,"/size":0,"/vaddr":6442932568,"@id":"__imp_GetNumaNodeProcessorMaskEx"}
 {"/rva":482368,"/size":0,"/vaddr":6442933312,"@id":"__imp_NtQueryDirectoryFile"}

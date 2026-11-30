@@ -1,9 +1,9 @@
-{"/rva":506352,"/size":0,"/vaddr":6442957296,"@id":"??_C@_0BO@CIJJMFHD@NtVdm64RaiseInvalid16BitError?$AA@"}
-{"/rva":527688,"/size":0,"/vaddr":6442978632,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile?$AA@"}
-{"/rva":519032,"/size":0,"/vaddr":6442969976,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
-{"/rva":522632,"/size":0,"/vaddr":6442973576,"@id":"??_C@_0DI@GHEFMFNJ@WER?1ReportFault?3?$CFu?3?5WARNING?5IsWo@"}
-{"/rva":524720,"/size":0,"/vaddr":6442975664,"@id":"??_C@_0EH@OJFHJPMN@LOAD?3?5INS?5failed?5PID?$DN?$CFld?5?$HM?5strin@"}
-{"/rva":504576,"/size":0,"/vaddr":6442955520,"@id":"??_C@_1JI@NDGEANCJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":506800,"/size":0,"/vaddr":6442957744,"@id":"??_C@_0BO@CIJJMFHD@NtVdm64RaiseInvalid16BitError?$AA@"}
+{"/rva":528088,"/size":0,"/vaddr":6442979032,"@id":"??_C@_0BP@BIDHPIOO@AslPathIsTemporaryInternetFile?$AA@"}
+{"/rva":519480,"/size":0,"/vaddr":6442970424,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
+{"/rva":523080,"/size":0,"/vaddr":6442974024,"@id":"??_C@_0DI@GHEFMFNJ@WER?1ReportFault?3?$CFu?3?5WARNING?5IsWo@"}
+{"/rva":525168,"/size":0,"/vaddr":6442976112,"@id":"??_C@_0EH@OJFHJPMN@LOAD?3?5INS?5failed?5PID?$DN?$CFld?5?$HM?5strin@"}
+{"/rva":505024,"/size":0,"/vaddr":6442955968,"@id":"??_C@_1JI@NDGEANCJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":383600,"/size":112,"/vaddr":6442834544,"@id":"?EphemerisCorrection1700to1799@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANH@Z"}
 {"/rva":47728,"/size":176,"/vaddr":6442498672,"@id":"AslRegistryBuildUserPath"}
 {"/rva":103872,"/size":304,"/vaddr":6442554816,"@id":"CheckElevation"}
@@ -18,7 +18,7 @@
 {"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"LocalFree"}
 {"/rva":140208,"/size":0,"/vaddr":6442591152,"@id":"ReleaseActCtx#1"}
 {"/rva":275376,"/size":0,"/vaddr":6442726320,"@id":"RtlRestoreContext"}
-{"/rva":617109,"/size":0,"/vaddr":6443068053,"@id":"SetDefaultDllDirectories"}
+{"/rva":617125,"/size":0,"/vaddr":6443068069,"@id":"SetDefaultDllDirectories"}
 {"/procedure_size":193,"/rva":50212,"/size":193,"/vaddr":6442501156,"@id":"WerpAddGatherToPEB"}
 {"/rva":475880,"/size":0,"/vaddr":6442926824,"@id":"__imp_BaseReadAppCompatDataForProcess"}
 {"/rva":485072,"/size":0,"/vaddr":6442936016,"@id":"__imp_RtlCreateAcl"}

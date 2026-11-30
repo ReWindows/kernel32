@@ -7,7 +7,7 @@
 {"/rva":134336,"/size":16,"/vaddr":6442585280,"@id":"FreeEnvironmentStringsAStub"}
 {"/rva":113552,"/size":0,"/vaddr":6442564496,"@id":"GetThreadLocale"}
 {"/rva":273696,"/size":16,"/vaddr":6442724640,"@id":"K32EnumPageFilesWStub"}
-{"/rva":609727,"/size":0,"/vaddr":6443060671,"@id":"MapViewOfFileFromApp"}
+{"/rva":609743,"/size":0,"/vaddr":6443060687,"@id":"MapViewOfFileFromApp"}
 {"/rva":257136,"/size":1230,"/vaddr":6442708080,"@id":"OpenFile"}
 {"/rva":274272,"/size":0,"/vaddr":6442725216,"@id":"PssQuerySnapshot"}
 {"/rva":453904,"/size":248,"/vaddr":6442904848,"@id":"SdbpCheckRuntimePlatformV2"}

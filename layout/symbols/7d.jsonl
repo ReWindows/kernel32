@@ -1,4 +1,4 @@
-{"/rva":503376,"/size":0,"/vaddr":6442954320,"@id":"??_C@_0BJ@GFJGFLBK@ApphelpQueryModuleDataEx?$AA@"}
+{"/rva":503824,"/size":0,"/vaddr":6442954768,"@id":"??_C@_0BJ@GFJGFLBK@ApphelpQueryModuleDataEx?$AA@"}
 {"/rva":50924,"/size":0,"/vaddr":6442501868,"@id":"?_FindMemBlockByAddress@@YAJPEAXPEAPEAU_WER_GATHER@@1@Z"}
 {"/rva":271568,"/size":0,"/vaddr":6442722512,"@id":"BaseUpdateAppcompatCache"}
 {"/rva":140768,"/size":0,"/vaddr":6442591712,"@id":"CopyFileExW"}
@@ -9,12 +9,12 @@
 {"/rva":354496,"/size":208,"/vaddr":6442805440,"@id":"GetGeoInfoA"}
 {"/rva":134256,"/size":16,"/vaddr":6442585200,"@id":"GetModuleFileNameAStub"}
 {"/rva":142880,"/size":16,"/vaddr":6442593824,"@id":"GetProductInfoStub"}
-{"/rva":605071,"/size":0,"/vaddr":6443056015,"@id":"GetThreadSelectedCpuSets"}
+{"/rva":605087,"/size":0,"/vaddr":6443056031,"@id":"GetThreadSelectedCpuSets"}
 {"/rva":135024,"/size":0,"/vaddr":6442585968,"@id":"GetVersionExA"}
 {"/rva":274016,"/size":32,"/vaddr":6442724960,"@id":"LoadStringBaseExWStub"}
 {"/rva":151184,"/size":16,"/vaddr":6442602128,"@id":"PeekNamedPipeStub"}
 {"/rva":154240,"/size":16,"/vaddr":6442605184,"@id":"QueryDosDeviceW"}
-{"/rva":615405,"/size":0,"/vaddr":6443066349,"@id":"ResolveDelayLoadsFromDll"}
+{"/rva":615421,"/size":0,"/vaddr":6443066365,"@id":"ResolveDelayLoadsFromDll"}
 {"/rva":107056,"/size":160,"/vaddr":6442558000,"@id":"SXSManifest"}
 {"/rva":126256,"/size":0,"/vaddr":6442577200,"@id":"SystemTimeToFileTime"}
 {"/rva":478520,"/size":0,"/vaddr":6442929464,"@id":"__imp_GetLocaleInfoA"}

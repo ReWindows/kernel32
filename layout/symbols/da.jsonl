@@ -1,8 +1,8 @@
-{"/rva":506200,"/size":0,"/vaddr":6442957144,"@id":"??_C@_0BD@PKMJBCIM@SaferIdentifyLevel?$AA@"}
-{"/rva":536424,"/size":0,"/vaddr":6442987368,"@id":"??_C@_0BM@LFKGHHKF@Unhandled?5ASL_FILE_KIND?3?5?$CFd?$AA@"}
-{"/rva":522096,"/size":0,"/vaddr":6442973040,"@id":"??_C@_0DB@LOPMPGJG@WER?1Heap?3?$CFu?3?5ERROR?5Could?5not?5set@"}
-{"/rva":524064,"/size":0,"/vaddr":6442975008,"@id":"??_C@_0DJ@CFIIFDIE@WER?1ReportFault?3?$CFu?3?5ERROR?5Create@"}
-{"/rva":522192,"/size":0,"/vaddr":6442973136,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5whi@"}
+{"/rva":506648,"/size":0,"/vaddr":6442957592,"@id":"??_C@_0BD@PKMJBCIM@SaferIdentifyLevel?$AA@"}
+{"/rva":536792,"/size":0,"/vaddr":6442987736,"@id":"??_C@_0BM@LFKGHHKF@Unhandled?5ASL_FILE_KIND?3?5?$CFd?$AA@"}
+{"/rva":522544,"/size":0,"/vaddr":6442973488,"@id":"??_C@_0DB@LOPMPGJG@WER?1Heap?3?$CFu?3?5ERROR?5Could?5not?5set@"}
+{"/rva":524512,"/size":0,"/vaddr":6442975456,"@id":"??_C@_0DJ@CFIIFDIE@WER?1ReportFault?3?$CFu?3?5ERROR?5Create@"}
+{"/rva":522640,"/size":0,"/vaddr":6442973584,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5whi@"}
 {"/rva":46832,"/size":0,"/vaddr":6442497776,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":369984,"/size":32,"/vaddr":6442820928,"@id":"?get_NumberOfMonthsInThisYear@PersianCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":464836,"/size":152,"/vaddr":6442915780,"@id":"AslpFileGetCrcChecksum"}
@@ -22,8 +22,8 @@
 {"/rva":35600,"/size":12,"/vaddr":6442486544,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
 {"/procedure_size":24,"/rva":162223,"/size":24,"/vaddr":6442613167,"@id":"WerpReportExceptionInProcessContext$filt$0"}
 {"/rva":151524,"/size":32,"/vaddr":6442602468,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":624856,"/size":0,"/vaddr":6443075800,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":626096,"/size":0,"/vaddr":6443077040,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":624872,"/size":0,"/vaddr":6443075816,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":626112,"/size":0,"/vaddr":6443077056,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":477168,"/size":0,"/vaddr":6442928112,"@id":"__imp_GetFinalPathNameByHandleA"}
 {"/rva":478032,"/size":0,"/vaddr":6442928976,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":481456,"/size":0,"/vaddr":6442932400,"@id":"__imp_GetNativeSystemInfo"}

@@ -1,5 +1,5 @@
-{"/rva":536128,"/size":0,"/vaddr":6442987072,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs?$AA@"}
-{"/rva":517696,"/size":0,"/vaddr":6442968640,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5p@"}
+{"/rva":536536,"/size":0,"/vaddr":6442987480,"@id":"??_C@_0BN@NCPOMDCI@AslFileMappingEnsureMappedAs?$AA@"}
+{"/rva":518144,"/size":0,"/vaddr":6442969088,"@id":"??_C@_0CH@IKLOINBE@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5p@"}
 {"/rva":365584,"/size":80,"/vaddr":6442816528,"@id":"AdjustHijriDays"}
 {"/rva":41032,"/size":232,"/vaddr":6442491976,"@id":"AslPackageAliasEncode"}
 {"/rva":271584,"/size":0,"/vaddr":6442722528,"@id":"CheckTokenCapability"}
@@ -12,8 +12,8 @@
 {"/rva":157136,"/size":0,"/vaddr":6442608080,"@id":"LZDone"}
 {"/rva":259984,"/size":0,"/vaddr":6442710928,"@id":"LocalCompact"}
 {"/rva":274208,"/size":16,"/vaddr":6442725152,"@id":"OpenFileByIdStub"}
-{"/rva":611523,"/size":0,"/vaddr":6443062467,"@id":"PrefetchVirtualMemory"}
-{"/rva":614615,"/size":0,"/vaddr":6443065559,"@id":"ReleaseSRWLockExclusive"}
+{"/rva":611539,"/size":0,"/vaddr":6443062483,"@id":"PrefetchVirtualMemory"}
+{"/rva":614631,"/size":0,"/vaddr":6443065575,"@id":"ReleaseSRWLockExclusive"}
 {"/rva":284624,"/size":120,"/vaddr":6442735568,"@id":"Toolhelp32ReadProcessMemory"}
 {"/rva":478384,"/size":0,"/vaddr":6442929328,"@id":"__imp_GetCalendarInfoEx"}
 {"/rva":480992,"/size":0,"/vaddr":6442931936,"@id":"__imp_GetStringTypeExW"}

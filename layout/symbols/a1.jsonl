@@ -1,6 +1,6 @@
-{"/rva":502368,"/size":0,"/vaddr":6442953312,"@id":"??_C@_1DA@POKHCEBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAo?$AAr?$AAT?$AAh?$AAe?$AAW?$AAe?$AAb?$AA?5?$AAF?$AAe?$AAh?$AAl?$AAe?$AAr?$AA?$AA@"}
+{"/rva":502816,"/size":0,"/vaddr":6442953760,"@id":"??_C@_1DA@POKHCEBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAo?$AAr?$AAT?$AAh?$AAe?$AAW?$AAe?$AAb?$AA?5?$AAF?$AAe?$AAh?$AAl?$AAe?$AAr?$AA?$AA@"}
 {"/rva":433252,"/size":80,"/vaddr":6442884196,"@id":"?IsTracingEnabled@CConfig@FSPErrorMessages@@QEAAHXZ"}
-{"/rva":587105,"/size":0,"/vaddr":6443038049,"@id":"AppXGetOSMaxVersionTested"}
+{"/rva":587121,"/size":0,"/vaddr":6443038065,"@id":"AppXGetOSMaxVersionTested"}
 {"/rva":372540,"/size":76,"/vaddr":6442823484,"@id":"ConvertGregBasedToGregDateTime"}
 {"/procedure_size":53,"/rva":256609,"/size":53,"/vaddr":6442707553,"@id":"CreateFileTransactedW$fin$0"}
 {"/rva":271712,"/size":0,"/vaddr":6442722656,"@id":"CreateProcessAsUserA"}
@@ -9,7 +9,7 @@
 {"/rva":131744,"/size":0,"/vaddr":6442582688,"@id":"FlsAlloc"}
 {"/rva":412400,"/size":16,"/vaddr":6442863344,"@id":"GetConsoleCommandHistoryW"}
 {"/rva":355688,"/size":92,"/vaddr":6442806632,"@id":"GetUmAlQuraDate"}
-{"/rva":499680,"/size":0,"/vaddr":6442950624,"@id":"IllegalMask"}
+{"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"IllegalMask"}
 {"/rva":477368,"/size":0,"/vaddr":6442928312,"@id":"__imp_CreateFile2"}
 {"/rva":477096,"/size":0,"/vaddr":6442928040,"@id":"__imp_GetFileAttributesA"}
 {"/rva":482840,"/size":0,"/vaddr":6442933784,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}

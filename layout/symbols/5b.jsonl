@@ -1,7 +1,7 @@
-{"/rva":500800,"/size":0,"/vaddr":6442951744,"@id":"??_C@_1BM@PBAMHJKG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAv?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
+{"/rva":501248,"/size":0,"/vaddr":6442952192,"@id":"??_C@_1BM@PBAMHJKG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAv?$AAi?$AAs?$AAt?$AAa?$AA?$AA@"}
 {"/rva":340900,"/size":68,"/vaddr":6442791844,"@id":"?FindSection@@YAPEAU_IMAGE_SECTION_HEADER@@PEAU1@0PEAD@Z"}
 {"/rva":385548,"/size":96,"/vaddr":6442836492,"@id":"?Midday@MomentInApparentTime@CalendricalCalculations@Calendars@Globalization@Windows@@SA?AVMomentInUniversalTime@2345@NVLongitude@2345@@Z"}
-{"/rva":469544,"/size":132,"/vaddr":6442920488,"@id":"AslpFileHasSecuromWrapper"}
+{"/rva":469572,"/size":132,"/vaddr":6442920516,"@id":"AslpFileHasSecuromWrapper"}
 {"/rva":229504,"/size":368,"/vaddr":6442680448,"@id":"BackupReadSecurityData"}
 {"/rva":244120,"/size":488,"/vaddr":6442695064,"@id":"BaseDllReadApplicationNames"}
 {"/rva":320752,"/size":152,"/vaddr":6442771696,"@id":"CreateHardLinkTransactedW"}
@@ -12,7 +12,7 @@
 {"/rva":412864,"/size":144,"/vaddr":6442863808,"@id":"SetConsoleTitleA"}
 {"/rva":275936,"/size":0,"/vaddr":6442726880,"@id":"TransactNamedPipe"}
 {"/rva":154496,"/size":16,"/vaddr":6442605440,"@id":"WriteFile"}
-{"/rva":625296,"/size":0,"/vaddr":6443076240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
+{"/rva":625312,"/size":0,"/vaddr":6443076256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
 {"/rva":481000,"/size":0,"/vaddr":6442931944,"@id":"__imp_FoldStringW"}
 {"/rva":480896,"/size":0,"/vaddr":6442931840,"@id":"__imp_ZombifyActCtx"}
 {"/rva":540536,"/size":0,"/vaddr":6442991480,"@id":"__real@4053800000000000"}

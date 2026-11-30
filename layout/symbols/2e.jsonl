@@ -1,7 +1,7 @@
-{"/rva":534840,"/size":0,"/vaddr":6442985784,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type?$AA@"}
-{"/rva":533544,"/size":0,"/vaddr":6442984488,"@id":"??_C@_0CD@BOEHPKLM@Failed?5to?5retrieve?5process?5histo@"}
+{"/rva":535240,"/size":0,"/vaddr":6442986184,"@id":"??_C@_0BN@KHFLFJPK@Failed?5to?5read?5encoding?5type?$AA@"}
+{"/rva":533944,"/size":0,"/vaddr":6442984888,"@id":"??_C@_0CD@BOEHPKLM@Failed?5to?5retrieve?5process?5histo@"}
 {"/rva":539304,"/size":0,"/vaddr":6442990248,"@id":"??_C@_0CK@NDCMLJOK@AslpFileQuery16BitDescription?5fa@"}
-{"/rva":523072,"/size":0,"/vaddr":6442974016,"@id":"??_C@_0EJ@JKNLMONO@WER?1ReportFault?3?$CFu?3?5ERROR?5Initia@"}
+{"/rva":523520,"/size":0,"/vaddr":6442974464,"@id":"??_C@_0EJ@JKNLMONO@WER?1ReportFault?3?$CFu?3?5ERROR?5Initia@"}
 {"/rva":390580,"/size":72,"/vaddr":6442841524,"@id":"AddBytesToHash"}
 {"/rva":236792,"/size":104,"/vaddr":6442687736,"@id":"BaseEnumAltDnsFQHostnames"}
 {"/rva":271648,"/size":16,"/vaddr":6442722592,"@id":"CopyFile2Stub"}
@@ -10,7 +10,7 @@
 {"/rva":141648,"/size":64,"/vaddr":6442592592,"@id":"GetProcessIoCounters"}
 {"/rva":139440,"/size":304,"/vaddr":6442590384,"@id":"GlobalFlags"}
 {"/rva":445872,"/size":116,"/vaddr":6442896816,"@id":"SdbGetBinaryTagData"}
-{"/rva":510288,"/size":0,"/vaddr":6442961232,"@id":"WebBladeDisallowedHashes"}
+{"/rva":510736,"/size":0,"/vaddr":6442961680,"@id":"WebBladeDisallowedHashes"}
 {"/rva":481696,"/size":0,"/vaddr":6442932640,"@id":"__imp_ChangeTimerQueueTimer"}
 {"/rva":484984,"/size":0,"/vaddr":6442935928,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":484448,"/size":0,"/vaddr":6442935392,"@id":"__imp_NtSetValueKey"}

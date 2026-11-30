@@ -1,13 +1,13 @@
-{"/rva":503440,"/size":0,"/vaddr":6442954384,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
-{"/rva":530768,"/size":0,"/vaddr":6442981712,"@id":"??_C@_0BC@GCMIHAGO@SdbReadWORDTagRef?$AA@"}
-{"/rva":509160,"/size":0,"/vaddr":6442960104,"@id":"??_C@_0CI@MGDGGCOE@SXS?3?5?$CFs?$CI?$CJ?5BaseDllMapResourceIdW?5@"}
-{"/rva":529928,"/size":0,"/vaddr":6442980872,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?$AA@"}
-{"/rva":537336,"/size":0,"/vaddr":6442988280,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd?$AA?$AA@"}
+{"/rva":503888,"/size":0,"/vaddr":6442954832,"@id":"??_C@_0BC@BIKDFCBM@SdbInitDatabaseEx?$AA@"}
+{"/rva":531168,"/size":0,"/vaddr":6442982112,"@id":"??_C@_0BC@GCMIHAGO@SdbReadWORDTagRef?$AA@"}
+{"/rva":509608,"/size":0,"/vaddr":6442960552,"@id":"??_C@_0CI@MGDGGCOE@SXS?3?5?$CFs?$CI?$CJ?5BaseDllMapResourceIdW?5@"}
+{"/rva":530328,"/size":0,"/vaddr":6442981272,"@id":"??_C@_1BE@MMECJMEH@?$AA?2?$AAA?$AAp?$AAp?$AAP?$AAa?$AAt?$AAc?$AAh?$AA?$AA@"}
+{"/rva":499520,"/size":0,"/vaddr":6442950464,"@id":"??_C@_1M@BJJCOFPH@?$AAF?$AAo?$AAu?$AAn?$AAd?$AA?$AA@"}
 {"/rva":428220,"/size":472,"/vaddr":6442879164,"@id":"?GetCrashVerticalPaths@@YAJPEAX0PEAGK1K1K@Z"}
 {"/rva":79368,"/size":0,"/vaddr":6442530312,"@id":"?Reset@CMessageMapper@FSPErrorMessages@@QEAAXXZ"}
 {"/rva":133124,"/size":284,"/vaddr":6442584068,"@id":"ConsoleCallServerGeneric"}
 {"/rva":123936,"/size":0,"/vaddr":6442574880,"@id":"ExpandEnvironmentStringsW"}
-{"/rva":599389,"/size":0,"/vaddr":6443050333,"@id":"GetCurrentThreadStackLimits"}
+{"/rva":599405,"/size":0,"/vaddr":6443050349,"@id":"GetCurrentThreadStackLimits"}
 {"/rva":371116,"/size":144,"/vaddr":6442822060,"@id":"GetPersianDaysInYear"}
 {"/rva":108864,"/size":0,"/vaddr":6442559808,"@id":"GetSystemTime"}
 {"/rva":71532,"/size":304,"/vaddr":6442522476,"@id":"InternalSortGetHandle"}
@@ -23,4 +23,4 @@
 {"/rva":485216,"/size":0,"/vaddr":6442936160,"@id":"__guard_check_icall_fptr"}
 {"/rva":477352,"/size":0,"/vaddr":6442928296,"@id":"__imp_SetFilePointer"}
 {"/rva":478800,"/size":0,"/vaddr":6442929744,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":570344,"/size":0,"/vaddr":6443021288,"@id":"ext-ms-win-ntuser-misc-l1-5-0_NULL_THUNK_DATA_DLB"}
+{"/rva":570352,"/size":0,"/vaddr":6443021296,"@id":"ext-ms-win-ntuser-misc-l1-5-0_NULL_THUNK_DATA_DLB"}
