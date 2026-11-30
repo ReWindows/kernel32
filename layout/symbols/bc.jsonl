@@ -1,10 +1,10 @@
-{"/rva":70008,"/size":0,"/vaddr":6442520952,"@id":"CreatePseudoConsole"}
+{"/rva":69988,"/size":0,"/vaddr":6442520932,"@id":"CreatePseudoConsole"}
 {"/rva":23296,"/size":336,"/vaddr":6442474240,"@id":"ExecuteUmsThread_Forwarder"}
-{"/rva":86613,"/size":0,"/vaddr":6442537557,"@id":"GetConsoleAliasesW"}
-{"/rva":93317,"/size":0,"/vaddr":6442544261,"@id":"GetGeoInfoW"}
-{"/rva":94915,"/size":0,"/vaddr":6442545859,"@id":"GetMemoryErrorHandlingCapabilities"}
-{"/rva":97293,"/size":0,"/vaddr":6442548237,"@id":"GetOsManufacturingMode"}
+{"/rva":86593,"/size":0,"/vaddr":6442537537,"@id":"GetConsoleAliasesW"}
+{"/rva":93297,"/size":0,"/vaddr":6442544241,"@id":"GetGeoInfoW"}
+{"/rva":94895,"/size":0,"/vaddr":6442545839,"@id":"GetMemoryErrorHandlingCapabilities"}
+{"/rva":97273,"/size":0,"/vaddr":6442548217,"@id":"GetOsManufacturingMode"}
 {"/rva":21264,"/size":0,"/vaddr":6442472208,"@id":"LZCloseFile"}
-{"/rva":118254,"/size":0,"/vaddr":6442569198,"@id":"MultiByteToWideChar"}
-{"/rva":122281,"/size":0,"/vaddr":6442573225,"@id":"QueryActCtxSettingsW"}
+{"/rva":118122,"/size":0,"/vaddr":6442569066,"@id":"MultiByteToWideChar"}
+{"/rva":122149,"/size":0,"/vaddr":6442573093,"@id":"QueryActCtxSettingsW"}
 {"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"_load_config_used"}

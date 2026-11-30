@@ -1,7 +1,7 @@
-{"/rva":84025,"/size":0,"/vaddr":6442534969,"@id":"GetAtomNameA"}
+{"/rva":84005,"/size":0,"/vaddr":6442534949,"@id":"GetAtomNameA"}
 {"/rva":6656,"/size":0,"/vaddr":6442457600,"@id":"GetPackageFamilyName"}
-{"/rva":107786,"/size":0,"/vaddr":6442558730,"@id":"GlobalAddAtomW"}
-{"/rva":141347,"/size":0,"/vaddr":6442592291,"@id":"TryAcquireSRWLockExclusive"}
-{"/rva":148782,"/size":0,"/vaddr":6442599726,"@id":"WritePrivateProfileStringA"}
+{"/rva":107654,"/size":0,"/vaddr":6442558598,"@id":"GlobalAddAtomW"}
+{"/rva":141215,"/size":0,"/vaddr":6442592159,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":148650,"/size":0,"/vaddr":6442599594,"@id":"WritePrivateProfileStringA"}
 {"/rva":26724,"/size":16,"/vaddr":6442477668,"@id":"_encoded_null"}
-{"/rva":149802,"/size":0,"/vaddr":6442600746,"@id":"lstrcmpW"}
+{"/rva":149670,"/size":0,"/vaddr":6442600614,"@id":"lstrcmpW"}

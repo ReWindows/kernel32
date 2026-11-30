@@ -1,9 +1,9 @@
-{"/rva":61126,"/size":0,"/vaddr":6442512070,"@id":"AcquireSRWLockShared"}
-{"/rva":63608,"/size":0,"/vaddr":6442514552,"@id":"CancelIoEx"}
+{"/rva":61106,"/size":0,"/vaddr":6442512050,"@id":"AcquireSRWLockShared"}
+{"/rva":63588,"/size":0,"/vaddr":6442514532,"@id":"CancelIoEx"}
 {"/rva":17696,"/size":0,"/vaddr":6442468640,"@id":"GetApplicationRestartSettingsWorker"}
-{"/rva":90689,"/size":0,"/vaddr":6442541633,"@id":"GetEnvironmentStrings"}
-{"/rva":93751,"/size":0,"/vaddr":6442544695,"@id":"GetLocalTime"}
-{"/rva":108783,"/size":0,"/vaddr":6442559727,"@id":"Heap32First"}
-{"/rva":143121,"/size":0,"/vaddr":6442594065,"@id":"VerifyVersionInfoW"}
+{"/rva":90669,"/size":0,"/vaddr":6442541613,"@id":"GetEnvironmentStrings"}
+{"/rva":93731,"/size":0,"/vaddr":6442544675,"@id":"GetLocalTime"}
+{"/rva":108651,"/size":0,"/vaddr":6442559595,"@id":"Heap32First"}
+{"/rva":142989,"/size":0,"/vaddr":6442593933,"@id":"VerifyVersionInfoW"}
 {"/rva":28648,"/size":18,"/vaddr":6442479592,"@id":"__imp_load_GetCurrentPackageFullName"}
 {"/rva":34368,"/size":0,"/vaddr":6442485312,"@id":"__sz_api_ms_win_appmodel_runtime_l1_1_2_dll"}

@@ -1,7 +1,7 @@
-{"/rva":68401,"/size":0,"/vaddr":6442519345,"@id":"CreateFileTransactedA"}
+{"/rva":68381,"/size":0,"/vaddr":6442519325,"@id":"CreateFileTransactedA"}
 {"/rva":21280,"/size":0,"/vaddr":6442472224,"@id":"CreateUmsCompletionList"}
-{"/rva":107662,"/size":0,"/vaddr":6442558606,"@id":"GlobalAddAtomExA"}
-{"/rva":132017,"/size":0,"/vaddr":6442582961,"@id":"SetCurrentDirectoryW"}
-{"/rva":144937,"/size":0,"/vaddr":6442595881,"@id":"WaitOnAddress"}
+{"/rva":107530,"/size":0,"/vaddr":6442558474,"@id":"GlobalAddAtomExA"}
+{"/rva":131885,"/size":0,"/vaddr":6442582829,"@id":"SetCurrentDirectoryW"}
+{"/rva":144805,"/size":0,"/vaddr":6442595749,"@id":"WaitOnAddress"}
 {"/rva":28450,"/size":18,"/vaddr":6442479394,"@id":"__imp_load_GetStagedPackagePathByFullName"}
-{"/rva":150091,"/size":0,"/vaddr":6442601035,"@id":"lstrcpyA"}
+{"/rva":149959,"/size":0,"/vaddr":6442600903,"@id":"lstrcpyA"}

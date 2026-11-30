@@ -1,8 +1,8 @@
-{"/rva":66509,"/size":0,"/vaddr":6442517453,"@id":"CopyFileExA"}
-{"/rva":86246,"/size":0,"/vaddr":6442537190,"@id":"GetConsoleAliasExesW"}
-{"/rva":108532,"/size":0,"/vaddr":6442559476,"@id":"GlobalMemoryStatusEx"}
-{"/rva":120003,"/size":0,"/vaddr":6442570947,"@id":"OpenWaitableTimerW"}
-{"/rva":124243,"/size":0,"/vaddr":6442575187,"@id":"RaiseFailFastException"}
-{"/rva":131627,"/size":0,"/vaddr":6442582571,"@id":"SetConsoleTitleW"}
-{"/rva":145675,"/size":0,"/vaddr":6442596619,"@id":"WerRegisterExcludedMemoryBlock"}
+{"/rva":66489,"/size":0,"/vaddr":6442517433,"@id":"CopyFileExA"}
+{"/rva":86226,"/size":0,"/vaddr":6442537170,"@id":"GetConsoleAliasExesW"}
+{"/rva":108400,"/size":0,"/vaddr":6442559344,"@id":"GlobalMemoryStatusEx"}
+{"/rva":119871,"/size":0,"/vaddr":6442570815,"@id":"OpenWaitableTimerW"}
+{"/rva":124111,"/size":0,"/vaddr":6442575055,"@id":"RaiseFailFastException"}
+{"/rva":131495,"/size":0,"/vaddr":6442582439,"@id":"SetConsoleTitleW"}
+{"/rva":145543,"/size":0,"/vaddr":6442596487,"@id":"WerRegisterExcludedMemoryBlock"}
 {"/rva":33512,"/size":0,"/vaddr":6442484456,"@id":"__imp_DeleteTimerQueueEx"}

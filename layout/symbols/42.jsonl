@@ -1,7 +1,7 @@
-{"/rva":77101,"/size":0,"/vaddr":6442528045,"@id":"EnumSystemLocalesEx"}
-{"/rva":86676,"/size":0,"/vaddr":6442537620,"@id":"GetConsoleCP"}
-{"/rva":97062,"/size":0,"/vaddr":6442548006,"@id":"GetNumberOfConsoleInputEvents"}
-{"/rva":117611,"/size":0,"/vaddr":6442568555,"@id":"Module32Next"}
-{"/rva":119543,"/size":0,"/vaddr":6442570487,"@id":"OpenPrivateNamespaceW"}
+{"/rva":77081,"/size":0,"/vaddr":6442528025,"@id":"EnumSystemLocalesEx"}
+{"/rva":86656,"/size":0,"/vaddr":6442537600,"@id":"GetConsoleCP"}
+{"/rva":97042,"/size":0,"/vaddr":6442547986,"@id":"GetNumberOfConsoleInputEvents"}
+{"/rva":117479,"/size":0,"/vaddr":6442568423,"@id":"Module32Next"}
+{"/rva":119411,"/size":0,"/vaddr":6442570355,"@id":"OpenPrivateNamespaceW"}
 {"/rva":10848,"/size":288,"/vaddr":6442461792,"@id":"PackageFamilyNameFromId_Forwarder"}
 {"/rva":164016,"/size":0,"/vaddr":6442614960,"@id":"__imp_ParseApplicationUserModelId"}

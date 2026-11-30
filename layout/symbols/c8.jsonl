@@ -1,6 +1,6 @@
 {"/rva":39608,"/size":0,"/vaddr":6442490552,"@id":"??_C@_0BE@FLBMLIK@GetCurrentUmsThread?$AA@"}
-{"/rva":119284,"/size":0,"/vaddr":6442570228,"@id":"OpenMutexA"}
-{"/rva":119340,"/size":0,"/vaddr":6442570284,"@id":"OpenMutexW"}
-{"/rva":125576,"/size":0,"/vaddr":6442576520,"@id":"RegDeleteValueW"}
-{"/rva":131696,"/size":0,"/vaddr":6442582640,"@id":"SetConsoleWindowInfo"}
+{"/rva":119152,"/size":0,"/vaddr":6442570096,"@id":"OpenMutexA"}
+{"/rva":119208,"/size":0,"/vaddr":6442570152,"@id":"OpenMutexW"}
+{"/rva":125444,"/size":0,"/vaddr":6442576388,"@id":"RegDeleteValueW"}
+{"/rva":131564,"/size":0,"/vaddr":6442582508,"@id":"SetConsoleWindowInfo"}
 {"/rva":29728,"/size":36,"/vaddr":6442480672,"@id":"__GSHandlerCheck"}

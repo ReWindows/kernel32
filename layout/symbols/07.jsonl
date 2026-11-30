@@ -1,8 +1,8 @@
-{"/rva":97365,"/size":0,"/vaddr":6442548309,"@id":"GetOsSafeBootMode"}
-{"/rva":99219,"/size":0,"/vaddr":6442550163,"@id":"GetProcessInformation"}
-{"/rva":118854,"/size":0,"/vaddr":6442569798,"@id":"OpenEventW"}
-{"/rva":135042,"/size":0,"/vaddr":6442585986,"@id":"SetNamedPipeHandleState"}
-{"/rva":137301,"/size":0,"/vaddr":6442588245,"@id":"SetThreadIdealProcessorEx"}
+{"/rva":97345,"/size":0,"/vaddr":6442548289,"@id":"GetOsSafeBootMode"}
+{"/rva":99199,"/size":0,"/vaddr":6442550143,"@id":"GetProcessInformation"}
+{"/rva":118722,"/size":0,"/vaddr":6442569666,"@id":"OpenEventW"}
+{"/rva":134910,"/size":0,"/vaddr":6442585854,"@id":"SetNamedPipeHandleState"}
+{"/rva":137169,"/size":0,"/vaddr":6442588113,"@id":"SetThreadIdealProcessorEx"}
 {"/rva":28828,"/size":18,"/vaddr":6442479772,"@id":"__imp_load_AppPolicyGetLifecycleManagement"}
 {"/rva":27848,"/size":139,"/vaddr":6442478792,"@id":"__imp_load_OpenPackageInfoByFullNameForUser"}
 {"/rva":28666,"/size":18,"/vaddr":6442479610,"@id":"__imp_load_VerifyPackageId"}

@@ -1,7 +1,7 @@
-{"/rva":87383,"/size":0,"/vaddr":6442538327,"@id":"GetConsoleMode"}
-{"/rva":97154,"/size":0,"/vaddr":6442548098,"@id":"GetNumberOfConsoleMouseButtons"}
-{"/rva":99492,"/size":0,"/vaddr":6442550436,"@id":"GetProcessPreferredUILanguages"}
-{"/rva":117291,"/size":0,"/vaddr":6442568235,"@id":"MapViewOfFile"}
-{"/rva":140135,"/size":0,"/vaddr":6442591079,"@id":"SwitchToThread"}
-{"/rva":144439,"/size":0,"/vaddr":6442595383,"@id":"WaitForThreadpoolIoCallbacks"}
-{"/rva":147891,"/size":0,"/vaddr":6442598835,"@id":"WriteConsoleInputW"}
+{"/rva":87363,"/size":0,"/vaddr":6442538307,"@id":"GetConsoleMode"}
+{"/rva":97134,"/size":0,"/vaddr":6442548078,"@id":"GetNumberOfConsoleMouseButtons"}
+{"/rva":99472,"/size":0,"/vaddr":6442550416,"@id":"GetProcessPreferredUILanguages"}
+{"/rva":117159,"/size":0,"/vaddr":6442568103,"@id":"MapViewOfFile"}
+{"/rva":140003,"/size":0,"/vaddr":6442590947,"@id":"SwitchToThread"}
+{"/rva":144307,"/size":0,"/vaddr":6442595251,"@id":"WaitForThreadpoolIoCallbacks"}
+{"/rva":147759,"/size":0,"/vaddr":6442598703,"@id":"WriteConsoleInputW"}

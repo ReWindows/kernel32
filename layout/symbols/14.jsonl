@@ -1,8 +1,8 @@
 {"/rva":22960,"/size":0,"/vaddr":6442473904,"@id":"EnterUmsSchedulingMode"}
 {"/rva":29072,"/size":0,"/vaddr":6442480016,"@id":"IsWerUnregisterFileWorkerPresent"}
 {"/rva":20832,"/size":0,"/vaddr":6442471776,"@id":"LZCreateFileW"}
-{"/rva":116348,"/size":0,"/vaddr":6442567292,"@id":"LocalFileTimeToFileTime"}
-{"/rva":134290,"/size":0,"/vaddr":6442585234,"@id":"SetHandleCount"}
-{"/rva":136961,"/size":0,"/vaddr":6442587905,"@id":"SetThreadErrorMode"}
-{"/rva":139552,"/size":0,"/vaddr":6442590496,"@id":"SizeofResource"}
+{"/rva":116216,"/size":0,"/vaddr":6442567160,"@id":"LocalFileTimeToFileTime"}
+{"/rva":134158,"/size":0,"/vaddr":6442585102,"@id":"SetHandleCount"}
+{"/rva":136829,"/size":0,"/vaddr":6442587773,"@id":"SetThreadErrorMode"}
+{"/rva":139420,"/size":0,"/vaddr":6442590364,"@id":"SizeofResource"}
 {"/rva":163872,"/size":0,"/vaddr":6442614816,"@id":"__imp_ClosePackageInfo"}

@@ -1,5 +1,5 @@
-{"/rva":86082,"/size":0,"/vaddr":6442537026,"@id":"GetConsoleAliasExesLengthA"}
+{"/rva":86062,"/size":0,"/vaddr":6442537006,"@id":"GetConsoleAliasExesLengthA"}
 {"/rva":20832,"/size":0,"/vaddr":6442471776,"@id":"GetTapeStatus"}
 {"/rva":20832,"/size":0,"/vaddr":6442471776,"@id":"LZRead"}
-{"/rva":139868,"/size":0,"/vaddr":6442590812,"@id":"StartThreadpoolIo"}
-{"/rva":145142,"/size":0,"/vaddr":6442596086,"@id":"WakeByAddressSingle"}
+{"/rva":139736,"/size":0,"/vaddr":6442590680,"@id":"StartThreadpoolIo"}
+{"/rva":145010,"/size":0,"/vaddr":6442595954,"@id":"WakeByAddressSingle"}

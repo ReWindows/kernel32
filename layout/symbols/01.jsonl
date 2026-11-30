@@ -1,8 +1,8 @@
-{"/rva":80878,"/size":0,"/vaddr":6442531822,"@id":"FindNextVolumeMountPointA"}
-{"/rva":92298,"/size":0,"/vaddr":6442543242,"@id":"GetFileType"}
-{"/rva":107961,"/size":0,"/vaddr":6442558905,"@id":"GlobalFindAtomA"}
-{"/rva":111478,"/size":0,"/vaddr":6442562422,"@id":"InterlockedPushListSListEx"}
+{"/rva":80858,"/size":0,"/vaddr":6442531802,"@id":"FindNextVolumeMountPointA"}
+{"/rva":92278,"/size":0,"/vaddr":6442543222,"@id":"GetFileType"}
+{"/rva":107829,"/size":0,"/vaddr":6442558773,"@id":"GlobalFindAtomA"}
+{"/rva":111346,"/size":0,"/vaddr":6442562290,"@id":"InterlockedPushListSListEx"}
 {"/rva":12000,"/size":288,"/vaddr":6442462944,"@id":"ParseApplicationUserModelId_Forwarder"}
-{"/rva":123415,"/size":0,"/vaddr":6442574359,"@id":"QueryPerformanceFrequency"}
-{"/rva":129507,"/size":0,"/vaddr":6442580451,"@id":"SearchPathA"}
+{"/rva":123283,"/size":0,"/vaddr":6442574227,"@id":"QueryPerformanceFrequency"}
+{"/rva":129375,"/size":0,"/vaddr":6442580319,"@id":"SearchPathA"}
 {"/rva":18432,"/size":224,"/vaddr":6442469376,"@id":"WerpNotifyUseStringResourceWorker_Forwarder"}

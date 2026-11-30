@@ -1,5 +1,5 @@
 {"/rva":24624,"/size":336,"/vaddr":6442475568,"@id":"GetUmsSystemThreadInformation_Forwarder"}
-{"/rva":115887,"/size":0,"/vaddr":6442566831,"@id":"LoadLibraryA"}
-{"/rva":126785,"/size":0,"/vaddr":6442577729,"@id":"ReleaseMutexWhenCallbackReturns"}
+{"/rva":115755,"/size":0,"/vaddr":6442566699,"@id":"LoadLibraryA"}
+{"/rva":126653,"/size":0,"/vaddr":6442577597,"@id":"ReleaseMutexWhenCallbackReturns"}
 {"/rva":33456,"/size":0,"/vaddr":6442484400,"@id":"__imp_RtlCaptureContext"}
 {"/rva":28738,"/size":18,"/vaddr":6442479682,"@id":"__imp_load_AppPolicyGetCreateFileAccess"}

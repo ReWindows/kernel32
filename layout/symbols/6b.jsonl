@@ -1,8 +1,8 @@
 {"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"GetPackageFamilyNameFromToken"}
-{"/rva":147681,"/size":0,"/vaddr":6442598625,"@id":"Wow64SetThreadDefaultGuestMachine"}
-{"/rva":148467,"/size":0,"/vaddr":6442599411,"@id":"WriteFileEx"}
+{"/rva":147549,"/size":0,"/vaddr":6442598493,"@id":"Wow64SetThreadDefaultGuestMachine"}
+{"/rva":148335,"/size":0,"/vaddr":6442599279,"@id":"WriteFileEx"}
 {"/rva":26288,"/size":68,"/vaddr":6442477232,"@id":"_DllMainCRTStartup"}
-{"/rva":150644,"/size":0,"/vaddr":6442601588,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":150512,"/size":0,"/vaddr":6442601456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":28396,"/size":18,"/vaddr":6442479340,"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic"}
 {"/rva":28095,"/size":18,"/vaddr":6442479039,"@id":"__imp_load_GetPackagePath"}
 {"/rva":33352,"/size":0,"/vaddr":6442484296,"@id":"api-ms-win-core-memory-l1-1-1_NULL_THUNK_DATA"}
