@@ -1,4 +1,4 @@
-{"/rva":610720,"/size":0,"/vaddr":6443061664,"@id":"??_C@_0BJ@HFHDPNEL@SdbpGetSystemSdbFilePath@"}
+{"/rva":610840,"/size":0,"/vaddr":6443061784,"@id":"??_C@_0BJ@HFHDPNEL@SdbpGetSystemSdbFilePath@"}
 {"/rva":596008,"/size":0,"/vaddr":6443046952,"@id":"??_C@_0DL@NEFCFCEC@AslEnvExpandStrings2?5failed?5to?5@"}
 {"/rva":593368,"/size":0,"/vaddr":6443044312,"@id":"??_C@_1CG@GCCGBKIE@?$AAW?$AAe?$AAr?$AAF?$AAa?$AAu?$AAl?$AAt?$AAS?$AAe?$AAc?$AAu?$AAr?$AAe?$AA?4@"}
 {"/rva":103328,"/size":0,"/vaddr":6442554272,"@id":"BaseIsAppcompatInfrastructureDisabledWorker"}
@@ -11,10 +11,10 @@
 {"/rva":154032,"/size":96,"/vaddr":6442604976,"@id":"IsBadStringPtrW"}
 {"/rva":266732,"/size":740,"/vaddr":6442717676,"@id":"IsDOSFileCorrupted"}
 {"/rva":97648,"/size":0,"/vaddr":6442548592,"@id":"LoadLibraryExA"}
-{"/rva":692769,"/size":0,"/vaddr":6443143713,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
+{"/rva":692785,"/size":0,"/vaddr":6443143729,"@id":"ReleaseSemaphoreWhenCallbackReturns"}
 {"/rva":276080,"/size":16,"/vaddr":6442727024,"@id":"WerUnregisterFileWorker"}
 {"/procedure_size":72,"/rva":87844,"/size":72,"/vaddr":6442538788,"@id":"WerpValidatePebHeader"}
-{"/rva":704656,"/size":0,"/vaddr":6443155600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processsnapshot-l1-1-0"}
+{"/rva":704672,"/size":0,"/vaddr":6443155616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processsnapshot-l1-1-0"}
 {"/rva":537512,"/size":0,"/vaddr":6442988456,"@id":"__imp_FindNextChangeNotification"}
 {"/rva":536152,"/size":0,"/vaddr":6442987096,"@id":"__imp_GetCommTimeouts"}
 {"/rva":539296,"/size":0,"/vaddr":6442990240,"@id":"__imp_IsDBCSLeadByte"}

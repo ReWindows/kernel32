@@ -1,5 +1,5 @@
 {"/rva":585100,"/size":0,"/vaddr":6443036044,"@id":"??_C@_01KICIPPFI@?2@"}
-{"/rva":614552,"/size":0,"/vaddr":6443065496,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
+{"/rva":614624,"/size":0,"/vaddr":6443065568,"@id":"??_C@_0BD@EDJAJPBP@SdbpCheckAttribute@"}
 {"/rva":600600,"/size":0,"/vaddr":6443051544,"@id":"??_C@_0BL@DFNMDNKJ@AslpPathWildcardMakeLeaves@"}
 {"/rva":602968,"/size":0,"/vaddr":6443053912,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5@"}
 {"/rva":588496,"/size":0,"/vaddr":6443039440,"@id":"??_C@_0CM@BDJGBLKD@WER?1CrashAPI?3?$CFu?3?5ERROR?5VirtualA@"}
@@ -13,10 +13,10 @@
 {"/rva":97472,"/size":0,"/vaddr":6442548416,"@id":"ExitProcess"}
 {"/rva":240832,"/size":32,"/vaddr":6442691776,"@id":"FreeUserPhysicalPagesStub"}
 {"/rva":97024,"/size":32,"/vaddr":6442547968,"@id":"GetCommandLineWStub"}
-{"/rva":684771,"/size":0,"/vaddr":6443135715,"@id":"InterlockedPushListSList"}
+{"/rva":684787,"/size":0,"/vaddr":6443135731,"@id":"InterlockedPushListSList"}
 {"/rva":105248,"/size":0,"/vaddr":6442556192,"@id":"LZStart"}
 {"/rva":83456,"/size":0,"/vaddr":6442534400,"@id":"OpenProcess"}
-{"/rva":690366,"/size":0,"/vaddr":6443141310,"@id":"QueryProtectedPolicy"}
+{"/rva":690382,"/size":0,"/vaddr":6443141326,"@id":"QueryProtectedPolicy"}
 {"/rva":155488,"/size":32,"/vaddr":6442606432,"@id":"RegCloseKeyStub"}
 {"/rva":244448,"/size":0,"/vaddr":6442695392,"@id":"RegGetKeySecurity"}
 {"/rva":131200,"/size":16,"/vaddr":6442582144,"@id":"ReleaseSemaphore"}
@@ -28,8 +28,8 @@
 {"/rva":541608,"/size":0,"/vaddr":6442992552,"@id":"__imp_RtlUnwind"}
 {"/rva":539256,"/size":0,"/vaddr":6442990200,"@id":"__imp_VerLanguageNameA"}
 {"/rva":135420,"/size":139,"/vaddr":6442586364,"@id":"__imp_load_RpcAsyncInitializeHandle"}
-{"/rva":616344,"/size":0,"/vaddr":6443067288,"@id":"__real@406e400000000000"}
-{"/rva":616992,"/size":0,"/vaddr":6443067936,"@id":"__real@c076d3e00192a737"}
+{"/rva":616360,"/size":0,"/vaddr":6443067304,"@id":"__real@406e400000000000"}
+{"/rva":617008,"/size":0,"/vaddr":6443067952,"@id":"__real@c076d3e00192a737"}
 {"/rva":753576,"/size":0,"/vaddr":6443204520,"@id":"gpTermsrvGetString"}
 {"/rva":535952,"/size":0,"/vaddr":6442986896,"@id":"KERNELBASE_NULL_THUNK_DATA"}
 {"/rva":537152,"/size":0,"/vaddr":6442988096,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}

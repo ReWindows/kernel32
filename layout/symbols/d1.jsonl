@@ -1,9 +1,9 @@
 {"/rva":576740,"/size":0,"/vaddr":6443027684,"@id":"??_C@_01IHBHIGKO@?0@"}
 {"/rva":591376,"/size":0,"/vaddr":6443042320,"@id":"??_C@_0GA@HHBMMGGA@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
-{"/rva":563544,"/size":0,"/vaddr":6443014488,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":563528,"/size":0,"/vaddr":6443014472,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":600656,"/size":0,"/vaddr":6443051600,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":557224,"/size":0,"/vaddr":6443008168,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":664504,"/size":0,"/vaddr":6443115448,"@id":"BuildIoRingCancelRequest"}
+{"/rva":664520,"/size":0,"/vaddr":6443115464,"@id":"BuildIoRingCancelRequest"}
 {"/rva":131440,"/size":16,"/vaddr":6442582384,"@id":"CreateFileA"}
 {"/rva":127856,"/size":32,"/vaddr":6442578800,"@id":"CreateMemoryResourceNotificationStub"}
 {"/rva":240576,"/size":0,"/vaddr":6442691520,"@id":"EnumSystemLocalesA"}
@@ -16,7 +16,7 @@
 {"/rva":245360,"/size":0,"/vaddr":6442696304,"@id":"RtlRaiseException"}
 {"/rva":246304,"/size":64,"/vaddr":6442697248,"@id":"SetThreadpoolStackInformationStub"}
 {"/rva":155968,"/size":0,"/vaddr":6442606912,"@id":"UnregisterApplicationRestart"}
-{"/rva":752108,"/size":0,"/vaddr":6443203052,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhszivwUoryfUlyquivUznwGEUxlnkzghszivwxlivkOlyq@compatsharedcore"}
+{"/rva":752112,"/size":0,"/vaddr":6443203056,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhszivwUoryfUlyquivUznwGEUxlnkzghszivwxlivkOlyq@compatsharedcore"}
 {"/rva":535320,"/size":0,"/vaddr":6442986264,"@id":"__imp_AppXReleaseAppXContext"}
 {"/rva":535696,"/size":0,"/vaddr":6442986640,"@id":"__imp_BaseDllMapResourceIdW"}
 {"/rva":536008,"/size":0,"/vaddr":6442986952,"@id":"__imp_BaseFlushAppcompatCache"}
@@ -28,5 +28,5 @@
 {"/rva":545320,"/size":0,"/vaddr":6442996264,"@id":"__imp_RtlInitString"}
 {"/rva":542736,"/size":0,"/vaddr":6442993680,"@id":"__imp_WerUnregisterCustomMetadata"}
 {"/rva":135703,"/size":25,"/vaddr":6442586647,"@id":"__imp_load_Ndr64AsyncClientCall"}
-{"/rva":616368,"/size":0,"/vaddr":6443067312,"@id":"__real@406f266666666666"}
+{"/rva":616384,"/size":0,"/vaddr":6443067328,"@id":"__real@406f266666666666"}
 {"/rva":542456,"/size":0,"/vaddr":6442993400,"@id":"api-ms-win-core-systemtopology-l1-1-1_NULL_THUNK_DATA"}

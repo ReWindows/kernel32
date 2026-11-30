@@ -1,7 +1,7 @@
 {"/rva":595880,"/size":0,"/vaddr":6443046824,"@id":"??_C@_0BD@BBKBCNOK@Invalid?5value?5type@"}
 {"/rva":602024,"/size":0,"/vaddr":6443052968,"@id":"??_C@_0BF@EBJGKNOA@AslFileMappingCreate@"}
 {"/rva":609064,"/size":0,"/vaddr":6443060008,"@id":"??_C@_0BO@KMGHLJLC@Failed?5to?5get?5the?5database?5ID@"}
-{"/rva":614664,"/size":0,"/vaddr":6443065608,"@id":"??_C@_0BP@NLPCOOD@SdbpCheckAttribute?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":614648,"/size":0,"/vaddr":6443065592,"@id":"??_C@_0BP@NLPCOOD@SdbpCheckAttribute?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":562440,"/size":0,"/vaddr":6443013384,"@id":"??_C@_0CC@MAMOALIP@The?5tag?50x?$CFlx?5is?5not?5an?5index?5t@"}
 {"/rva":598032,"/size":0,"/vaddr":6443048976,"@id":"??_C@_0CG@NHBMDPOC@RtlStringCchCopyW?5failed?5for?5c?3@"}
 {"/rva":600136,"/size":0,"/vaddr":6443051080,"@id":"??_C@_0CL@HJAMGFDB@AslpPathWildcardAllocMatchNode?5@"}
@@ -21,7 +21,7 @@
 {"/rva":155776,"/size":0,"/vaddr":6442606720,"@id":"SearchPathW"}
 {"/rva":432492,"/size":120,"/vaddr":6442883436,"@id":"TermsrvDoesFileExist"}
 {"/rva":156064,"/size":0,"/vaddr":6442607008,"@id":"WerUnregisterMemoryBlock"}
-{"/rva":704556,"/size":0,"/vaddr":6443155500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":704572,"/size":0,"/vaddr":6443155516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":543200,"/size":0,"/vaddr":6442994144,"@id":"__imp_AddScopedPolicyIDAce"}
 {"/rva":537632,"/size":0,"/vaddr":6442988576,"@id":"__imp_CreateFileW"}
 {"/rva":538760,"/size":0,"/vaddr":6442989704,"@id":"__imp_GetModuleHandleExA"}
@@ -29,5 +29,5 @@
 {"/rva":540280,"/size":0,"/vaddr":6442991224,"@id":"__imp_PssFreeSnapshot"}
 {"/rva":536560,"/size":0,"/vaddr":6442987504,"@id":"__imp_SetConsoleActiveScreenBuffer"}
 {"/rva":545752,"/size":0,"/vaddr":6442996696,"@id":"__imp_ZwQueryValueKey"}
-{"/rva":616544,"/size":0,"/vaddr":6443067488,"@id":"__real@4076d3e00192a737"}
-{"/rva":752112,"/size":0,"/vaddr":6443203056,"@id":"g_AslLogPfnVPrintf"}
+{"/rva":616560,"/size":0,"/vaddr":6443067504,"@id":"__real@4076d3e00192a737"}
+{"/rva":752120,"/size":0,"/vaddr":6443203064,"@id":"g_AslLogPfnVPrintf"}

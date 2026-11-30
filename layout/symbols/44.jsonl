@@ -6,7 +6,7 @@
 {"/rva":555720,"/size":0,"/vaddr":6443006664,"@id":"??_C@_1CI@DMCBFJDF@?$AAQ?$AAU?$AAI?$AAR?$AAK?$AAS?$AA_?$AAF?$AAO?$AAR?$AAC?$AAE?$AA_?$AAR?$AAE@"}
 {"/rva":333796,"/size":120,"/vaddr":6442784740,"@id":"?FixedFromPersian@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@HHH@Z"}
 {"/rva":363820,"/size":124,"/vaddr":6442814764,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
-{"/rva":664580,"/size":0,"/vaddr":6443115524,"@id":"BuildIoRingFlushFile"}
+{"/rva":664596,"/size":0,"/vaddr":6443115540,"@id":"BuildIoRingFlushFile"}
 {"/rva":406336,"/size":880,"/vaddr":6442857280,"@id":"CreateActCtxA"}
 {"/rva":239936,"/size":0,"/vaddr":6442690880,"@id":"DebugBreak"}
 {"/rva":241264,"/size":32,"/vaddr":6442692208,"@id":"GetEraNameCountedStringStub"}
@@ -17,7 +17,7 @@
 {"/rva":242704,"/size":0,"/vaddr":6442693648,"@id":"K32GetMappedFileNameA"}
 {"/rva":100640,"/size":0,"/vaddr":6442551584,"@id":"K32GetProcessImageFileNameW"}
 {"/rva":133056,"/size":16,"/vaddr":6442584000,"@id":"SetCommState"}
-{"/rva":752124,"/size":0,"/vaddr":6443203068,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
+{"/rva":752132,"/size":0,"/vaddr":6443203076,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
 {"/rva":544328,"/size":0,"/vaddr":6442995272,"@id":"__imp_NtOpenFile"}
 {"/rva":544088,"/size":0,"/vaddr":6442995032,"@id":"__imp_NtOpenKey"}
 {"/rva":544064,"/size":0,"/vaddr":6442995008,"@id":"__imp_NtSetInformationThread"}

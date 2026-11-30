@@ -10,7 +10,7 @@
 {"/rva":154288,"/size":32,"/vaddr":6442605232,"@id":"ExpandEnvironmentStringsAStub"}
 {"/rva":556096,"/size":0,"/vaddr":6443007040,"@id":"GUID_DEFAULT_SORT_ID"}
 {"/rva":134528,"/size":16,"/vaddr":6442585472,"@id":"GetConsoleAliasesW"}
-{"/rva":674454,"/size":0,"/vaddr":6443125398,"@id":"GetConsoleInputExeNameW"}
+{"/rva":674470,"/size":0,"/vaddr":6443125414,"@id":"GetConsoleInputExeNameW"}
 {"/rva":12864,"/size":264,"/vaddr":6442463808,"@id":"GetGeoInfoW"}
 {"/rva":241360,"/size":0,"/vaddr":6442692304,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":328488,"/size":140,"/vaddr":6442779432,"@id":"GetUmAlQuraDayOfYear"}
@@ -23,5 +23,5 @@
 {"/rva":536520,"/size":0,"/vaddr":6442987464,"@id":"__imp_ReadConsoleOutputAttribute"}
 {"/rva":543880,"/size":0,"/vaddr":6442994824,"@id":"__imp_RtlCreateEnvironment"}
 {"/rva":545984,"/size":0,"/vaddr":6442996928,"@id":"__imp_RtlFreeHeap"}
-{"/rva":616192,"/size":0,"/vaddr":6443067136,"@id":"__real@4062433333333333"}
+{"/rva":616208,"/size":0,"/vaddr":6443067152,"@id":"__real@4062433333333333"}
 {"/rva":529600,"/size":0,"/vaddr":6442980544,"@id":"_load_config_used"}
