@@ -6,13 +6,13 @@
 {"/rva":533152,"/size":0,"/vaddr":6442984096,"@id":"??_C@_0CO@JIHIPGME@AslpFileGetPeExportNameExeWrappe@"}
 {"/rva":674272,"/size":0,"/vaddr":6443125216,"@id":"BaseHeapHandleTablePtr"}
 {"/rva":142464,"/size":16,"/vaddr":6442593408,"@id":"FillConsoleOutputCharacterA"}
-{"/rva":384320,"/size":160,"/vaddr":6442835264,"@id":"FindActCtxSectionStringA"}
-{"/rva":404820,"/size":116,"/vaddr":6442855764,"@id":"LZIsCharLowerA"}
+{"/rva":384336,"/size":160,"/vaddr":6442835280,"@id":"FindActCtxSectionStringA"}
+{"/rva":404836,"/size":116,"/vaddr":6442855780,"@id":"LZIsCharLowerA"}
 {"/rva":42080,"/size":200,"/vaddr":6442493024,"@id":"NlsPadIntToUnicodeString"}
 {"/rva":97956,"/size":140,"/vaddr":6442548900,"@id":"TestByteMatchEntry"}
 {"/rva":115232,"/size":0,"/vaddr":6442566176,"@id":"TlsFree"}
-{"/rva":337684,"/size":108,"/vaddr":6442788628,"@id":"UpdateJamoState"}
-{"/rva":228592,"/size":0,"/vaddr":6442679536,"@id":"WerUnregisterAdditionalProcess"}
+{"/rva":337700,"/size":108,"/vaddr":6442788644,"@id":"UpdateJamoState"}
+{"/rva":228608,"/size":0,"/vaddr":6442679552,"@id":"WerUnregisterAdditionalProcess"}
 {"/rva":482072,"/size":0,"/vaddr":6442933016,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":487432,"/size":0,"/vaddr":6442938376,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":484848,"/size":0,"/vaddr":6442935792,"@id":"__imp_RegDeleteKeyExA"}

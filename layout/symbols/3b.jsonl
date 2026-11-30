@@ -3,9 +3,9 @@
 {"/rva":530688,"/size":0,"/vaddr":6442981632,"@id":"??_C@_0DL@EKCNADOF@AslPathBuildSignatureForDirector@"}
 {"/rva":508084,"/size":0,"/vaddr":6442959028,"@id":"??_C@_13COJANIEC@?$AA0?$AA?$AA@"}
 {"/rva":500040,"/size":0,"/vaddr":6442950984,"@id":"??_C@_1CC@CEEDBKEJ@?$AAL?$AAo?$AAa?$AAd?$AAA?$AAp?$AAp?$AAI?$AAn?$AAi?$AAt?$AA_?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
-{"/rva":305600,"/size":64,"/vaddr":6442756544,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
-{"/rva":343300,"/size":312,"/vaddr":6442794244,"@id":"BaseRemoveAltNetBiosName"}
-{"/rva":360268,"/size":164,"/vaddr":6442811212,"@id":"BaseRevertToSelf"}
+{"/rva":305616,"/size":64,"/vaddr":6442756560,"@id":"??_GYearMonthCalendar@Calendars@Globalization@Windows@@UEAAPEAXI@Z"}
+{"/rva":343316,"/size":312,"/vaddr":6442794260,"@id":"BaseRemoveAltNetBiosName"}
+{"/rva":360284,"/size":164,"/vaddr":6442811228,"@id":"BaseRevertToSelf"}
 {"/rva":123904,"/size":0,"/vaddr":6442574848,"@id":"CreateBoundaryDescriptorW"}
 {"/rva":142512,"/size":16,"/vaddr":6442593456,"@id":"FreeConsole"}
 {"/rva":125936,"/size":16,"/vaddr":6442576880,"@id":"GetComputerNameExWStub"}
@@ -15,8 +15,8 @@
 {"/rva":611868,"/size":0,"/vaddr":6443062812,"@id":"InterlockedPushEntrySList"}
 {"/rva":133456,"/size":144,"/vaddr":6442584400,"@id":"IsBadWritePtr"}
 {"/rva":615406,"/size":0,"/vaddr":6443066350,"@id":"PackageFamilyNameFromId"}
-{"/rva":226656,"/size":16,"/vaddr":6442677600,"@id":"PssWalkSnapshotStub"}
-{"/rva":221216,"/size":32,"/vaddr":6442672160,"@id":"SetMessageWaitingIndicator"}
+{"/rva":226672,"/size":16,"/vaddr":6442677616,"@id":"PssWalkSnapshotStub"}
+{"/rva":221232,"/size":32,"/vaddr":6442672176,"@id":"SetMessageWaitingIndicator"}
 {"/rva":623662,"/size":0,"/vaddr":6443074606,"@id":"SetThreadSelectedCpuSets"}
 {"/rva":65808,"/size":32,"/vaddr":6442516752,"@id":"TermsrvConvertSysRootToUserDir"}
 {"/rva":486176,"/size":0,"/vaddr":6442937120,"@id":"__imp_CopyContext"}

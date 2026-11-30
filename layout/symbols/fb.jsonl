@@ -2,9 +2,9 @@
 {"/rva":520200,"/size":0,"/vaddr":6442971144,"@id":"??_C@_0CK@PFKEFDOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5a@"}
 {"/rva":540320,"/size":0,"/vaddr":6442991264,"@id":"??_C@_0CM@DDOMIMEI@Cannot?5get?5the?5path?5for?5database@"}
 {"/rva":521080,"/size":0,"/vaddr":6442972024,"@id":"??_C@_0DL@GHOHIKKH@WER?1CrashAPI?3?$CFu?3?5TRACE?5WERP_DEBU@"}
-{"/rva":242224,"/size":136,"/vaddr":6442693168,"@id":"BaseGetEnvNameType_U"}
+{"/rva":242240,"/size":136,"/vaddr":6442693184,"@id":"BaseGetEnvNameType_U"}
 {"/rva":87512,"/size":680,"/vaddr":6442538456,"@id":"BasepInitializeApphelpGlobals"}
-{"/rva":224512,"/size":0,"/vaddr":6442675456,"@id":"EnumResourceLanguagesExA"}
+{"/rva":224528,"/size":0,"/vaddr":6442675472,"@id":"EnumResourceLanguagesExA"}
 {"/rva":605801,"/size":0,"/vaddr":6443056745,"@id":"GetNamedPipeInfo"}
 {"/rva":112032,"/size":160,"/vaddr":6442562976,"@id":"GetSystemDirectoryAStub"}
 {"/rva":125296,"/size":0,"/vaddr":6442576240,"@id":"K32EnumProcessModules"}
@@ -13,7 +13,7 @@
 {"/rva":142864,"/size":16,"/vaddr":6442593808,"@id":"SetConsoleTextAttribute"}
 {"/rva":127936,"/size":16,"/vaddr":6442578880,"@id":"SetProcessWorkingSetSize"}
 {"/rva":42768,"/size":404,"/vaddr":6442493712,"@id":"SetupDefaultSortTables"}
-{"/rva":279220,"/size":64,"/vaddr":6442730164,"@id":"StringCchCopyA"}
+{"/rva":279236,"/size":64,"/vaddr":6442730180,"@id":"StringCchCopyA"}
 {"/rva":485784,"/size":0,"/vaddr":6442936728,"@id":"__imp_CreateTimerQueueTimer"}
 {"/rva":486616,"/size":0,"/vaddr":6442937560,"@id":"__imp_NtEnumerateKey"}
 {"/rva":487688,"/size":0,"/vaddr":6442938632,"@id":"__imp_NtQueryInformationFile"}

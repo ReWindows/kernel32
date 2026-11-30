@@ -3,13 +3,13 @@
 {"/rva":543176,"/size":0,"/vaddr":6442994120,"@id":"??_C@_0CF@BEDMFANE@Failed?5to?5check?5file?5attributes?5@"}
 {"/rva":50312,"/size":544,"/vaddr":6442501256,"@id":"AslPathIsTemporaryInternetFile"}
 {"/rva":55488,"/size":108,"/vaddr":6442506432,"@id":"AslUnicodeStringCreate"}
-{"/rva":340384,"/size":12,"/vaddr":6442791328,"@id":"BaseExitThreadPoolThread"}
+{"/rva":340400,"/size":12,"/vaddr":6442791344,"@id":"BaseExitThreadPoolThread"}
 {"/rva":140752,"/size":16,"/vaddr":6442591696,"@id":"GetDiskFreeSpaceExW"}
 {"/rva":124416,"/size":16,"/vaddr":6442575360,"@id":"GetModuleHandleExAStub"}
 {"/rva":102352,"/size":16,"/vaddr":6442553296,"@id":"GetSystemTimeStub"}
-{"/rva":375520,"/size":28,"/vaddr":6442826464,"@id":"MoveFileWithProgressA"}
-{"/rva":373184,"/size":96,"/vaddr":6442824128,"@id":"OpenWaitableTimerA"}
-{"/rva":226896,"/size":0,"/vaddr":6442677840,"@id":"RegDeleteValueA"}
+{"/rva":375536,"/size":28,"/vaddr":6442826480,"@id":"MoveFileWithProgressA"}
+{"/rva":373200,"/size":96,"/vaddr":6442824144,"@id":"OpenWaitableTimerA"}
+{"/rva":226912,"/size":0,"/vaddr":6442677856,"@id":"RegDeleteValueA"}
 {"/rva":124288,"/size":0,"/vaddr":6442575232,"@id":"WerRegisterMemoryBlock"}
 {"/rva":483080,"/size":0,"/vaddr":6442934024,"@id":"__imp_UnregisterBadMemoryNotification"}
 {"/rva":544536,"/size":0,"/vaddr":6442995480,"@id":"__real@3f967154d6f1e9bd"}

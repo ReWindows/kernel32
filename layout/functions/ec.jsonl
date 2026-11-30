@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224304,"/size":16,"@id":"DebugActiveProcessStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224320,"/size":16,"@id":"DebugActiveProcessStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215664,"/size":174,"@id":"FindFirstFileTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147261,"/size":37,"@id":"FindResourceExA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396240,"/size":80,"@id":"GetConsoleAliasW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225632,"/size":16,"@id":"GetUserDefaultLangID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396256,"/size":80,"@id":"GetConsoleAliasW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225648,"/size":16,"@id":"GetUserDefaultLangID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147741,"/size":32,"@id":"GlobalReAlloc$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225952,"/size":16,"@id":"K32EnumPageFilesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227360,"/size":16,"@id":"RegLoadMUIStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228688,"/size":16,"@id":"Wow64DisableWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225968,"/size":16,"@id":"K32EnumPageFilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227376,"/size":16,"@id":"RegLoadMUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228704,"/size":16,"@id":"Wow64DisableWow64FsRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144656,"/size":48,"@id":"__guard_ss_verify_failure"}

@@ -4,8 +4,8 @@
 {"/rva":126848,"/size":0,"/vaddr":6442577792,"@id":"BaseCheckAppcompatCacheExWorker"}
 {"/rva":217632,"/size":224,"/vaddr":6442668576,"@id":"DuplicateEncryptionInfoFileExt"}
 {"/rva":218688,"/size":0,"/vaddr":6442669632,"@id":"EnumSystemFirmwareTables"}
-{"/rva":399376,"/size":96,"/vaddr":6442850320,"@id":"GetConsoleNlsMode"}
-{"/rva":368400,"/size":352,"/vaddr":6442819344,"@id":"GetNamedPipeHandleStateA"}
+{"/rva":399392,"/size":96,"/vaddr":6442850336,"@id":"GetConsoleNlsMode"}
+{"/rva":368416,"/size":352,"/vaddr":6442819360,"@id":"GetNamedPipeHandleStateA"}
 {"/rva":66560,"/size":168,"/vaddr":6442517504,"@id":"GetPrivateProfileSectionW"}
 {"/rva":141104,"/size":16,"/vaddr":6442592048,"@id":"GetVolumeInformationA"}
 {"/rva":124320,"/size":0,"/vaddr":6442575264,"@id":"LocalLock"}
@@ -13,7 +13,7 @@
 {"/rva":82744,"/size":156,"/vaddr":6442533688,"@id":"SkipPathTypeIndicator_U"}
 {"/rva":114704,"/size":16,"/vaddr":6442565648,"@id":"VirtualUnlockStub"}
 {"/rva":125680,"/size":0,"/vaddr":6442576624,"@id":"WerRegisterRuntimeExceptionModule"}
-{"/procedure_size":54,"/rva":416981,"/size":54,"/vaddr":6442867925,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
+{"/procedure_size":54,"/rva":416997,"/size":54,"/vaddr":6442867941,"@id":"WerpRegisterRuntimeExceptionModule$fin$0"}
 {"/rva":483320,"/size":0,"/vaddr":6442934264,"@id":"__imp_ClosePrivateNamespace"}
 {"/rva":480936,"/size":0,"/vaddr":6442931880,"@id":"__imp_ConvertThreadToFiberEx"}
 {"/rva":488408,"/size":0,"/vaddr":6442939352,"@id":"__imp_NtEnumerateValueKey"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":273428,"/size":104,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429188,"/size":116,"@id":"?GetEndIndexHash@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223584,"/size":16,"@id":"BaseGetNamedObjectDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273444,"/size":104,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429204,"/size":116,"@id":"?GetEndIndexHash@CMessageHashVectorBuilder@FSPErrorMessages@@QEAAKPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223600,"/size":16,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126328,"/size":440,"@id":"BasepLoadAppInitDlls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126320,"/size":8,"@id":"BasepPostSuccessAppXExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139840,"/size":16,"@id":"CreateEventExA"}
@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88192,"/size":16,"@id":"GetQueuedCompletionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99376,"/size":16,"@id":"GetSystemTimeAsFileTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141136,"/size":16,"@id":"GetVolumeInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289416,"/size":487,"@id":"Internal_GetPrevInstallLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309356,"/size":128,"@id":"IsPersianLeapMonth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289432,"/size":487,"@id":"Internal_GetPrevInstallLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309372,"/size":128,"@id":"IsPersianLeapMonth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82900,"/size":332,"@id":"IsShortName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142112,"/size":16,"@id":"SwitchToFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391604,"/size":160,"@id":"TermsrvCheckIniSync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247428,"/size":332,"@id":"Upload16BitSQMData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391620,"/size":160,"@id":"TermsrvCheckIniSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247444,"/size":332,"@id":"Upload16BitSQMData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140224,"/size":16,"@id":"WaitForMultipleObjectsEx"}

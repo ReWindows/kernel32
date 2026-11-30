@@ -3,13 +3,13 @@
 {"/rva":497744,"/size":0,"/vaddr":6442948688,"@id":"??_C@_1DA@PBECOIBK@?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AAS?$AAo?$AAr?$AAt?$AAi?$AAn?$AAg?$AA?2?$AA?$AA@"}
 {"/rva":128288,"/size":16,"/vaddr":6442579232,"@id":"?get_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
 {"/rva":91760,"/size":192,"/vaddr":6442542704,"@id":"CompatCachepSetFlags"}
-{"/rva":224752,"/size":16,"/vaddr":6442675696,"@id":"EnumSystemLocalesWStub"}
-{"/rva":395544,"/size":120,"/vaddr":6442846488,"@id":"ExpungeConsoleCommandHistoryInternal"}
-{"/rva":225904,"/size":16,"/vaddr":6442676848,"@id":"IsValidNLSVersionStub"}
+{"/rva":224768,"/size":16,"/vaddr":6442675712,"@id":"EnumSystemLocalesWStub"}
+{"/rva":395560,"/size":120,"/vaddr":6442846504,"@id":"ExpungeConsoleCommandHistoryInternal"}
+{"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"IsValidNLSVersionStub"}
 {"/rva":111664,"/size":96,"/vaddr":6442562608,"@id":"OpenMutexA"}
 {"/rva":140064,"/size":16,"/vaddr":6442591008,"@id":"OpenMutexW"}
-{"/rva":375744,"/size":1012,"/vaddr":6442826688,"@id":"PrivMoveFileIdentityW"}
-{"/rva":226912,"/size":0,"/vaddr":6442677856,"@id":"RegDeleteValueW"}
+{"/rva":375760,"/size":1012,"/vaddr":6442826704,"@id":"PrivMoveFileIdentityW"}
+{"/rva":226928,"/size":0,"/vaddr":6442677872,"@id":"RegDeleteValueW"}
 {"/rva":142896,"/size":16,"/vaddr":6442593840,"@id":"SetConsoleWindowInfo"}
 {"/rva":144160,"/size":32,"/vaddr":6442595104,"@id":"__GSHandlerCheck"}
 {"/rva":482016,"/size":0,"/vaddr":6442932960,"@id":"__imp_CancelSynchronousIo"}
@@ -18,5 +18,5 @@
 {"/rva":487456,"/size":0,"/vaddr":6442938400,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":486424,"/size":0,"/vaddr":6442937368,"@id":"__imp_RtlQueryActivationContextApplicationSettings"}
 {"/rva":479496,"/size":0,"/vaddr":6442930440,"@id":"__imp_lstrlenW"}
-{"/rva":505976,"/size":0,"/vaddr":6442956920,"@id":"__real@4066800000000000"}
+{"/rva":505992,"/size":0,"/vaddr":6442956936,"@id":"__real@4066800000000000"}
 {"/rva":545584,"/size":0,"/vaddr":6442996528,"@id":"__real@40e076c4bc6a7efa"}

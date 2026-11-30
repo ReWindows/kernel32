@@ -1,7 +1,7 @@
 {"/rva":516152,"/size":0,"/vaddr":6442967096,"@id":"??_C@_0BF@KEDGKLKA@CheckTokenMembership?$AA@"}
 {"/rva":514704,"/size":0,"/vaddr":6442965648,"@id":"??_C@_0EF@OJFGACKI@SXS?3?5?$CFs?5?9?5Failure?5getting?5active@"}
 {"/rva":515656,"/size":0,"/vaddr":6442966600,"@id":"??_C@_1CK@KMOMFDB@?$AAG?$AAL?$AAO?$AAB?$AAA?$AAL?$AAR?$AAO?$AAO?$AAT?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?2?$AA?$AA@"}
-{"/rva":306608,"/size":16,"/vaddr":6442757552,"@id":"?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"}
+{"/rva":306624,"/size":16,"/vaddr":6442757568,"@id":"?IsValidEra@PersianCalendar@Calendars@Globalization@Windows@@UEBA_NH@Z"}
 {"/rva":139552,"/size":16,"/vaddr":6442590496,"@id":"BaseFormatObjectAttributes"}
 {"/rva":109680,"/size":112,"/vaddr":6442560624,"@id":"BasepFreeAppCompatData"}
 {"/rva":594123,"/size":0,"/vaddr":6443045067,"@id":"CloseThreadpoolCleanupGroupMembers"}
@@ -10,11 +10,11 @@
 {"/rva":39336,"/size":240,"/vaddr":6442490280,"@id":"GetSortTablesInfo"}
 {"/rva":610953,"/size":0,"/vaddr":6443061897,"@id":"InitOnceBeginInitialize"}
 {"/procedure_size":30,"/rva":147897,"/size":30,"/vaddr":6442598841,"@id":"LocalSize$fin$1"}
-{"/rva":226592,"/size":16,"/vaddr":6442677536,"@id":"PssWalkMarkerFreeStub"}
-{"/rva":376928,"/size":127,"/vaddr":6442827872,"@id":"SetFileAttributesTransactedW"}
-{"/rva":221248,"/size":80,"/vaddr":6442672192,"@id":"SetSystemPowerState"}
+{"/rva":226608,"/size":16,"/vaddr":6442677552,"@id":"PssWalkMarkerFreeStub"}
+{"/rva":376944,"/size":127,"/vaddr":6442827888,"@id":"SetFileAttributesTransactedW"}
+{"/rva":221264,"/size":80,"/vaddr":6442672208,"@id":"SetSystemPowerState"}
 {"/rva":115392,"/size":0,"/vaddr":6442566336,"@id":"SetThreadPreferredUILanguages"}
-{"/rva":228480,"/size":16,"/vaddr":6442679424,"@id":"VirtualAllocExStub"}
+{"/rva":228496,"/size":16,"/vaddr":6442679440,"@id":"VirtualAllocExStub"}
 {"/rva":629852,"/size":0,"/vaddr":6443080796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-2"}
 {"/rva":629812,"/size":0,"/vaddr":6443080756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-private-l1-1-0"}
 {"/rva":486256,"/size":0,"/vaddr":6442937200,"@id":"__imp_EventWriteTransfer"}

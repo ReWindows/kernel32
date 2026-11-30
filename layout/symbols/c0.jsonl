@@ -1,8 +1,8 @@
 {"/rva":497480,"/size":0,"/vaddr":6442948424,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams?$CI@"}
 {"/rva":509272,"/size":0,"/vaddr":6442960216,"@id":"??_C@_0DE@EGOAMOEI@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
 {"/rva":523712,"/size":0,"/vaddr":6442974656,"@id":"??_C@_0DN@MLMAMFLG@WER?1ReportFault?3?$CFu?3?5ERROR?5String@"}
-{"/rva":340992,"/size":280,"/vaddr":6442791936,"@id":"AddLocalAlternateComputerNameW"}
-{"/rva":223632,"/size":0,"/vaddr":6442674576,"@id":"CallbackMayRunLong"}
+{"/rva":341008,"/size":280,"/vaddr":6442791952,"@id":"AddLocalAlternateComputerNameW"}
+{"/rva":223648,"/size":0,"/vaddr":6442674592,"@id":"CallbackMayRunLong"}
 {"/rva":111840,"/size":96,"/vaddr":6442562784,"@id":"CreateProcessAStub"}
 {"/rva":124528,"/size":16,"/vaddr":6442575472,"@id":"DeactivateActCtxStub"}
 {"/rva":84576,"/size":16,"/vaddr":6442535520,"@id":"FlsGetValueStub"}
@@ -10,7 +10,7 @@
 {"/rva":140896,"/size":16,"/vaddr":6442591840,"@id":"GetFileSize"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"GetNumberFormatW#1"}
 {"/rva":124480,"/size":0,"/vaddr":6442575424,"@id":"HeapSetInformation"}
-{"/rva":226032,"/size":16,"/vaddr":6442676976,"@id":"K32GetDeviceDriverFileNameAStub"}
+{"/rva":226048,"/size":16,"/vaddr":6442676992,"@id":"K32GetDeviceDriverFileNameAStub"}
 {"/rva":142352,"/size":16,"/vaddr":6442593296,"@id":"SetConsoleCtrlHandler"}
 {"/rva":116016,"/size":212,"/vaddr":6442566960,"@id":"SetInformationJobObject"}
 {"/rva":480120,"/size":0,"/vaddr":6442931064,"@id":"__imp_AllocConsole"}
@@ -22,7 +22,7 @@
 {"/rva":484888,"/size":0,"/vaddr":6442935832,"@id":"__imp_RtlRaiseException"}
 {"/rva":480272,"/size":0,"/vaddr":6442931216,"@id":"__imp_ScrollConsoleScreenBufferW"}
 {"/rva":483936,"/size":0,"/vaddr":6442934880,"@id":"__imp_TlsFree"}
-{"/rva":505952,"/size":0,"/vaddr":6442956896,"@id":"__real@3ff0000000000000"}
+{"/rva":505968,"/size":0,"/vaddr":6442956912,"@id":"__real@3ff0000000000000"}
 {"/rva":544840,"/size":0,"/vaddr":6442995784,"@id":"__real@404aa66666666666"}
 {"/rva":545784,"/size":0,"/vaddr":6442996728,"@id":"__real@411b2d4c72617c1c"}
 {"/rva":480232,"/size":0,"/vaddr":6442931176,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

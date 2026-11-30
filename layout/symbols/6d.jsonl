@@ -2,12 +2,12 @@
 {"/rva":515456,"/size":0,"/vaddr":6442966400,"@id":"??_C@_0CI@OMIGJDEL@SXS?3?5?$CFs?$CI?$CJ?5BaseDllMapResourceIdA?5@"}
 {"/rva":521752,"/size":0,"/vaddr":6442972696,"@id":"??_C@_0DN@GFDBIKIP@WER?1CrashAPI?3?$CFu?3?5TRACE?5Mapped?5pr@"}
 {"/rva":500248,"/size":0,"/vaddr":6442951192,"@id":"??_C@_1M@EKPKBKOI@?$AA?2?$AAT?$AAe?$AAm?$AAp?$AA?$AA@"}
-{"/procedure_size":43,"/rva":448866,"/size":43,"/vaddr":6442899810,"@id":"AslpFileGetVersionBlock$filt$0"}
-{"/rva":352716,"/size":212,"/vaddr":6442803660,"@id":"BackupReadData"}
+{"/procedure_size":43,"/rva":448882,"/size":43,"/vaddr":6442899826,"@id":"AslpFileGetVersionBlock$filt$0"}
+{"/rva":352732,"/size":212,"/vaddr":6442803676,"@id":"BackupReadData"}
 {"/rva":76108,"/size":356,"/vaddr":6442527052,"@id":"BaseDllReadVariableNames"}
 {"/rva":99392,"/size":8,"/vaddr":6442550336,"@id":"BasepAppContainerEnvironmentExtension"}
 {"/rva":594176,"/size":0,"/vaddr":6443045120,"@id":"CloseThreadpoolIo"}
-{"/rva":281488,"/size":320,"/vaddr":6442732432,"@id":"GetCalendarDifferenceInDays"}
+{"/rva":281504,"/size":320,"/vaddr":6442732448,"@id":"GetCalendarDifferenceInDays"}
 {"/rva":123728,"/size":0,"/vaddr":6442574672,"@id":"GetModuleFileNameA"}
 {"/rva":66404,"/size":156,"/vaddr":6442517348,"@id":"IsSystemLUID"}
 {"/rva":139396,"/size":6,"/vaddr":6442590340,"@id":"NtQueryInformationFile"}

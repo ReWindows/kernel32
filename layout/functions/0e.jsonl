@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272912,"/size":48,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446668,"/size":322,"@id":"AslpFileGetNtHeaderAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384268,"/size":32,"@id":"DosPathToSessionPathW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405144,"/size":228,"@id":"GetCorruptDetectionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272928,"/size":48,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446684,"/size":322,"@id":"AslpFileGetNtHeaderAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384284,"/size":32,"@id":"DosPathToSessionPathW$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405160,"/size":228,"@id":"GetCorruptDetectionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79632,"/size":16,"@id":"GetLastError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140112,"/size":16,"@id":"ReleaseMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400944,"/size":112,"@id":"RtlStringCbCopyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461796,"/size":1228,"@id":"SdbpCheckMatchingRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366032,"/size":16,"@id":"WriteProfileSectionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400960,"/size":112,"@id":"RtlStringCbCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461812,"/size":1228,"@id":"SdbpCheckMatchingRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366048,"/size":16,"@id":"WriteProfileSectionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76688,"/size":852,"@id":"_BaseDllInitialize"}
