@@ -1,10 +1,2 @@
-{"@id":"BaseValidateNetbiosName","symbol_ids":["BaseValidateNetbiosName"]}
-{"@id":"DeactivateActCtx","symbol_ids":["DeactivateActCtx","DeactivateActCtxStub"]}
-{"@id":"EnableThreadProfiling","symbol_ids":["EnableThreadProfiling"]}
-{"@id":"FlushFileBuffers","symbol_ids":["FlushFileBuffers"]}
-{"@id":"GetAdvanceHijriDate","symbol_ids":["GetAdvanceHijriDate"]}
-{"@id":"GetPrivateProfileIntA","symbol_ids":["GetPrivateProfileIntA"]}
-{"@id":"IsBadStringPtrW","symbol_ids":["IsBadStringPtrW"]}
-{"@id":"IsDOSFileCorrupted","symbol_ids":["IsDOSFileCorrupted"]}
-{"@id":"LoadLibraryExA","symbol_ids":["LoadLibraryExA","LoadLibraryExAStub"]}
-{"@id":"WerUnregisterFileWorker","symbol_ids":["WerUnregisterFileWorker"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"WerUnregisterFileWorker","symbol_ids":["WerUnregisterFileWorker","WerUnregisterFileWorker_Forwarder"]}

@@ -1,10 +1,1 @@
-{"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z","symbol_ids":["?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"]}
-{"@id":"AbsoluteToHijri","symbol_ids":["AbsoluteToHijri"]}
-{"@id":"AslStringPatternMatchW","symbol_ids":["AslStringPatternMatchW"]}
-{"@id":"AslpFileGetImageNtHeader$filt$0","symbol_ids":["AslpFileGetImageNtHeader$filt$0"]}
-{"@id":"GetPrivateProfileSectionA","symbol_ids":["GetPrivateProfileSectionA"]}
-{"@id":"GetThreadPriorityBoost","symbol_ids":["GetThreadPriorityBoost","GetThreadPriorityBoostStub"]}
-{"@id":"GetWeekOfYearFullDays","symbol_ids":["GetWeekOfYearFullDays"]}
-{"@id":"LocalUnlock","symbol_ids":["LocalUnlock","LocalUnlockStub"]}
-{"@id":"SetVolumeNameForRoot","symbol_ids":["SetVolumeNameForRoot"]}
-{"@id":"VDMConsoleOperation","symbol_ids":["VDMConsoleOperation"]}
+{"@id":"IsGetApplicationRecoveryCallbackWorkerPresent","symbol_ids":["IsGetApplicationRecoveryCallbackWorkerPresent","IsGetApplicationRestartSettingsWorkerPresent","IsWerGetFlagsWorkerPresent","IsWerRegisterFileWorkerPresent","IsWerRegisterMemoryBlockWorkerPresent","IsWerRegisterRuntimeExceptionModuleWorkerPresent","IsWerSetFlagsWorkerPresent","IsWerUnregisterFileWorkerPresent","IsWerUnregisterMemoryBlockWorkerPresent","IsWerUnregisterRuntimeExceptionModuleWorkerPresent","IsWerpNotifyLoadStringResourceWorkerPresent","IsWerpNotifyUseStringResourceWorkerPresent"]}
