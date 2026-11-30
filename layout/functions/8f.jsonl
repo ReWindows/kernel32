@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":465376,"/size":196,"@id":"AslDoesFileExistNtPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115344,"/size":32,"@id":"FindActCtxSectionGuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310416,"/size":224,"@id":"GetCPInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153328,"/size":16,"@id":"GetCommProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165354,"/size":94,"@id":"GetLongPathNameW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238848,"/size":16,"@id":"IsBadHugeWritePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153728,"/size":16,"@id":"NlsUpdateSystemLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153888,"/size":16,"@id":"PeekConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247232,"/size":128,"@id":"RegQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121280,"/size":32,"@id":"RtlPcToFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9728,"/size":164,"@id":"SortNlsStrLenW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454904,"/size":339,"@id":"WerpUnregisterMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271464,"/size":44,"@id":"_tlgKeywordOn"}
