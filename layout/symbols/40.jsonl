@@ -1,4 +1,4 @@
-{"/rva":598240,"/size":0,"/vaddr":6443049184,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
+{"/rva":598736,"/size":0,"/vaddr":6443049680,"@id":"??_C@_0BJ@MDGLKPJG@RtlUShortAdd?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":451996,"/size":184,"/vaddr":6442902940,"@id":"?_DeleteElement@@YAJPEAU_WER_PEB_HEADER_BLOCK@@PEAU_WER_GATHER@@1@Z"}
 {"/rva":389844,"/size":332,"/vaddr":6442840788,"@id":"BackupReadStream"}
 {"/rva":74532,"/size":108,"/vaddr":6442525476,"@id":"BaseDllReadKeywordNames"}
@@ -11,6 +11,6 @@
 {"/rva":337072,"/size":104,"/vaddr":6442788016,"@id":"IsValidHebrewMonth"}
 {"/rva":134400,"/size":32,"/vaddr":6442585344,"@id":"SetEnvironmentVariableWStub"}
 {"/rva":89712,"/size":32,"/vaddr":6442540656,"@id":"WideCharToMultiByteStub"}
-{"/rva":543528,"/size":0,"/vaddr":6442994472,"@id":"__imp_AllocateUserPhysicalPages"}
-{"/rva":541928,"/size":0,"/vaddr":6442992872,"@id":"__imp_FindNextFileNameW"}
-{"/rva":611800,"/size":0,"/vaddr":6443062744,"@id":"__real@4028000000000000"}
+{"/rva":544040,"/size":0,"/vaddr":6442994984,"@id":"__imp_AllocateUserPhysicalPages"}
+{"/rva":542440,"/size":0,"/vaddr":6442993384,"@id":"__imp_FindNextFileNameW"}
+{"/rva":612296,"/size":0,"/vaddr":6443063240,"@id":"__real@4028000000000000"}
