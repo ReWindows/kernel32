@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":102096,"/size":32,"@id":"ActivateActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338208,"/size":308,"@id":"ConvertSystemTimeToPersianDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338920,"/size":136,"@id":"GetPersianDifferenceInDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244128,"/size":32,"@id":"GetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338144,"/size":308,"@id":"ConvertSystemTimeToPersianDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338856,"/size":136,"@id":"GetPersianDifferenceInDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244064,"/size":32,"@id":"GetSystemFileCacheSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83504,"/size":88,"@id":"LUAIsUIAToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248448,"/size":32,"@id":"SetProcessWorkingSetSizeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149136,"/size":128,"@id":"TlsGetValue#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248384,"/size":32,"@id":"SetProcessWorkingSetSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149072,"/size":128,"@id":"TlsGetValue#1"}

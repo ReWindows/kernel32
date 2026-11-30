@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":16,"@id":"CreateFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242880,"/size":32,"@id":"EnumSystemLocalesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242816,"/size":32,"@id":"EnumSystemLocalesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14880,"/size":1016,"@id":"GetDateFormatWWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334256,"/size":220,"@id":"HebrewToGregorian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341844,"/size":124,"@id":"IsHijriLeapDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334192,"/size":220,"@id":"HebrewToGregorian"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341780,"/size":124,"@id":"IsHijriLeapDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137808,"/size":100,"@id":"IsOptInProcessMitigationPolicyAssemblyManifestRedirectionTrust"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79408,"/size":32,"@id":"LockResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163680,"/size":44,"@id":"QuirkIsEnabledForPackage2Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247664,"/size":32,"@id":"RtlRaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160528,"/size":32,"@id":"UnregisterApplicationRestart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163616,"/size":44,"@id":"QuirkIsEnabledForPackage2Worker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247600,"/size":32,"@id":"RtlRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160464,"/size":32,"@id":"UnregisterApplicationRestart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137527,"/size":25,"@id":"__imp_load_Ndr64AsyncClientCall"}

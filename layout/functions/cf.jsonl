@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7708,"/size":52,"@id":"?AicpAsyncCloseHandle@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505976,"/size":120,"@id":"AslpFileLargeMapDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505848,"/size":120,"@id":"AslpFileLargeMapDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":48,"@id":"AssignProcessToJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":224,"@id":"BasepCheckAppCompat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265296,"/size":432,"@id":"CheckUTCLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265232,"/size":432,"@id":"CheckUTCLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":16,"@id":"CreateMutexA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137088,"/size":12,"@id":"DeactivatePackageVirtualizationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141088,"/size":40,"@id":"Feature_2065408314__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444276,"/size":240,"@id":"MakeCompressedNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444212,"/size":240,"@id":"MakeCompressedNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132456,"/size":24,"@id":"RtlSizeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248000,"/size":32,"@id":"SetComputerNameExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247936,"/size":32,"@id":"SetComputerNameExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124128,"/size":620,"@id":"SetVolumeMountPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122512,"/size":112,"@id":"timeGetDevCaps"}

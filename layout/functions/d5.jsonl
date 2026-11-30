@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405972,"/size":29,"@id":"CopyFileTransactedA$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304768,"/size":16,"@id":"EndUpdateResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401536,"/size":80,"@id":"GetBinaryType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236288,"/size":64,"@id":"GetNumaProximityNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405908,"/size":29,"@id":"CopyFileTransactedA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304704,"/size":16,"@id":"EndUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401472,"/size":80,"@id":"GetBinaryType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236224,"/size":64,"@id":"GetNumaProximityNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99168,"/size":32,"@id":"GetStringTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244240,"/size":32,"@id":"GetTimeZoneInformationForYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440016,"/size":96,"@id":"SetConsoleCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441536,"/size":192,"@id":"SetConsoleLocalEUDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244176,"/size":32,"@id":"GetTimeZoneInformationForYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439952,"/size":96,"@id":"SetConsoleCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441472,"/size":192,"@id":"SetConsoleLocalEUDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105696,"/size":32,"@id":"SetPriorityClass"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":393876,"/size":524,"@id":"BaseDllDeleteApplicationVariables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241488,"/size":32,"@id":"CheckTokenMembershipEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242720,"/size":32,"@id":"EnumResourceNamesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393812,"/size":524,"@id":"BaseDllDeleteApplicationVariables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241424,"/size":32,"@id":"CheckTokenMembershipEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242656,"/size":32,"@id":"EnumResourceNamesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86960,"/size":32,"@id":"FlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101696,"/size":32,"@id":"UnregisterWaitEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278336,"/size":16,"@id":"WerRegisterFileWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438016,"/size":112,"@id":"_lcreat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278272,"/size":16,"@id":"WerRegisterFileWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437952,"/size":112,"@id":"_lcreat"}
