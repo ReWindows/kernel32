@@ -1,8 +1,0 @@
-{"@id":"AslPathIsTemporaryInternetFile","symbol_ids":["AslPathIsTemporaryInternetFile"]}
-{"@id":"BaseExitThreadPoolThread","symbol_ids":["BaseExitThreadPoolThread"]}
-{"@id":"GetDiskFreeSpaceExW","symbol_ids":["GetDiskFreeSpaceExW"]}
-{"@id":"MoveFileWithProgressA","symbol_ids":["MoveFileWithProgressA"]}
-{"@id":"OpenWaitableTimerA","symbol_ids":["OpenWaitableTimerA"]}
-{"@id":"RegDeleteValueA","symbol_ids":["RegDeleteValueA","RegDeleteValueAStub"]}
-{"@id":"WerRegisterMemoryBlock","symbol_ids":["WerRegisterMemoryBlock","WerRegisterMemoryBlockStub"]}
-{"@id":"wcscmp","symbol_ids":["wcscmp"]}
