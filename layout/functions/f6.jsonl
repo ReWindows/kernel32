@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265616,"/size":48,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265936,"/size":48,"@id":"?EnumNamesFunc@@YAHPEAUHINSTANCE__@@PEBG1_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51724,"/size":388,"@id":"AslFileMappingCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134464,"/size":16,"@id":"CreateMutexExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275164,"/size":116,"@id":"GetMinSupportedCalendarYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275484,"/size":116,"@id":"GetMinSupportedCalendarYear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117392,"/size":16,"@id":"GetModuleHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301696,"/size":172,"@id":"GetPersianSupportedDateRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301776,"/size":172,"@id":"GetPersianSupportedDateRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131376,"/size":16,"@id":"K32EnumPageFilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377104,"/size":304,"@id":"Module32First"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387456,"/size":240,"@id":"SetFirmwareEnvironmentVariableExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377184,"/size":304,"@id":"Module32First"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387536,"/size":240,"@id":"SetFirmwareEnvironmentVariableExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115232,"/size":288,"@id":"timeBeginPeriod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130864,"/size":112,"@id":"timeGetTime"}

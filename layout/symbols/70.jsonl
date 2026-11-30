@@ -5,8 +5,8 @@
 {"/rva":122144,"/size":48,"/vaddr":6442573088,"@id":"BasepSxsActivationContextNotification"}
 {"/rva":518928,"/size":0,"/vaddr":6442969872,"@id":"HebrewTable"}
 {"/rva":111376,"/size":48,"/vaddr":6442562320,"@id":"InitializeFusionPolicy"}
-{"/rva":218672,"/size":16,"/vaddr":6442669616,"@id":"QueryIdleProcessorCycleTimeExStub"}
-{"/rva":220048,"/size":16,"/vaddr":6442670992,"@id":"RtlRestoreContextStub"}
+{"/rva":218992,"/size":16,"/vaddr":6442669936,"@id":"QueryIdleProcessorCycleTimeExStub"}
+{"/rva":220368,"/size":16,"/vaddr":6442671312,"@id":"RtlRestoreContextStub"}
 {"/rva":137008,"/size":16,"/vaddr":6442587952,"@id":"WriteConsoleW"}
 {"/rva":491128,"/size":0,"/vaddr":6442942072,"@id":"__imp_EventRegister"}
 {"/rva":485256,"/size":0,"/vaddr":6442936200,"@id":"__imp_GetConsoleAliasExesLengthA"}

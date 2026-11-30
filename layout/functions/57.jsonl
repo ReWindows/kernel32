@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112544,"/size":289,"@id":"?WerpInitPEBStore@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295500,"/size":76,"@id":"AdjustHebrewDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205744,"/size":112,"@id":"DebugSetProcessKillOnExit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295580,"/size":76,"@id":"AdjustHebrewDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206080,"/size":112,"@id":"DebugSetProcessKillOnExit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67616,"/size":16,"@id":"GetProfileIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245456,"/size":144,"@id":"GetTapePosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142096,"/size":32,"@id":"GlobalUnlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297504,"/size":116,"@id":"IsHebrewLeapDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245776,"/size":144,"@id":"GetTapePosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":32,"@id":"GlobalUnlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297584,"/size":116,"@id":"IsHebrewLeapDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83524,"/size":372,"@id":"IsRegTSAppCompatEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86328,"/size":200,"@id":"MapCase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135872,"/size":16,"@id":"RemoveDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388112,"/size":160,"@id":"SetVolumeLabelA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388192,"/size":160,"@id":"SetVolumeLabelA"}

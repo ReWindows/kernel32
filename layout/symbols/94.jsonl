@@ -6,12 +6,12 @@
 {"/rva":527904,"/size":0,"/vaddr":6442978848,"@id":"??_C@_0DO@LKOEHPPP@WER?1CrashAPI?3?$CFu?3?5ERROR?5NtQueryIn@"}
 {"/rva":503656,"/size":0,"/vaddr":6442954600,"@id":"??_C@_1BA@DINDGOOJ@?$AAw?$AAi?$AAn?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
 {"/rva":508848,"/size":0,"/vaddr":6442959792,"@id":"??_C@_1CI@JAPAFNLG@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAS?$AAh?$AAi?$AAe?$AAl?$AAd?$AA?4?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?$AA@"}
-{"/rva":439940,"/size":528,"/vaddr":6442890884,"@id":"AslEnvExpandStrings2"}
-{"/rva":441644,"/size":888,"/vaddr":6442892588,"@id":"AslpEnvResolveVars"}
-{"/rva":215552,"/size":16,"/vaddr":6442666496,"@id":"BaseCleanupAppcompatCacheSupportStub"}
+{"/rva":440020,"/size":528,"/vaddr":6442890964,"@id":"AslEnvExpandStrings2"}
+{"/rva":441724,"/size":888,"/vaddr":6442892668,"@id":"AslpEnvResolveVars"}
+{"/rva":215888,"/size":16,"/vaddr":6442666832,"@id":"BaseCleanupAppcompatCacheSupportStub"}
 {"/rva":130432,"/size":16,"/vaddr":6442581376,"@id":"ClosePrivateNamespaceStub"}
-{"/rva":601883,"/size":0,"/vaddr":6443052827,"@id":"CloseThreadpoolCleanupGroup"}
-{"/rva":220400,"/size":16,"/vaddr":6442671344,"@id":"SetSystemTimeStub"}
+{"/rva":601915,"/size":0,"/vaddr":6443052859,"@id":"CloseThreadpoolCleanupGroup"}
+{"/rva":220720,"/size":16,"/vaddr":6442671664,"@id":"SetSystemTimeStub"}
 {"/rva":127600,"/size":224,"/vaddr":6442578544,"@id":"Thread32Next"}
 {"/rva":513864,"/size":0,"/vaddr":6442964808,"@id":"UserLoaderGuid"}
 {"/rva":487072,"/size":0,"/vaddr":6442938016,"@id":"__imp_FindResourceW"}

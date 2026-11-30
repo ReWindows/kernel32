@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265104,"/size":512,"@id":"?EnumLangsFunc@@YAHPEAUHINSTANCE__@@PEBG1G_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215760,"/size":16,"@id":"CopyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"IsBadCodePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244884,"/size":403,"@id":"Match"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265424,"/size":512,"@id":"?EnumLangsFunc@@YAHPEAUHINSTANCE__@@PEBG1G_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216096,"/size":16,"@id":"CopyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214496,"/size":16,"@id":"IsBadCodePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245204,"/size":403,"@id":"Match"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118960,"/size":16,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219968,"/size":48,"@id":"RtlFillMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247680,"/size":32,"@id":"UnregisterApplicationRecoveryCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363952,"/size":16,"@id":"WriteProfileStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220288,"/size":48,"@id":"RtlFillMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248000,"/size":32,"@id":"UnregisterApplicationRecoveryCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364032,"/size":16,"@id":"WriteProfileStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133560,"/size":20,"@id":"__report_rangecheckfailure"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107088,"/size":132,"@id":"GetComputerNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205440,"/size":151,"@id":"GetFullPathNameTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205776,"/size":151,"@id":"GetFullPathNameTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32088,"/size":36,"@id":"GetLocaleNullStringFromArrayInPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383493,"/size":60,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383573,"/size":60,"@id":"GetVolumePathNamesForVolumeNameA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134560,"/size":16,"@id":"InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292680,"/size":160,"@id":"IsValidGregBasedDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398288,"/size":80,"@id":"SetConsoleNlsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205856,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292972,"/size":160,"@id":"IsValidGregBasedDateTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398368,"/size":80,"@id":"SetConsoleNlsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206192,"/size":112,"@id":"Wow64GetThreadSelectorEntry"}
