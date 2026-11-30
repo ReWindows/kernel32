@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327856,"/size":116,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325108,"/size":92,"@id":"ConvertSystemTimeToHebrewDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151968,"/size":16,"@id":"ConvertThreadToFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37708,"/size":120,"@id":"CptpGetEnvironmentVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153296,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330504,"/size":80,"@id":"GetMinSupportedPersianYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274976,"/size":64,"@id":"QueryThreadProfiling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241888,"/size":80,"@id":"RegEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":304,"@id":"AppPolicyGetThreadInitializationType"}
