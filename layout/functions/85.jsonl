@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":289368,"/size":1632,"@id":"?AddResource@@YAJPEAUMY_STRING@@0GPEAU_UPDATEDATA@@PEAX2K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235152,"/size":32,"@id":"AddResourceAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235184,"/size":32,"@id":"AddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85100,"/size":324,"@id":"BasepSxsCreateStreams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395808,"/size":448,"@id":"CheckForReadOnlyResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121440,"/size":128,"@id":"CreateProcessAsUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359440,"/size":64,"@id":"GetJamoIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110176,"/size":32,"@id":"GetProcAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242640,"/size":32,"@id":"RegSaveKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72112,"/size":124,"@id":"SdbpGetCurrentOSKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133904,"/size":32,"@id":"SetThreadGroupAffinity"}
