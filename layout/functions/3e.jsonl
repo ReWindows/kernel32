@@ -1,14 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418196,"/size":44,"@id":"?WerpHeapUnLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":288,"@id":"AdjustMonthsInTwelveMonthCalendars"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445000,"/size":220,"@id":"AslpFileGet16BitDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79056,"/size":76,"@id":"BaseDllInitializeMemoryManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120768,"/size":100,"@id":"CmdBatNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134736,"/size":16,"@id":"GetCalendarInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":16,"@id":"GetCommState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385328,"/size":176,"@id":"GetMaximumProcessorCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128464,"/size":8,"@id":"GetProcessVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124128,"/size":16,"@id":"GetSystemDefaultLangID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121088,"/size":8,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222176,"/size":176,"@id":"LZClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132496,"/size":6,"@id":"RtlMoveMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134560,"/size":16,"@id":"UnlockFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":16,"@id":"LZClose"}

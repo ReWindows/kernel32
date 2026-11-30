@@ -1,13 +1,3 @@
-{"/rva":525296,"/size":0,"/vaddr":6442976240,"@id":"??_C@_0BN@EEOFOFNM@RtlGetPersistedStateLocation?$AA@"}
-{"/rva":511664,"/size":0,"/vaddr":6442962608,"@id":"??_C@_1BM@KLJKCBDE@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAs?$AAe?$AAv?$AAe?$AAn?$AA?$AA@"}
-{"/rva":311072,"/size":64,"/vaddr":6442762016,"@id":"?get_LastDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":246480,"/size":508,"/vaddr":6442697424,"@id":"BasepRegenerateActCtxWithLanguage"}
-{"/rva":605808,"/size":0,"/vaddr":6443056752,"@id":"ClosePackageInfo"}
-{"/rva":403000,"/size":68,"/vaddr":6442853944,"@id":"ConsoleCallServer"}
-{"/procedure_size":258,"/rva":139723,"/size":258,"/vaddr":6442590667,"@id":"CreateToolhelp32Snapshot$fin$0"}
-{"/rva":217184,"/size":0,"/vaddr":6442668128,"@id":"GetApplicationRecoveryCallback"}
-{"/rva":217664,"/size":16,"/vaddr":6442668608,"@id":"GetSystemDefaultLocaleNameStub"}
-{"/rva":517416,"/size":0,"/vaddr":6442968360,"@id":"MUI_ETW_EVENT_NOTIFY_START"}
-{"/rva":489840,"/size":0,"/vaddr":6442940784,"@id":"__imp_DeleteVolumeMountPointW"}
-{"/rva":491704,"/size":0,"/vaddr":6442942648,"@id":"__imp_GetCurrencyFormatEx"}
-{"/rva":491872,"/size":0,"/vaddr":6442942816,"@id":"__imp_VirtualProtect"}
+{"/rva":46607,"/size":0,"/vaddr":6442497551,"@id":"ClosePackageInfo"}
+{"/rva":64908,"/size":0,"/vaddr":6442515852,"@id":"GetApplicationRecoveryCallback"}
+{"/rva":16961,"/size":12,"/vaddr":6442467905,"@id":"__imp_load_AppPolicyGetThreadInitializationType"}
