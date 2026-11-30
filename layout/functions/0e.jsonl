@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437328,"/size":60,"@id":"?EnumTypesFunc@@YAHPEAUHINSTANCE__@@PEBG_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509716,"/size":348,"@id":"AslpFileGetNtHeaderAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543184,"/size":32,"@id":"BaseThreadInitXfgThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547672,"/size":32,"@id":"DosPathToSessionPathW$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300132,"/size":292,"@id":"GetCorruptDetectionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119408,"/size":16,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407792,"/size":16,"@id":"ReleaseMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529452,"/size":516,"@id":"SdbpCheckMatchingRegistryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":16,"@id":"WriteProfileSectionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252364,"/size":836,"@id":"_BaseDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407132,"/size":12,"@id":"toupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":32,"@id":"WriteProfileSectionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6052,"/size":18,"@id":"__imp_load_ParseApplicationUserModelId"}
