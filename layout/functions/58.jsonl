@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497936,"/size":244,"@id":"AslpFileLargeGetChecksumAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":476,"@id":"BaseReadAppCompatDataForProcessWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245504,"/size":32,"@id":"K32GetMappedFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247824,"/size":32,"@id":"RegNotifyChangeKeyValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503596,"/size":276,"@id":"SdbpGetCustomSdbFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124608,"/size":96,"@id":"SetFileCompletionNotificationModes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":184,"@id":"StringCchCopyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97776,"/size":96,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455899,"/size":27,"@id":"WerpUnregisterMemoryBlock$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397456,"/size":112,"@id":"WritePrivateProfileSectionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26990,"/size":18,"@id":"__imp_load_GetPackageApplicationIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27098,"/size":142,"@id":"__imp_load_NotifyUILanguageChange"}

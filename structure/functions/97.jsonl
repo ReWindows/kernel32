@@ -1,11 +1,1 @@
-{"@id":"?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z","symbol_ids":["?AddStringOrID@@YAPEAUMY_STRING@@PEBGPEAU_UPDATEDATA@@@Z"]}
-{"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCbCopyW@@YAJPEAG_KPEBG@Z"]}
-{"@id":"?WriteResFile@@YAJPEAXPEAG@Z","symbol_ids":["?WriteResFile@@YAJPEAXPEAG@Z"]}
-{"@id":"BasepCopyEncryption$fin$0","symbol_ids":["BasepCopyEncryption$fin$0"]}
-{"@id":"FlushInstructionCache","symbol_ids":["FlushInstructionCache","FlushInstructionCacheStub"]}
-{"@id":"GetTimeFormatEx","symbol_ids":["GetTimeFormatEx","GetTimeFormatExStub"]}
-{"@id":"LoadAppInitDlls","symbol_ids":["LoadAppInitDlls","LoadAppInitDllsImplementation"]}
-{"@id":"ReadConsoleA","symbol_ids":["ReadConsoleA"]}
-{"@id":"RegOpenCurrentUser","symbol_ids":["RegOpenCurrentUser","RegOpenCurrentUserStub"]}
-{"@id":"SdbTagRefToTagID","symbol_ids":["SdbTagRefToTagID"]}
-{"@id":"SdbpMatchList","symbol_ids":["SdbpMatchList"]}
+{"@id":"__imp_load_GetCurrentPackageId","symbol_ids":["__imp_load_GetCurrentPackageId"]}
