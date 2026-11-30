@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":304,"@id":"GetPackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270412,"/size":84,"@id":"BaseIsConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115216,"/size":336,"@id":"CreateMailslotW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150720,"/size":16,"@id":"CreateMutexExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250080,"/size":32,"@id":"K32QueryWorkingSetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427934,"/size":32,"@id":"LoadModule$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384144,"/size":136,"@id":"RtlStringCbCopyUnicodeString"}
