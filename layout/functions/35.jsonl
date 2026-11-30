@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81360,"/size":404,"@id":"BaseCheckElevation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8068,"/size":220,"@id":"BasepCheckFusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243376,"/size":32,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243168,"/size":32,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87104,"/size":32,"@id":"FreeLibrary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125728,"/size":32,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105952,"/size":32,"@id":"LocalSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104640,"/size":32,"@id":"OutputDebugStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247920,"/size":32,"@id":"RegLoadMUIStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248640,"/size":32,"@id":"RtlDeleteFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234464,"/size":108,"@id":"StringTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247712,"/size":32,"@id":"RegLoadMUIStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248432,"/size":32,"@id":"RtlDeleteFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234256,"/size":108,"@id":"StringTable"}
