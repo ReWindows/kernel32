@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":424928,"/size":16,"@id":"?IsValidEra@YearMonthCalendar@Calendars@Globalization@Windows@@MEBA_NH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367728,"/size":16,"@id":"BasepGetPackageActivationTokenForFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357280,"/size":16,"@id":"CreateSemaphoreExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146660,"/size":500,"@id":"CsrBasepCreateActCtxCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355568,"/size":32,"@id":"EnumSystemLanguageGroupsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453248,"/size":112,"@id":"GetFileAttributesTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260480,"/size":16,"@id":"GetSystemDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231008,"/size":140,"@id":"PowerCreateRequest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376528,"/size":16,"@id":"RtlCopyMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9824,"/size":320,"@id":"AppPolicyGetShowDeveloperDiagnostic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6317,"/size":18,"@id":"__imp_load_GetCurrentApplicationUserModelId"}

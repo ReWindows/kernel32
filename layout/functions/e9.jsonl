@@ -1,16 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":402600,"/size":120,"@id":"?FreeStrings@@YAXPEAU_UPDATEDATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283824,"/size":32,"@id":"BaseGetNamedObjectDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270408,"/size":520,"@id":"BasepLoadAppInitDlls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280224,"/size":32,"@id":"BasepPostSuccessAppXExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357168,"/size":16,"@id":"CreateEventExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357840,"/size":16,"@id":"FindFirstChangeNotificationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189120,"/size":20,"@id":"GetQueuedCompletionStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199856,"/size":20,"@id":"GetSystemTimeAsFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358528,"/size":16,"@id":"GetVolumeInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413576,"/size":524,"@id":"Internal_GetPrevInstallLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421312,"/size":144,"@id":"IsPersianLeapMonth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146208,"/size":416,"@id":"IsShortName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279472,"/size":48,"@id":"SortCloseHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359552,"/size":16,"@id":"SwitchToFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468020,"/size":208,"@id":"TermsrvCheckIniSync"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357552,"/size":16,"@id":"WaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13360,"/size":320,"@id":"GetCurrentPackageInfo"}
