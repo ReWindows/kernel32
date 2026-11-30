@@ -1,3 +1,14 @@
-{"@id":"FormatApplicationUserModelId","symbol_ids":["FormatApplicationUserModelId","FormatApplicationUserModelId_Forwarder"]}
-{"@id":"GetPackagePath","symbol_ids":["GetPackagePath","GetPackagePath_Forwarder"]}
-{"@id":"LZClose","symbol_ids":["LZClose","LZCloseFile","LZDone","_guard_check_icall_nop"]}
+{"@id":"AdjustMonthsInTwelveMonthCalendars","symbol_ids":["AdjustMonthsInTwelveMonthCalendars"]}
+{"@id":"AslpFileGet16BitDescription","symbol_ids":["AslpFileGet16BitDescription"]}
+{"@id":"BaseDllInitializeMemoryManager","symbol_ids":["BaseDllInitializeMemoryManager","BaseDllInitializeMemoryManager2"]}
+{"@id":"CmdBatNotification","symbol_ids":["CmdBatNotification"]}
+{"@id":"GetCalendarInfoW","symbol_ids":["GetCalendarInfoW"]}
+{"@id":"GetCommState","symbol_ids":["GetCommState"]}
+{"@id":"GetMaximumProcessorCount","symbol_ids":["GetMaximumProcessorCount"]}
+{"@id":"GetProcessVersion","symbol_ids":["GetProcessVersion","GetProcessVersionStub"]}
+{"@id":"GetSystemDefaultLangID","symbol_ids":["GetSystemDefaultLangID","GetSystemDefaultLangIDStub"]}
+{"@id":"HeapCreate","symbol_ids":["HeapCreate","HeapCreateStub"]}
+{"@id":"InstallDetect","symbol_ids":["InstallDetect"]}
+{"@id":"LZClose","symbol_ids":["LZClose"]}
+{"@id":"RtlMoveMemory","symbol_ids":["RtlMoveMemory","memmove"]}
+{"@id":"UnlockFileEx","symbol_ids":["UnlockFileEx"]}

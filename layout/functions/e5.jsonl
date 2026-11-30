@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6525,"/size":19,"@id":"__imp_load_BeginUpdateResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365712,"/size":188,"@id":"AdjustHebrewYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251228,"/size":164,"@id":"ByteMatchGetEOFData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487360,"/size":144,"@id":"ConsoleMenuControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410080,"/size":16,"@id":"ConvertFiberToThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408944,"/size":16,"@id":"GetFullPathNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263936,"/size":272,"@id":"GetPrivateProfileIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100248,"/size":116,"@id":"IsGregorianLeapYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146752,"/size":916,"@id":"SdbInitDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132112,"/size":304,"@id":"SdbpGetMergeSdbsSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524608,"/size":256,"@id":"SdbpGetPathCustomSdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195952,"/size":32,"@id":"SetLastError"}

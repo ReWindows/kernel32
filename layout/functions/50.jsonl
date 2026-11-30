@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6997,"/size":18,"@id":"__imp_load_WerSetFlagsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464628,"/size":172,"@id":"BasepGetMultiValueAddr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408240,"/size":16,"@id":"CreateFile3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309168,"/size":32,"@id":"EnumCalendarInfoExEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253696,"/size":32,"@id":"GetExitCodeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145532,"/size":128,"@id":"RtlFileMapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468132,"/size":86,"@id":"RtlUnicodeStringValidateSrcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338288,"/size":1508,"@id":"TermsrvSyncUserIniFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316928,"/size":32,"@id":"Wow64RevertWow64FsRedirection"}
