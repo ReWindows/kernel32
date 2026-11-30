@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":208,"@id":"CreateUmsCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5872,"/size":18,"@id":"__imp_load_GetStagedPackagePathByFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502548,"/size":100,"@id":"AslpPathWildcardFreeMatchNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486608,"/size":32,"@id":"CloseConsoleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477184,"/size":192,"@id":"CreateFileTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431504,"/size":48,"@id":"CreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461152,"/size":32,"@id":"GlobalAddAtomExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389920,"/size":528,"@id":"NtVdm64CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248840,"/size":83,"@id":"RtlStringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308000,"/size":32,"@id":"SetCurrentDirectoryW"}
