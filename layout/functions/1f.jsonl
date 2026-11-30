@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497476,"/size":1527,"@id":"AslpFileGetVersionBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384956,"/size":436,"@id":"BackupReadGhostedFileExtents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372300,"/size":92,"@id":"BaseAddMultiValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497604,"/size":1527,"@id":"AslpFileGetVersionBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385084,"/size":436,"@id":"BackupReadGhostedFileExtents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372428,"/size":92,"@id":"BaseAddMultiValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125408,"/size":224,"@id":"DnsHostnameToComputerNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":16,"@id":"FindFirstChangeNotificationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412881,"/size":29,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268228,"/size":32,"@id":"GetNextVDMCommand$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413009,"/size":29,"@id":"GetCompressedFileSizeTransactedW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268356,"/size":32,"@id":"GetNextVDMCommand$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136096,"/size":12,"@id":"GetProcessesInVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158832,"/size":32,"@id":"RegCloseKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158960,"/size":32,"@id":"RegCloseKey"}

@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":499003,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384352,"/size":296,"@id":"BackupReadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395212,"/size":464,"@id":"BaseDllReadVariableNames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499131,"/size":43,"@id":"AslpFileGetVersionBlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384480,"/size":296,"@id":"BackupReadData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395340,"/size":464,"@id":"BaseDllReadVariableNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78768,"/size":12,"@id":"BasepAppContainerEnvironmentExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308960,"/size":384,"@id":"GetCalendarDifferenceInDays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309088,"/size":384,"@id":"GetCalendarDifferenceInDays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100848,"/size":32,"@id":"GetModuleFileNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57516,"/size":196,"@id":"IsSystemLUID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131092,"/size":12,"@id":"NtQueryInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62052,"/size":56,"@id":"SdbGetTagFromTagID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139660,"/size":84,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
