@@ -1,6 +1,4 @@
-{"/rva":409200,"/size":6,"/vaddr":6442860144,"@id":"LockFileEx"}
-{"/rva":734697,"/size":0,"/vaddr":6443185641,"@id":"SetWaitableTimerEx"}
-{"/rva":264160,"/size":7,"/vaddr":6442715104,"@id":"VirtualQueryEx"}
-{"/procedure_size":1413,"/rva":295972,"/size":1413,"/vaddr":6442746916,"@id":"sub_00048424"}
-{"/rva":378144,"/size":25,"/vaddr":6442829088,"@id":"sub_0005C520"}
-{"/procedure_size":326,"/rva":469772,"/size":326,"/vaddr":6442920716,"@id":"sub_00072B0C"}
+{"/rva":101823,"/size":0,"/vaddr":6442552767,"@id":"LockFileEx"}
+{"/rva":125274,"/size":0,"/vaddr":6442576218,"@id":"SetWaitableTimerEx"}
+{"/rva":129585,"/size":0,"/vaddr":6442580529,"@id":"VirtualQueryEx"}
+{"/rva":147504,"/size":0,"/vaddr":6442598448,"@id":"__imp_PackageFullNameFromId"}

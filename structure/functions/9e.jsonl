@@ -1,10 +1,1 @@
-{"@id":"CallNamedPipeW","symbol_ids":["CallNamedPipeW"]}
-{"@id":"CheckRemoteDebuggerPresent","symbol_ids":["CheckRemoteDebuggerPresent"]}
-{"@id":"SetConsoleCP","symbol_ids":["SetConsoleCP"]}
-{"@id":"VirtualProtect","symbol_ids":["VirtualProtect"]}
-{"@id":"sub_000121D4","symbol_ids":["sub_000121D4"]}
-{"@id":"sub_0001E454","symbol_ids":["sub_0001E454"]}
-{"@id":"sub_00060C84","symbol_ids":["sub_00060C84"]}
-{"@id":"sub_0007F0F8","symbol_ids":["sub_0007F0F8"]}
-{"@id":"sub_00080884","symbol_ids":["sub_00080884"]}
-{"@id":"sub_000859D3","symbol_ids":["sub_000859D3"]}
+{"@id":"GetPackagesByPackageFamily","symbol_ids":["GetPackagesByPackageFamily","GetPackagesByPackageFamily_Forwarder"]}

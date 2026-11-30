@@ -1,5 +1,4 @@
-{"/rva":711881,"/size":0,"/vaddr":6443162825,"@id":"GetDiskSpaceInformationA"}
-{"/rva":271760,"/size":7,"/vaddr":6442722704,"@id":"ReadProcessMemory"}
-{"/rva":408048,"/size":6,"/vaddr":6442858992,"@id":"WaitForMultipleObjects"}
-{"/rva":408096,"/size":6,"/vaddr":6442859040,"@id":"WaitForSingleObjectEx"}
-{"/procedure_size":181,"/rva":521156,"/size":181,"/vaddr":6442972100,"@id":"sub_0007F3C4"}
+{"/rva":74697,"/size":0,"/vaddr":6442525641,"@id":"GetDiskSpaceInformationA"}
+{"/rva":109926,"/size":0,"/vaddr":6442560870,"@id":"ReadProcessMemory"}
+{"/rva":129998,"/size":0,"/vaddr":6442580942,"@id":"WaitForMultipleObjects"}
+{"/rva":130220,"/size":0,"/vaddr":6442581164,"@id":"WaitForSingleObjectEx"}

@@ -1,7 +1,1 @@
-{"@id":"EnumUILanguagesW","symbol_ids":["EnumUILanguagesW"]}
-{"@id":"OpenJobObjectA","symbol_ids":["OpenJobObjectA"]}
-{"@id":"SetProcessPreferredUILanguages","symbol_ids":["SetProcessPreferredUILanguages"]}
-{"@id":"SetThreadpoolThreadMinimum","symbol_ids":["SetThreadpoolThreadMinimum"]}
-{"@id":"WerRegisterMemoryBlockWorker","symbol_ids":["WerRegisterMemoryBlockWorker"]}
-{"@id":"sub_0006F8F8","symbol_ids":["sub_0006F8F8"]}
-{"@id":"sub_0007F480","symbol_ids":["sub_0007F480"]}
+{"@id":"WerRegisterMemoryBlockWorker","symbol_ids":["WerRegisterMemoryBlockWorker","WerRegisterMemoryBlockWorker_Forwarder"]}

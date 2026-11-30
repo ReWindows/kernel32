@@ -1,10 +1,6 @@
-{"/rva":420816,"/size":7,"/vaddr":6442871760,"@id":"CreateHardLinkA"}
-{"/procedure_size":101,"/rva":82880,"/size":101,"/vaddr":6442533824,"@id":"FlsGetValue"}
-{"/rva":408768,"/size":6,"/vaddr":6442859712,"@id":"GetFileAttributesA"}
-{"/rva":724715,"/size":0,"/vaddr":6443175659,"@id":"PackageFamilyNameFromFullName"}
-{"/rva":423920,"/size":7,"/vaddr":6442874864,"@id":"PssWalkMarkerRewind"}
-{"/rva":289056,"/size":7,"/vaddr":6442740000,"@id":"ReadDirectoryChangesW"}
-{"/rva":92108,"/size":40,"/vaddr":6442543052,"@id":"sub_000167CC"}
-{"/rva":321716,"/size":214,"/vaddr":6442772660,"@id":"sub_0004E8B4"}
-{"/procedure_size":165,"/rva":362192,"/size":165,"/vaddr":6442813136,"@id":"sub_000586D0"}
-{"/rva":525892,"/size":72,"/vaddr":6442976836,"@id":"sub_00080644"}
+{"/rva":53074,"/size":0,"/vaddr":6442504018,"@id":"CreateHardLinkA"}
+{"/rva":66352,"/size":0,"/vaddr":6442517296,"@id":"FlsGetValue"}
+{"/rva":75964,"/size":0,"/vaddr":6442526908,"@id":"GetFileAttributesA"}
+{"/rva":11248,"/size":0,"/vaddr":6442462192,"@id":"PackageFamilyNameFromFullName"}
+{"/rva":109702,"/size":0,"/vaddr":6442560646,"@id":"ReadDirectoryChangesW"}
+{"/rva":5342,"/size":139,"/vaddr":6442456286,"@id":"__imp_load_ClosePackageInfo"}

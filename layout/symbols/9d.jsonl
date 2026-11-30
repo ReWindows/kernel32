@@ -1,10 +1,5 @@
-{"/procedure_size":154,"/rva":499888,"/size":154,"/vaddr":6442950832,"@id":"BaseQueryModuleData"}
-{"/rva":359200,"/size":5,"/vaddr":6442810144,"@id":"BasepGetPackageActivationTokenForFilePath2"}
-{"/rva":420720,"/size":7,"/vaddr":6442871664,"@id":"CopyFile2"}
-{"/rva":409792,"/size":6,"/vaddr":6442860736,"@id":"GetCommMask"}
-{"/rva":423296,"/size":7,"/vaddr":6442874240,"@id":"K32GetWsChanges"}
-{"/procedure_size":129,"/rva":483344,"/size":129,"/vaddr":6442934288,"@id":"SetVolumeMountPointA"}
-{"/procedure_size":324,"/rva":159016,"/size":324,"/vaddr":6442609960,"@id":"sub_00026D28"}
-{"/procedure_size":48,"/rva":371708,"/size":48,"/vaddr":6442822652,"@id":"sub_0005ABFC"}
-{"/rva":376884,"/size":21,"/vaddr":6442827828,"@id":"sub_0005C034"}
-{"/rva":412880,"/size":26,"/vaddr":6442863824,"@id":"uaw_wcsrchr"}
+{"/rva":50676,"/size":0,"/vaddr":6442501620,"@id":"CopyFile2"}
+{"/rva":69538,"/size":0,"/vaddr":6442520482,"@id":"GetCommMask"}
+{"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsWerRegisterMemoryBlockWorkerPresent"}
+{"/rva":99573,"/size":0,"/vaddr":6442550517,"@id":"K32GetWsChanges"}
+{"/rva":125046,"/size":0,"/vaddr":6442575990,"@id":"SetVolumeMountPointA"}

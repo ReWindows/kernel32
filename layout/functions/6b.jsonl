@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":412288,"/size":6,"@id":"ReleasePackageVirtualizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431632,"/size":16,"@id":"VDMOperationStarted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409520,"/size":6,"@id":"WriteFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125416,"/size":516,"@id":"sub_0001E9E8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221700,"/size":747,"@id":"sub_00036204"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374388,"/size":423,"@id":"sub_0005B674"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445900,"/size":85,"@id":"sub_0006CDCC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528928,"/size":688,"@id":"sub_00081220"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545060,"/size":32,"@id":"sub_00085124"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5818,"/size":18,"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5553,"/size":18,"@id":"__imp_load_GetPackagePath"}

@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":409632,"/size":6,"@id":"CallNamedPipeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314032,"/size":7,"@id":"CheckRemoteDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410960,"/size":6,"@id":"SetConsoleCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255296,"/size":7,"@id":"VirtualProtect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74196,"/size":67,"@id":"sub_000121D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123988,"/size":238,"@id":"sub_0001E454"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396420,"/size":111,"@id":"sub_00060C84"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520440,"/size":90,"@id":"sub_0007F0F8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526468,"/size":72,"@id":"sub_00080884"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547283,"/size":173,"@id":"sub_000859D3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":176,"@id":"GetPackagesByPackageFamily"}

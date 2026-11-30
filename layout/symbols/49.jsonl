@@ -1,6 +1,6 @@
-{"/rva":424016,"/size":7,"/vaddr":6442874960,"@id":"QueryIdleProcessorCycleTimeEx"}
-{"/rva":410560,"/size":6,"/vaddr":6442861504,"@id":"SetConsoleMode"}
-{"/rva":737587,"/size":0,"/vaddr":6443188531,"@id":"WakeAllConditionVariable"}
-{"/procedure_size":91,"/rva":77716,"/size":91,"/vaddr":6442528660,"@id":"sub_00012F94"}
-{"/procedure_size":199,"/rva":268676,"/size":199,"/vaddr":6442719620,"@id":"sub_00041984"}
-{"/procedure_size":542,"/rva":446492,"/size":542,"/vaddr":6442897436,"@id":"sub_0006D01C"}
+{"/rva":107510,"/size":0,"/vaddr":6442558454,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/rva":116424,"/size":0,"/vaddr":6442567368,"@id":"SetConsoleMode"}
+{"/rva":17024,"/size":256,"/vaddr":6442467968,"@id":"SetUmsThreadInformation_Forwarder"}
+{"/rva":130809,"/size":0,"/vaddr":6442581753,"@id":"WakeAllConditionVariable"}
+{"/rva":25452,"/size":0,"/vaddr":6442476396,"@id":"__guard_fids_table"}
+{"/rva":6646,"/size":18,"/vaddr":6442457590,"@id":"__imp_load_UpdateResourceW"}

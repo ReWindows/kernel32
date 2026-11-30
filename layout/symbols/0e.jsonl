@@ -1,7 +1,5 @@
-{"/rva":119360,"/size":9,"/vaddr":6442570304,"@id":"GetLastError"}
-{"/rva":407952,"/size":6,"/vaddr":6442858896,"@id":"ReleaseMutex"}
-{"/rva":475008,"/size":8,"/vaddr":6442925952,"@id":"WriteProfileSectionW"}
-{"/procedure_size":119,"/rva":230348,"/size":119,"/vaddr":6442681292,"@id":"sub_000383CC"}
-{"/procedure_size":229,"/rva":275012,"/size":229,"/vaddr":6442725956,"@id":"sub_00043244"}
-{"/procedure_size":147,"/rva":346652,"/size":147,"/vaddr":6442797596,"@id":"sub_00054A1C"}
-{"/procedure_size":35,"/rva":546257,"/size":35,"/vaddr":6442997201,"@id":"sub_000855D1"}
+{"/rva":78275,"/size":0,"/vaddr":6442529219,"@id":"GetLastError"}
+{"/rva":111389,"/size":0,"/vaddr":6442562333,"@id":"ReleaseMutex"}
+{"/rva":14320,"/size":32,"/vaddr":6442465264,"@id":"WriteProfileSectionW"}
+{"/rva":147544,"/size":0,"/vaddr":6442598488,"@id":"__imp_GetCurrentPackageInfo"}
+{"/rva":6052,"/size":18,"/vaddr":6442456996,"@id":"__imp_load_ParseApplicationUserModelId"}

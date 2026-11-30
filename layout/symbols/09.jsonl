@@ -1,7 +1,9 @@
-{"/rva":696968,"/size":0,"/vaddr":6443147912,"@id":"AppPolicyGetClrCompat"}
-{"/rva":317696,"/size":7,"/vaddr":6442768640,"@id":"GetCurrentDirectoryA"}
-{"/rva":328960,"/size":7,"/vaddr":6442779904,"@id":"GetProcessWorkingSetSizeEx"}
-{"/rva":255792,"/size":7,"/vaddr":6442706736,"@id":"LocaleNameToLCID"}
-{"/procedure_size":214,"/rva":316240,"/size":214,"/vaddr":6442767184,"@id":"OpenJobObjectW"}
-{"/rva":410048,"/size":6,"/vaddr":6442860992,"@id":"Wow64EnableWow64FsRedirection"}
-{"/procedure_size":169,"/rva":251212,"/size":169,"/vaddr":6442702156,"@id":"sub_0003D54C"}
+{"/rva":7248,"/size":0,"/vaddr":6442458192,"@id":"AppPolicyGetClrCompat"}
+{"/rva":73278,"/size":0,"/vaddr":6442524222,"@id":"GetCurrentDirectoryA"}
+{"/rva":9040,"/size":128,"/vaddr":6442459984,"@id":"GetCurrentPackageFamilyName_Forwarder"}
+{"/rva":84651,"/size":0,"/vaddr":6442535595,"@id":"GetProcessWorkingSetSizeEx"}
+{"/rva":101643,"/size":0,"/vaddr":6442552587,"@id":"LocaleNameToLCID"}
+{"/rva":103897,"/size":0,"/vaddr":6442554841,"@id":"OpenJobObjectW"}
+{"/rva":132956,"/size":0,"/vaddr":6442583900,"@id":"Wow64EnableWow64FsRedirection"}
+{"/rva":147872,"/size":0,"/vaddr":6442598816,"@id":"__imp_GetApplicationRecoveryCallbackWorker"}
+{"/rva":25288,"/size":0,"/vaddr":6442476232,"@id":"__imp_GetTickCount"}

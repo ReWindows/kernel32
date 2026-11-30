@@ -1,15 +1,1 @@
-{"@id":"BuildCommDCBAndTimeoutsW","symbol_ids":["BuildCommDCBAndTimeoutsW"]}
-{"@id":"ConvertSystemTimeToCalDateTime","symbol_ids":["ConvertSystemTimeToCalDateTime"]}
-{"@id":"GetDefaultCommConfigA","symbol_ids":["GetDefaultCommConfigA"]}
-{"@id":"GetProcessInformation","symbol_ids":["GetProcessInformation"]}
-{"@id":"OpenEventW","symbol_ids":["OpenEventW"]}
-{"@id":"QuirkIsEnabled3Worker","symbol_ids":["QuirkIsEnabled3Worker"]}
-{"@id":"SetNamedPipeHandleState","symbol_ids":["SetNamedPipeHandleState"]}
-{"@id":"SetThreadIdealProcessorEx","symbol_ids":["SetThreadIdealProcessorEx"]}
-{"@id":"sub_0001884C","symbol_ids":["sub_0001884C"]}
-{"@id":"sub_00027C84","symbol_ids":["sub_00027C84"]}
-{"@id":"sub_00029970","symbol_ids":["sub_00029970"]}
-{"@id":"sub_00037358","symbol_ids":["sub_00037358"]}
-{"@id":"sub_00051498","symbol_ids":["sub_00051498"]}
-{"@id":"sub_0005BE08","symbol_ids":["sub_0005BE08"]}
-{"@id":"sub_0006F6CC","symbol_ids":["sub_0006F6CC"]}
+{"@id":"__imp_load_AppPolicyGetLifecycleManagement","symbol_ids":["__imp_load_AppPolicyGetLifecycleManagement"]}

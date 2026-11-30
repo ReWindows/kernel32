@@ -1,11 +1,2 @@
-{"@id":"CancelIoEx","symbol_ids":["CancelIoEx"]}
-{"@id":"GetApplicationRestartSettingsWorker","symbol_ids":["GetApplicationRestartSettingsWorker"]}
-{"@id":"GetEnvironmentStrings","symbol_ids":["GetEnvironmentStrings"]}
-{"@id":"GetLocalTime","symbol_ids":["GetLocalTime"]}
-{"@id":"Heap32First","symbol_ids":["Heap32First"]}
-{"@id":"VerifyVersionInfoW","symbol_ids":["VerifyVersionInfoW"]}
-{"@id":"sub_0001BF30","symbol_ids":["sub_0001BF30"]}
-{"@id":"sub_00037ACC","symbol_ids":["sub_00037ACC"]}
-{"@id":"sub_00037E3C","symbol_ids":["sub_00037E3C"]}
-{"@id":"sub_00083840","symbol_ids":["sub_00083840"]}
-{"@id":"sub_00084B53","symbol_ids":["sub_00084B53"]}
+{"@id":"GetApplicationRestartSettingsWorker","symbol_ids":["GetApplicationRestartSettingsWorker","GetApplicationRestartSettingsWorker_Forwarder"]}
+{"@id":"__imp_load_GetCurrentPackageFullName","symbol_ids":["__imp_load_GetCurrentPackageFullName"]}

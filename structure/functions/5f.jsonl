@@ -1,12 +1,1 @@
-{"@id":"BaseIsDosApplication","symbol_ids":["BaseIsDosApplication"]}
-{"@id":"BaseUpdateVDMEntry","symbol_ids":["BaseUpdateVDMEntry"]}
-{"@id":"GetFullPathNameW","symbol_ids":["GetFullPathNameW"]}
-{"@id":"InitializeSynchronizationBarrier","symbol_ids":["InitializeSynchronizationBarrier"]}
-{"@id":"ReadFileEx","symbol_ids":["ReadFileEx"]}
-{"@id":"RegGetValueW","symbol_ids":["RegGetValueW"]}
-{"@id":"SetMailslotInfo","symbol_ids":["SetMailslotInfo"]}
-{"@id":"SetThreadInformation","symbol_ids":["SetThreadInformation"]}
-{"@id":"SetThreadpoolStackInformation","symbol_ids":["SetThreadpoolStackInformation"]}
-{"@id":"VerifyVersionInfoA","symbol_ids":["VerifyVersionInfoA"]}
-{"@id":"sub_0005C5D8","symbol_ids":["sub_0005C5D8"]}
-{"@id":"sub_0007E510","symbol_ids":["sub_0007E510"]}
+{"@id":"__imp_load_GetPackageId","symbol_ids":["__imp_load_GetPackageId"]}

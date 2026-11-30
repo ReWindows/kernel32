@@ -1,8 +1,6 @@
-{"/procedure_size":208,"/rva":288736,"/size":208,"/vaddr":6442739680,"@id":"DnsHostnameToComputerNameW"}
-{"/rva":408448,"/size":6,"/vaddr":6442859392,"@id":"FindFirstChangeNotificationW"}
-{"/rva":714964,"/size":0,"/vaddr":6443165908,"@id":"GetPackageFullName"}
-{"/rva":412256,"/size":6,"/vaddr":6442863200,"@id":"GetProcessesInVirtualizationContext"}
-{"/rva":312576,"/size":7,"/vaddr":6442763520,"@id":"RegCloseKey"}
-{"/procedure_size":491,"/rva":227304,"/size":491,"/vaddr":6442678248,"@id":"sub_000377E8"}
-{"/procedure_size":384,"/rva":471496,"/size":384,"/vaddr":6442922440,"@id":"sub_000731C8"}
-{"/procedure_size":282,"/rva":540196,"/size":282,"/vaddr":6442991140,"@id":"sub_00083E24"}
+{"/rva":58665,"/size":0,"/vaddr":6442509609,"@id":"DnsHostnameToComputerNameW"}
+{"/rva":64126,"/size":0,"/vaddr":6442515070,"@id":"FindFirstChangeNotificationW"}
+{"/rva":10016,"/size":0,"/vaddr":6442460960,"@id":"GetPackageFullName"}
+{"/rva":110058,"/size":0,"/vaddr":6442561002,"@id":"RegCloseKey"}
+{"/rva":25248,"/size":0,"/vaddr":6442476192,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":147920,"/size":0,"/vaddr":6442598864,"@id":"__imp_WerUnregisterRuntimeExceptionModuleWorker"}

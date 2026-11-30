@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":407760,"/size":6,"@id":"CreateMutexExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274720,"/size":7,"@id":"GetModuleHandleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423200,"/size":7,"@id":"K32EnumPageFilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229024,"/size":355,"@id":"Module32First"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484832,"/size":304,"@id":"SetFirmwareEnvironmentVariableExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347052,"/size":75,"@id":"sub_00054BAC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525748,"/size":72,"@id":"sub_000805B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536992,"/size":155,"@id":"sub_000831A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545826,"/size":34,"@id":"sub_00085422"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548212,"/size":29,"@id":"sub_00085D74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173168,"/size":345,"@id":"timeBeginPeriod"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172432,"/size":90,"@id":"timeGetTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13760,"/size":112,"@id":"WerpNotifyLoadStringResourceWorker"}

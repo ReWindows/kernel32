@@ -1,14 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":410688,"/size":6,"@id":"GenerateConsoleCtrlEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410016,"/size":6,"@id":"GetSystemWow64DirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311872,"/size":7,"@id":"IsNormalizedString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427904,"/size":219,"@id":"LZOpenFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423680,"/size":5,"@id":"OpenConsoleWStub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410880,"/size":6,"@id":"ReadConsoleOutputCharacterW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407984,"/size":6,"@id":"ResetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":73,"@id":"UnregisterWait"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426400,"/size":7,"@id":"WerUnregisterExcludedMemoryBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114956,"/size":257,"@id":"sub_0001C10C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116644,"/size":322,"@id":"sub_0001C7A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337924,"/size":114,"@id":"sub_00052804"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450448,"/size":38,"@id":"sub_0006DF90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545706,"/size":32,"@id":"sub_000853AA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16544,"/size":224,"@id":"GetUmsSystemThreadInformation"}

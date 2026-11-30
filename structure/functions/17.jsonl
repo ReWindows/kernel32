@@ -1,8 +1,2 @@
-{"@id":"GetApplicationRecoveryCallback","symbol_ids":["GetApplicationRecoveryCallback"]}
-{"@id":"sub_00013BDC","symbol_ids":["sub_00013BDC"]}
-{"@id":"sub_00026F5C","symbol_ids":["sub_00026F5C"]}
-{"@id":"sub_0002F90C","symbol_ids":["sub_0002F90C"]}
-{"@id":"sub_00037A14","symbol_ids":["sub_00037A14"]}
-{"@id":"sub_0004EBAC","symbol_ids":["sub_0004EBAC"]}
-{"@id":"sub_0006E424","symbol_ids":["sub_0006E424"]}
-{"@id":"sub_00082EF4","symbol_ids":["sub_00082EF4"]}
+{"@id":"ClosePackageInfo","symbol_ids":["ClosePackageInfo","ClosePackageInfo_Forwarder"]}
+{"@id":"__imp_load_AppPolicyGetThreadInitializationType","symbol_ids":["__imp_load_AppPolicyGetThreadInitializationType"]}

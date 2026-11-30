@@ -1,9 +1,4 @@
-{"/rva":421488,"/size":7,"/vaddr":6442872432,"@id":"EnumCalendarInfoW"}
-{"/rva":407472,"/size":6,"/vaddr":6442858416,"@id":"GetVolumeNameForVolumeMountPointW"}
-{"/rva":311456,"/size":7,"/vaddr":6442762400,"@id":"K32EnumProcessModulesEx"}
-{"/procedure_size":646,"/rva":370276,"/size":646,"/vaddr":6442821220,"@id":"sub_0005A664"}
-{"/procedure_size":166,"/rva":399856,"/size":166,"/vaddr":6442850800,"@id":"sub_000619F0"}
-{"/procedure_size":245,"/rva":491180,"/size":245,"/vaddr":6442942124,"@id":"sub_00077EAC"}
-{"/rva":526900,"/size":72,"/vaddr":6442977844,"@id":"sub_00080A34"}
-{"/rva":526972,"/size":27,"/vaddr":6442977916,"@id":"sub_00080A7C"}
-{"/procedure_size":293,"/rva":529632,"/size":293,"/vaddr":6442980576,"@id":"sub_000814E0"}
+{"/rva":59733,"/size":0,"/vaddr":6442510677,"@id":"EnumCalendarInfoW"}
+{"/rva":91720,"/size":0,"/vaddr":6442542664,"@id":"GetVolumeNameForVolumeMountPointW"}
+{"/rva":98228,"/size":0,"/vaddr":6442549172,"@id":"K32EnumProcessModulesEx"}
+{"/rva":140896,"/size":0,"/vaddr":6442591840,"@id":"__hmod__ext_ms_win_kernel32_windowserrorreporting_l1_1_0_dll"}

@@ -1,13 +1,2 @@
-{"@id":"ApplicationRecoveryInProgress","symbol_ids":["ApplicationRecoveryInProgress"]}
-{"@id":"BindIoCompletionCallback","symbol_ids":["BindIoCompletionCallback"]}
-{"@id":"CheckAllowDecryptedRemoteDestinationPolicy","symbol_ids":["CheckAllowDecryptedRemoteDestinationPolicy"]}
-{"@id":"CommConfigDialogA","symbol_ids":["CommConfigDialogA"]}
-{"@id":"NotifyUILanguageChange","symbol_ids":["NotifyUILanguageChange"]}
-{"@id":"RegEnumValueA","symbol_ids":["RegEnumValueA"]}
-{"@id":"sub_0001C4BC","symbol_ids":["sub_0001C4BC"]}
-{"@id":"sub_00056774","symbol_ids":["sub_00056774"]}
-{"@id":"sub_0005C338","symbol_ids":["sub_0005C338"]}
-{"@id":"sub_0006ED84","symbol_ids":["sub_0006ED84"]}
-{"@id":"sub_0006EEA0","symbol_ids":["sub_0006EEA0"]}
-{"@id":"sub_000834C0","symbol_ids":["sub_000834C0"]}
-{"@id":"sub_000840FC","symbol_ids":["sub_000840FC"]}
+{"@id":"NotifyUILanguageChange","symbol_ids":["NotifyUILanguageChange","NotifyUILanguageChange_Forwarder"]}
+{"@id":"QueryUmsThreadInformation","symbol_ids":["QueryUmsThreadInformation","QueryUmsThreadInformation_Forwarder"]}

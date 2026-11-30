@@ -1,13 +1,1 @@
-{"@id":"BaseGetNamedObjectDirectory","symbol_ids":["BaseGetNamedObjectDirectory"]}
-{"@id":"BasepPostSuccessAppXExtension","symbol_ids":["BasepPostSuccessAppXExtension"]}
-{"@id":"CreateEventExA","symbol_ids":["CreateEventExA"]}
-{"@id":"FindFirstChangeNotificationA","symbol_ids":["FindFirstChangeNotificationA"]}
-{"@id":"GetQueuedCompletionStatus","symbol_ids":["GetQueuedCompletionStatus"]}
-{"@id":"GetSystemTimeAsFileTime","symbol_ids":["GetSystemTimeAsFileTime"]}
-{"@id":"GetVolumeInformationW","symbol_ids":["GetVolumeInformationW"]}
-{"@id":"SortCloseHandle","symbol_ids":["SortCloseHandle"]}
-{"@id":"SwitchToFiber","symbol_ids":["SwitchToFiber"]}
-{"@id":"WaitForMultipleObjectsEx","symbol_ids":["WaitForMultipleObjectsEx"]}
-{"@id":"sub_00043B70","symbol_ids":["sub_00043B70"]}
-{"@id":"sub_000632F0","symbol_ids":["sub_000632F0"]}
-{"@id":"sub_0008044C","symbol_ids":["sub_0008044C"]}
+{"@id":"GetCurrentPackageInfo","symbol_ids":["GetCurrentPackageInfo","GetCurrentPackageInfo_Forwarder"]}

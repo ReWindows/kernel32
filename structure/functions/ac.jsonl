@@ -1,13 +1,2 @@
-{"@id":"EnumResourceNamesA","symbol_ids":["EnumResourceNamesA"]}
-{"@id":"FindFirstFileNameTransactedW","symbol_ids":["FindFirstFileNameTransactedW"]}
-{"@id":"GetConsoleWindow","symbol_ids":["GetConsoleWindow"]}
-{"@id":"GetPrivateProfileStringW","symbol_ids":["GetPrivateProfileStringW"]}
-{"@id":"IdnToUnicode","symbol_ids":["IdnToUnicode"]}
-{"@id":"MapUserPhysicalPagesScatter","symbol_ids":["MapUserPhysicalPagesScatter"]}
-{"@id":"RegDeleteTreeW","symbol_ids":["RegDeleteTreeW"]}
-{"@id":"SetSearchPathMode","symbol_ids":["SetSearchPathMode"]}
-{"@id":"VirtualQuery","symbol_ids":["VirtualQuery"]}
-{"@id":"sub_0001C9E0","symbol_ids":["sub_0001C9E0"]}
-{"@id":"sub_00036800","symbol_ids":["sub_00036800"]}
-{"@id":"sub_00048E04","symbol_ids":["sub_00048E04"]}
-{"@id":"sub_00079250","symbol_ids":["sub_00079250"]}
+{"@id":"__imp_load_GetPackageInfo","symbol_ids":["__imp_load_GetPackageInfo"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}

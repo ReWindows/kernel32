@@ -1,14 +1,1 @@
-{"@id":"BasepMapModuleHandle","symbol_ids":["BasepMapModuleHandle"]}
-{"@id":"CreateThreadpoolWait","symbol_ids":["CreateThreadpoolWait"]}
-{"@id":"GetActiveProcessorCount","symbol_ids":["GetActiveProcessorCount"]}
-{"@id":"GetApplicationRecoveryCallbackWorker","symbol_ids":["GetApplicationRecoveryCallbackWorker"]}
-{"@id":"GetFileAttributesTransactedW","symbol_ids":["GetFileAttributesTransactedW"]}
-{"@id":"GetMaximumProcessorGroupCount","symbol_ids":["GetMaximumProcessorGroupCount"]}
-{"@id":"QueueUserAPC","symbol_ids":["QueueUserAPC"]}
-{"@id":"sub_000495A8","symbol_ids":["sub_000495A8"]}
-{"@id":"sub_00061070","symbol_ids":["sub_00061070"]}
-{"@id":"sub_00063738","symbol_ids":["sub_00063738"]}
-{"@id":"sub_0006F280","symbol_ids":["sub_0006F280"]}
-{"@id":"sub_00078020","symbol_ids":["sub_00078020"]}
-{"@id":"sub_00084F2C","symbol_ids":["sub_00084F2C"]}
-{"@id":"sub_000852B4","symbol_ids":["sub_000852B4"]}
+{"@id":"GetApplicationRecoveryCallbackWorker","symbol_ids":["GetApplicationRecoveryCallbackWorker","GetApplicationRecoveryCallbackWorker_Forwarder"]}

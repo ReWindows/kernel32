@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119360,"/size":9,"@id":"GetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407952,"/size":6,"@id":"ReleaseMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475008,"/size":8,"@id":"WriteProfileSectionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230348,"/size":119,"@id":"sub_000383CC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275012,"/size":229,"@id":"sub_00043244"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346652,"/size":147,"@id":"sub_00054A1C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546257,"/size":35,"@id":"sub_000855D1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":32,"@id":"WriteProfileSectionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6052,"/size":18,"@id":"__imp_load_ParseApplicationUserModelId"}

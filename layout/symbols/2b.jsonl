@@ -1,12 +1,5 @@
-{"/procedure_size":136,"/rva":287376,"/size":136,"/vaddr":6442738320,"@id":"GetDllDirectoryW"}
-{"/rva":283728,"/size":7,"/vaddr":6442734672,"@id":"GetEnvironmentVariableW"}
-{"/rva":713575,"/size":0,"/vaddr":6443164519,"@id":"GetMachineTypeAttributes"}
-{"/procedure_size":99,"/rva":416736,"/size":99,"/vaddr":6442867680,"@id":"GetNumaNodeNumberFromHandle"}
-{"/procedure_size":78,"/rva":487168,"/size":78,"/vaddr":6442938112,"@id":"OpenConsoleW"}
-{"/procedure_size":440,"/rva":62496,"/size":440,"/vaddr":6442513440,"@id":"QueryActCtxSettingsWWorker"}
-{"/rva":426144,"/size":7,"/vaddr":6442877088,"@id":"UnregisterBadMemoryNotification"}
-{"/rva":302464,"/size":7,"/vaddr":6442753408,"@id":"VirtualProtectEx"}
-{"/procedure_size":257,"/rva":59336,"/size":257,"/vaddr":6442510280,"@id":"sub_0000E7C8"}
-{"/procedure_size":1444,"/rva":66316,"/size":1444,"/vaddr":6442517260,"@id":"sub_0001030C"}
-{"/procedure_size":1817,"/rva":326532,"/size":1817,"/vaddr":6442777476,"@id":"sub_0004FB84"}
-{"/procedure_size":213,"/rva":503544,"/size":213,"/vaddr":6442954488,"@id":"sub_0007AEF8"}
+{"/rva":74845,"/size":0,"/vaddr":6442525789,"@id":"GetDllDirectoryW"}
+{"/rva":75632,"/size":0,"/vaddr":6442526576,"@id":"GetEnvironmentVariableW"}
+{"/rva":79233,"/size":0,"/vaddr":6442530177,"@id":"GetMachineTypeAttributes"}
+{"/rva":128180,"/size":0,"/vaddr":6442579124,"@id":"UnregisterBadMemoryNotification"}
+{"/rva":129467,"/size":0,"/vaddr":6442580411,"@id":"VirtualProtectEx"}

@@ -1,7 +1,2 @@
-{"@id":"FindFirstVolumeA","symbol_ids":["FindFirstVolumeA"]}
-{"@id":"GetNumberFormatEx","symbol_ids":["GetNumberFormatEx"]}
-{"@id":"MapViewOfFileExNuma","symbol_ids":["MapViewOfFileExNuma"]}
-{"@id":"QueryThreadpoolStackInformation","symbol_ids":["QueryThreadpoolStackInformation"]}
-{"@id":"RegDeleteTreeA","symbol_ids":["RegDeleteTreeA"]}
-{"@id":"sub_00063518","symbol_ids":["sub_00063518"]}
-{"@id":"sub_0007EE54","symbol_ids":["sub_0007EE54"]}
+{"@id":"UmsThreadYield","symbol_ids":["UmsThreadYield","UmsThreadYield_Forwarder"]}
+{"@id":"__imp_load_PackageFamilyNameFromId","symbol_ids":["__imp_load_PackageFamilyNameFromId"]}

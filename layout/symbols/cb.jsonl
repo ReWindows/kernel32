@@ -1,8 +1,4 @@
-{"/rva":421744,"/size":7,"/vaddr":6442872688,"@id":"EnumSystemCodePagesW"}
-{"/rva":490160,"/size":14,"/vaddr":6442941104,"@id":"GetConsoleKeyboardLayoutNameA"}
-{"/rva":410864,"/size":6,"/vaddr":6442861808,"@id":"ReadConsoleOutputCharacterA"}
-{"/procedure_size":143,"/rva":196560,"/size":143,"/vaddr":6442647504,"@id":"RegisterWaitForSingleObject"}
-{"/procedure_size":296,"/rva":225428,"/size":296,"/vaddr":6442676372,"@id":"sub_00037094"}
-{"/procedure_size":508,"/rva":268884,"/size":508,"/vaddr":6442719828,"@id":"sub_00041A54"}
-{"/procedure_size":87,"/rva":403908,"/size":87,"/vaddr":6442854852,"@id":"sub_000629C4"}
-{"/procedure_size":110,"/rva":544768,"/size":110,"/vaddr":6442995712,"@id":"sub_00085000"}
+{"/rva":61160,"/size":0,"/vaddr":6442512104,"@id":"EnumSystemCodePagesW"}
+{"/rva":109332,"/size":0,"/vaddr":6442560276,"@id":"ReadConsoleOutputCharacterA"}
+{"/rva":111047,"/size":0,"/vaddr":6442561991,"@id":"RegisterWaitForSingleObject"}
+{"/rva":25320,"/size":0,"/vaddr":6442476264,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

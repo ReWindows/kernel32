@@ -1,15 +1,1 @@
-{"@id":"AllocateUserPhysicalPagesNuma","symbol_ids":["AllocateUserPhysicalPagesNuma"]}
-{"@id":"BackupWriteEx","symbol_ids":["BackupWriteEx"]}
-{"@id":"BaseElevationPostProcessing","symbol_ids":["BaseElevationPostProcessing"]}
-{"@id":"GetFileMUIPath","symbol_ids":["GetFileMUIPath"]}
-{"@id":"GetProductInfo","symbol_ids":["GetProductInfo"]}
-{"@id":"GetShortPathNameA","symbol_ids":["GetShortPathNameA"]}
-{"@id":"GetSystemDefaultLocaleName","symbol_ids":["GetSystemDefaultLocaleName"]}
-{"@id":"IdnToAscii","symbol_ids":["IdnToAscii"]}
-{"@id":"SetFileBandwidthReservation","symbol_ids":["SetFileBandwidthReservation"]}
-{"@id":"sub_00001060","symbol_ids":["sub_00001060"]}
-{"@id":"sub_000201E8","symbol_ids":["sub_000201E8"]}
-{"@id":"sub_0003B03C","symbol_ids":["sub_0003B03C"]}
-{"@id":"sub_0004DB00","symbol_ids":["sub_0004DB00"]}
-{"@id":"sub_000525B8","symbol_ids":["sub_000525B8"]}
-{"@id":"sub_0006DB8C","symbol_ids":["sub_0006DB8C"]}
+{"@id":"__imp_load_GetApplicationRecoveryCallbackWorker","symbol_ids":["__imp_load_GetApplicationRecoveryCallbackWorker"]}

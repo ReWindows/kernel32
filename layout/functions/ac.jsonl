@@ -1,13 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":409584,"/size":6,"@id":"EnumResourceNamesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298176,"/size":191,"@id":"FindFirstFileNameTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411600,"/size":6,"@id":"GetConsoleWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264528,"/size":389,"@id":"GetPrivateProfileStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422976,"/size":7,"@id":"IdnToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435440,"/size":42,"@id":"MapUserPhysicalPagesScatter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424304,"/size":7,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313808,"/size":42,"@id":"SetSearchPathMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255360,"/size":7,"@id":"VirtualQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117216,"/size":197,"@id":"sub_0001C9E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223232,"/size":960,"@id":"sub_00036800"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298500,"/size":335,"@id":"sub_00048E04"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496208,"/size":609,"@id":"sub_00079250"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5800,"/size":18,"@id":"__imp_load_GetPackageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17600,"/size":48,"@id":"_guard_dispatch_icall"}

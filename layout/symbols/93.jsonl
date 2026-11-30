@@ -1,8 +1,5 @@
-{"/rva":702657,"/size":0,"/vaddr":6443153601,"@id":"CreateEnclave"}
-{"/procedure_size":33,"/rva":415504,"/size":33,"/vaddr":6442866448,"@id":"EnumResourceTypesA"}
-{"/rva":318176,"/size":8,"/vaddr":6442769120,"@id":"GetProfileSectionW"}
-{"/rva":727419,"/size":0,"/vaddr":6443178363,"@id":"ReclaimVirtualMemory"}
-{"/rva":409968,"/size":6,"/vaddr":6442860912,"@id":"SetupComm"}
-{"/procedure_size":388,"/rva":334496,"/size":388,"/vaddr":6442785440,"@id":"sub_00051AA0"}
-{"/procedure_size":182,"/rva":365728,"/size":182,"/vaddr":6442816672,"@id":"sub_000594A0"}
-{"/procedure_size":188,"/rva":516288,"/size":188,"/vaddr":6442967232,"@id":"sub_0007E0C0"}
+{"/rva":51903,"/size":0,"/vaddr":6442502847,"@id":"CreateEnclave"}
+{"/rva":85087,"/size":0,"/vaddr":6442536031,"@id":"GetProfileSectionW"}
+{"/rva":109995,"/size":0,"/vaddr":6442560939,"@id":"ReclaimVirtualMemory"}
+{"/rva":125406,"/size":0,"/vaddr":6442576350,"@id":"SetupComm"}
+{"/rva":5728,"/size":18,"/vaddr":6442456672,"@id":"__imp_load_FindPackagesByPackageFamily"}

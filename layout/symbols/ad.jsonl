@@ -1,7 +1,6 @@
-{"/procedure_size":215,"/rva":64848,"/size":215,"/vaddr":6442515792,"@id":"FileTimeToDosDateTime"}
-{"/rva":421968,"/size":7,"/vaddr":6442872912,"@id":"FindNLSString"}
-{"/rva":411584,"/size":6,"/vaddr":6442862528,"@id":"GetConsoleSelectionInfo"}
-{"/rva":736368,"/size":0,"/vaddr":6443187312,"@id":"UnmapViewOfFileEx"}
-{"/procedure_size":75,"/rva":92160,"/size":75,"/vaddr":6442543104,"@id":"sub_00016800"}
-{"/procedure_size":246,"/rva":123328,"/size":246,"/vaddr":6442574272,"@id":"sub_0001E1C0"}
-{"/rva":149544,"/size":108,"/vaddr":6442600488,"@id":"sub_00024828"}
+{"/rva":63060,"/size":0,"/vaddr":6442514004,"@id":"FileTimeToDosDateTime"}
+{"/rva":64974,"/size":0,"/vaddr":6442515918,"@id":"FindNLSString"}
+{"/rva":72523,"/size":0,"/vaddr":6442523467,"@id":"GetConsoleSelectionInfo"}
+{"/rva":10016,"/size":144,"/vaddr":6442460960,"@id":"GetPackageFullName_Forwarder"}
+{"/rva":127997,"/size":0,"/vaddr":6442578941,"@id":"UnmapViewOfFileEx"}
+{"/rva":147656,"/size":0,"/vaddr":6442598600,"@id":"__imp_FindPackagesByPackageFamily"}

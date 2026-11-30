@@ -1,10 +1,7 @@
-{"/rva":487008,"/size":7,"/vaddr":6442937952,"@id":"CloseConsoleHandle"}
-{"/procedure_size":185,"/rva":477584,"/size":185,"/vaddr":6442928528,"@id":"CreateFileTransactedA"}
-{"/procedure_size":29,"/rva":431664,"/size":29,"/vaddr":6442882608,"@id":"CreateUmsCompletionList"}
-{"/rva":461248,"/size":15,"/vaddr":6442912192,"@id":"GlobalAddAtomExA"}
-{"/procedure_size":513,"/rva":390096,"/size":513,"/vaddr":6442841040,"@id":"NtVdm64CreateProcessInternalW"}
-{"/rva":308112,"/size":7,"/vaddr":6442759056,"@id":"SetCurrentDirectoryW"}
-{"/rva":228464,"/size":24,"/vaddr":6442679408,"@id":"lstrcpyA"}
-{"/procedure_size":150,"/rva":123580,"/size":150,"/vaddr":6442574524,"@id":"sub_0001E2BC"}
-{"/procedure_size":233,"/rva":205028,"/size":233,"/vaddr":6442655972,"@id":"sub_000320E4"}
-{"/procedure_size":110,"/rva":520536,"/size":110,"/vaddr":6442971480,"@id":"sub_0007F158"}
+{"/rva":52857,"/size":0,"/vaddr":6442503801,"@id":"CreateFileTransactedA"}
+{"/rva":14416,"/size":0,"/vaddr":6442465360,"@id":"CreateUmsCompletionList"}
+{"/rva":85480,"/size":0,"/vaddr":6442536424,"@id":"GetRuntimeAttestationReport"}
+{"/rva":92466,"/size":0,"/vaddr":6442543410,"@id":"GlobalAddAtomExA"}
+{"/rva":117438,"/size":0,"/vaddr":6442568382,"@id":"SetCurrentDirectoryW"}
+{"/rva":5872,"/size":18,"/vaddr":6442456816,"@id":"__imp_load_GetStagedPackagePathByFullName"}
+{"/rva":135726,"/size":0,"/vaddr":6442586670,"@id":"lstrcpyA"}

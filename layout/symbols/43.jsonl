@@ -1,10 +1,5 @@
-{"/rva":702864,"/size":0,"/vaddr":6443153808,"@id":"CreateFileMappingFromApp"}
-{"/rva":408880,"/size":6,"/vaddr":6442859824,"@id":"GetFileTime"}
-{"/rva":424144,"/size":7,"/vaddr":6442875088,"@id":"RegCopyTreeW"}
-{"/rva":410512,"/size":6,"/vaddr":6442861456,"@id":"ReleasePseudoConsole"}
-{"/rva":228032,"/size":5,"/vaddr":6442678976,"@id":"lstrcmp"}
-{"/procedure_size":49,"/rva":282660,"/size":49,"/vaddr":6442733604,"@id":"sub_00045024"}
-{"/rva":407052,"/size":6,"/vaddr":6442857996,"@id":"sub_0006360C"}
-{"/rva":407136,"/size":6,"/vaddr":6442858080,"@id":"sub_00063660"}
-{"/procedure_size":149,"/rva":538096,"/size":149,"/vaddr":6442989040,"@id":"sub_000835F0"}
-{"/procedure_size":32,"/rva":546847,"/size":32,"/vaddr":6442997791,"@id":"sub_0008581F"}
+{"/rva":52546,"/size":0,"/vaddr":6442503490,"@id":"CreateFileMappingFromApp"}
+{"/rva":76914,"/size":0,"/vaddr":6442527858,"@id":"GetFileTime"}
+{"/rva":111550,"/size":0,"/vaddr":6442562494,"@id":"ReleasePseudoConsole"}
+{"/rva":113358,"/size":0,"/vaddr":6442564302,"@id":"RestoreThreadPreferredUILanguages"}
+{"/rva":135323,"/size":0,"/vaddr":6442586267,"@id":"lstrcmp"}

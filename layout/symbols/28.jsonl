@@ -1,9 +1,4 @@
-{"/procedure_size":151,"/rva":50032,"/size":151,"/vaddr":6442500976,"@id":"CallNamedPipeA"}
-{"/rva":700950,"/size":0,"/vaddr":6443151894,"@id":"CeipIsOptedIn"}
-{"/rva":422400,"/size":7,"/vaddr":6442873344,"@id":"GetFileMUIInfo"}
-{"/rva":282112,"/size":7,"/vaddr":6442733056,"@id":"GetPriorityClass"}
-{"/procedure_size":156,"/rva":150956,"/size":156,"/vaddr":6442601900,"@id":"sub_00024DAC"}
-{"/procedure_size":167,"/rva":218476,"/size":167,"/vaddr":6442669420,"@id":"sub_0003556C"}
-{"/procedure_size":498,"/rva":325004,"/size":498,"/vaddr":6442775948,"@id":"sub_0004F58C"}
-{"/procedure_size":589,"/rva":385056,"/size":589,"/vaddr":6442836000,"@id":"sub_0005E020"}
-{"/rva":412752,"/size":40,"/vaddr":6442863696,"@id":"uaw_wcscpy"}
+{"/rva":47713,"/size":0,"/vaddr":6442498657,"@id":"CallNamedPipeA"}
+{"/rva":48214,"/size":0,"/vaddr":6442499158,"@id":"CeipIsOptedIn"}
+{"/rva":76677,"/size":0,"/vaddr":6442527621,"@id":"GetFileMUIInfo"}
+{"/rva":82449,"/size":0,"/vaddr":6442533393,"@id":"GetPriorityClass"}

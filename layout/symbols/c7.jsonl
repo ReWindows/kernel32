@@ -1,9 +1,8 @@
-{"/rva":407584,"/size":6,"/vaddr":6442858528,"@id":"CloseHandle"}
-{"/rva":324048,"/size":7,"/vaddr":6442774992,"@id":"EnumDateFormatsExEx"}
-{"/rva":721449,"/size":0,"/vaddr":6443172393,"@id":"IsUserCetAvailableInEnvironment"}
-{"/rva":722989,"/size":0,"/vaddr":6443173933,"@id":"LocalFileTimeToLocalSystemTime"}
-{"/procedure_size":406,"/rva":380480,"/size":406,"/vaddr":6442831424,"@id":"RegisterWaitUntilOOBECompleted"}
-{"/rva":415344,"/size":8,"/vaddr":6442866288,"@id":"RegisterWowBaseHandlers"}
-{"/rva":426240,"/size":7,"/vaddr":6442877184,"@id":"WerRegisterAdditionalProcess"}
-{"/procedure_size":66,"/rva":311308,"/size":66,"/vaddr":6442762252,"@id":"sub_0004C00C"}
-{"/procedure_size":459,"/rva":439540,"/size":459,"/vaddr":6442890484,"@id":"sub_0006B4F4"}
+{"/rva":7504,"/size":128,"/vaddr":6442458448,"@id":"AppPolicyGetLifecycleManagement_Forwarder"}
+{"/rva":48955,"/size":0,"/vaddr":6442499899,"@id":"CloseHandle"}
+{"/rva":14832,"/size":208,"/vaddr":6442465776,"@id":"DeleteUmsCompletionList_Forwarder"}
+{"/rva":59961,"/size":0,"/vaddr":6442510905,"@id":"EnumDateFormatsExEx"}
+{"/rva":97234,"/size":0,"/vaddr":6442548178,"@id":"IsUserCetAvailableInEnvironment"}
+{"/rva":101139,"/size":0,"/vaddr":6442552083,"@id":"LocalFileTimeToLocalSystemTime"}
+{"/rva":111247,"/size":0,"/vaddr":6442562191,"@id":"RegisterWaitUntilOOBECompleted"}
+{"/rva":131052,"/size":0,"/vaddr":6442581996,"@id":"WerRegisterAdditionalProcess"}

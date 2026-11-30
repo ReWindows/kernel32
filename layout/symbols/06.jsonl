@@ -1,12 +1,5 @@
-{"/rva":391008,"/size":6,"/vaddr":6442841952,"@id":"CloseProfileUserMapping"}
-{"/rva":411424,"/size":6,"/vaddr":6442862368,"@id":"GetConsoleAliasesLengthW"}
-{"/rva":710286,"/size":0,"/vaddr":6443161230,"@id":"GetConsoleInputExeNameA"}
-{"/rva":422528,"/size":7,"/vaddr":6442873472,"@id":"GetNumaProximityNodeEx"}
-{"/rva":290320,"/size":7,"/vaddr":6442741264,"@id":"GetSystemDefaultLCID"}
-{"/rva":274560,"/size":7,"/vaddr":6442725504,"@id":"SignalObjectAndWait"}
-{"/procedure_size":200,"/rva":488528,"/size":200,"/vaddr":6442939472,"@id":"WriteConsoleInputVDMW"}
-{"/procedure_size":90,"/rva":89744,"/size":90,"/vaddr":6442540688,"@id":"sub_00015E90"}
-{"/procedure_size":208,"/rva":267604,"/size":208,"/vaddr":6442718548,"@id":"sub_00041554"}
-{"/procedure_size":466,"/rva":361540,"/size":466,"/vaddr":6442812484,"@id":"sub_00058444"}
-{"/procedure_size":367,"/rva":438456,"/size":367,"/vaddr":6442889400,"@id":"sub_0006B0B8"}
-{"/procedure_size":242,"/rva":502780,"/size":242,"/vaddr":6442953724,"@id":"sub_0007ABFC"}
+{"/rva":71128,"/size":0,"/vaddr":6442522072,"@id":"GetConsoleAliasesLengthW"}
+{"/rva":9296,"/size":128,"/vaddr":6442460240,"@id":"GetCurrentPackageId_Forwarder"}
+{"/rva":81510,"/size":0,"/vaddr":6442532454,"@id":"GetNumaProximityNodeEx"}
+{"/rva":86449,"/size":0,"/vaddr":6442537393,"@id":"GetSystemDefaultLCID"}
+{"/rva":125464,"/size":0,"/vaddr":6442576408,"@id":"SignalObjectAndWait"}

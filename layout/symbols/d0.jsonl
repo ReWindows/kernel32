@@ -1,8 +1,6 @@
-{"/procedure_size":42,"/rva":415168,"/size":42,"/vaddr":6442866112,"@id":"AddSecureMemoryCacheCallback"}
-{"/procedure_size":29,"/rva":431712,"/size":29,"/vaddr":6442882656,"@id":"ExecuteUmsThread"}
-{"/rva":407920,"/size":6,"/vaddr":6442858864,"@id":"OpenSemaphoreW"}
-{"/rva":724499,"/size":0,"/vaddr":6443175443,"@id":"OpenStateExplicit"}
-{"/rva":228432,"/size":7,"/vaddr":6442679376,"@id":"QueryUnbiasedInterruptTime"}
-{"/procedure_size":169,"/rva":162132,"/size":169,"/vaddr":6442613076,"@id":"sub_00027954"}
-{"/rva":407292,"/size":6,"/vaddr":6442858236,"@id":"sub_000636FC"}
-{"/procedure_size":168,"/rva":534524,"/size":168,"/vaddr":6442985468,"@id":"sub_000827FC"}
+{"/rva":15696,"/size":0,"/vaddr":6442466640,"@id":"ExecuteUmsThread"}
+{"/rva":104372,"/size":0,"/vaddr":6442555316,"@id":"OpenSemaphoreW"}
+{"/rva":104434,"/size":0,"/vaddr":6442555378,"@id":"OpenStateExplicit"}
+{"/rva":11536,"/size":144,"/vaddr":6442462480,"@id":"PackageFullNameFromId_Forwarder"}
+{"/rva":108493,"/size":0,"/vaddr":6442559437,"@id":"QueryUnbiasedInterruptTime"}
+{"/rva":147568,"/size":0,"/vaddr":6442598512,"@id":"__imp_GetPackageInfo"}

@@ -1,7 +1,6 @@
-{"/rva":410144,"/size":6,"/vaddr":6442861088,"@id":"CreateFiberEx"}
-{"/procedure_size":52,"/rva":63616,"/size":52,"/vaddr":6442514560,"@id":"DeactivateActCtxWorker"}
-{"/rva":410624,"/size":6,"/vaddr":6442861568,"@id":"FillConsoleOutputAttribute"}
-{"/rva":422032,"/size":7,"/vaddr":6442872976,"@id":"FreeUserPhysicalPages"}
-{"/procedure_size":140,"/rva":124512,"/size":140,"/vaddr":6442575456,"@id":"QuirkIsEnabledForPackage4Worker"}
-{"/rva":728947,"/size":0,"/vaddr":6443179891,"@id":"RemoveDllDirectory"}
-{"/procedure_size":73,"/rva":498396,"/size":73,"/vaddr":6442949340,"@id":"sub_00079ADC"}
+{"/rva":52244,"/size":0,"/vaddr":6442503188,"@id":"CreateFiberEx"}
+{"/rva":63298,"/size":0,"/vaddr":6442514242,"@id":"FillConsoleOutputAttribute"}
+{"/rva":67788,"/size":0,"/vaddr":6442518732,"@id":"FreeUserPhysicalPages"}
+{"/rva":112283,"/size":0,"/vaddr":6442563227,"@id":"RemoveDllDirectory"}
+{"/rva":13760,"/size":112,"/vaddr":6442464704,"@id":"WerpNotifyLoadStringResourceWorker_Forwarder"}
+{"/rva":5764,"/size":18,"/vaddr":6442456708,"@id":"__imp_load_PackageNameAndPublisherIdFromFamilyName"}

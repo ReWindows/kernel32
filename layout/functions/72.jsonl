@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":420624,"/size":7,"@id":"CheckTokenCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408480,"/size":6,"@id":"FindFirstFileExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52480,"/size":1578,"@id":"GetLongPathNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426624,"/size":132,"@id":"Toolhelp32ReadProcessMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252304,"/size":7,"@id":"lstrlen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149660,"/size":323,"@id":"sub_0002489C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251712,"/size":69,"@id":"sub_0003D740"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333112,"/size":404,"@id":"sub_00051538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6700,"/size":20,"@id":"__imp_load_EndUpdateResourceA"}

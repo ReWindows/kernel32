@@ -1,8 +1,6 @@
-{"/procedure_size":196,"/rva":485424,"/size":196,"/vaddr":6442936368,"@id":"GetFullPathNameTransactedW"}
-{"/rva":409008,"/size":6,"/vaddr":6442859952,"@id":"GetTempFileNameW"}
-{"/rva":282064,"/size":8,"/vaddr":6442733008,"@id":"RegisterWaitForInputIdle"}
-{"/procedure_size":886,"/rva":348832,"/size":886,"/vaddr":6442799776,"@id":"SetLocalPrimaryComputerNameW"}
-{"/rva":408016,"/size":6,"/vaddr":6442858960,"@id":"SetWaitableTimer"}
-{"/procedure_size":273,"/rva":141792,"/size":273,"/vaddr":6442592736,"@id":"sub_000229E0"}
-{"/procedure_size":519,"/rva":275812,"/size":519,"/vaddr":6442726756,"@id":"sub_00043564"}
-{"/procedure_size":174,"/rva":536812,"/size":174,"/vaddr":6442987756,"@id":"sub_000830EC"}
+{"/rva":77718,"/size":0,"/vaddr":6442528662,"@id":"GetFullPathNameTransactedW"}
+{"/rva":88291,"/size":0,"/vaddr":6442539235,"@id":"GetTempFileNameW"}
+{"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsWerUnregisterRuntimeExceptionModuleWorkerPresent"}
+{"/rva":110954,"/size":0,"/vaddr":6442561898,"@id":"RegisterWaitForInputIdle"}
+{"/rva":120105,"/size":0,"/vaddr":6442571049,"@id":"SetLocalPrimaryComputerNameW"}
+{"/rva":125209,"/size":0,"/vaddr":6442576153,"@id":"SetWaitableTimer"}

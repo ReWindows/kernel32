@@ -1,6 +1,5 @@
-{"/rva":410272,"/size":6,"/vaddr":6442861216,"@id":"AllocConsoleWithOptions"}
-{"/procedure_size":343,"/rva":306416,"/size":343,"/vaddr":6442757360,"@id":"FindNextVolumeA"}
-{"/rva":408784,"/size":6,"/vaddr":6442859728,"@id":"GetFileAttributesExA"}
-{"/procedure_size":285,"/rva":222464,"/size":285,"/vaddr":6442673408,"@id":"Process32First"}
-{"/procedure_size":87,"/rva":93064,"/size":87,"/vaddr":6442544008,"@id":"sub_00016B88"}
-{"/procedure_size":207,"/rva":383952,"/size":207,"/vaddr":6442834896,"@id":"sub_0005DBD0"}
+{"/rva":46485,"/size":0,"/vaddr":6442497429,"@id":"AllocConsoleWithOptions"}
+{"/rva":65426,"/size":0,"/vaddr":6442516370,"@id":"FindNextVolumeA"}
+{"/rva":76032,"/size":0,"/vaddr":6442526976,"@id":"GetFileAttributesExA"}
+{"/rva":105655,"/size":0,"/vaddr":6442556599,"@id":"Process32First"}
+{"/rva":25280,"/size":0,"/vaddr":6442476224,"@id":"__imp_GetSystemTimeAsFileTime"}

@@ -1,10 +1,4 @@
-{"/procedure_size":63,"/rva":63952,"/size":63,"/vaddr":6442514896,"@id":"ActivateActCtxWorker"}
-{"/rva":696733,"/size":0,"/vaddr":6443147677,"@id":"AddVectoredContinueHandler"}
-{"/rva":421392,"/size":7,"/vaddr":6442872336,"@id":"EnableProcessOptionalXStateFeatures"}
-{"/rva":422336,"/size":7,"/vaddr":6442873280,"@id":"GetEraNameCountedString"}
-{"/rva":734324,"/size":0,"/vaddr":6443185268,"@id":"SetThreadpoolTimerEx"}
-{"/rva":308272,"/size":7,"/vaddr":6442759216,"@id":"lstrcpynW"}
-{"/procedure_size":153,"/rva":140648,"/size":153,"/vaddr":6442591592,"@id":"sub_00022568"}
-{"/procedure_size":393,"/rva":447568,"/size":393,"/vaddr":6442898512,"@id":"sub_0006D450"}
-{"/procedure_size":152,"/rva":454592,"/size":152,"/vaddr":6442905536,"@id":"sub_0006EFC0"}
-{"/procedure_size":105,"/rva":519188,"/size":105,"/vaddr":6442970132,"@id":"sub_0007EC14"}
+{"/rva":46247,"/size":0,"/vaddr":6442497191,"@id":"AddVectoredContinueHandler"}
+{"/rva":58996,"/size":0,"/vaddr":6442509940,"@id":"EnableProcessOptionalXStateFeatures"}
+{"/rva":124356,"/size":0,"/vaddr":6442575300,"@id":"SetThreadpoolTimerEx"}
+{"/rva":135958,"/size":0,"/vaddr":6442586902,"@id":"lstrcpynW"}

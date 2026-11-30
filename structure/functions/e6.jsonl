@@ -1,11 +1,2 @@
-{"@id":"CreateSymbolicLinkTransactedA","symbol_ids":["CreateSymbolicLinkTransactedA"]}
-{"@id":"CreateSymbolicLinkTransactedW","symbol_ids":["CreateSymbolicLinkTransactedW"]}
-{"@id":"GetConsoleFontSize","symbol_ids":["GetConsoleFontSize"]}
-{"@id":"GetDevicePowerState","symbol_ids":["GetDevicePowerState"]}
-{"@id":"LZInit","symbol_ids":["LZInit"]}
-{"@id":"VirtualAllocEx","symbol_ids":["VirtualAllocEx"]}
-{"@id":"sub_000177B8","symbol_ids":["sub_000177B8"]}
-{"@id":"sub_00043774","symbol_ids":["sub_00043774"]}
-{"@id":"sub_0005A8F0","symbol_ids":["sub_0005A8F0"]}
-{"@id":"sub_000785A8","symbol_ids":["sub_000785A8"]}
-{"@id":"sub_0007F8EC","symbol_ids":["sub_0007F8EC"]}
+{"@id":"GetCurrentPackageId","symbol_ids":["GetCurrentPackageId","GetCurrentPackageId_Forwarder"]}
+{"@id":"__imp_load_WerRegisterFileWorker","symbol_ids":["__imp_load_WerRegisterFileWorker"]}

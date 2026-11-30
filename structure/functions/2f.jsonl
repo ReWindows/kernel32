@@ -1,13 +1,1 @@
-{"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW"]}
-{"@id":"GetCurrentActCtxWorker","symbol_ids":["GetCurrentActCtxWorker"]}
-{"@id":"GetNamedPipeServerSessionId","symbol_ids":["GetNamedPipeServerSessionId"]}
-{"@id":"HeapFree","symbol_ids":["HeapFree"]}
-{"@id":"SetFileShortNameA","symbol_ids":["SetFileShortNameA"]}
-{"@id":"WerRegisterFile","symbol_ids":["WerRegisterFile"]}
-{"@id":"sub_0001E358","symbol_ids":["sub_0001E358"]}
-{"@id":"sub_0002FF60","symbol_ids":["sub_0002FF60"]}
-{"@id":"sub_00038538","symbol_ids":["sub_00038538"]}
-{"@id":"sub_0005F70C","symbol_ids":["sub_0005F70C"]}
-{"@id":"sub_00065900","symbol_ids":["sub_00065900"]}
-{"@id":"sub_000697B4","symbol_ids":["sub_000697B4"]}
-{"@id":"sub_0006F360","symbol_ids":["sub_0006F360"]}
+{"@id":"GetPackageId","symbol_ids":["GetPackageId","GetPackageId_Forwarder"]}

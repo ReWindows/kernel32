@@ -1,9 +1,3 @@
-{"@id":"ReleasePackageVirtualizationContext","symbol_ids":["ReleasePackageVirtualizationContext"]}
-{"@id":"VDMOperationStarted","symbol_ids":["VDMOperationStarted"]}
-{"@id":"WriteFileEx","symbol_ids":["WriteFileEx"]}
-{"@id":"sub_0001E9E8","symbol_ids":["sub_0001E9E8"]}
-{"@id":"sub_00036204","symbol_ids":["sub_00036204"]}
-{"@id":"sub_0005B674","symbol_ids":["sub_0005B674"]}
-{"@id":"sub_0006CDCC","symbol_ids":["sub_0006CDCC"]}
-{"@id":"sub_00081220","symbol_ids":["sub_00081220"]}
-{"@id":"sub_00085124","symbol_ids":["sub_00085124"]}
+{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
+{"@id":"__imp_load_AppPolicyGetShowDeveloperDiagnostic","symbol_ids":["__imp_load_AppPolicyGetShowDeveloperDiagnostic"]}
+{"@id":"__imp_load_GetPackagePath","symbol_ids":["__imp_load_GetPackagePath"]}

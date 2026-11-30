@@ -1,8 +1,3 @@
-{"/rva":418896,"/size":7,"/vaddr":6442869840,"@id":"BasepReleasePackagedAppInfo"}
-{"/rva":288544,"/size":7,"/vaddr":6442739488,"@id":"CreateIoCompletionPort"}
-{"/rva":409552,"/size":6,"/vaddr":6442860496,"@id":"DeleteTimerQueue"}
-{"/rva":424240,"/size":7,"/vaddr":6442875184,"@id":"RegDeleteKeyExW"}
-{"/procedure_size":213,"/rva":128232,"/size":213,"/vaddr":6442579176,"@id":"sub_0001F4E8"}
-{"/procedure_size":197,"/rva":312736,"/size":197,"/vaddr":6442763680,"@id":"sub_0004C5A0"}
-{"/procedure_size":158,"/rva":464500,"/size":158,"/vaddr":6442915444,"@id":"sub_00071674"}
-{"/procedure_size":65,"/rva":502708,"/size":65,"/vaddr":6442953652,"@id":"sub_0007ABB4"}
+{"/rva":53292,"/size":0,"/vaddr":6442504236,"@id":"CreateIoCompletionPort"}
+{"/rva":57691,"/size":0,"/vaddr":6442508635,"@id":"DeleteTimerQueue"}
+{"/rva":5782,"/size":18,"/vaddr":6442456726,"@id":"__imp_load_PackageIdFromFullName"}

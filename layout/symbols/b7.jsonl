@@ -1,7 +1,7 @@
-{"/procedure_size":95,"/rva":274880,"/size":95,"/vaddr":6442725824,"@id":"CreateProcessW"}
-{"/rva":422368,"/size":7,"/vaddr":6442873312,"@id":"GetFileInformationByName"}
-{"/rva":277760,"/size":7,"/vaddr":6442728704,"@id":"QueryFullProcessImageNameW"}
-{"/rva":425968,"/size":7,"/vaddr":6442876912,"@id":"SetSystemTime"}
-{"/procedure_size":390,"/rva":73800,"/size":390,"/vaddr":6442524744,"@id":"sub_00012048"}
-{"/procedure_size":655,"/rva":129496,"/size":655,"/vaddr":6442580440,"@id":"sub_0001F9D8"}
-{"/rva":374820,"/size":12,"/vaddr":6442825764,"@id":"sub_0005B824"}
+{"/rva":26992,"/size":0,"/vaddr":6442477936,"@id":"??_C@_0BI@OFOMFECC@CreateUmsCompletionList@"}
+{"/rva":54391,"/size":0,"/vaddr":6442505335,"@id":"CreateProcessW"}
+{"/rva":76609,"/size":0,"/vaddr":6442527553,"@id":"GetFileInformationByName"}
+{"/rva":107336,"/size":0,"/vaddr":6442558280,"@id":"QueryFullProcessImageNameW"}
+{"/rva":122233,"/size":0,"/vaddr":6442573177,"@id":"SetSystemTime"}
+{"/rva":139368,"/size":0,"/vaddr":6442590312,"@id":"__dllonexit_data"}
+{"/rva":5854,"/size":18,"/vaddr":6442456798,"@id":"__imp_load_GetApplicationUserModelId"}

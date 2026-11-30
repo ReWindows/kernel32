@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":228304,"/size":7,"@id":"CompareStringOrdinal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326304,"/size":7,"@id":"GetEnabledXStateFeatures"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423648,"/size":7,"@id":"NotifyMountMgr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433328,"/size":53,"@id":"PrepareTape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424208,"/size":7,"@id":"RegDeleteKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488208,"/size":5,"@id":"SetConsolePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425616,"/size":7,"@id":"SetDynamicTimeZoneInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100520,"/size":159,"@id":"sub_000188A8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116972,"/size":238,"@id":"sub_0001C8EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131368,"/size":185,"@id":"sub_00020128"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193200,"/size":203,"@id":"sub_0002F2B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389500,"/size":582,"@id":"sub_0005F17C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552976,"/size":5,"@id":"sub_00087010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15904,"/size":208,"@id":"GetCurrentUmsThread"}

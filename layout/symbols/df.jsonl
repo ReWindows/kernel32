@@ -1,12 +1,5 @@
-{"/rva":700512,"/size":0,"/vaddr":6443151456,"@id":"BuildIoRingRegisterFileHandles"}
-{"/rva":314096,"/size":7,"/vaddr":6442765040,"@id":"GetThreadErrorMode"}
-{"/procedure_size":285,"/rva":118608,"/size":285,"/vaddr":6442569552,"@id":"Process32Next"}
-{"/rva":423728,"/size":7,"/vaddr":6442874672,"@id":"PssDuplicateSnapshot"}
-{"/rva":410464,"/size":6,"/vaddr":6442861408,"@id":"ReadConsoleInputA"}
-{"/rva":411120,"/size":6,"/vaddr":6442862064,"@id":"WriteConsoleInputA"}
-{"/procedure_size":186,"/rva":131176,"/size":186,"/vaddr":6442582120,"@id":"sub_00020068"}
-{"/procedure_size":73,"/rva":274208,"/size":73,"/vaddr":6442725152,"@id":"sub_00042F20"}
-{"/procedure_size":108,"/rva":341056,"/size":108,"/vaddr":6442792000,"@id":"sub_00053440"}
-{"/procedure_size":1092,"/rva":344520,"/size":1092,"/vaddr":6442795464,"@id":"sub_000541C8"}
-{"/procedure_size":29,"/rva":543256,"/size":29,"/vaddr":6442994200,"@id":"sub_00084A18"}
-{"/procedure_size":34,"/rva":545866,"/size":34,"/vaddr":6442996810,"@id":"sub_0008544A"}
+{"/rva":88819,"/size":0,"/vaddr":6442539763,"@id":"GetThreadErrorMode"}
+{"/rva":105787,"/size":0,"/vaddr":6442556731,"@id":"Process32Next"}
+{"/rva":106080,"/size":0,"/vaddr":6442557024,"@id":"PssDuplicateSnapshot"}
+{"/rva":109034,"/size":0,"/vaddr":6442559978,"@id":"ReadConsoleInputA"}
+{"/rva":133395,"/size":0,"/vaddr":6442584339,"@id":"WriteConsoleInputA"}

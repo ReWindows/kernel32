@@ -1,10 +1,5 @@
-{"/rva":435072,"/size":5,"/vaddr":6442886016,"@id":"ApplicationRecoveryFinished"}
-{"/rva":288576,"/size":7,"/vaddr":6442739520,"@id":"GetUserDefaultLocaleName"}
-{"/procedure_size":239,"/rva":248544,"/size":239,"/vaddr":6442699488,"@id":"GlobalMemoryStatus"}
-{"/rva":719338,"/size":0,"/vaddr":6443170282,"@id":"HeapAlloc"}
-{"/rva":719780,"/size":0,"/vaddr":6443170724,"@id":"InitOnceExecuteOnce"}
-{"/rva":423328,"/size":7,"/vaddr":6442874272,"@id":"K32InitializeProcessForWsWatch"}
-{"/procedure_size":221,"/rva":91696,"/size":221,"/vaddr":6442542640,"@id":"sub_00016630"}
-{"/procedure_size":300,"/rva":464192,"/size":300,"/vaddr":6442915136,"@id":"sub_00071540"}
-{"/procedure_size":334,"/rva":505204,"/size":334,"/vaddr":6442956148,"@id":"sub_0007B574"}
-{"/procedure_size":51,"/rva":545297,"/size":51,"/vaddr":6442996241,"@id":"sub_00085211"}
+{"/rva":90872,"/size":0,"/vaddr":6442541816,"@id":"GetUserDefaultLocaleName"}
+{"/rva":93257,"/size":0,"/vaddr":6442544201,"@id":"GlobalMemoryStatus"}
+{"/rva":93821,"/size":0,"/vaddr":6442544765,"@id":"HeapAlloc"}
+{"/rva":94785,"/size":0,"/vaddr":6442545729,"@id":"InitOnceExecuteOnce"}
+{"/rva":99714,"/size":0,"/vaddr":6442550658,"@id":"K32InitializeProcessForWsWatch"}

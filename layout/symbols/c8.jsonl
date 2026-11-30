@@ -1,9 +1,4 @@
-{"/procedure_size":114,"/rva":56816,"/size":114,"/vaddr":6442507760,"@id":"OpenMutexA"}
-{"/rva":407904,"/size":6,"/vaddr":6442858848,"@id":"OpenMutexW"}
-{"/procedure_size":1156,"/rva":373120,"/size":1156,"/vaddr":6442824064,"@id":"PrivMoveFileIdentityW"}
-{"/rva":424368,"/size":7,"/vaddr":6442875312,"@id":"RegDeleteValueW"}
-{"/rva":411104,"/size":6,"/vaddr":6442862048,"@id":"SetConsoleWindowInfo"}
-{"/procedure_size":1618,"/rva":71760,"/size":1618,"/vaddr":6442522704,"@id":"sub_00011850"}
-{"/procedure_size":274,"/rva":335504,"/size":274,"/vaddr":6442786448,"@id":"sub_00051E90"}
-{"/procedure_size":138,"/rva":361208,"/size":138,"/vaddr":6442812152,"@id":"sub_000582F8"}
-{"/procedure_size":932,"/rva":530448,"/size":932,"/vaddr":6442981392,"@id":"sub_00081810"}
+{"/rva":103950,"/size":0,"/vaddr":6442554894,"@id":"OpenMutexA"}
+{"/rva":104006,"/size":0,"/vaddr":6442554950,"@id":"OpenMutexW"}
+{"/rva":110182,"/size":0,"/vaddr":6442561126,"@id":"RegDeleteValueW"}
+{"/rva":117117,"/size":0,"/vaddr":6442568061,"@id":"SetConsoleWindowInfo"}

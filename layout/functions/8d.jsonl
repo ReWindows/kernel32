@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":461200,"/size":31,"@id":"GetAtomNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65568,"/size":15,"@id":"GlobalAddAtomW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431168,"/size":118,"@id":"RegisterWowExec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306080,"/size":103,"@id":"WritePrivateProfileStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261424,"/size":7,"@id":"lstrcmpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181828,"/size":4811,"@id":"sub_0002C644"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249444,"/size":286,"@id":"sub_0003CE64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261692,"/size":158,"@id":"sub_0003FE3C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268268,"/size":62,"@id":"sub_000417EC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534416,"/size":100,"@id":"sub_00082790"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543396,"/size":133,"@id":"sub_00084AA4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":144,"@id":"GetPackageFamilyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":16,"@id":"_encoded_null"}

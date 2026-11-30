@@ -1,14 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196320,"/size":122,"@id":"CmdBatNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409696,"/size":6,"@id":"GetCalendarInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409840,"/size":6,"@id":"GetCommState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254112,"/size":179,"@id":"GetMaximumProcessorCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368352,"/size":7,"@id":"GetProcessVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288480,"/size":7,"@id":"GetSystemDefaultLangID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302640,"/size":7,"@id":"HeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405600,"/size":191,"@id":"LZClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407040,"/size":6,"@id":"RtlMoveMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409488,"/size":6,"@id":"UnlockFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96380,"/size":560,"@id":"sub_0001787C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114616,"/size":333,"@id":"sub_0001BFB8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287328,"/size":14,"@id":"sub_00046260"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403220,"/size":100,"@id":"sub_00062714"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":160,"@id":"FormatApplicationUserModelId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10624,"/size":160,"@id":"GetPackagePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":16,"@id":"LZClose"}
