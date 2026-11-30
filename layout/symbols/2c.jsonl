@@ -17,7 +17,7 @@
 {"/rva":233392,"/size":0,"/vaddr":6442684336,"@id":"GetUILanguageInfo"}
 {"/rva":233904,"/size":0,"/vaddr":6442684848,"@id":"IsValidNLSVersion"}
 {"/rva":315568,"/size":80,"/vaddr":6442766512,"@id":"IsValidUmAlQuraDay"}
-{"/rva":663603,"/size":0,"/vaddr":6443114547,"@id":"IsWow64GuestMachineSupported"}
+{"/rva":663587,"/size":0,"/vaddr":6443114531,"@id":"IsWow64GuestMachineSupported"}
 {"/rva":235072,"/size":0,"/vaddr":6442686016,"@id":"PssWalkMarkerCreate"}
 {"/rva":144816,"/size":16,"/vaddr":6442595760,"@id":"RemoveDirectoryA"}
 {"/rva":500096,"/size":960,"/vaddr":6442951040,"@id":"SdbpCheckMatchingRegistryValue"}
@@ -26,11 +26,11 @@
 {"/rva":98016,"/size":48,"/vaddr":6442548960,"@id":"TermsrvOpenRegEntry"}
 {"/rva":368968,"/size":192,"/vaddr":6442819912,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":239376,"/size":0,"/vaddr":6442690320,"@id":"WriteProcessMemory"}
-{"/rva":683284,"/size":0,"/vaddr":6443134228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-1"}
-{"/rva":682264,"/size":0,"/vaddr":6443133208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":683268,"/size":0,"/vaddr":6443134212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-1"}
+{"/rva":682248,"/size":0,"/vaddr":6443133192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":524048,"/size":0,"/vaddr":6442974992,"@id":"__imp_GetConsoleOriginalTitleA"}
 {"/rva":525736,"/size":0,"/vaddr":6442976680,"@id":"__imp_HeapCreate"}
 {"/rva":533240,"/size":0,"/vaddr":6442984184,"@id":"__imp_LdrDisableThreadCalloutsForDll"}
 {"/rva":527784,"/size":0,"/vaddr":6442978728,"@id":"__imp_SuspendThread"}
-{"/rva":595112,"/size":0,"/vaddr":6443046056,"@id":"__real@40701ccccccccccd"}
+{"/rva":595104,"/size":0,"/vaddr":6443046048,"@id":"__real@40701ccccccccccd"}
 {"/rva":525880,"/size":0,"/vaddr":6442976824,"@id":"api-ms-win-core-io-l1-1-1_NULL_THUNK_DATA"}

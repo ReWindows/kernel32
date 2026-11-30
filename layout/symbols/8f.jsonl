@@ -6,7 +6,7 @@
 {"/rva":114352,"/size":0,"/vaddr":6442565296,"@id":"FindActCtxSectionGuid"}
 {"/rva":299232,"/size":224,"/vaddr":6442750176,"@id":"GetCPInfoExA"}
 {"/rva":145328,"/size":16,"/vaddr":6442596272,"@id":"GetCommProperties"}
-{"/rva":653487,"/size":0,"/vaddr":6443104431,"@id":"GetCurrentProcessorNumber"}
+{"/rva":653471,"/size":0,"/vaddr":6443104415,"@id":"GetCurrentProcessorNumber"}
 {"/rva":134016,"/size":32,"/vaddr":6442584960,"@id":"GetLogicalProcessorInformationStub"}
 {"/procedure_size":94,"/rva":151754,"/size":94,"/vaddr":6442602698,"@id":"GetLongPathNameW$fin$0"}
 {"/rva":228512,"/size":16,"/vaddr":6442679456,"@id":"IsBadHugeWritePtr"}
@@ -25,7 +25,7 @@
 {"/rva":532664,"/size":0,"/vaddr":6442983608,"@id":"__imp_NtQuerySystemInformationEx"}
 {"/rva":527864,"/size":0,"/vaddr":6442978808,"@id":"__imp_QueueUserAPC"}
 {"/rva":533432,"/size":0,"/vaddr":6442984376,"@id":"__imp_wcscmp"}
-{"/rva":594640,"/size":0,"/vaddr":6443045584,"@id":"__real@4039000000000000"}
-{"/rva":594696,"/size":0,"/vaddr":6443045640,"@id":"__real@4043000000000000"}
+{"/rva":594632,"/size":0,"/vaddr":6443045576,"@id":"__real@4039000000000000"}
+{"/rva":594688,"/size":0,"/vaddr":6443045632,"@id":"__real@4043000000000000"}
 {"/rva":147462,"/size":0,"/vaddr":6442598406,"@id":"__tailMerge_ext_ms_win_packagevirtualizationcontext_l1_1_0_dll"}
 {"/rva":260872,"/size":44,"/vaddr":6442711816,"@id":"_tlgKeywordOn"}

@@ -10,9 +10,9 @@
 {"/rva":236544,"/size":144,"/vaddr":6442687488,"@id":"RegQueryInfoKeyAStub"}
 {"/rva":470416,"/size":120,"/vaddr":6442921360,"@id":"RtlStringCbCopyNW"}
 {"/procedure_size":32,"/rva":153327,"/size":32,"/vaddr":6442604271,"@id":"ThpCreateRawSnap$filt$0"}
-{"/rva":682424,"/size":0,"/vaddr":6443133368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":682408,"/size":0,"/vaddr":6443133352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":523608,"/size":0,"/vaddr":6442974552,"@id":"__imp_GetNumberOfConsoleInputEvents"}
 {"/rva":531664,"/size":0,"/vaddr":6442982608,"@id":"__imp_LdrAddRefDll"}
 {"/rva":529904,"/size":0,"/vaddr":6442980848,"@id":"__imp_SetDynamicTimeZoneInformation"}
-{"/rva":594936,"/size":0,"/vaddr":6443045880,"@id":"__real@4062f8ac083126e9"}
+{"/rva":594928,"/size":0,"/vaddr":6443045872,"@id":"__real@4062f8ac083126e9"}
 {"/rva":149375,"/size":12,"/vaddr":6442600319,"@id":"memset"}

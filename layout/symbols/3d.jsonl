@@ -7,8 +7,8 @@
 {"/rva":107728,"/size":0,"/vaddr":6442558672,"@id":"PostQueuedCompletionStatus"}
 {"/rva":92016,"/size":32,"/vaddr":6442542960,"@id":"SetLastErrorStub"}
 {"/rva":130160,"/size":32,"/vaddr":6442581104,"@id":"WerRegisterRuntimeExceptionModuleStub"}
-{"/rva":682444,"/size":0,"/vaddr":6443133388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":682428,"/size":0,"/vaddr":6443133372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":529416,"/size":0,"/vaddr":6442980360,"@id":"__imp_CreateSemaphoreW"}
 {"/rva":529888,"/size":0,"/vaddr":6442980832,"@id":"__imp_GetDynamicTimeZoneInformation"}
 {"/rva":525400,"/size":0,"/vaddr":6442976344,"@id":"__imp_GetTempPathA"}
-{"/rva":595968,"/size":0,"/vaddr":6443046912,"@id":"__xmm@bf060a1c525fe3033f911c104e4e3915"}
+{"/rva":595952,"/size":0,"/vaddr":6443046896,"@id":"__xmm@bf060a1c525fe3033f911c104e4e3915"}

@@ -3,9 +3,9 @@
 {"/rva":549360,"/size":0,"/vaddr":6443000304,"@id":"??_C@_1BM@ICJKBJCJ@?$AAJ?$AAR?$AA?4?$AAI?$AAn?$AAn?$AAo?$AA?4?$AAS?$AAe?$AAt?$AAu?$AAp@"}
 {"/rva":582520,"/size":0,"/vaddr":6443033464,"@id":"??_C@_1DE@HIDLCMCE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":132672,"/size":16,"/vaddr":6442583616,"@id":"?get_FirstDayInThisMonth@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":640744,"/size":0,"/vaddr":6443091688,"@id":"AppPolicyGetWindowingModel"}
+{"/rva":640728,"/size":0,"/vaddr":6443091672,"@id":"AppPolicyGetWindowingModel"}
 {"/rva":432664,"/size":684,"/vaddr":6442883608,"@id":"BasepSxsCreateResourceStreamFromFileHandle"}
-{"/rva":659955,"/size":0,"/vaddr":6443110899,"@id":"GetThreadSelectedCpuSetMasks"}
+{"/rva":659939,"/size":0,"/vaddr":6443110883,"@id":"GetThreadSelectedCpuSetMasks"}
 {"/rva":222384,"/size":32,"/vaddr":6442673328,"@id":"GlobalFix"}
 {"/rva":555360,"/size":0,"/vaddr":6443006304,"@id":"MS_Windows_UAC_Provider"}
 {"/rva":236864,"/size":32,"/vaddr":6442687808,"@id":"RegQueryValueExWStub"}
@@ -15,5 +15,5 @@
 {"/rva":553504,"/size":0,"/vaddr":6443004448,"@id":"_TraceLoggingMetadata"}
 {"/rva":532704,"/size":0,"/vaddr":6442983648,"@id":"__imp_RtlFreeHandle"}
 {"/rva":531552,"/size":0,"/vaddr":6442982496,"@id":"__imp_RtlSetSearchPathMode"}
-{"/rva":594872,"/size":0,"/vaddr":6443045816,"@id":"__real@405dc4395810624e"}
+{"/rva":594864,"/size":0,"/vaddr":6443045808,"@id":"__real@405dc4395810624e"}
 {"/procedure_size":32,"/rva":216588,"/size":32,"/vaddr":6442667532,"@id":"uaw_lstrlenW$filt$0"}

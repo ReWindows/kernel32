@@ -5,7 +5,7 @@
 {"/rva":551240,"/size":0,"/vaddr":6443002184,"@id":"??_C@_1BA@BDEHBEPI@?$AA?4?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg@"}
 {"/rva":329372,"/size":240,"/vaddr":6442780316,"@id":"?Nutation@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
 {"/rva":132688,"/size":16,"/vaddr":6442583632,"@id":"?get_FirstEra@YearMonthCalendar@Calendars@Globalization@Windows@@UEBAHXZ"}
-{"/rva":640330,"/size":0,"/vaddr":6443091274,"@id":"AppPolicyGetLifecycleManagement"}
+{"/rva":640314,"/size":0,"/vaddr":6443091258,"@id":"AppPolicyGetLifecycleManagement"}
 {"/procedure_size":88,"/rva":264532,"/size":88,"/vaddr":6442715476,"@id":"ConvertParity"}
 {"/rva":145664,"/size":16,"/vaddr":6442596608,"@id":"DeleteFiber"}
 {"/rva":426704,"/size":176,"/vaddr":6442877648,"@id":"GetConsoleFontInfo"}
@@ -15,7 +15,7 @@
 {"/rva":132304,"/size":0,"/vaddr":6442583248,"@id":"RtlAddFunctionTable"}
 {"/rva":516576,"/size":0,"/vaddr":6442967520,"@id":"SbSupportedOsList"}
 {"/rva":505584,"/size":804,"/vaddr":6442956528,"@id":"SdbpGetRegistryMatchingAttributes"}
-{"/rva":682644,"/size":0,"/vaddr":6443133588,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
+{"/rva":682628,"/size":0,"/vaddr":6443133572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-0"}
 {"/rva":526712,"/size":0,"/vaddr":6442977656,"@id":"__imp_EnumCalendarInfoExW"}
 {"/rva":526912,"/size":0,"/vaddr":6442977856,"@id":"__imp_GetSystemFileCacheSize"}
 {"/rva":527272,"/size":0,"/vaddr":6442978216,"@id":"__imp_IsNormalizedString"}

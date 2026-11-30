@@ -11,6 +11,6 @@
 {"/rva":235584,"/size":32,"/vaddr":6442686528,"@id":"ReadDirectoryChangesExWStub"}
 {"/rva":235712,"/size":32,"/vaddr":6442686656,"@id":"RegDeleteKeyExAStub"}
 {"/rva":143696,"/size":16,"/vaddr":6442594640,"@id":"WaitForSingleObject"}
-{"/rva":683224,"/size":0,"/vaddr":6443134168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":683208,"/size":0,"/vaddr":6443134152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":524992,"/size":0,"/vaddr":6442975936,"@id":"__imp_FileTimeToLocalFileTime"}
 {"/rva":532216,"/size":0,"/vaddr":6442983160,"@id":"__imp_NtQueryEaFile"}

@@ -8,7 +8,7 @@
 {"/rva":231824,"/size":32,"/vaddr":6442682768,"@id":"EnumSystemLocalesAStub"}
 {"/rva":31792,"/size":32,"/vaddr":6442482736,"@id":"GlobalAddAtomExW"}
 {"/rva":126752,"/size":192,"/vaddr":6442577696,"@id":"GlobalHandle"}
-{"/rva":663354,"/size":0,"/vaddr":6443114298,"@id":"IsThreadpoolTimerSet"}
+{"/rva":663338,"/size":0,"/vaddr":6443114282,"@id":"IsThreadpoolTimerSet"}
 {"/rva":124432,"/size":0,"/vaddr":6442575376,"@id":"K32GetModuleInformation"}
 {"/rva":77252,"/size":68,"/vaddr":6442528196,"@id":"SdbpReadMappedData"}
 {"/rva":132496,"/size":0,"/vaddr":6442583440,"@id":"SetThreadPriorityBoost"}
@@ -17,5 +17,5 @@
 {"/rva":526184,"/size":0,"/vaddr":6442977128,"@id":"__imp_LoadPackagedLibrary"}
 {"/rva":524816,"/size":0,"/vaddr":6442975760,"@id":"__imp_LockFile"}
 {"/rva":526920,"/size":0,"/vaddr":6442977864,"@id":"__imp_QueryMemoryResourceNotification"}
-{"/rva":595096,"/size":0,"/vaddr":6443046040,"@id":"__real@406f4ccccccccccd"}
-{"/rva":595576,"/size":0,"/vaddr":6443046520,"@id":"__real@40f193d7b2fec56d"}
+{"/rva":595088,"/size":0,"/vaddr":6443046032,"@id":"__real@406f4ccccccccccd"}
+{"/rva":595568,"/size":0,"/vaddr":6443046512,"@id":"__real@40f193d7b2fec56d"}

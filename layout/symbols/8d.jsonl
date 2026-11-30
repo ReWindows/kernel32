@@ -7,7 +7,7 @@
 {"/rva":732160,"/size":0,"/vaddr":6443183104,"@id":"BasepAppCertDllsList"}
 {"/rva":574392,"/size":0,"/vaddr":6443025336,"@id":"GUID_MSIMAIN_SDB"}
 {"/rva":358608,"/size":48,"/vaddr":6442809552,"@id":"GetAtomNameA"}
-{"/rva":656939,"/size":0,"/vaddr":6443107883,"@id":"GetPackageFamilyName"}
+{"/rva":656923,"/size":0,"/vaddr":6443107867,"@id":"GetPackageFamilyName"}
 {"/rva":33040,"/size":24,"/vaddr":6442483984,"@id":"GlobalAddAtomW"}
 {"/rva":114384,"/size":32,"/vaddr":6442565328,"@id":"GlobalMemoryStatusExStub"}
 {"/rva":314976,"/size":432,"/vaddr":6442765920,"@id":"GregorianToUmAlQura"}
@@ -16,7 +16,7 @@
 {"/rva":259952,"/size":112,"/vaddr":6442710896,"@id":"RegisterWowExec"}
 {"/rva":134704,"/size":32,"/vaddr":6442585648,"@id":"RtlLookupFunctionEntryStub"}
 {"/rva":509108,"/size":472,"/vaddr":6442960052,"@id":"SdbpOpenCompressedDatabase"}
-{"/rva":677461,"/size":0,"/vaddr":6443128405,"@id":"TryAcquireSRWLockExclusive"}
+{"/rva":677445,"/size":0,"/vaddr":6443128389,"@id":"TryAcquireSRWLockExclusive"}
 {"/rva":444668,"/size":527,"/vaddr":6442895612,"@id":"WerpRegisterRuntimeExceptionModule"}
 {"/rva":386864,"/size":112,"/vaddr":6442837808,"@id":"WritePrivateProfileStringA"}
 {"/rva":524416,"/size":0,"/vaddr":6442975360,"@id":"__imp_GetDurationFormatEx"}
