@@ -1,12 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":395092,"/size":260,"@id":"AslStringPatternMatchExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420368,"/size":32,"@id":"BaseCleanupAppcompatCacheSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466352,"/size":244,"@id":"BasepQueryIoRateControlInformationCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447664,"/size":400,"@id":"GetGregorianWeekOfYearFullDays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422624,"/size":32,"@id":"GetProcessShutdownParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422720,"/size":32,"@id":"GetThreadEnabledXStateFeatures"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326192,"/size":20,"@id":"GetThreadUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310912,"/size":32,"@id":"QueryActCtxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490672,"/size":128,"@id":"SetConsoleFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292720,"/size":192,"@id":"SetDllDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543776,"/size":48,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356180,"/size":248,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":144,"@id":"GetStagedPackagePathByFullName"}
