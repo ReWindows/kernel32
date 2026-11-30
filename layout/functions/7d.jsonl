@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241168,"/size":32,"@id":"BaseUpdateAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241008,"/size":32,"@id":"BaseUpdateAppcompatCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130432,"/size":32,"@id":"CopyFileExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379952,"/size":16,"@id":"FreeMemoryJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379760,"/size":16,"@id":"FreeMemoryJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134128,"/size":16,"@id":"GetCommTimeouts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103136,"/size":32,"@id":"GetDateFormatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315328,"/size":208,"@id":"GetGeoInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315168,"/size":208,"@id":"GetGeoInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102624,"/size":32,"@id":"GetVersionExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":16,"@id":"QueryDosDeviceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232992,"/size":240,"@id":"SXSManifest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232832,"/size":240,"@id":"SXSManifest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99920,"/size":32,"@id":"SystemTimeToFileTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438096,"/size":41,"@id":"lstrcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437904,"/size":41,"@id":"lstrcat"}
