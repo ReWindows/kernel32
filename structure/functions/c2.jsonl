@@ -1,12 +1,2 @@
-{"@id":"?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2PEAG@Z","symbol_ids":["?WerpBuildCreateProcessAttributeList@@YAJPEAV?$unique_ptr@U_PROC_THREAD_ATTRIBUTE_LIST@@U?$generic_delete@U_PROC_THREAD_ATTRIBUTE_LIST@@Uvirtualfree_release@@@tlx@@@utl@@PEAPEAXPEAK1K2PEAG@Z"]}
-{"@id":"AslRegistryOpenSubKey","symbol_ids":["AslRegistryOpenSubKey"]}
-{"@id":"BaseThreadInitThunk","symbol_ids":["BaseThreadInitThunk"]}
-{"@id":"BasepAppXExtension","symbol_ids":["BasepAppXExtension"]}
-{"@id":"DeleteFileTransactedA","symbol_ids":["DeleteFileTransactedA"]}
-{"@id":"EnumTimeFormatsA","symbol_ids":["EnumTimeFormatsA"]}
-{"@id":"GetVolumePathNameA$fin$0","symbol_ids":["GetVolumePathNameA$fin$0"]}
-{"@id":"Heap32ListNext","symbol_ids":["Heap32ListNext"]}
-{"@id":"ReadDirectoryChangesExW","symbol_ids":["ReadDirectoryChangesExW","ReadDirectoryChangesExWStub"]}
-{"@id":"TermsrvDeleteValue","symbol_ids":["TermsrvDeleteValue"]}
-{"@id":"WerSetFlags","symbol_ids":["WerSetFlags","WerSetFlagsWorker"]}
+{"@id":"PackageFullNameFromId","symbol_ids":["PackageFullNameFromId","PackageFullNameFromId_Forwarder"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419200,"/size":116,"@id":"?AddYears@PersianCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247656,"/size":424,"@id":"AicGetPackageActivationTokenForFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313376,"/size":112,"@id":"ConvertSystemTimeToHebrewDateTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358816,"/size":16,"@id":"ConvertThreadToFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109300,"/size":156,"@id":"CptpGetEnvironmentVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360176,"/size":16,"@id":"GetConsoleCommandHistoryLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401856,"/size":64,"@id":"QueryThreadProfiling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375168,"/size":80,"@id":"RegEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322292,"/size":540,"@id":"SdbpSafeAllocAndConcatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":320,"@id":"AppPolicyGetThreadInitializationType"}
