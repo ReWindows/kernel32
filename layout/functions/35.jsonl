@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":428,"@id":"BaseCheckElevation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8112,"/size":192,"@id":"BasepCheckFusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":16,"@id":"DnsHostnameToComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219600,"/size":16,"@id":"DnsHostnameToComputerNameExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114000,"/size":16,"@id":"FreeLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299600,"/size":80,"@id":"GetMaxJapanYears"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296096,"/size":80,"@id":"GetMaxJapanYears"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132528,"/size":16,"@id":"GetStringTypeExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107056,"/size":304,"@id":"LocalSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136800,"/size":16,"@id":"OutputDebugStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226240,"/size":16,"@id":"RegLoadMUIStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226832,"/size":16,"@id":"RtlDeleteFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222736,"/size":16,"@id":"RegLoadMUIStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223328,"/size":16,"@id":"RtlDeleteFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4848,"/size":144,"@id":"StringTable"}

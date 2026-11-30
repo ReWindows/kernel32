@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452608,"/size":204,"@id":"AslpFileGetExportName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342256,"/size":48,"@id":"GetAtomNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448880,"/size":204,"@id":"AslpFileGetExportName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338752,"/size":48,"@id":"GetAtomNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67760,"/size":24,"@id":"GlobalAddAtomW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301600,"/size":404,"@id":"GregorianToUmAlQura"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246944,"/size":96,"@id":"RegisterWowExec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479384,"/size":460,"@id":"SdbpOpenCompressedDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419340,"/size":490,"@id":"WerpRegisterRuntimeExceptionModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367488,"/size":112,"@id":"WritePrivateProfileStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298096,"/size":404,"@id":"GregorianToUmAlQura"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243440,"/size":96,"@id":"RegisterWowExec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475656,"/size":460,"@id":"SdbpOpenCompressedDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415612,"/size":490,"@id":"WerpRegisterRuntimeExceptionModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363760,"/size":112,"@id":"WritePrivateProfileStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107040,"/size":16,"@id":"lstrcmpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143084,"/size":120,"@id":"wil_details_FeaturePropertyCache_ReportUsageToService"}
