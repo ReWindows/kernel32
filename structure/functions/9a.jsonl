@@ -1,1 +1,11 @@
-{"@id":"DequeueUmsCompletionListItems","symbol_ids":["DequeueUmsCompletionListItems","DequeueUmsCompletionListItems_Forwarder"]}
+{"@id":"AslImageFileToArchitecture","symbol_ids":["AslImageFileToArchitecture"]}
+{"@id":"BackupWrite","symbol_ids":["BackupWrite"]}
+{"@id":"BaseRemoveMultiValue","symbol_ids":["BaseRemoveMultiValue"]}
+{"@id":"BasepIsTestSigningEnabled","symbol_ids":["BasepIsTestSigningEnabled"]}
+{"@id":"EnumSystemGeoNames","symbol_ids":["EnumSystemGeoNames"]}
+{"@id":"GetVolumePathNamesForVolumeNameA","symbol_ids":["GetVolumePathNamesForVolumeNameA"]}
+{"@id":"K32GetModuleFileNameExW","symbol_ids":["K32GetModuleFileNameExW","K32GetModuleFileNameExWStub"]}
+{"@id":"RegQueryValueExW","symbol_ids":["RegQueryValueExW","RegQueryValueExWStub"]}
+{"@id":"ScrollConsoleScreenBufferW","symbol_ids":["ScrollConsoleScreenBufferW"]}
+{"@id":"ShimExceptionHandler","symbol_ids":["ShimExceptionHandler"]}
+{"@id":"WerpAddRuntimeDllToPEB","symbol_ids":["WerpAddRuntimeDllToPEB"]}
