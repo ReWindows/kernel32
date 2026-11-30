@@ -19,6 +19,6 @@
 {"/rva":484512,"/size":0,"/vaddr":6442935456,"@id":"__imp_NtSetEaFile"}
 {"/rva":480800,"/size":0,"/vaddr":6442931744,"@id":"__imp_RtlInstallFunctionTableCallback"}
 {"/rva":481040,"/size":0,"/vaddr":6442931984,"@id":"__imp_SleepEx"}
-{"/rva":541464,"/size":0,"/vaddr":6442992408,"@id":"__real@be8096dd18f8b401"}
-{"/rva":541472,"/size":0,"/vaddr":6442992416,"@id":"__real@bf7392189bd8383b"}
+{"/rva":541456,"/size":0,"/vaddr":6442992400,"@id":"__real@be8096dd18f8b401"}
+{"/rva":541464,"/size":0,"/vaddr":6442992408,"@id":"__real@bf7392189bd8383b"}
 {"/rva":670896,"/size":0,"/vaddr":6443121840,"@id":"rghLZFileTable"}

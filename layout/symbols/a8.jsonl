@@ -1,7 +1,7 @@
 {"/rva":509448,"/size":0,"/vaddr":6442960392,"@id":"??_C@_08KOIDJMOL@ODSR?$DNOFF?$AA@"}
 {"/rva":509688,"/size":0,"/vaddr":6442960632,"@id":"??_C@_0BE@CEDOHPED@CreateActCtxWWorker?$AA@"}
 {"/rva":528952,"/size":0,"/vaddr":6442979896,"@id":"??_C@_0BG@BJEOBAEC@AslPathBuildSignature?$AA@"}
-{"/rva":537488,"/size":0,"/vaddr":6442988432,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5?$FL@"}
+{"/rva":538016,"/size":0,"/vaddr":6442988960,"@id":"??_C@_0CE@JDNKILHD@AslpFileGetVersionBlock?5failed?5?$FL@"}
 {"/rva":499232,"/size":0,"/vaddr":6442950176,"@id":"??_C@_0DD@JIENDJBH@SXS?3?5?$CFs?$CI?$CJ?5NtCreateSection?$CI?$CJ?5fail@"}
 {"/rva":343048,"/size":208,"/vaddr":6442793992,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/rva":430468,"/size":336,"/vaddr":6442881412,"@id":"?PopulateModuleInformation@CMessageMapper@FSPErrorMessages@@AEAAJPEBGKPEAUtagWerpMessageId@@@Z"}
@@ -29,4 +29,4 @@
 {"/rva":476176,"/size":0,"/vaddr":6442927120,"@id":"__imp_PeekConsoleInputA"}
 {"/rva":483736,"/size":0,"/vaddr":6442934680,"@id":"__imp_RtlLCIDToCultureName"}
 {"/rva":484824,"/size":0,"/vaddr":6442935768,"@id":"__imp_WerReportSQMEvent"}
-{"/rva":540344,"/size":0,"/vaddr":6442991288,"@id":"__real@402e000000000000"}
+{"/rva":540336,"/size":0,"/vaddr":6442991280,"@id":"__real@402e000000000000"}

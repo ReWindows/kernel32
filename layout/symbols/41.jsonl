@@ -20,6 +20,6 @@
 {"/rva":482160,"/size":0,"/vaddr":6442933104,"@id":"__imp_NtSetInformationJobObject"}
 {"/rva":484504,"/size":0,"/vaddr":6442935448,"@id":"__imp_NtSetSecurityObject"}
 {"/rva":480584,"/size":0,"/vaddr":6442931528,"@id":"__imp_RegSetValueExA"}
-{"/rva":540288,"/size":0,"/vaddr":6442991232,"@id":"__real@4014cccccccccccd"}
+{"/rva":540280,"/size":0,"/vaddr":6442991224,"@id":"__real@4014cccccccccccd"}
 {"/rva":667656,"/size":0,"/vaddr":6443118600,"@id":"__security_cookie_complement"}
 {"/procedure_size":32,"/rva":161747,"/size":32,"/vaddr":6442612691,"@id":"`_FindFileByPath'::`1'::filt$0"}

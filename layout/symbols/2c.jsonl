@@ -28,5 +28,5 @@
 {"/rva":477768,"/size":0,"/vaddr":6442928712,"@id":"__imp_HeapCreate"}
 {"/rva":484592,"/size":0,"/vaddr":6442935536,"@id":"__imp_LdrDisableThreadCalloutsForDll"}
 {"/rva":479824,"/size":0,"/vaddr":6442930768,"@id":"__imp_SuspendThread"}
-{"/rva":540880,"/size":0,"/vaddr":6442991824,"@id":"__real@40701ccccccccccd"}
+{"/rva":540872,"/size":0,"/vaddr":6442991816,"@id":"__real@40701ccccccccccd"}
 {"/rva":477928,"/size":0,"/vaddr":6442928872,"@id":"api-ms-win-core-io-l1-1-1_NULL_THUNK_DATA"}

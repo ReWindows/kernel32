@@ -18,6 +18,6 @@
 {"/rva":481952,"/size":0,"/vaddr":6442932896,"@id":"__imp_GetSystemWow64DirectoryA"}
 {"/rva":477552,"/size":0,"/vaddr":6442928496,"@id":"__imp_MoveFileWithProgressW"}
 {"/rva":482696,"/size":0,"/vaddr":6442933640,"@id":"__imp_NtQueryAttributesFile"}
-{"/rva":540800,"/size":0,"/vaddr":6442991744,"@id":"__real@406cdccccccccccd"}
-{"/rva":541448,"/size":0,"/vaddr":6442992392,"@id":"__real@4126481100000000"}
+{"/rva":540792,"/size":0,"/vaddr":6442991736,"@id":"__real@406cdccccccccccd"}
+{"/rva":541440,"/size":0,"/vaddr":6442992384,"@id":"__real@4126481100000000"}
 {"/rva":479296,"/size":0,"/vaddr":6442930240,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}

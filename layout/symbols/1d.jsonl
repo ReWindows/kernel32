@@ -21,7 +21,7 @@
 {"/rva":475704,"/size":0,"/vaddr":6442926648,"@id":"__imp_CheckGroupPolicyEnabled"}
 {"/rva":477528,"/size":0,"/vaddr":6442928472,"@id":"__imp_GetTempFileNameA"}
 {"/rva":479952,"/size":0,"/vaddr":6442930896,"@id":"__imp_SetProcessAffinityUpdateMode"}
-{"/rva":541184,"/size":0,"/vaddr":6442992128,"@id":"__real@40da43d2b020c49c"}
-{"/rva":541200,"/size":0,"/vaddr":6442992144,"@id":"__real@40deb3579db22d0e"}
-{"/rva":541408,"/size":0,"/vaddr":6442992352,"@id":"__real@40fb708000000000"}
+{"/rva":541176,"/size":0,"/vaddr":6442992120,"@id":"__real@40da43d2b020c49c"}
+{"/rva":541192,"/size":0,"/vaddr":6442992136,"@id":"__real@40deb3579db22d0e"}
+{"/rva":541400,"/size":0,"/vaddr":6442992344,"@id":"__real@40fb708000000000"}
 {"/rva":670520,"/size":0,"/vaddr":6443121464,"@id":"hSortIdKey"}

@@ -17,5 +17,5 @@
 {"/rva":477200,"/size":0,"/vaddr":6442928144,"@id":"__imp_GetLogicalDriveStringsW"}
 {"/rva":482992,"/size":0,"/vaddr":6442933936,"@id":"__imp_RtlWow64LogMessageInEventLogger"}
 {"/rva":481560,"/size":0,"/vaddr":6442932504,"@id":"__imp_SetLocalTime"}
-{"/rva":541216,"/size":0,"/vaddr":6442992160,"@id":"__real@40ded11f8d4fdf3b"}
+{"/rva":541208,"/size":0,"/vaddr":6442992152,"@id":"__real@40ded11f8d4fdf3b"}
 {"/rva":480120,"/size":0,"/vaddr":6442931064,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

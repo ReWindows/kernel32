@@ -19,5 +19,5 @@
 {"/rva":481520,"/size":0,"/vaddr":6442932464,"@id":"__imp_GetWindowsDirectoryA"}
 {"/rva":482424,"/size":0,"/vaddr":6442933368,"@id":"__imp_RtlRegisterWait"}
 {"/rva":483872,"/size":0,"/vaddr":6442934816,"@id":"__imp_qsort"}
-{"/rva":540256,"/size":0,"/vaddr":6442991200,"@id":"__real@4008ce703afb7e91"}
-{"/rva":540848,"/size":0,"/vaddr":6442991792,"@id":"__real@406ee75c28f5c28f"}
+{"/rva":540248,"/size":0,"/vaddr":6442991192,"@id":"__real@4008ce703afb7e91"}
+{"/rva":540840,"/size":0,"/vaddr":6442991784,"@id":"__real@406ee75c28f5c28f"}

@@ -20,7 +20,7 @@
 {"/rva":476464,"/size":0,"/vaddr":6442927408,"@id":"__imp_WriteConsoleInputA"}
 {"/rva":485152,"/size":0,"/vaddr":6442936096,"@id":"__imp_cos"}
 {"/rva":482672,"/size":0,"/vaddr":6442933616,"@id":"__imp_strchr"}
-{"/rva":540272,"/size":0,"/vaddr":6442991216,"@id":"__real@4010000000000000"}
-{"/rva":540368,"/size":0,"/vaddr":6442991312,"@id":"__real@403370e560418937"}
+{"/rva":540264,"/size":0,"/vaddr":6442991208,"@id":"__real@4010000000000000"}
+{"/rva":540360,"/size":0,"/vaddr":6442991304,"@id":"__real@403370e560418937"}
 {"/rva":153636,"/size":76,"/vaddr":6442604580,"@id":"__security_init_cookie"}
 {"/rva":480752,"/size":0,"/vaddr":6442931696,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

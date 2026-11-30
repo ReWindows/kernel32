@@ -1,5 +1,5 @@
 {"/rva":532144,"/size":0,"/vaddr":6442983088,"@id":"??_C@_0BC@HKOOPOLO@SdbpGetMappedData?$AA@"}
-{"/rva":538888,"/size":0,"/vaddr":6442989832,"@id":"??_C@_0BH@NDLGFCPD@NtReadFile?5failed?5?$FL?$CFx?$FN?$AA@"}
+{"/rva":539416,"/size":0,"/vaddr":6442990360,"@id":"??_C@_0BH@NDLGFCPD@NtReadFile?5failed?5?$FL?$CFx?$FN?$AA@"}
 {"/rva":518040,"/size":0,"/vaddr":6442968984,"@id":"??_C@_1BC@MLJJDKHA@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAg?$AAe?$AAr?$AA?$AA@"}
 {"/rva":506208,"/size":0,"/vaddr":6442957152,"@id":"BasepDataAttributeType"}
 {"/procedure_size":24,"/rva":255179,"/size":24,"/vaddr":6442706123,"@id":"CopyFileTransactedA$fin$0"}
@@ -20,5 +20,5 @@
 {"/procedure_size":79,"/rva":47028,"/size":79,"/vaddr":6442497972,"@id":"WerpValidateHeapSignature"}
 {"/rva":477656,"/size":0,"/vaddr":6442928600,"@id":"__imp_CopyFileW"}
 {"/rva":478984,"/size":0,"/vaddr":6442929928,"@id":"__imp_VirtualProtectEx"}
-{"/rva":540696,"/size":0,"/vaddr":6442991640,"@id":"__real@4062b2d0e5604189"}
+{"/rva":540688,"/size":0,"/vaddr":6442991632,"@id":"__real@4062b2d0e5604189"}
 {"/rva":480064,"/size":0,"/vaddr":6442931008,"@id":"api-ms-win-core-processthreads-l1-1-3_NULL_THUNK_DATA"}

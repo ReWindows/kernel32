@@ -15,4 +15,4 @@
 {"/rva":476400,"/size":0,"/vaddr":6442927344,"@id":"__imp_SetConsoleCursorInfo"}
 {"/rva":475840,"/size":0,"/vaddr":6442926784,"@id":"__imp_SetFileApisToOEM"}
 {"/rva":484936,"/size":0,"/vaddr":6442935880,"@id":"__imp_ZwCreateSection"}
-{"/rva":541312,"/size":0,"/vaddr":6442992256,"@id":"__real@40eeb5c55810624e"}
+{"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__real@40eeb5c55810624e"}

@@ -24,7 +24,7 @@
 {"/rva":475592,"/size":0,"/vaddr":6442926536,"@id":"__imp_MapViewOfFileExNuma"}
 {"/rva":479608,"/size":0,"/vaddr":6442930552,"@id":"__imp_ProcessIdToSessionId"}
 {"/rva":481592,"/size":0,"/vaddr":6442932536,"@id":"__imp_SetComputerNameW"}
-{"/rva":540896,"/size":0,"/vaddr":6442991840,"@id":"__real@4070a66666666666"}
+{"/rva":540888,"/size":0,"/vaddr":6442991832,"@id":"__real@4070a66666666666"}
 {"/procedure_size":22,"/rva":161866,"/size":22,"/vaddr":6442612810,"@id":"`WerpAddGatherToPEB'::`1'::fin$0"}
 {"/rva":670880,"/size":0,"/vaddr":6443121824,"@id":"pfnDuplicateEncryptionInfoFile"}
 {"/rva":475952,"/size":0,"/vaddr":6442926896,"@id":"api-ms-win-core-appcompat-l1-1-1_NULL_THUNK_DATA"}

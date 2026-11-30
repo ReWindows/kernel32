@@ -27,6 +27,6 @@
 {"/rva":482384,"/size":0,"/vaddr":6442933328,"@id":"__imp_RtlCreateEnvironmentEx"}
 {"/rva":482328,"/size":0,"/vaddr":6442933272,"@id":"__imp_RtlDequeueUmsCompletionListItems"}
 {"/rva":481056,"/size":0,"/vaddr":6442932000,"@id":"__imp_SetEvent"}
-{"/rva":540928,"/size":0,"/vaddr":6442991872,"@id":"__real@4071d4cccccccccd"}
+{"/rva":540920,"/size":0,"/vaddr":6442991864,"@id":"__real@4071d4cccccccccd"}
 {"/procedure_size":24,"/rva":430014,"/size":24,"/vaddr":6442880958,"@id":"`WerpGetLastError'::`1'::filt$0"}
 {"/procedure_size":32,"/rva":428085,"/size":32,"/vaddr":6442879029,"@id":"`WerpInitiateRecovery'::`1'::filt$0"}

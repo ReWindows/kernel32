@@ -14,7 +14,7 @@
 {"/rva":482240,"/size":0,"/vaddr":6442933184,"@id":"__imp_RtlEnterUmsSchedulingMode"}
 {"/rva":481536,"/size":0,"/vaddr":6442932480,"@id":"__imp_SetComputerNameEx2W"}
 {"/rva":476736,"/size":0,"/vaddr":6442927680,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":540232,"/size":0,"/vaddr":6442991176,"@id":"__real@4000000000000000"}
-{"/rva":540432,"/size":0,"/vaddr":6442991376,"@id":"__real@403d000000000000"}
+{"/rva":540224,"/size":0,"/vaddr":6442991168,"@id":"__real@4000000000000000"}
+{"/rva":540424,"/size":0,"/vaddr":6442991368,"@id":"__real@403d000000000000"}
 {"/rva":259360,"/size":96,"/vaddr":6442710304,"@id":"_lcreat"}
 {"/rva":477712,"/size":0,"/vaddr":6442928656,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

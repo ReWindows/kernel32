@@ -1,4 +1,4 @@
-{"/rva":538144,"/size":0,"/vaddr":6442989088,"@id":"??_C@_0BN@OIJGCAOH@VersionBlock?5not?5long?5enough?$AA@"}
+{"/rva":538672,"/size":0,"/vaddr":6442989616,"@id":"??_C@_0BN@OIJGCAOH@VersionBlock?5not?5long?5enough?$AA@"}
 {"/rva":382016,"/size":128,"/vaddr":6442832960,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
 {"/rva":58672,"/size":376,"/vaddr":6442509616,"@id":"BasepGetVolumeNameForVolumeMountPoint"}
 {"/procedure_size":121,"/rva":107712,"/size":121,"/vaddr":6442558656,"@id":"COMPAT_CACHE_AUTO_EXE::Init"}
@@ -27,6 +27,6 @@
 {"/rva":485056,"/size":0,"/vaddr":6442936000,"@id":"__imp_TpAllocIoCompletion"}
 {"/rva":484928,"/size":0,"/vaddr":6442935872,"@id":"__imp_ZwQueryInformationFile"}
 {"/rva":482344,"/size":0,"/vaddr":6442933288,"@id":"__imp_toupper"}
-{"/rva":540672,"/size":0,"/vaddr":6442991616,"@id":"__real@4060980000000000"}
-{"/rva":541088,"/size":0,"/vaddr":6442992032,"@id":"__real@40a7b4e560418937"}
+{"/rva":540664,"/size":0,"/vaddr":6442991608,"@id":"__real@4060980000000000"}
+{"/rva":541080,"/size":0,"/vaddr":6442992024,"@id":"__real@40a7b4e560418937"}
 {"/rva":670328,"/size":0,"/vaddr":6443121272,"@id":"gpGetTermsrCompatFlags"}

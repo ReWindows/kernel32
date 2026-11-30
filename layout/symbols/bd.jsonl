@@ -1,6 +1,6 @@
 {"/rva":531712,"/size":0,"/vaddr":6442982656,"@id":"??_C@_0BF@BPPGAGIB@Error?5reading?5buffer?$AA@"}
 {"/rva":535488,"/size":0,"/vaddr":6442986432,"@id":"??_C@_0BG@IFOMCLGM@Unknown?5file?5encoding?$AA@"}
-{"/rva":537272,"/size":0,"/vaddr":6442988216,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5f@"}
+{"/rva":537800,"/size":0,"/vaddr":6442988744,"@id":"??_C@_0CL@EKGKCEOD@AslpFileGetClrVersionAttribute?5f@"}
 {"/rva":519384,"/size":0,"/vaddr":6442970328,"@id":"??_C@_0DN@LLJCBOJL@WER?1CrashAPI?3?$CFu?3?5ERROR?5Too?5long?5@"}
 {"/rva":235808,"/size":388,"/vaddr":6442686752,"@id":"BaseAddMultiNameInReg"}
 {"/rva":236768,"/size":212,"/vaddr":6442687712,"@id":"BaseIsAltDnsFQHostname"}
@@ -21,4 +21,4 @@
 {"/rva":480312,"/size":0,"/vaddr":6442931256,"@id":"__imp_K32EmptyWorkingSet"}
 {"/rva":478376,"/size":0,"/vaddr":6442929320,"@id":"__imp_LCMapStringW"}
 {"/rva":483344,"/size":0,"/vaddr":6442934288,"@id":"__imp_RtlDeregisterSecureMemoryCacheCallback"}
-{"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__real@40e5fd9c49ba5e35"}
+{"/rva":541296,"/size":0,"/vaddr":6442992240,"@id":"__real@40e5fd9c49ba5e35"}
