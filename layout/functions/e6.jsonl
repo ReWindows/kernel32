@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":373712,"/size":176,"@id":"CreateSymbolicLinkTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373888,"/size":144,"@id":"CreateSymbolicLinkTransactedW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400000,"/size":80,"@id":"GetConsoleFontSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123204,"/size":92,"@id":"GetConsoleHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220928,"/size":80,"@id":"GetDevicePowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230224,"/size":400,"@id":"LZInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228304,"/size":16,"@id":"VirtualAllocEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373888,"/size":176,"@id":"CreateSymbolicLinkTransactedA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374064,"/size":144,"@id":"CreateSymbolicLinkTransactedW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400176,"/size":80,"@id":"GetConsoleFontSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124036,"/size":92,"@id":"GetConsoleHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221104,"/size":80,"@id":"GetDevicePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230400,"/size":400,"@id":"LZInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228480,"/size":16,"@id":"VirtualAllocEx"}

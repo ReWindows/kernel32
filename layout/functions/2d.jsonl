@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419412,"/size":56,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358296,"/size":156,"@id":"BackupWriteObjectId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141248,"/size":16,"@id":"CreateFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":48,"@id":"DeactivateActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402708,"/size":144,"@id":"ExtractExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141616,"/size":16,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224688,"/size":16,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419588,"/size":56,"@id":"?WerpHeapLock@@YAHPEAU_WER_HEAP_MAIN_HEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358472,"/size":156,"@id":"BackupWriteObjectId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142080,"/size":16,"@id":"CreateFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":48,"@id":"DeactivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402884,"/size":144,"@id":"ExtractExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142448,"/size":16,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224864,"/size":16,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29728,"/size":132,"@id":"QuirkIsEnabledForPackage4Worker"}

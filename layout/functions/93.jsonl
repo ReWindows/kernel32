@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452704,"/size":124,"@id":"AslpHasStarForceWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138848,"/size":16,"@id":"CreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219104,"/size":32,"@id":"EnumResourceTypesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452880,"/size":124,"@id":"AslpHasStarForceWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139680,"/size":16,"@id":"CreateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219280,"/size":32,"@id":"EnumResourceTypesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28036,"/size":68,"@id":"GetGregorianDayOfWeekHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78320,"/size":16,"@id":"GetProfileSectionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55044,"/size":212,"@id":"RtlStringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141088,"/size":16,"@id":"SetupComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79152,"/size":16,"@id":"GetProfileSectionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55876,"/size":212,"@id":"RtlStringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141920,"/size":16,"@id":"SetupComm"}
