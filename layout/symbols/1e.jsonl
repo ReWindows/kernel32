@@ -1,0 +1,12 @@
+{"/rva":67855,"/size":0,"/vaddr":6442518799,"@id":"GenerateConsoleCtrlEvent"}
+{"/rva":87960,"/size":0,"/vaddr":6442538904,"@id":"GetSystemWow64DirectoryA"}
+{"/rva":16544,"/size":0,"/vaddr":6442467488,"@id":"GetUmsSystemThreadInformation"}
+{"/rva":94173,"/size":0,"/vaddr":6442545117,"@id":"HeapReAlloc"}
+{"/rva":96688,"/size":0,"/vaddr":6442547632,"@id":"IsNormalizedString"}
+{"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"LZOpenFileA"}
+{"/rva":109405,"/size":0,"/vaddr":6442560349,"@id":"ReadConsoleOutputCharacterW"}
+{"/rva":112834,"/size":0,"/vaddr":6442563778,"@id":"ResetEvent"}
+{"/rva":113029,"/size":0,"/vaddr":6442563973,"@id":"ResolveDelayLoadedAPI"}
+{"/rva":128173,"/size":0,"/vaddr":6442579117,"@id":"UnregisterWait"}
+{"/rva":132136,"/size":0,"/vaddr":6442583080,"@id":"WerUnregisterExcludedMemoryBlock"}
+{"/rva":25040,"/size":0,"/vaddr":6442475984,"@id":"__imp_DelayLoadFailureHook"}

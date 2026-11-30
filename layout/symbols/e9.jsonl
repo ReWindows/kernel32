@@ -1,0 +1,8 @@
+{"/rva":52008,"/size":0,"/vaddr":6442502952,"@id":"CreateEventExA"}
+{"/rva":64030,"/size":0,"/vaddr":6442514974,"@id":"FindFirstChangeNotificationA"}
+{"/rva":9424,"/size":0,"/vaddr":6442460368,"@id":"GetCurrentPackageInfo"}
+{"/rva":85308,"/size":0,"/vaddr":6442536252,"@id":"GetQueuedCompletionStatus"}
+{"/rva":87549,"/size":0,"/vaddr":6442538493,"@id":"GetSystemTimeAsFileTime"}
+{"/rva":91521,"/size":0,"/vaddr":6442542465,"@id":"GetVolumeInformationW"}
+{"/rva":125968,"/size":0,"/vaddr":6442576912,"@id":"SwitchToFiber"}
+{"/rva":129991,"/size":0,"/vaddr":6442580935,"@id":"WaitForMultipleObjectsEx"}

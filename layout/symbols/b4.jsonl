@@ -1,0 +1,10 @@
+{"/rva":7248,"/size":128,"/vaddr":6442458192,"@id":"AppPolicyGetClrCompat_Forwarder"}
+{"/rva":49631,"/size":0,"/vaddr":6442500575,"@id":"CloseThreadpoolWait"}
+{"/rva":51951,"/size":0,"/vaddr":6442502895,"@id":"CreateEventA"}
+{"/rva":56869,"/size":0,"/vaddr":6442507813,"@id":"DelayLoadFailureHook"}
+{"/rva":60026,"/size":0,"/vaddr":6442510970,"@id":"EnumDateFormatsExW"}
+{"/rva":68714,"/size":0,"/vaddr":6442519658,"@id":"GetAtomNameW"}
+{"/rva":92987,"/size":0,"/vaddr":6442543931,"@id":"GlobalGetAtomNameA"}
+{"/rva":109155,"/size":0,"/vaddr":6442560099,"@id":"ReadConsoleOutputA"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"SetProcessDEPPolicy"}
+{"/rva":147552,"/size":0,"/vaddr":6442598496,"@id":"__imp_GetPackageFullName"}

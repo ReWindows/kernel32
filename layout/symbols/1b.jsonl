@@ -1,0 +1,12 @@
+{"/rva":62912,"/size":0,"/vaddr":6442513856,"@id":"FatalAppExitA"}
+{"/rva":64188,"/size":0,"/vaddr":6442515132,"@id":"FindFirstFileA"}
+{"/rva":64525,"/size":0,"/vaddr":6442515469,"@id":"FindFirstFileW"}
+{"/rva":72650,"/size":0,"/vaddr":6442523594,"@id":"GetConsoleTitleW"}
+{"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsGetApplicationRestartSettingsWorkerPresent"}
+{"/rva":109087,"/size":0,"/vaddr":6442560031,"@id":"ReadConsoleInputW"}
+{"/rva":110753,"/size":0,"/vaddr":6442561697,"@id":"RegisterApplicationRestart"}
+{"/rva":113930,"/size":0,"/vaddr":6442564874,"@id":"RtlInstallFunctionTableCallback"}
+{"/rva":117917,"/size":0,"/vaddr":6442568861,"@id":"SetEnvironmentStringsW"}
+{"/rva":118300,"/size":0,"/vaddr":6442569244,"@id":"SetEventWhenCallbackReturns"}
+{"/rva":129633,"/size":0,"/vaddr":6442580577,"@id":"WTSGetActiveConsoleSessionId"}
+{"/rva":147656,"/size":0,"/vaddr":6442598600,"@id":"__imp_GetPackagePathByFullName"}

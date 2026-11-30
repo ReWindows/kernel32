@@ -1,0 +1,12 @@
+{"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"??_C@_1EG@JFGEJCOJ@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm@"}
+{"/rva":46556,"/size":0,"/vaddr":6442497500,"@id":"AllocateUserPhysicalPages"}
+{"/rva":59066,"/size":0,"/vaddr":6442510010,"@id":"EncodePointer"}
+{"/rva":63135,"/size":0,"/vaddr":6442514079,"@id":"FileTimeToLocalFileTime"}
+{"/rva":72585,"/size":0,"/vaddr":6442523529,"@id":"GetConsoleTitleA"}
+{"/rva":76850,"/size":0,"/vaddr":6442527794,"@id":"GetFileSizeEx"}
+{"/rva":78746,"/size":0,"/vaddr":6442529690,"@id":"GetLogicalDrives"}
+{"/rva":109546,"/size":0,"/vaddr":6442560490,"@id":"ReadConsoleW"}
+{"/rva":115829,"/size":0,"/vaddr":6442566773,"@id":"SetConsoleActiveScreenBuffer"}
+{"/rva":121168,"/size":0,"/vaddr":6442572112,"@id":"SetProcessInformation"}
+{"/rva":125902,"/size":0,"/vaddr":6442576846,"@id":"SuspendThread"}
+{"/rva":133115,"/size":0,"/vaddr":6442584059,"@id":"Wow64SetThreadContext"}

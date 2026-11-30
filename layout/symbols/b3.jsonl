@@ -1,0 +1,9 @@
+{"/rva":51606,"/size":0,"/vaddr":6442502550,"@id":"CreateDirectoryExA"}
+{"/rva":73009,"/size":0,"/vaddr":6442523953,"@id":"GetCurrentActCtx"}
+{"/rva":95057,"/size":0,"/vaddr":6442546001,"@id":"InitializeContext2"}
+{"/rva":103042,"/size":0,"/vaddr":6442553986,"@id":"NeedCurrentDirectoryForExePathA"}
+{"/rva":124743,"/size":0,"/vaddr":6442575687,"@id":"SetUserGeoName"}
+{"/rva":13408,"/size":80,"/vaddr":6442464352,"@id":"WerRegisterRuntimeExceptionModuleWorker_Forwarder"}
+{"/rva":13680,"/size":80,"/vaddr":6442464624,"@id":"WerUnregisterRuntimeExceptionModuleWorker_Forwarder"}
+{"/rva":25088,"/size":0,"/vaddr":6442476032,"@id":"__imp_GetProcessHeap"}
+{"/rva":25160,"/size":0,"/vaddr":6442476104,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

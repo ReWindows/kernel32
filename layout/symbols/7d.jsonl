@@ -1,0 +1,16 @@
+{"/rva":50832,"/size":0,"/vaddr":6442501776,"@id":"CopyFileExW"}
+{"/rva":15040,"/size":0,"/vaddr":6442465984,"@id":"DeleteUmsThreadContext"}
+{"/rva":67646,"/size":0,"/vaddr":6442518590,"@id":"FreeMemoryJobObject"}
+{"/rva":69768,"/size":0,"/vaddr":6442520712,"@id":"GetCommTimeouts"}
+{"/rva":74272,"/size":0,"/vaddr":6442525216,"@id":"GetDateFormatW"}
+{"/rva":77848,"/size":0,"/vaddr":6442528792,"@id":"GetGeoInfoA"}
+{"/rva":89705,"/size":0,"/vaddr":6442540649,"@id":"GetThreadSelectedCpuSets"}
+{"/rva":91235,"/size":0,"/vaddr":6442542179,"@id":"GetVersionExA"}
+{"/rva":95395,"/size":0,"/vaddr":6442546339,"@id":"InitializeEnclave"}
+{"/rva":11840,"/size":176,"/vaddr":6442462784,"@id":"PackageNameAndPublisherIdFromFamilyName_Forwarder"}
+{"/rva":107163,"/size":0,"/vaddr":6442558107,"@id":"QueryDosDeviceW"}
+{"/rva":113109,"/size":0,"/vaddr":6442564053,"@id":"ResolveDelayLoadsFromDll"}
+{"/rva":126101,"/size":0,"/vaddr":6442577045,"@id":"SystemTimeToFileTime"}
+{"/rva":5746,"/size":18,"/vaddr":6442456690,"@id":"__imp_load_AppPolicyGetProcessTerminationMethod"}
+{"/rva":135069,"/size":0,"/vaddr":6442586013,"@id":"lstrcat"}
+{"/rva":25032,"/size":0,"/vaddr":6442475976,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,7 @@
+{"/rva":50614,"/size":0,"/vaddr":6442501558,"@id":"CopyContext"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"IsBadCodePtr"}
+{"/rva":108760,"/size":0,"/vaddr":6442559704,"@id":"RaiseException"}
+{"/rva":117113,"/size":0,"/vaddr":6442568057,"@id":"SetCriticalSectionSpinCount"}
+{"/rva":123592,"/size":0,"/vaddr":6442574536,"@id":"SetThreadSelectedCpuSetMasks"}
+{"/rva":125642,"/size":0,"/vaddr":6442576586,"@id":"SleepConditionVariableSRW"}
+{"/rva":14384,"/size":32,"/vaddr":6442465328,"@id":"WriteProfileStringW"}
