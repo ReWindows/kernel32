@@ -1,0 +1,9 @@
+{"@id":"BasepAnsiStringToDynamicUnicodeString","symbol_ids":["BasepAnsiStringToDynamicUnicodeString"]}
+{"@id":"CompareFileTime","symbol_ids":["CompareFileTime"]}
+{"@id":"ExpandEnvironmentStringsA","symbol_ids":["ExpandEnvironmentStringsA","ExpandEnvironmentStringsAStub"]}
+{"@id":"GetConsoleAliasesA","symbol_ids":["GetConsoleAliasesA"]}
+{"@id":"GetOverlappedResult","symbol_ids":["GetOverlappedResult","GetOverlappedResultStub"]}
+{"@id":"RegCreateKeyExW","symbol_ids":["RegCreateKeyExW","RegCreateKeyExWStub"]}
+{"@id":"RtlpEnsureBufferSize","symbol_ids":["RtlpEnsureBufferSize"]}
+{"@id":"SetFirmwareEnvironmentVariableA","symbol_ids":["SetFirmwareEnvironmentVariableA"]}
+{"@id":"StringLengthWorkerW","symbol_ids":["StringLengthWorkerW"]}

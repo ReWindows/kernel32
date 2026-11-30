@@ -1,0 +1,8 @@
+{"@id":"AslpPathWildcardFreeMatchNode","symbol_ids":["AslpPathWildcardFreeMatchNode"]}
+{"@id":"CloseConsoleHandle","symbol_ids":["CloseConsoleHandle"]}
+{"@id":"CreateFileTransactedA","symbol_ids":["CreateFileTransactedA"]}
+{"@id":"CreateUmsCompletionList","symbol_ids":["CreateUmsCompletionList","CreateUmsThreadContext","DeleteUmsCompletionList","DeleteUmsThreadContext","DequeueUmsCompletionListItems","EnterUmsSchedulingMode","GetCurrentUmsThread","GetNextUmsListItem","GetUmsCompletionListEvent","GetUmsSystemThreadInformation","QueryUmsThreadInformation","SetUmsThreadInformation"]}
+{"@id":"GlobalAddAtomExA","symbol_ids":["GlobalAddAtomExA"]}
+{"@id":"NtVdm64CreateProcessInternalW","symbol_ids":["NtVdm64CreateProcessInternalW"]}
+{"@id":"RtlStringCopyWorkerW#1","symbol_ids":["RtlStringCopyWorkerW"]}
+{"@id":"SetCurrentDirectoryW","symbol_ids":["SetCurrentDirectoryW","SetCurrentDirectoryWStub"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":423936,"/size":68,"@id":"??$accumulate@PEBNNV<lambda_6ca04c5e6f9bae3bdb3517307cf40746>@@@std@@YANPEBN0NV<lambda_6ca04c5e6f9bae3bdb3517307cf40746>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193284,"/size":44,"@id":"?MuWrite@@YAKHPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504532,"/size":400,"@id":"AslpFileGetExeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509496,"/size":620,"@id":"AslpFileGetVersionBlockFromResourceRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173600,"/size":140,"@id":"BasepReleaseSxsCreateProcessUtilityStruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445904,"/size":208,"@id":"CopyFileExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117028,"/size":92,"@id":"CptpQuirkIsEnabledForPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361568,"/size":16,"@id":"GetConsoleAliasExesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249552,"/size":32,"@id":"GlobalMemoryStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358256,"/size":16,"@id":"OpenWaitableTimerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361296,"/size":16,"@id":"SetConsoleTitleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356464,"/size":32,"@id":"WerRegisterExcludedMemoryBlock"}
