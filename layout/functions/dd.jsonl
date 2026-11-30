@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":280,"@id":"BasepGetPreferExternalManifestConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144148,"/size":128,"@id":"EvaluateCurrentStateFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384048,"/size":304,"@id":"FindFirstVolumeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":112,"@id":"GetGeoInfoFromGeoId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225104,"/size":16,"@id":"GetNumberFormatEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226160,"/size":16,"@id":"MapViewOfFileExNuma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226560,"/size":48,"@id":"QueryThreadpoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226720,"/size":16,"@id":"RegDeleteTreeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410048,"/size":232,"@id":"SXSEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249792,"/size":44,"@id":"UmsThreadYield"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415696,"/size":324,"@id":"WerpGetRestartCommandLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25664,"/size":336,"@id":"UmsThreadYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10016,"/size":272,"@id":"VerifyPackageRelativeApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28792,"/size":18,"@id":"__imp_load_PackageFamilyNameFromId"}
