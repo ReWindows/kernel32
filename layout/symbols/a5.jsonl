@@ -4,7 +4,7 @@
 {"/rva":598336,"/size":0,"/vaddr":6443049280,"@id":"??_C@_0CC@LIDIMCMP@Failed?5to?5construct?5full?5key?5pa@"}
 {"/rva":585728,"/size":0,"/vaddr":6443036672,"@id":"??_C@_0EI@JIJOEHKO@AslPathCleanUstr?5failed?5with?5so@"}
 {"/rva":564376,"/size":0,"/vaddr":6443015320,"@id":"??_C@_1BA@BHONIPK@?$AA?2?$AAW?$AAi?$AAn?$AAS?$AAx?$AAs@"}
-{"/procedure_size":40,"/rva":485271,"/size":40,"/vaddr":6442936215,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
+{"/procedure_size":40,"/rva":485287,"/size":40,"/vaddr":6442936231,"@id":"AslFileMappingGetImageTypeEx$filt$0"}
 {"/rva":102636,"/size":316,"/vaddr":6442553580,"@id":"BaseCheckDetectionMethods"}
 {"/rva":371944,"/size":280,"/vaddr":6442822888,"@id":"BaseCreateMultiValue"}
 {"/rva":114144,"/size":0,"/vaddr":6442565088,"@id":"BasepNotifyLoadStringResource"}
@@ -19,7 +19,7 @@
 {"/rva":135296,"/size":32,"/vaddr":6442586240,"@id":"IsProcessInJobStub"}
 {"/rva":129952,"/size":508,"/vaddr":6442580896,"@id":"QuirkIsEnabledForProcessWorker"}
 {"/rva":99088,"/size":0,"/vaddr":6442550032,"@id":"ResetWriteWatch"}
-{"/rva":514572,"/size":832,"/vaddr":6442965516,"@id":"SdbpResolveMatchingFile"}
+{"/rva":514588,"/size":832,"/vaddr":6442965532,"@id":"SdbpResolveMatchingFile"}
 {"/rva":89152,"/size":224,"/vaddr":6442540096,"@id":"SortChangeCase"}
 {"/rva":250592,"/size":32,"/vaddr":6442701536,"@id":"Wow64RevertWow64FsRedirectionStub"}
 {"/rva":689704,"/size":0,"/vaddr":6443140648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}

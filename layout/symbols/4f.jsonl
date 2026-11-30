@@ -8,7 +8,7 @@
 {"/rva":151728,"/size":16,"/vaddr":6442602672,"@id":"DuplicateHandle"}
 {"/rva":4208,"/size":32,"/vaddr":6442455152,"@id":"GetTimeZoneInformationForYearStub"}
 {"/rva":248704,"/size":32,"/vaddr":6442699648,"@id":"RtlCopyMemoryStub"}
-{"/rva":510096,"/size":784,"/vaddr":6442961040,"@id":"SdbpCheckMatchingWildcardFiles"}
+{"/rva":510112,"/size":784,"/vaddr":6442961056,"@id":"SdbpCheckMatchingWildcardFiles"}
 {"/rva":141680,"/size":0,"/vaddr":6442592624,"@id":"SystemTimeToTzSpecificLocalTime"}
 {"/rva":684981,"/size":0,"/vaddr":6443135925,"@id":"TryAcquireSRWLockShared"}
 {"/rva":249984,"/size":32,"/vaddr":6442700928,"@id":"UnregisterApplicationRestartStub"}

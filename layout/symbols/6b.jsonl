@@ -11,7 +11,7 @@
 {"/rva":308452,"/size":156,"/vaddr":6442759396,"@id":"GetFirstDayWeekOfYear"}
 {"/rva":98508,"/size":116,"/vaddr":6442549452,"@id":"IsTSAppCompatEnabled"}
 {"/rva":245808,"/size":32,"/vaddr":6442696752,"@id":"K32GetWsChangesExStub"}
-{"/rva":501688,"/size":172,"/vaddr":6442952632,"@id":"SdbpReadStringRef"}
+{"/rva":501704,"/size":172,"/vaddr":6442952648,"@id":"SdbpReadStringRef"}
 {"/rva":45936,"/size":132,"/vaddr":6442496880,"@id":"StringCchCopyW"}
 {"/rva":272112,"/size":24,"/vaddr":6442723056,"@id":"VDMOperationStarted"}
 {"/rva":153504,"/size":16,"/vaddr":6442604448,"@id":"WriteFileEx"}

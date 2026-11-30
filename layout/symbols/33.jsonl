@@ -12,13 +12,13 @@
 {"/rva":251232,"/size":240,"/vaddr":6442702176,"@id":"GetExpandedNameA"}
 {"/rva":90608,"/size":0,"/vaddr":6442541552,"@id":"QueryPerformanceCounter"}
 {"/rva":248672,"/size":0,"/vaddr":6442699616,"@id":"RtlCompareMemory"}
-{"/rva":478636,"/size":156,"/vaddr":6442929580,"@id":"RtlUnicodeStringCbCatStringN"}
+{"/rva":478652,"/size":156,"/vaddr":6442929596,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":437568,"/size":96,"/vaddr":6442888512,"@id":"SetConsoleIcon"}
 {"/rva":249392,"/size":0,"/vaddr":6442700336,"@id":"SetLocalTime"}
 {"/rva":436352,"/size":48,"/vaddr":6442887296,"@id":"UnregisterConsoleIME"}
 {"/rva":137520,"/size":32,"/vaddr":6442588464,"@id":"UnregisterWaitExStub"}
 {"/rva":690024,"/size":0,"/vaddr":6443140968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-systemtopology-l1-1-1"}
-{"/rva":519072,"/size":68,"/vaddr":6442970016,"@id":"__delayLoadHelper2"}
+{"/rva":519088,"/size":68,"/vaddr":6442970032,"@id":"__delayLoadHelper2"}
 {"/rva":535688,"/size":0,"/vaddr":6442986632,"@id":"__imp_FlushInstructionCache"}
 {"/rva":534144,"/size":0,"/vaddr":6442985088,"@id":"__imp_IsNLSDefinedString"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"__imp_TpSetPoolMinThreads"}

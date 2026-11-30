@@ -2,7 +2,7 @@
 {"/rva":562872,"/size":0,"/vaddr":6443013816,"@id":"??_C@_0BA@LKBACENA@SaferCloseLevel@"}
 {"/rva":563464,"/size":0,"/vaddr":6443014408,"@id":"??_C@_0BE@LJPDMIPB@CM_Open_DevNode_Key@"}
 {"/rva":570032,"/size":0,"/vaddr":6443020976,"@id":"?DaysToMonth366@GregorianCalendar@Calendars@Globalization@Windows@@0QBHB"}
-{"/rva":498244,"/size":445,"/vaddr":6442949188,"@id":"AslpFileLargeGetCrcChecksum"}
+{"/rva":498260,"/size":445,"/vaddr":6442949204,"@id":"AslpFileLargeGetCrcChecksum"}
 {"/rva":236880,"/size":1912,"/vaddr":6442687824,"@id":"BasepProcessInvalidImage"}
 {"/rva":108196,"/size":204,"/vaddr":6442559140,"@id":"ByteMatchGetSection"}
 {"/rva":229648,"/size":16,"/vaddr":6442680592,"@id":"CopyLZFile"}
@@ -13,7 +13,7 @@
 {"/rva":401360,"/size":64,"/vaddr":6442852304,"@id":"GetNamedPipeClientProcessId"}
 {"/rva":244688,"/size":0,"/vaddr":6442695632,"@id":"HeapCompact"}
 {"/rva":248576,"/size":0,"/vaddr":6442699520,"@id":"RegisterBadMemoryNotification"}
-{"/rva":517400,"/size":452,"/vaddr":6442968344,"@id":"SdbpCheckAttribute"}
+{"/rva":517416,"/size":452,"/vaddr":6442968360,"@id":"SdbpCheckAttribute"}
 {"/rva":250368,"/size":32,"/vaddr":6442701312,"@id":"WerUnregisterAdditionalProcessStub"}
 {"/rva":535992,"/size":0,"/vaddr":6442986936,"@id":"__imp_K32GetProcessImageFileNameW"}
 {"/rva":539016,"/size":0,"/vaddr":6442989960,"@id":"__imp_RtlUnicodeStringToOemString"}

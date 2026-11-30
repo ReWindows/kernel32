@@ -5,7 +5,7 @@
 {"/rva":570664,"/size":0,"/vaddr":6443021608,"@id":"??_C@_0CO@NCCCEOJD@BasepAllocateActivationContextA@"}
 {"/rva":564112,"/size":0,"/vaddr":6443015056,"@id":"??_C@_1BG@NOLOJABN@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AAR?$AAO?$AAO?$AAT@"}
 {"/rva":340648,"/size":216,"/vaddr":6442791592,"@id":"?Compute@SolarLongitude@CalendricalCalculations@Calendars@Globalization@Windows@@CA?AVLongitude@2345@VMomentInUniversalTime@2345@@Z"}
-{"/rva":486660,"/size":228,"/vaddr":6442937604,"@id":"AslpFileGet16BitModuleName"}
+{"/rva":486676,"/size":228,"/vaddr":6442937620,"@id":"AslpFileGet16BitModuleName"}
 {"/rva":152352,"/size":16,"/vaddr":6442603296,"@id":"CreateFileW"}
 {"/rva":242544,"/size":32,"/vaddr":6442693488,"@id":"EnumDateFormatsExWStub"}
 {"/rva":118864,"/size":32,"/vaddr":6442569808,"@id":"FormatMessageWStub"}
@@ -15,8 +15,8 @@
 {"/rva":245168,"/size":0,"/vaddr":6442696112,"@id":"IsValidLocaleName"}
 {"/rva":245488,"/size":0,"/vaddr":6442696432,"@id":"K32GetDeviceDriverFileNameA"}
 {"/rva":248448,"/size":32,"/vaddr":6442699392,"@id":"RegSetValueExAStub"}
-{"/rva":516684,"/size":716,"/vaddr":6442967628,"@id":"SdbpCheckAllAttributes"}
-{"/rva":505792,"/size":464,"/vaddr":6442956736,"@id":"SdbpCheckMatchingDir"}
+{"/rva":516700,"/size":716,"/vaddr":6442967644,"@id":"SdbpCheckAllAttributes"}
+{"/rva":505808,"/size":464,"/vaddr":6442956752,"@id":"SdbpCheckMatchingDir"}
 {"/rva":348464,"/size":32,"/vaddr":6442799408,"@id":"SetUserGeoID"}
 {"/rva":453676,"/size":208,"/vaddr":6442904620,"@id":"WerpRecoveryInProgress"}
 {"/rva":534752,"/size":0,"/vaddr":6442985696,"@id":"__imp_AllocateUserPhysicalPagesNuma"}

@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141808,"/size":32,"@id":"GetWindowsDirectoryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":48,"@id":"MoveFileExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112860,"/size":292,"@id":"NlsAnsiToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513912,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513928,"/size":348,"@id":"SdbpInitializeSearchDBContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134848,"/size":32,"@id":"SetProcessShutdownParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278016,"/size":112,"@id":"SetTapePosition"}

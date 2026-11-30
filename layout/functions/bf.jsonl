@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":357848,"/size":344,"@id":"InitializeSortInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42356,"/size":132,"@id":"LookupSortIdInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153248,"/size":16,"@id":"ReadFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510880,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502216,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510896,"/size":300,"@id":"SdbpCheckMatchingWildcardRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502232,"/size":248,"@id":"SdbpOpenDatabaseInMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129200,"/size":176,"@id":"SetThreadAffinityMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280160,"/size":16,"@id":"WerUnregisterRuntimeExceptionModuleWorker"}

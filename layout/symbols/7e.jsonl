@@ -3,7 +3,7 @@
 {"/rva":595632,"/size":0,"/vaddr":6443046576,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":600224,"/size":0,"/vaddr":6443051168,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":558624,"/size":0,"/vaddr":6443009568,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
-{"/rva":493800,"/size":528,"/vaddr":6442944744,"@id":"AslpFileMakeStringVersionAttributes"}
+{"/rva":493816,"/size":528,"/vaddr":6442944760,"@id":"AslpFileMakeStringVersionAttributes"}
 {"/rva":136992,"/size":0,"/vaddr":6442587936,"@id":"BaseIsAppcompatInfrastructureDisabled"}
 {"/rva":740432,"/size":0,"/vaddr":6443191376,"@id":"BaseWindowsSys32x86Directory"}
 {"/rva":232368,"/size":230,"/vaddr":6442683312,"@id":"BasepCopyEncryption"}
@@ -11,7 +11,7 @@
 {"/rva":402528,"/size":128,"/vaddr":6442853472,"@id":"CreatePrivateNamespaceA"}
 {"/rva":374992,"/size":240,"/vaddr":6442825936,"@id":"DnsHostnameToComputerNameA"}
 {"/rva":125600,"/size":32,"/vaddr":6442576544,"@id":"GetCPInfoStub"}
-{"/procedure_size":148,"/rva":458928,"/size":148,"/vaddr":6442909872,"@id":"MapReturnCode"}
+{"/procedure_size":164,"/rva":458928,"/size":164,"/vaddr":6442909872,"@id":"MapReturnCode"}
 {"/rva":248384,"/size":0,"/vaddr":6442699328,"@id":"RegSaveKeyExW"}
 {"/rva":435440,"/size":96,"/vaddr":6442886384,"@id":"SetConsoleMenuClose"}
 {"/rva":425168,"/size":224,"/vaddr":6442876112,"@id":"SetFirmwareEnvironmentVariableExW"}

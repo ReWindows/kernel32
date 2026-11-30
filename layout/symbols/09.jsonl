@@ -3,8 +3,8 @@
 {"/rva":588296,"/size":0,"/vaddr":6443039240,"@id":"??_C@_0CK@HFBOFPOI@RtlGetNativeSystemInformation?5f@"}
 {"/rva":582376,"/size":0,"/vaddr":6443033320,"@id":"??_C@_0DA@BGOMJCLG@Failed?5to?5allocate?5?$CFd?5bytes?5for@"}
 {"/rva":648783,"/size":0,"/vaddr":6443099727,"@id":"AppPolicyGetClrCompat"}
-{"/rva":495988,"/size":232,"/vaddr":6442946932,"@id":"AslpFileStringTokenize"}
-{"/rva":520740,"/size":312,"/vaddr":6442971684,"@id":"BasepGetNameNonVolatileFromReg"}
+{"/rva":496004,"/size":232,"/vaddr":6442946948,"@id":"AslpFileStringTokenize"}
+{"/rva":520756,"/size":312,"/vaddr":6442971700,"@id":"BasepGetNameNonVolatileFromReg"}
 {"/rva":651918,"/size":0,"/vaddr":6443102862,"@id":"CheckIsMSIXPackage"}
 {"/rva":137552,"/size":32,"/vaddr":6442588496,"@id":"CreateActCtxWStub"}
 {"/rva":137232,"/size":0,"/vaddr":6442588176,"@id":"GetCurrentDirectoryA"}
@@ -15,8 +15,8 @@
 {"/rva":379488,"/size":208,"/vaddr":6442830432,"@id":"OpenJobObjectW"}
 {"/rva":68884,"/size":168,"/vaddr":6442519828,"@id":"SdbFindNextTagRef"}
 {"/procedure_size":22,"/rva":166798,"/size":22,"/vaddr":6442617742,"@id":"SdbInitDatabaseEx$filt$0"}
-{"/rva":511504,"/size":608,"/vaddr":6442962448,"@id":"SdbpCheckPackageAttributes"}
-{"/rva":501076,"/size":104,"/vaddr":6442952020,"@id":"SdbpGetMappedStringFromTable"}
+{"/rva":511520,"/size":608,"/vaddr":6442962464,"@id":"SdbpCheckPackageAttributes"}
+{"/rva":501092,"/size":104,"/vaddr":6442952036,"@id":"SdbpGetMappedStringFromTable"}
 {"/rva":67532,"/size":84,"/vaddr":6442518476,"@id":"SdbpValidateAndApplyCompatFlags"}
 {"/rva":249744,"/size":32,"/vaddr":6442700688,"@id":"SetTimeZoneInformationStub"}
 {"/rva":138656,"/size":48,"/vaddr":6442589600,"@id":"Wow64EnableWow64FsRedirection"}

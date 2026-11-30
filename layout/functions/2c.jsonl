@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":366532,"/size":204,"@id":"?AeGetPersistedLocation@@YAJPEAGKQEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479524,"/size":380,"@id":"AslGuidToString_UStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479540,"/size":380,"@id":"AslGuidToString_UStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236208,"/size":176,"@id":"CheckNameLegalDOS8Dot3A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251068,"/size":32,"@id":"ConvertDosFHToWin32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403424,"/size":217,"@id":"CopyFileTransactedW"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329452,"/size":80,"@id":"IsValidUmAlQuraDay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246560,"/size":32,"@id":"PssWalkMarkerCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153296,"/size":16,"@id":"RemoveDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507824,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512244,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507840,"/size":960,"@id":"SdbpCheckMatchingRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512260,"/size":136,"@id":"SdbpCheckRuntimePlatformV2Impl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70112,"/size":72,"@id":"SdbpGetTagHeadSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94576,"/size":32,"@id":"TermsrvOpenRegEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114548,"/size":156,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}

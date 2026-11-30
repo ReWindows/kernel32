@@ -2,7 +2,7 @@
 {"/rva":555344,"/size":0,"/vaddr":6443006288,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
 {"/rva":589016,"/size":0,"/vaddr":6443039960,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
 {"/rva":552176,"/size":0,"/vaddr":6443003120,"@id":"??_C@_1IG@MGFLCOHJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":485320,"/size":976,"/vaddr":6442936264,"@id":"AslFileAllocAndGetAttributes"}
+{"/rva":485336,"/size":976,"/vaddr":6442936280,"@id":"AslFileAllocAndGetAttributes"}
 {"/rva":137760,"/size":0,"/vaddr":6442588704,"@id":"DeleteTimerQueueEx"}
 {"/rva":137200,"/size":0,"/vaddr":6442588144,"@id":"FreeLibraryAndExitThread"}
 {"/rva":34136,"/size":260,"/vaddr":6442485080,"@id":"GetAbsoluteDateFromGregorian"}
@@ -14,7 +14,7 @@
 {"/rva":123648,"/size":20,"/vaddr":6442574592,"@id":"IsProcessorFeaturePresentStub"}
 {"/rva":246160,"/size":32,"/vaddr":6442697104,"@id":"MapViewOfFileExNumaStub"}
 {"/rva":138192,"/size":16,"/vaddr":6442589136,"@id":"ReturnMem16Data"}
-{"/rva":504320,"/size":320,"/vaddr":6442955264,"@id":"SdbpGetPathAppraiser"}
+{"/rva":504336,"/size":320,"/vaddr":6442955280,"@id":"SdbpGetPathAppraiser"}
 {"/rva":250528,"/size":32,"/vaddr":6442701472,"@id":"Wow64DisableWow64FsRedirectionStub"}
 {"/rva":532472,"/size":0,"/vaddr":6442983416,"@id":"__imp_ConvertThreadToFiber"}
 {"/rva":530872,"/size":0,"/vaddr":6442981816,"@id":"__imp_EnumUILanguagesW"}

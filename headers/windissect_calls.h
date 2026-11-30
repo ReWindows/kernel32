@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 505385933U || rva >= image_size) return nullptr;
+if (live_timestamp != 3814374893U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "0a45271d41e78ef9d2b6e51c0289f09bf8362fc2d27acafa4c47444788bd57cd"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "87b1414dae0f11ad7f8227556b7e6cdf74e829d36453defefad9305362b541a3"; }
 
 // RVA 0x19378; ?Init@COMPAT_CACHE_AUTO_EXE@@QEAAJPEBGPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t COMPAT_CACHE_AUTO_EXE_Init(void* self, const void* p0, void* p1) {
@@ -827,24 +827,24 @@ inline void YearMonthCalendar_put_Year(void* self, std::int32_t p0) {
     return target(p0, p1, p2, p3, p4, p5, p6, p7, p8);
 }
 
-// RVA 0x7014C; ?StartCrashVertical@@YAJPEAXPEAPEAXK1@Z; PDB internal.
+// RVA 0x7015C; ?StartCrashVertical@@YAJPEAXPEAPEAXK1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StartCrashVertical(void* p0, void* p1, std::uint32_t p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7014CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7015CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x70510; ?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z; PDB internal.
+// RVA 0x70520; ?WerpBuildCreateProcessAttributeList@@YAJPEAPEAU_PROC_THREAD_ATTRIBUTE_LIST@@PEAPEAXPEAK1K2@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_WerpBuildCreateProcessAttributeList(void* p0, void* p1, void* p2, void* p3, std::uint32_t p4, void* p5) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70510U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70520U)));
     return target(p0, p1, p2, p3, p4, p5);
 }
 
-// RVA 0x70800; ?WerpGetLastError@@YAKXZ; PDB internal.
+// RVA 0x70810; ?WerpGetLastError@@YAKXZ; PDB internal.
 [[nodiscard]] inline std::uint32_t global_WerpGetLastError() {
     using Fn = std::uint32_t (*)();
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70800U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70810U)));
     return target();
 }
 

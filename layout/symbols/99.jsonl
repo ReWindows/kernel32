@@ -3,7 +3,7 @@
 {"/rva":593208,"/size":0,"/vaddr":6443044152,"@id":"??_C@_0DH@CFOOECN@Database?5?$CC?$CFws?$CC?5is?5not?5of?5the?5sa@"}
 {"/rva":554752,"/size":0,"/vaddr":6443005696,"@id":"??_C@_1O@IGBEALDG@?$AAR?$AAe?$AAg?$AAi?$AAo?$AAn@"}
 {"/rva":299600,"/size":816,"/vaddr":6442750544,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
-{"/procedure_size":40,"/rva":488029,"/size":40,"/vaddr":6442938973,"@id":"AslpFileGetClrVersion$filt$0"}
+{"/procedure_size":40,"/rva":488045,"/size":40,"/vaddr":6442938989,"@id":"AslpFileGetClrVersion$filt$0"}
 {"/rva":338688,"/size":136,"/vaddr":6442789632,"@id":"ConvertSystemTimeToHijriDateTimeEx"}
 {"/rva":135136,"/size":32,"/vaddr":6442586080,"@id":"DeleteBoundaryDescriptorStub"}
 {"/rva":244656,"/size":32,"/vaddr":6442695600,"@id":"GetXStateFeaturesMaskStub"}
@@ -11,7 +11,7 @@
 {"/procedure_size":32,"/rva":428006,"/size":32,"/vaddr":6442878950,"@id":"LocalFlags$filt$0"}
 {"/rva":674196,"/size":0,"/vaddr":6443125140,"@id":"OpenState"}
 {"/rva":740700,"/size":0,"/vaddr":6443191644,"@id":"QuirksEtwEventEnabledCache"}
-{"/rva":517920,"/size":68,"/vaddr":6442968864,"@id":"SdbpCheckUptoVersion"}
+{"/rva":517936,"/size":68,"/vaddr":6442968880,"@id":"SdbpCheckUptoVersion"}
 {"/rva":138160,"/size":32,"/vaddr":6442589104,"@id":"SetThreadPriorityBoostStub"}
 {"/rva":137296,"/size":48,"/vaddr":6442588240,"@id":"TerminateJobObject"}
 {"/rva":90480,"/size":0,"/vaddr":6442541424,"@id":"TlsSetValue"}

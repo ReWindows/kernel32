@@ -18,7 +18,7 @@
 {"/rva":280256,"/size":48,"/vaddr":6442731200,"@id":"MapUserPhysicalPagesScatter"}
 {"/rva":366228,"/size":200,"/vaddr":6442817172,"@id":"NlsConvertIntegerToString"}
 {"/rva":247232,"/size":0,"/vaddr":6442698176,"@id":"RegDeleteTreeW"}
-{"/rva":501180,"/size":132,"/vaddr":6442952124,"@id":"SdbpGetMappedTagData"}
+{"/rva":501196,"/size":132,"/vaddr":6442952140,"@id":"SdbpGetMappedTagData"}
 {"/rva":67008,"/size":200,"/vaddr":6442517952,"@id":"SdbpGetPathAppPatch"}
 {"/rva":235040,"/size":48,"/vaddr":6442685984,"@id":"SetSearchPathMode"}
 {"/rva":229160,"/size":40,"/vaddr":6442680104,"@id":"TraceLoggingUnregister_EventUnregister"}

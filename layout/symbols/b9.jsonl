@@ -14,8 +14,8 @@
 {"/rva":670370,"/size":0,"/vaddr":6443121314,"@id":"InterlockedFlushSList"}
 {"/rva":151312,"/size":12,"/vaddr":6442602256,"@id":"NtOpenFile"}
 {"/rva":125088,"/size":0,"/vaddr":6442576032,"@id":"QueueUserAPC"}
-{"/rva":497292,"/size":120,"/vaddr":6442948236,"@id":"RtlStringCbLengthW"}
-{"/rva":507008,"/size":300,"/vaddr":6442957952,"@id":"SdbpCheckMatchingRegistry"}
+{"/rva":497308,"/size":120,"/vaddr":6442948252,"@id":"RtlStringCbLengthW"}
+{"/rva":507024,"/size":300,"/vaddr":6442957968,"@id":"SdbpCheckMatchingRegistry"}
 {"/rva":117088,"/size":32,"/vaddr":6442568032,"@id":"VirtualQueryStub"}
 {"/rva":534440,"/size":0,"/vaddr":6442985384,"@id":"__imp_EnumDateFormatsExEx"}
 {"/rva":537264,"/size":0,"/vaddr":6442988208,"@id":"__imp_GlobalMemoryStatusEx"}

@@ -7,7 +7,7 @@
 {"/rva":671525,"/size":0,"/vaddr":6443122469,"@id":"IsWow64Process2"}
 {"/rva":245648,"/size":0,"/vaddr":6442696592,"@id":"K32GetModuleBaseNameW"}
 {"/rva":106404,"/size":144,"/vaddr":6442557348,"@id":"LUAGetUserType"}
-{"/procedure_size":103,"/rva":479152,"/size":103,"/vaddr":6442930096,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/procedure_size":103,"/rva":479168,"/size":103,"/vaddr":6442930112,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":118192,"/size":0,"/vaddr":6442569136,"@id":"VirtualUnlock"}
 {"/rva":689944,"/size":0,"/vaddr":6443140888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-realtime-l1-1-0"}
 {"/rva":537184,"/size":0,"/vaddr":6442988128,"@id":"__imp_GetLogicalProcessorInformation"}

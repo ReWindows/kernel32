@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334008,"/size":76,"@id":"?GetCalDateTime@PersianCalendar@Calendars@Globalization@Windows@@QEAA_NPEAUCALDATETIME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484684,"/size":587,"@id":"AslFileMappingGetImageTypeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484700,"/size":587,"@id":"AslFileMappingGetImageTypeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63840,"/size":352,"@id":"BaseDllFindSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368832,"/size":96,"@id":"BaseVerifyUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":64,"@id":"CreateUmsThreadContext"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":409728,"/size":188,"@id":"MoveFileTransactedA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123668,"/size":92,"@id":"MultiAppendUnicodeStringsToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380372,"/size":111,"@id":"RtlStringCopyWideCharArrayWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460920,"/size":248,"@id":"WerpReportFault"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460936,"/size":248,"@id":"WerpReportFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118256,"/size":48,"@id":"_lclose"}

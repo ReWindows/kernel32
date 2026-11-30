@@ -10,7 +10,7 @@
 {"/rva":666673,"/size":0,"/vaddr":6443117617,"@id":"GetStateFolder"}
 {"/rva":246128,"/size":0,"/vaddr":6442697072,"@id":"MapUserPhysicalPages"}
 {"/rva":247808,"/size":32,"/vaddr":6442698752,"@id":"RegLoadKeyWStub"}
-{"/rva":515540,"/size":672,"/vaddr":6442966484,"@id":"SdbpGetProcessHistory"}
+{"/rva":515556,"/size":672,"/vaddr":6442966500,"@id":"SdbpGetProcessHistory"}
 {"/rva":430316,"/size":140,"/vaddr":6442881260,"@id":"StringCbCopyExW"}
 {"/rva":150016,"/size":32,"/vaddr":6442600960,"@id":"VirtualAllocExNumaStub"}
 {"/rva":449888,"/size":327,"/vaddr":6442900832,"@id":"WerpGetRecoveryRoutine"}

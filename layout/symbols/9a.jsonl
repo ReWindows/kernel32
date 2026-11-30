@@ -17,7 +17,7 @@
 {"/rva":248256,"/size":0,"/vaddr":6442699200,"@id":"RegQueryValueExW"}
 {"/rva":678632,"/size":0,"/vaddr":6443129576,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":154832,"/size":16,"/vaddr":6442605776,"@id":"ScrollConsoleScreenBufferW"}
-{"/rva":515404,"/size":136,"/vaddr":6442966348,"@id":"ShimExceptionHandler"}
+{"/rva":515420,"/size":136,"/vaddr":6442966364,"@id":"ShimExceptionHandler"}
 {"/rva":532264,"/size":0,"/vaddr":6442983208,"@id":"__imp_ContinueDebugEvent"}
 {"/rva":531408,"/size":0,"/vaddr":6442982352,"@id":"__imp_ReadConsoleInputW"}
 {"/rva":532872,"/size":0,"/vaddr":6442983816,"@id":"__imp_RemoveDirectoryA"}

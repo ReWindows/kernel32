@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240992,"/size":96,"@id":"BaseCheckAppcompatCacheEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131392,"/size":32,"@id":"GetVersionExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127552,"/size":152,"@id":"OOBEComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517988,"/size":60,"@id":"SdbpCheckVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518004,"/size":60,"@id":"SdbpCheckVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115392,"/size":32,"@id":"TermsrvSetKeySecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":128,"@id":"UpdateCalendarDayOfWeek"}

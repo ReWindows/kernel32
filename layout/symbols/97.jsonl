@@ -15,7 +15,7 @@
 {"/rva":154368,"/size":16,"/vaddr":6442605312,"@id":"ReadConsoleA"}
 {"/rva":141968,"/size":0,"/vaddr":6442592912,"@id":"RegOpenCurrentUser"}
 {"/rva":70764,"/size":164,"/vaddr":6442521708,"@id":"SdbTagRefToTagID"}
-{"/rva":514260,"/size":284,"/vaddr":6442965204,"@id":"SdbpMatchList"}
+{"/rva":514276,"/size":284,"/vaddr":6442965220,"@id":"SdbpMatchList"}
 {"/rva":530776,"/size":0,"/vaddr":6442981720,"@id":"__imp_Internal_EnumUILanguages"}
 {"/rva":540008,"/size":0,"/vaddr":6442990952,"@id":"__imp_NtQuerySecurityObject"}
 {"/rva":551888,"/size":0,"/vaddr":6443002832,"@id":"surrogateUpperCasing"}

@@ -11,7 +11,7 @@
 {"/rva":339572,"/size":124,"/vaddr":6442790516,"@id":"IsHijriLeapDay"}
 {"/rva":161064,"/size":100,"/vaddr":6442612008,"@id":"IsOptInProcessMitigationPolicyAssemblyManifestRedirectionTrust"}
 {"/rva":113552,"/size":0,"/vaddr":6442564496,"@id":"LockResource"}
-{"/rva":465248,"/size":44,"/vaddr":6442916192,"@id":"QuirkIsEnabledForPackage2Worker"}
+{"/rva":465264,"/size":44,"/vaddr":6442916208,"@id":"QuirkIsEnabledForPackage2Worker"}
 {"/rva":140720,"/size":32,"/vaddr":6442591664,"@id":"RegGetValueWStub"}
 {"/rva":248848,"/size":0,"/vaddr":6442699792,"@id":"RtlRaiseException"}
 {"/rva":249680,"/size":64,"/vaddr":6442700624,"@id":"SetThreadpoolStackInformationStub"}

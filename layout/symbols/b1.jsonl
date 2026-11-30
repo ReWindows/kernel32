@@ -4,9 +4,9 @@
 {"/rva":558160,"/size":0,"/vaddr":6443009104,"@id":"??_C@_1DA@POKHCEBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAo?$AAr?$AAT?$AAh?$AAe?$AAW?$AAe@"}
 {"/rva":303388,"/size":468,"/vaddr":6442754332,"@id":"?WriteResSection@@YAPEAU_RESNAME@@PEAU_UPDATEDATA@@HKKPEAU1@@Z"}
 {"/rva":337844,"/size":360,"/vaddr":6442788788,"@id":"AbsoluteToHijri"}
-{"/rva":465792,"/size":320,"/vaddr":6442916736,"@id":"AslDoesDirectoryExistNtPath"}
-{"/rva":480256,"/size":244,"/vaddr":6442931200,"@id":"AslStringPatternMatchW"}
-{"/procedure_size":40,"/rva":490557,"/size":40,"/vaddr":6442941501,"@id":"AslpFileGetImageNtHeader$filt$0"}
+{"/rva":465808,"/size":320,"/vaddr":6442916752,"@id":"AslDoesDirectoryExistNtPath"}
+{"/rva":480272,"/size":244,"/vaddr":6442931216,"@id":"AslStringPatternMatchW"}
+{"/procedure_size":40,"/rva":490573,"/size":40,"/vaddr":6442941517,"@id":"AslpFileGetImageNtHeader$filt$0"}
 {"/rva":119584,"/size":112,"/vaddr":6442570528,"@id":"CreateProcessWStub"}
 {"/rva":145728,"/size":156,"/vaddr":6442596672,"@id":"GetPrivateProfileSectionA"}
 {"/rva":120720,"/size":32,"/vaddr":6442571664,"@id":"GetProcessIdStub"}

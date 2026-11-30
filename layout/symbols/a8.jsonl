@@ -3,9 +3,9 @@
 {"/rva":582688,"/size":0,"/vaddr":6443033632,"@id":"??_C@_0ED@ELLGCAP@RtlGetFullPathName_UEx?5failed?5t@"}
 {"/rva":301076,"/size":232,"/vaddr":6442752020,"@id":"?PEWriteResFile@@YAJHHKPEAU_UPDATEDATA@@@Z"}
 {"/rva":456972,"/size":648,"/vaddr":6442907916,"@id":"?WerpHeapAlloc@@YAPEAXPEAU_WER_HEAP_MAIN_HEADER@@_K@Z"}
-{"/rva":482336,"/size":336,"/vaddr":6442933280,"@id":"AslEnvGetSystem32DirPathBuf"}
-{"/rva":467336,"/size":188,"/vaddr":6442918280,"@id":"AslRegistryEnumKey"}
-{"/rva":490352,"/size":205,"/vaddr":6442941296,"@id":"AslpFileGetImageNtHeader"}
+{"/rva":482352,"/size":336,"/vaddr":6442933296,"@id":"AslEnvGetSystem32DirPathBuf"}
+{"/rva":467352,"/size":188,"/vaddr":6442918296,"@id":"AslRegistryEnumKey"}
+{"/rva":490368,"/size":205,"/vaddr":6442941312,"@id":"AslpFileGetImageNtHeader"}
 {"/rva":78640,"/size":208,"/vaddr":6442529584,"@id":"BasepFindActCtxSectionString"}
 {"/rva":369328,"/size":96,"/vaddr":6442820272,"@id":"BasepFreeActivationContextActivationBlock"}
 {"/rva":152304,"/size":16,"/vaddr":6442603248,"@id":"CreateDirectoryW"}

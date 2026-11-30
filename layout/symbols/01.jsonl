@@ -2,7 +2,7 @@
 {"/rva":595400,"/size":0,"/vaddr":6443046344,"@id":"??_C@_0CA@IINJBIKG@Failed?5to?5allocate?5DB?5structure@"}
 {"/rva":579136,"/size":0,"/vaddr":6443030080,"@id":"??_C@_0EA@BBOJNMFD@WER?1Heap?3?$CFu?3?5ERROR?5Exception?5wh@"}
 {"/rva":572912,"/size":0,"/vaddr":6443023856,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm@"}
-{"/rva":463520,"/size":80,"/vaddr":6442914464,"@id":"BasepGetApphelpChpeModSettingsFromQueryResultProc"}
+{"/rva":463536,"/size":80,"/vaddr":6442914480,"@id":"BasepGetApphelpChpeModSettingsFromQueryResultProc"}
 {"/rva":278968,"/size":600,"/vaddr":6442729912,"@id":"BasepSxsCreateProcessCsrMessage"}
 {"/rva":417488,"/size":345,"/vaddr":6442868432,"@id":"FindNextVolumeMountPointA"}
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"GetFileType"}
@@ -14,7 +14,7 @@
 {"/rva":112240,"/size":0,"/vaddr":6442563184,"@id":"QueryPerformanceFrequency"}
 {"/rva":248416,"/size":0,"/vaddr":6442699360,"@id":"RegSetKeySecurity"}
 {"/rva":151264,"/size":12,"/vaddr":6442602208,"@id":"RtlFreeHeap"}
-{"/rva":518048,"/size":160,"/vaddr":6442968992,"@id":"SbpGetShimData"}
+{"/rva":518064,"/size":160,"/vaddr":6442969008,"@id":"SbpGetShimData"}
 {"/rva":248944,"/size":0,"/vaddr":6442699888,"@id":"SearchPathA"}
 {"/rva":533288,"/size":0,"/vaddr":6442984232,"@id":"__imp_CreateDirectoryExW"}
 {"/rva":534904,"/size":0,"/vaddr":6442985848,"@id":"__imp_GetNamedPipeHandleStateW"}

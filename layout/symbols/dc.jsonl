@@ -10,7 +10,7 @@
 {"/rva":409952,"/size":36,"/vaddr":6442860896,"@id":"MoveFileWithProgressA"}
 {"/rva":407696,"/size":112,"/vaddr":6442858640,"@id":"OpenWaitableTimerA"}
 {"/rva":247264,"/size":0,"/vaddr":6442698208,"@id":"RegDeleteValueA"}
-{"/procedure_size":101,"/rva":478980,"/size":101,"/vaddr":6442929924,"@id":"RtlUnicodeStringValidateDestWorker"}
+{"/procedure_size":101,"/rva":478996,"/size":101,"/vaddr":6442929940,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":134816,"/size":0,"/vaddr":6442585760,"@id":"WerRegisterMemoryBlock"}
 {"/rva":534768,"/size":0,"/vaddr":6442985712,"@id":"__imp_UnregisterBadMemoryNotification"}
 {"/rva":601544,"/size":0,"/vaddr":6443052488,"@id":"__real@3f967154d6f1e9bd"}

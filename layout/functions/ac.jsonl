@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280256,"/size":48,"@id":"MapUserPhysicalPagesScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366228,"/size":200,"@id":"NlsConvertIntegerToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247232,"/size":32,"@id":"RegDeleteTreeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501180,"/size":132,"@id":"SdbpGetMappedTagData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501196,"/size":132,"@id":"SdbpGetMappedTagData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67008,"/size":200,"@id":"SdbpGetPathAppPatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235040,"/size":48,"@id":"SetSearchPathMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229160,"/size":40,"@id":"TraceLoggingUnregister_EventUnregister"}
