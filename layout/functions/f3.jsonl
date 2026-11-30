@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":184,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58592,"/size":72,"@id":"ActivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518200,"/size":552,"@id":"AslpFileLargeMapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394468,"/size":215,"@id":"ConvertBaudRate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370720,"/size":32,"@id":"EnableProcessOptionalXStateFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":32,"@id":"GetEraNameCountedString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111728,"/size":116,"@id":"PerfScenarioStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100056,"/size":40,"@id":"SbGetProcessOsMaxVersionTested"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519144,"/size":148,"@id":"SdbpCloseLocalDatabaseEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4236,"/size":164,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541324,"/size":16,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278496,"/size":32,"@id":"lstrcpynW"}
