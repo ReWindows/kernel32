@@ -1,1 +1,9 @@
-{"@id":"GetPackageId","symbol_ids":["GetPackageId","GetPackageId_Forwarder"]}
+{"@id":"BaseCreateThreadPoolThread","symbol_ids":["BaseCreateThreadPoolThread"]}
+{"@id":"BaseDllReadApplicationVariables","symbol_ids":["BaseDllReadApplicationVariables"]}
+{"@id":"GetCompressedFileSizeW","symbol_ids":["GetCompressedFileSizeW","GetCompressedFileSizeWStub"]}
+{"@id":"GetCurrentActCtxWorker","symbol_ids":["GetCurrentActCtxWorker"]}
+{"@id":"GetNamedPipeServerSessionId","symbol_ids":["GetNamedPipeServerSessionId"]}
+{"@id":"HeapFree","symbol_ids":["HeapFree","HeapFreeStub"]}
+{"@id":"SetFileShortNameA","symbol_ids":["SetFileShortNameA"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
+{"@id":"WerRegisterFile","symbol_ids":["WerRegisterFile","WerRegisterFileStub"]}
