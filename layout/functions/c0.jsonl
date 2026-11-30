@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":348960,"/size":288,"@id":"AddLocalAlternateComputerNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235024,"/size":48,"@id":"CallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149648,"/size":16,"@id":"GetFileSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110792,"/size":100,"@id":"GetNumberFormatW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129120,"/size":16,"@id":"HeapSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151088,"/size":16,"@id":"SetConsoleCtrlHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123360,"/size":224,"@id":"SetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348736,"/size":288,"@id":"AddLocalAlternateComputerNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234688,"/size":48,"@id":"CallbackMayRunLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150400,"/size":16,"@id":"GetFileSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111176,"/size":100,"@id":"GetNumberFormatW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129872,"/size":16,"@id":"HeapSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151840,"/size":16,"@id":"SetConsoleCtrlHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124064,"/size":224,"@id":"SetInformationJobObject"}

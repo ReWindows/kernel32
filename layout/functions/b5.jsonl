@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37912,"/size":56,"@id":"??1CConfig@FSPErrorMessages@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367360,"/size":264,"@id":"BackupWriteStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234960,"/size":16,"@id":"BaseFlushAppcompatCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236624,"/size":16,"@id":"GetProcessGroupAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137856,"/size":16,"@id":"QueryThreadCycleTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367136,"/size":264,"@id":"BackupWriteStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":16,"@id":"BaseFlushAppcompatCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236288,"/size":16,"@id":"GetProcessGroupAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138608,"/size":16,"@id":"QueryThreadCycleTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25960,"/size":792,"@id":"SbpCreateSwitchContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258580,"/size":32,"@id":"SetVDMCurrentDirectories$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265920,"/size":16,"@id":"WerpNotifyLoadStringResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258356,"/size":32,"@id":"SetVDMCurrentDirectories$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":16,"@id":"WerpNotifyLoadStringResourceEx"}
