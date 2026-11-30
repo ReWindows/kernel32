@@ -725,7 +725,6 @@ extern "C" {
 // Export: GetProfileStringW (ABI unverified)
 // Export: GetQueuedCompletionStatus (ABI unverified)
 // Export: GetQueuedCompletionStatusEx (ABI unverified)
-// Export: GetRuntimeAttestationReport (ABI unverified)
 // Export: GetShortPathNameA (ABI unverified)
 // Export: GetShortPathNameW (ABI unverified)
 // Export: GetStartupInfoA (ABI unverified)

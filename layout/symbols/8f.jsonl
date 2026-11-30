@@ -1,8 +1,8 @@
-{"/rva":63542,"/size":0,"/vaddr":6442514486,"@id":"FindActCtxSectionGuid"}
-{"/rva":68963,"/size":0,"/vaddr":6442519907,"@id":"GetCPInfoExA"}
-{"/rva":69652,"/size":0,"/vaddr":6442520596,"@id":"GetCommProperties"}
-{"/rva":73711,"/size":0,"/vaddr":6442524655,"@id":"GetCurrentProcessorNumber"}
+{"/rva":63532,"/size":0,"/vaddr":6442514476,"@id":"FindActCtxSectionGuid"}
+{"/rva":68953,"/size":0,"/vaddr":6442519897,"@id":"GetCPInfoExA"}
+{"/rva":69642,"/size":0,"/vaddr":6442520586,"@id":"GetCommProperties"}
+{"/rva":73701,"/size":0,"/vaddr":6442524645,"@id":"GetCurrentProcessorNumber"}
 {"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"IsBadHugeWritePtr"}
-{"/rva":104992,"/size":0,"/vaddr":6442555936,"@id":"PeekConsoleInputA"}
-{"/rva":114190,"/size":0,"/vaddr":6442565134,"@id":"RtlPcToFileHeader"}
+{"/rva":104895,"/size":0,"/vaddr":6442555839,"@id":"PeekConsoleInputA"}
+{"/rva":114093,"/size":0,"/vaddr":6442565037,"@id":"RtlPcToFileHeader"}
 {"/rva":147736,"/size":0,"/vaddr":6442598680,"@id":"__imp_AppPolicyGetClrCompat"}

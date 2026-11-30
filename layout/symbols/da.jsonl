@@ -1,10 +1,10 @@
-{"/rva":48430,"/size":0,"/vaddr":6442499374,"@id":"CheckElevationEnabled"}
-{"/rva":60969,"/size":0,"/vaddr":6442511913,"@id":"EnumResourceTypesExW"}
-{"/rva":69396,"/size":0,"/vaddr":6442520340,"@id":"GetCalendarMonthsInYear"}
-{"/rva":111134,"/size":0,"/vaddr":6442562078,"@id":"RegisterWaitForSingleObjectEx"}
-{"/rva":115202,"/size":0,"/vaddr":6442566146,"@id":"SetCommBreak"}
+{"/rva":48420,"/size":0,"/vaddr":6442499364,"@id":"CheckElevationEnabled"}
+{"/rva":60959,"/size":0,"/vaddr":6442511903,"@id":"EnumResourceTypesExW"}
+{"/rva":69386,"/size":0,"/vaddr":6442520330,"@id":"GetCalendarMonthsInYear"}
+{"/rva":111037,"/size":0,"/vaddr":6442561981,"@id":"RegisterWaitForSingleObjectEx"}
+{"/rva":115105,"/size":0,"/vaddr":6442566049,"@id":"SetCommBreak"}
 {"/rva":13408,"/size":0,"/vaddr":6442464352,"@id":"WerRegisterRuntimeExceptionModuleWorker"}
-{"/rva":136120,"/size":0,"/vaddr":6442587064,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":136420,"/size":0,"/vaddr":6442587364,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":136020,"/size":0,"/vaddr":6442586964,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":136320,"/size":0,"/vaddr":6442587264,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":147528,"/size":0,"/vaddr":6442598472,"@id":"__imp_GetCurrentApplicationUserModelId"}
 {"/rva":147776,"/size":0,"/vaddr":6442598720,"@id":"ext-ms-win-kernel32-process-l1-1-0_NULL_THUNK_DATA_DLA"}

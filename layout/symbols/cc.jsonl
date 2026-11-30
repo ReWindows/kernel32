@@ -1,9 +1,9 @@
-{"/rva":47300,"/size":0,"/vaddr":6442498244,"@id":"BackupSeek"}
-{"/rva":52067,"/size":0,"/vaddr":6442503011,"@id":"CreateEventExW"}
-{"/rva":78521,"/size":0,"/vaddr":6442529465,"@id":"GetLocaleInfoW"}
-{"/rva":115311,"/size":0,"/vaddr":6442566255,"@id":"SetCommMask"}
-{"/rva":120751,"/size":0,"/vaddr":6442571695,"@id":"SetProcessDefaultCpuSetMasks"}
-{"/rva":127063,"/size":0,"/vaddr":6442578007,"@id":"TransmitCommChar"}
-{"/rva":131070,"/size":0,"/vaddr":6442582014,"@id":"WerRegisterAppLocalDump"}
+{"/rva":47290,"/size":0,"/vaddr":6442498234,"@id":"BackupSeek"}
+{"/rva":52057,"/size":0,"/vaddr":6442503001,"@id":"CreateEventExW"}
+{"/rva":78511,"/size":0,"/vaddr":6442529455,"@id":"GetLocaleInfoW"}
+{"/rva":115214,"/size":0,"/vaddr":6442566158,"@id":"SetCommMask"}
+{"/rva":120654,"/size":0,"/vaddr":6442571598,"@id":"SetProcessDefaultCpuSetMasks"}
+{"/rva":126966,"/size":0,"/vaddr":6442577910,"@id":"TransmitCommChar"}
+{"/rva":130973,"/size":0,"/vaddr":6442581917,"@id":"WerRegisterAppLocalDump"}
 {"/rva":147696,"/size":0,"/vaddr":6442598640,"@id":"__imp_AppPolicyGetLifecycleManagement"}
 {"/rva":25208,"/size":0,"/vaddr":6442476152,"@id":"__imp_WritePrivateProfileSectionA"}

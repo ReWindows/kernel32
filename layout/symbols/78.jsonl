@@ -1,7 +1,7 @@
-{"/rva":55814,"/size":0,"/vaddr":6442506758,"@id":"CreateTimerQueueTimer"}
-{"/rva":73803,"/size":0,"/vaddr":6442524747,"@id":"GetCurrentProcessorNumberEx"}
-{"/rva":84045,"/size":0,"/vaddr":6442534989,"@id":"GetProcessMitigationPolicy"}
-{"/rva":107102,"/size":0,"/vaddr":6442558046,"@id":"QueryDosDeviceA"}
+{"/rva":55804,"/size":0,"/vaddr":6442506748,"@id":"CreateTimerQueueTimer"}
+{"/rva":73793,"/size":0,"/vaddr":6442524737,"@id":"GetCurrentProcessorNumberEx"}
+{"/rva":84035,"/size":0,"/vaddr":6442534979,"@id":"GetProcessMitigationPolicy"}
+{"/rva":107005,"/size":0,"/vaddr":6442557949,"@id":"QueryDosDeviceA"}
 {"/rva":7123,"/size":18,"/vaddr":6442458067,"@id":"__imp_load_WerGetFlagsWorker"}
 {"/rva":4712,"/size":223,"/vaddr":6442455656,"@id":"__security_init_cookie"}
 {"/rva":31096,"/size":0,"/vaddr":6442482040,"@id":"ext-ms-win-kernel32-process-l1-1-0_NULL_THUNK_DATA_DLB"}

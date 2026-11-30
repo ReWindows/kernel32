@@ -1,6 +1,6 @@
-{"/rva":107500,"/size":0,"/vaddr":6442558444,"@id":"QueryIdleProcessorCycleTimeEx"}
-{"/rva":116344,"/size":0,"/vaddr":6442567288,"@id":"SetConsoleMode"}
+{"/rva":107403,"/size":0,"/vaddr":6442558347,"@id":"QueryIdleProcessorCycleTimeEx"}
+{"/rva":116247,"/size":0,"/vaddr":6442567191,"@id":"SetConsoleMode"}
 {"/rva":17024,"/size":256,"/vaddr":6442467968,"@id":"SetUmsThreadInformation_Forwarder"}
-{"/rva":130729,"/size":0,"/vaddr":6442581673,"@id":"WakeAllConditionVariable"}
+{"/rva":130632,"/size":0,"/vaddr":6442581576,"@id":"WakeAllConditionVariable"}
 {"/rva":25452,"/size":0,"/vaddr":6442476396,"@id":"__guard_fids_table"}
 {"/rva":6646,"/size":18,"/vaddr":6442457590,"@id":"__imp_load_UpdateResourceW"}
