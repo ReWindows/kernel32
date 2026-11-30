@@ -1,16 +1,1 @@
-{"/rva":505056,"/size":0,"/vaddr":6442956000,"@id":"??_C@_1DA@POKHCEBI@?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAF?$AAo?$AAr?$AAT?$AAh?$AAe?$AAW?$AAe?$AAb?$AA?5?$AAF?$AAe?$AAh?$AAl?$AAe?$AAr?$AA?$AA@"}
-{"/rva":426104,"/size":80,"/vaddr":6442877048,"@id":"?IsTracingEnabled@CConfig@FSPErrorMessages@@QEAAHXZ"}
-{"/rva":588495,"/size":0,"/vaddr":6443039439,"@id":"AppXGetOSMaxVersionTested"}
-{"/rva":309080,"/size":76,"/vaddr":6442760024,"@id":"ConvertGregBasedToGregDateTime"}
-{"/procedure_size":53,"/rva":157126,"/size":53,"/vaddr":6442608070,"@id":"CreateFileTransactedW$fin$0"}
-{"/rva":235168,"/size":0,"/vaddr":6442686112,"@id":"CreateProcessAsUserA"}
-{"/rva":235824,"/size":16,"/vaddr":6442686768,"@id":"EnumLanguageGroupLocalesWStub"}
-{"/rva":120928,"/size":16,"/vaddr":6442571872,"@id":"ExpandEnvironmentStringsWStub"}
-{"/rva":126912,"/size":0,"/vaddr":6442577856,"@id":"FlsAlloc"}
-{"/rva":406000,"/size":16,"/vaddr":6442856944,"@id":"GetConsoleCommandHistoryW"}
-{"/rva":298788,"/size":92,"/vaddr":6442749732,"@id":"GetUmAlQuraDate"}
-{"/rva":502272,"/size":0,"/vaddr":6442953216,"@id":"IllegalMask"}
-{"/rva":481000,"/size":0,"/vaddr":6442931944,"@id":"__imp_CreateFile2"}
-{"/rva":481312,"/size":0,"/vaddr":6442932256,"@id":"__imp_GetFileAttributesA"}
-{"/rva":486216,"/size":0,"/vaddr":6442937160,"@id":"__imp_RtlDosPathNameToNtPathName_U_WithStatus"}
-{"/rva":485616,"/size":0,"/vaddr":6442936560,"@id":"__imp_TzSpecificLocalTimeToSystemTime"}
+{"/rva":40037,"/size":0,"/vaddr":6442490981,"@id":"FlsAlloc"}
