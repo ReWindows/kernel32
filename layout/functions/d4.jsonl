@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":426624,"/size":80,"@id":"?put_Day@YearMonthCalendar@Calendars@Globalization@Windows@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497884,"/size":416,"@id":"AslpProcessMatchRegNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347040,"/size":336,"@id":"CommConfigDialogW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306176,"/size":940,"@id":"CreateToolhelp32Snapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228016,"/size":32,"@id":"GetThreadLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266736,"/size":1424,"@id":"OpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374480,"/size":32,"@id":"PssQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376592,"/size":32,"@id":"SetStdHandleEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376624,"/size":32,"@id":"SetSystemFileCacheSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203136,"/size":32,"@id":"Sleep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304484,"/size":888,"@id":"ThpCreateRawSnap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268160,"/size":184,"@id":"TimeInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541166,"/size":32,"@id":"WerpGetFlags$filt$0"}

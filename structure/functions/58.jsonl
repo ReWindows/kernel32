@@ -1,2 +1,10 @@
-{"@id":"__imp_load_GetPackageApplicationIds","symbol_ids":["__imp_load_GetPackageApplicationIds"]}
-{"@id":"__imp_load_NotifyUILanguageChange","symbol_ids":["__imp_load_NotifyUILanguageChange"]}
+{"@id":"AslpFileLargeGetChecksumAttributes","symbol_ids":["AslpFileLargeGetChecksumAttributes"]}
+{"@id":"BaseReadAppCompatDataForProcessWorker","symbol_ids":["BaseReadAppCompatDataForProcessWorker"]}
+{"@id":"ExtractFileName","symbol_ids":["ExtractFileName"]}
+{"@id":"K32GetMappedFileNameW","symbol_ids":["K32GetMappedFileNameW","K32GetMappedFileNameWStub"]}
+{"@id":"MapIsWordBreak","symbol_ids":["MapIsWordBreak"]}
+{"@id":"RegNotifyChangeKeyValue","symbol_ids":["RegNotifyChangeKeyValue","RegNotifyChangeKeyValueStub"]}
+{"@id":"SdbpGetCustomSdbFileName","symbol_ids":["SdbpGetCustomSdbFileName"]}
+{"@id":"SetFileCompletionNotificationModes","symbol_ids":["SetFileCompletionNotificationModes"]}
+{"@id":"StringCchCopyExW","symbol_ids":["StringCchCopyExW"]}
+{"@id":"WritePrivateProfileSectionA","symbol_ids":["WritePrivateProfileSectionA"]}
