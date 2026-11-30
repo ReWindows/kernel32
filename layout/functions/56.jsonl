@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28404,"/size":3532,"@id":"BasepCreateActCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239280,"/size":32,"@id":"CreateDirectoryExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130944,"/size":16,"@id":"CreateEventW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134496,"/size":16,"@id":"GetConsoleAliasesLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239392,"/size":32,"@id":"CreateDirectoryExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130992,"/size":16,"@id":"CreateEventW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134544,"/size":16,"@id":"GetConsoleAliasesLengthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11732,"/size":76,"@id":"IsValidGregorianTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132992,"/size":16,"@id":"PurgeComm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275584,"/size":96,"@id":"SetComPlusPackageInstallStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144512,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133040,"/size":16,"@id":"PurgeComm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275696,"/size":96,"@id":"SetComPlusPackageInstallStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144688,"/size":32,"@id":"_guard_dispatch_icall_nop"}

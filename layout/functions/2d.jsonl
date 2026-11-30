@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":388924,"/size":176,"@id":"BackupWriteObjectId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133264,"/size":16,"@id":"CreateFiberEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83888,"/size":48,"@id":"DeactivateActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441624,"/size":160,"@id":"ExtractExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133712,"/size":16,"@id":"FillConsoleOutputAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240832,"/size":32,"@id":"FreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389036,"/size":176,"@id":"BackupWriteObjectId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":16,"@id":"CreateFiberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83936,"/size":48,"@id":"DeactivateActCtxWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441736,"/size":160,"@id":"ExtractExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133760,"/size":16,"@id":"FillConsoleOutputAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240944,"/size":32,"@id":"FreeUserPhysicalPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":140,"@id":"QuirkIsEnabledForPackage4Worker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139256,"/size":64,"@id":"SdbPdbIsRedirected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515132,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139472,"/size":64,"@id":"SdbPdbIsRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515404,"/size":244,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
