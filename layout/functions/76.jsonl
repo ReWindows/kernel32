@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437192,"/size":104,"@id":"AslStringXmlSanitize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141328,"/size":16,"@id":"CreateFiber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340228,"/size":140,"@id":"GetSystemWindowsDirectoryA#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437320,"/size":104,"@id":"AslStringXmlSanitize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141232,"/size":16,"@id":"CreateFiber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340356,"/size":140,"@id":"GetSystemWindowsDirectoryA#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78800,"/size":32,"@id":"GetTickCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41656,"/size":144,"@id":"OpenSortIdKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226736,"/size":80,"@id":"RegEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226880,"/size":80,"@id":"RegEnumKeyExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114496,"/size":16,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56516,"/size":124,"@id":"SdbFindNextTag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228208,"/size":16,"@id":"VirtualFreeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228352,"/size":16,"@id":"VirtualFreeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":2180,"@id":"WerpReportFaultInternal"}

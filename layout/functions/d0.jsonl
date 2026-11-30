@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":406852,"/size":120,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":48,"@id":"AddSecureMemoryCacheCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406980,"/size":120,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218496,"/size":48,"@id":"AddSecureMemoryCacheCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62832,"/size":1240,"@id":"BaseDllCaptureIniFileParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247824,"/size":48,"@id":"ExecuteUmsThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139344,"/size":16,"@id":"OpenSemaphoreW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376484,"/size":82,"@id":"PrivMoveFileIdentityW$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123168,"/size":16,"@id":"QueryUnbiasedInterruptTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458124,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247968,"/size":48,"@id":"ExecuteUmsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139248,"/size":16,"@id":"OpenSemaphoreW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376612,"/size":82,"@id":"PrivMoveFileIdentityW$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123072,"/size":16,"@id":"QueryUnbiasedInterruptTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458252,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
