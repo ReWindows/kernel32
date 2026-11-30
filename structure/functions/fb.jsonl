@@ -1,1 +1,9 @@
+{"@id":"BaseGetEnvNameType_U","symbol_ids":["BaseGetEnvNameType_U"]}
+{"@id":"BasepInitializeApphelpGlobals","symbol_ids":["BasepInitializeApphelpGlobals"]}
+{"@id":"EnumResourceLanguagesExA","symbol_ids":["EnumResourceLanguagesExA","EnumResourceLanguagesExAStub"]}
+{"@id":"K32EnumProcessModules","symbol_ids":["K32EnumProcessModules","K32EnumProcessModulesStub"]}
+{"@id":"SetConsoleTextAttribute","symbol_ids":["SetConsoleTextAttribute"]}
 {"@id":"SetProcessWorkingSetSize","symbol_ids":["SetProcessWorkingSetSize"]}
+{"@id":"SetupDefaultSortTables","symbol_ids":["SetupDefaultSortTables"]}
+{"@id":"StringCchCopyA","symbol_ids":["StringCchCopyA"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
