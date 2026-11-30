@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":120,"@id":"BasepSxsGetLanguageFallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443156,"/size":264,"@id":"ExpandOrCopyFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442964,"/size":264,"@id":"ExpandOrCopyFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":16,"@id":"FindCloseChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":16,"@id":"FindNextFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253665,"/size":33,"@id":"GetDefaultCommConfigA$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253505,"/size":33,"@id":"GetDefaultCommConfigA$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94016,"/size":32,"@id":"GetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105088,"/size":32,"@id":"RegSetValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132416,"/size":16,"@id":"SleepEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449960,"/size":575,"@id":"WerpGetHeaderFromProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449768,"/size":575,"@id":"WerpGetHeaderFromProcess"}

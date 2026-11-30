@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92544,"/size":80,"@id":"BasepCheckWebBladeHashes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271972,"/size":1948,"@id":"BuildDcb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271812,"/size":1948,"@id":"BuildDcb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135520,"/size":16,"@id":"ExpungeConsoleCommandHistoryW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134960,"/size":16,"@id":"GetConsoleOriginalTitleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333320,"/size":64,"@id":"GetHebrewMonthsInYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235264,"/size":96,"@id":"GetNamedPipeClientSessionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442192,"/size":96,"@id":"GetNumberOfConsoleFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470960,"/size":208,"@id":"QuirkGetData2Worker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333160,"/size":64,"@id":"GetHebrewMonthsInYear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235104,"/size":96,"@id":"GetNamedPipeClientSessionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442000,"/size":96,"@id":"GetNumberOfConsoleFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470768,"/size":208,"@id":"QuirkGetData2Worker"}

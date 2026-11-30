@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":299480,"/size":808,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494061,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340768,"/size":136,"@id":"ConvertSystemTimeToHijriDateTimeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299320,"/size":808,"@id":"?InternalUpdateRCManifest@@YAHPEAU_RC_CONFIG@@K0PEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493869,"/size":40,"@id":"AslpFileGetClrVersion$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340608,"/size":136,"@id":"ConvertSystemTimeToHijriDateTimeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18756,"/size":368,"@id":"InternalFindAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144872,"/size":144,"@id":"SdbpBinarySearchFirst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524416,"/size":68,"@id":"SdbpCheckUptoVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144712,"/size":144,"@id":"SdbpBinarySearchFirst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524224,"/size":68,"@id":"SdbpCheckUptoVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9888,"/size":48,"@id":"TerminateJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69200,"/size":32,"@id":"TlsSetValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134272,"/size":16,"@id":"WaitCommEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451992,"/size":479,"@id":"WerpRegisterMemoryBlockInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451800,"/size":479,"@id":"WerpRegisterMemoryBlockInternal"}

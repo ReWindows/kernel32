@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":231388,"/size":168,"@id":"ByteMatchGetAppendedDataOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231228,"/size":168,"@id":"ByteMatchGetAppendedDataOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135728,"/size":16,"@id":"GetConsoleCommandHistoryLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253712,"/size":312,"@id":"GetDefaultCommConfigW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253552,"/size":312,"@id":"GetDefaultCommConfigW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98112,"/size":32,"@id":"IsDebuggerPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334800,"/size":80,"@id":"IsValidHebrewDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245504,"/size":32,"@id":"PssWalkMarkerFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393036,"/size":60,"@id":"ResetAccessDate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334640,"/size":80,"@id":"IsValidHebrewDay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245344,"/size":32,"@id":"PssWalkMarkerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392844,"/size":60,"@id":"ResetAccessDate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61160,"/size":76,"@id":"SdbTagIDToTagRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437760,"/size":48,"@id":"TermsrvRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225104,"/size":32,"@id":"uaw_wcsicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437568,"/size":48,"@id":"TermsrvRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224944,"/size":32,"@id":"uaw_wcsicmp"}
