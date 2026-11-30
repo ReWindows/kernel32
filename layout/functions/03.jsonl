@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":297024,"/size":592,"@id":"?EnumLangsFunc@@YAHPEAUHINSTANCE__@@PEBG1G_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240832,"/size":32,"@id":"CopyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238816,"/size":16,"@id":"IsBadCodePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276316,"/size":451,"@id":"Match"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131760,"/size":32,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248032,"/size":48,"@id":"RtlFillMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279296,"/size":32,"@id":"UnregisterApplicationRecoveryCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397808,"/size":16,"@id":"WriteProfileStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150320,"/size":28,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18976,"/size":32,"@id":"WriteProfileStringW"}
