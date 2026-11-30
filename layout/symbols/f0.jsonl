@@ -14,7 +14,7 @@
 {"/rva":102720,"/size":32,"/vaddr":6442553664,"@id":"GetDateFormatWStub"}
 {"/rva":132656,"/size":16,"/vaddr":6442583600,"@id":"GetFileAttributesA"}
 {"/procedure_size":108,"/rva":254144,"/size":108,"/vaddr":6442705088,"@id":"GetFriendlyMatchComm"}
-{"/rva":693562,"/size":0,"/vaddr":6443144506,"@id":"PackageFamilyNameFromFullName"}
+{"/rva":693610,"/size":0,"/vaddr":6443144554,"@id":"PackageFamilyNameFromFullName"}
 {"/rva":245568,"/size":0,"/vaddr":6442696512,"@id":"PssWalkMarkerRewind"}
 {"/rva":128720,"/size":0,"/vaddr":6442579664,"@id":"ReadDirectoryChangesW"}
 {"/rva":61024,"/size":136,"/vaddr":6442511968,"@id":"SdbFindFirstTagRef"}

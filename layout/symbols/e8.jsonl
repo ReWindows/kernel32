@@ -1,6 +1,6 @@
 {"/rva":583840,"/size":0,"/vaddr":6443034784,"@id":"??_C@_0BB@DGDDHAAA@PADDINGXXPADDING@"}
-{"/rva":565384,"/size":0,"/vaddr":6443016328,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
-{"/rva":616288,"/size":0,"/vaddr":6443067232,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
+{"/rva":565448,"/size":0,"/vaddr":6443016392,"@id":"??_C@_0BO@EMMOJFBO@Can?8t?5find?5DATABASE?5tag?5in?5db@"}
+{"/rva":616560,"/size":0,"/vaddr":6443067504,"@id":"??_C@_0BO@OHGFJCDI@Failed?5to?5open?5Key?5?$CC?$CFws?$CC?5?$FL?$CFx?$FN@"}
 {"/rva":240816,"/size":0,"/vaddr":6442691760,"@id":"AllocateUserPhysicalPagesNuma"}
 {"/rva":67844,"/size":120,"/vaddr":6442518788,"@id":"AslFileMappingDelete"}
 {"/rva":63764,"/size":140,"/vaddr":6442514708,"@id":"AslFileMappingEnsureMappedAs"}
@@ -27,4 +27,4 @@
 {"/rva":548136,"/size":0,"/vaddr":6442999080,"@id":"__imp_RtlSubAuthorityCountSid"}
 {"/rva":542240,"/size":0,"/vaddr":6442993184,"@id":"__imp_SetFileValidData"}
 {"/rva":550184,"/size":0,"/vaddr":6443001128,"@id":"__imp_ZwOpenFile"}
-{"/rva":621496,"/size":0,"/vaddr":6443072440,"@id":"__real@40e1940b6eac8605"}
+{"/rva":621544,"/size":0,"/vaddr":6443072488,"@id":"__real@40e1940b6eac8605"}

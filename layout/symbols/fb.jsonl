@@ -2,7 +2,7 @@
 {"/rva":264052,"/size":144,"/vaddr":6442714996,"@id":"BaseGetEnvNameType_U"}
 {"/rva":74240,"/size":864,"/vaddr":6442525184,"@id":"BasepInitializeApphelpGlobals"}
 {"/rva":242432,"/size":0,"/vaddr":6442693376,"@id":"EnumResourceLanguagesExA"}
-{"/rva":682993,"/size":0,"/vaddr":6443133937,"@id":"GetNamedPipeInfo"}
+{"/rva":683041,"/size":0,"/vaddr":6443133985,"@id":"GetNamedPipeInfo"}
 {"/rva":243920,"/size":16,"/vaddr":6442694864,"@id":"GetSystemDirectoryAStub"}
 {"/rva":122208,"/size":0,"/vaddr":6442573152,"@id":"K32EnumProcessModules"}
 {"/rva":245072,"/size":32,"/vaddr":6442696016,"@id":"LocateXStateFeatureStub"}
@@ -11,8 +11,8 @@
 {"/rva":131536,"/size":16,"/vaddr":6442582480,"@id":"SetProcessWorkingSetSize"}
 {"/rva":42124,"/size":412,"/vaddr":6442493068,"@id":"SetupDefaultSortTables"}
 {"/rva":305228,"/size":76,"/vaddr":6442756172,"@id":"StringCchCopyA"}
-{"/rva":647912,"/size":0,"/vaddr":6443098856,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_packagevirtualizationcontext_l1_1_0_dll"}
-{"/rva":709552,"/size":0,"/vaddr":6443160496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":647960,"/size":0,"/vaddr":6443098904,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_packagevirtualizationcontext_l1_1_0_dll"}
+{"/rva":709600,"/size":0,"/vaddr":6443160544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":546928,"/size":0,"/vaddr":6442997872,"@id":"__imp_CreateTimerQueueTimer"}
 {"/rva":790632,"/size":0,"/vaddr":6443241576,"@id":"__imp_DuplicatePackageVirtualizationContext"}
 {"/rva":547704,"/size":0,"/vaddr":6442998648,"@id":"__imp_NtEnumerateKey"}

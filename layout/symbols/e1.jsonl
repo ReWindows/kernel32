@@ -5,7 +5,7 @@
 {"/rva":375076,"/size":80,"/vaddr":6442826020,"@id":"BaseSetAltNetBiosName"}
 {"/rva":8512,"/size":304,"/vaddr":6442459456,"@id":"BasepGetExeArchType"}
 {"/rva":134432,"/size":16,"/vaddr":6442585376,"@id":"CreateConsoleScreenBuffer"}
-{"/rva":672665,"/size":0,"/vaddr":6443123609,"@id":"CreateRemoteThreadEx"}
+{"/rva":672713,"/size":0,"/vaddr":6443123657,"@id":"CreateRemoteThreadEx"}
 {"/rva":105472,"/size":32,"/vaddr":6442556416,"@id":"GetSystemPreferredUILanguagesStub"}
 {"/rva":102944,"/size":0,"/vaddr":6442553888,"@id":"GetTimeZoneInformation"}
 {"/rva":9456,"/size":32,"/vaddr":6442460400,"@id":"GetUserDefaultLangIDStub"}
@@ -13,7 +13,7 @@
 {"/rva":78480,"/size":0,"/vaddr":6442529424,"@id":"LCMapStringW"}
 {"/rva":145844,"/size":316,"/vaddr":6442596788,"@id":"SdbpCheckUptoStringVersion"}
 {"/rva":123008,"/size":0,"/vaddr":6442573952,"@id":"VirtualAllocExNuma"}
-{"/rva":710212,"/size":0,"/vaddr":6443161156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-0"}
+{"/rva":710260,"/size":0,"/vaddr":6443161204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-appcompat-l1-1-0"}
 {"/rva":540768,"/size":0,"/vaddr":6442991712,"@id":"__imp_FreeConsole"}
 {"/rva":549760,"/size":0,"/vaddr":6443000704,"@id":"__imp_NtSetSystemEnvironmentValueEx"}
 {"/rva":545808,"/size":0,"/vaddr":6442996752,"@id":"__imp_RegCopyTreeW"}

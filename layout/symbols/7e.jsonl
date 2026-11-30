@@ -1,6 +1,6 @@
 {"/rva":563832,"/size":0,"/vaddr":6443014776,"@id":"??_C@_0CK@IEGKFALA@SXS?3?5?$CFs?$CI?$CJ?5BasepSxsCreateStreams@"}
 {"/rva":594536,"/size":0,"/vaddr":6443045480,"@id":"??_C@_0DF@GNONIIIN@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
-{"/rva":614528,"/size":0,"/vaddr":6443065472,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
+{"/rva":614624,"/size":0,"/vaddr":6443065568,"@id":"??_C@_0DP@MOGONKPB@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":619232,"/size":0,"/vaddr":6443070176,"@id":"??_C@_0EO@JMMLLMHM@SdbpOpenCompressedDatabase?5fail@"}
 {"/rva":580608,"/size":0,"/vaddr":6443031552,"@id":"??_C@_0N@DDCDBLNM@NullSoftInst@"}
 {"/rva":499956,"/size":528,"/vaddr":6442950900,"@id":"AslpFileMakeStringVersionAttributes"}
@@ -21,4 +21,4 @@
 {"/rva":541520,"/size":0,"/vaddr":6442992464,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":543952,"/size":0,"/vaddr":6442994896,"@id":"__imp_OpenFileMappingW"}
 {"/rva":549816,"/size":0,"/vaddr":6443000760,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
-{"/rva":621488,"/size":0,"/vaddr":6443072432,"@id":"__real@40e193ed16411f85"}
+{"/rva":621536,"/size":0,"/vaddr":6443072480,"@id":"__real@40e193ed16411f85"}

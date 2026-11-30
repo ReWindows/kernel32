@@ -10,7 +10,7 @@
 {"/rva":93984,"/size":32,"/vaddr":6442544928,"@id":"GetThreadPreferredUILanguagesStub"}
 {"/rva":22016,"/size":140,"/vaddr":6442472960,"@id":"QuirkIsEnabledForPackage4Worker"}
 {"/rva":246208,"/size":80,"/vaddr":6442697152,"@id":"RegEnumKeyExAStub"}
-{"/rva":697737,"/size":0,"/vaddr":6443148681,"@id":"RemoveDllDirectory"}
+{"/rva":697785,"/size":0,"/vaddr":6443148729,"@id":"RemoveDllDirectory"}
 {"/rva":159216,"/size":32,"/vaddr":6442610160,"@id":"RtlUnwindStub"}
 {"/rva":141204,"/size":64,"/vaddr":6442592148,"@id":"SdbPdbIsRedirected"}
 {"/rva":517372,"/size":244,"/vaddr":6442968316,"@id":"SdbpCheckMatchingWildcardRegistryEntry"}
@@ -19,6 +19,6 @@
 {"/rva":542528,"/size":0,"/vaddr":6442993472,"@id":"__imp_GetTempPath2W"}
 {"/rva":542560,"/size":0,"/vaddr":6442993504,"@id":"__imp_MoveFileWithProgressW"}
 {"/rva":549880,"/size":0,"/vaddr":6443000824,"@id":"__imp_NtQueryAttributesFile"}
-{"/rva":621016,"/size":0,"/vaddr":6443071960,"@id":"__real@406cdccccccccccd"}
-{"/rva":621664,"/size":0,"/vaddr":6443072608,"@id":"__real@4126481100000000"}
+{"/rva":621064,"/size":0,"/vaddr":6443072008,"@id":"__real@406cdccccccccccd"}
+{"/rva":621712,"/size":0,"/vaddr":6443072656,"@id":"__real@4126481100000000"}
 {"/rva":544456,"/size":0,"/vaddr":6442995400,"@id":"api-ms-win-core-normalization-l1-1-0_NULL_THUNK_DATA"}

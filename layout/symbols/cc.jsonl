@@ -1,10 +1,10 @@
 {"/rva":583920,"/size":0,"/vaddr":6443034864,"@id":"??_C@_06JGICMKHF@?4reloc@"}
 {"/rva":591248,"/size":0,"/vaddr":6443042192,"@id":"??_C@_0BE@DHCHGJEC@TermsrvOpenRegEntry@"}
-{"/rva":615496,"/size":0,"/vaddr":6443066440,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
+{"/rva":615640,"/size":0,"/vaddr":6443066584,"@id":"??_C@_0BK@CIBBJEAE@SdbpGetPathAppPatchPreRS3@"}
 {"/rva":609584,"/size":0,"/vaddr":6443060528,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE@"}
 {"/rva":606992,"/size":0,"/vaddr":6443057936,"@id":"??_C@_0CF@JNLAFGMK@AslEnvGetSysNativeDirPathForGue@"}
 {"/rva":604632,"/size":0,"/vaddr":6443055576,"@id":"??_C@_0CJ@NIIDMMGD@Failed?5to?5get?5system?5root?5direc@"}
-{"/rva":616200,"/size":0,"/vaddr":6443067144,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
+{"/rva":616472,"/size":0,"/vaddr":6443067416,"@id":"??_C@_0CK@GLDLKMG@Failed?5to?5allocate?5?$CFld?5bytes?5fo@"}
 {"/rva":7220,"/size":0,"/vaddr":6442458164,"@id":"?AicpAsyncFinishCall@@YAKPEAU_RPC_ASYNC_STATE@@HKK@Z"}
 {"/rva":387328,"/size":492,"/vaddr":6442838272,"@id":"BackupSeek"}
 {"/rva":53808,"/size":1044,"/vaddr":6442504752,"@id":"BaseDllAdvanceTextPointer"}
@@ -16,7 +16,7 @@
 {"/rva":235984,"/size":112,"/vaddr":6442686928,"@id":"GetNumaProcessorNode"}
 {"/procedure_size":94,"/rva":427293,"/size":94,"/vaddr":6442878237,"@id":"LoadModule$fin$0"}
 {"/rva":133776,"/size":16,"/vaddr":6442584720,"@id":"SetCommMask"}
-{"/rva":701397,"/size":0,"/vaddr":6443152341,"@id":"SetProcessDefaultCpuSetMasks"}
+{"/rva":701445,"/size":0,"/vaddr":6443152389,"@id":"SetProcessDefaultCpuSetMasks"}
 {"/rva":133840,"/size":16,"/vaddr":6442584784,"@id":"TransmitCommChar"}
 {"/rva":248720,"/size":0,"/vaddr":6442699664,"@id":"WerRegisterAppLocalDump"}
 {"/rva":542760,"/size":0,"/vaddr":6442993704,"@id":"__imp_HeapUnlock"}

@@ -1,12 +1,12 @@
 {"/rva":591368,"/size":0,"/vaddr":6443042312,"@id":"??_C@_0BG@BNFLFPPJ@TermsrvSetKeySecurity@"}
 {"/rva":564568,"/size":0,"/vaddr":6443015512,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":618016,"/size":0,"/vaddr":6443068960,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
+{"/rva":617984,"/size":0,"/vaddr":6443068928,"@id":"??_C@_0CD@CMJHNGOF@Failed?5to?5check?5MATCHING_REG?5en@"}
 {"/rva":582080,"/size":0,"/vaddr":6443033024,"@id":"??_C@_15DOHNAJB@?$AA?9?$AAw@"}
 {"/rva":563648,"/size":0,"/vaddr":6443014592,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":559872,"/size":0,"/vaddr":6443010816,"@id":"??_C@_1CI@DMCBFJDF@?$AAQ?$AAU?$AAI?$AAR?$AAK?$AAS?$AA_?$AAF?$AAO?$AAR?$AAC?$AAE?$AA_?$AAR?$AAE@"}
 {"/rva":335908,"/size":120,"/vaddr":6442786852,"@id":"?FixedFromPersian@PersianCalendar@Calendars@Globalization@Windows@@CA?AUFixedDate@234@HHH@Z"}
 {"/rva":365932,"/size":124,"/vaddr":6442816876,"@id":"?StringCchPrintfW@@YAJPEA_W_KPEB_WZZ"}
-{"/rva":669396,"/size":0,"/vaddr":6443120340,"@id":"BuildIoRingFlushFile"}
+{"/rva":669444,"/size":0,"/vaddr":6443120388,"@id":"BuildIoRingFlushFile"}
 {"/rva":408448,"/size":880,"/vaddr":6442859392,"@id":"CreateActCtxA"}
 {"/rva":242048,"/size":0,"/vaddr":6442692992,"@id":"DebugBreak"}
 {"/rva":243376,"/size":32,"/vaddr":6442694320,"@id":"GetEraNameCountedStringStub"}
@@ -17,7 +17,7 @@
 {"/rva":244816,"/size":0,"/vaddr":6442695760,"@id":"K32GetMappedFileNameA"}
 {"/rva":101376,"/size":0,"/vaddr":6442552320,"@id":"K32GetProcessImageFileNameW"}
 {"/rva":133792,"/size":16,"/vaddr":6442584736,"@id":"SetCommState"}
-{"/rva":760420,"/size":0,"/vaddr":6443211364,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
+{"/rva":760412,"/size":0,"/vaddr":6443211356,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUxlmhlovUeBUxorvmgUwzbglmzUlyquivUznwGEUkivxlnkOlyq@conlibk"}
 {"/rva":548784,"/size":0,"/vaddr":6442999728,"@id":"__imp_NtOpenFile"}
 {"/rva":548544,"/size":0,"/vaddr":6442999488,"@id":"__imp_NtOpenKey"}
 {"/rva":548520,"/size":0,"/vaddr":6442999464,"@id":"__imp_NtSetInformationThread"}

@@ -1,6 +1,6 @@
-{"/rva":612728,"/size":0,"/vaddr":6443063672,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
-{"/rva":611640,"/size":0,"/vaddr":6443062584,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
-{"/rva":618720,"/size":0,"/vaddr":6443069664,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
+{"/rva":612816,"/size":0,"/vaddr":6443063760,"@id":"??_C@_0BC@NCDLJHHM@SdbpReadStringRef@"}
+{"/rva":611696,"/size":0,"/vaddr":6443062640,"@id":"??_C@_0BM@BMFDPFJN@AslpFileLargeGetCrcChecksum@"}
+{"/rva":618712,"/size":0,"/vaddr":6443069656,"@id":"??_C@_0BO@FMBINIHJ@Failed?5to?5read?5HWID?5attribute@"}
 {"/rva":595624,"/size":0,"/vaddr":6443046568,"@id":"??_C@_0DI@INPCKCCB@WER?1CrashAPI?3?$CFu?3?5ERROR?5No?5done?5@"}
 {"/rva":568944,"/size":0,"/vaddr":6443019888,"@id":"??_C@_1CA@PGNOOACL@?$AAS?$AAB?$AA_?$AAE?$AAN?$AAA?$AAB?$AAL?$AAE?$AA_?$AAT?$AAR?$AAA?$AAC?$AAE@"}
 {"/rva":591512,"/size":0,"/vaddr":6443042456,"@id":"??_C@_1O@GGMOMCPO@?$AA?2?$AAA?$AAC?$AA?2?$AA?$CD?$AA?$CB@"}
@@ -17,7 +17,7 @@
 {"/rva":80880,"/size":0,"/vaddr":6442531824,"@id":"VirtualAlloc"}
 {"/procedure_size":135,"/rva":463852,"/size":135,"/vaddr":6442914796,"@id":"WerpHeapGetBlockFromFreeList"}
 {"/rva":147696,"/size":139,"/vaddr":6442598640,"@id":"__GSHandlerCheck_SEH"}
-{"/rva":709732,"/size":0,"/vaddr":6443160676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
+{"/rva":709780,"/size":0,"/vaddr":6443160724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-appcontainer-l1-1-0"}
 {"/rva":545048,"/size":0,"/vaddr":6442995992,"@id":"__imp_QueryProcessAffinityUpdateMode"}
 {"/rva":548456,"/size":0,"/vaddr":6442999400,"@id":"__imp_RtlEqualSid"}
 {"/rva":540152,"/size":0,"/vaddr":6442991096,"@id":"__imp_SetFileApisToANSI"}

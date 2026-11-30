@@ -1,5 +1,5 @@
-{"/rva":617904,"/size":0,"/vaddr":6443068848,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
-{"/rva":618128,"/size":0,"/vaddr":6443069072,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
+{"/rva":618024,"/size":0,"/vaddr":6443068968,"@id":"??_C@_0BK@HKIGDGDG@SdbpCheckMatchingRegistry@"}
+{"/rva":618240,"/size":0,"/vaddr":6443069184,"@id":"??_C@_0CB@NCGBPGGF@Failed?5to?5get?5text?5to?5match?5blo@"}
 {"/rva":595440,"/size":0,"/vaddr":6443046384,"@id":"??_C@_0DH@INCBMLJE@WER?1CrashAPI?3?$CFu?3?5ERROR?5StringCc@"}
 {"/rva":603440,"/size":0,"/vaddr":6443054384,"@id":"??_C@_0FE@LKLKICLJ@Error?5in?5registry?5value?5retriev@"}
 {"/rva":590192,"/size":0,"/vaddr":6443041136,"@id":"??_C@_17EEOGHOKP@?$AA?$CF?$AAw?$AAs@"}
@@ -16,7 +16,7 @@
 {"/rva":158224,"/size":0,"/vaddr":6442609168,"@id":"GetTimeFormatA"}
 {"/rva":78576,"/size":0,"/vaddr":6442529520,"@id":"LocalFree"}
 {"/rva":159184,"/size":0,"/vaddr":6442610128,"@id":"RtlRestoreContext"}
-{"/rva":700041,"/size":0,"/vaddr":6443150985,"@id":"SetDefaultDllDirectories"}
+{"/rva":700089,"/size":0,"/vaddr":6443151033,"@id":"SetDefaultDllDirectories"}
 {"/procedure_size":285,"/rva":448880,"/size":285,"/vaddr":6442899824,"@id":"WerpAddGatherToPEB"}
 {"/rva":540472,"/size":0,"/vaddr":6442991416,"@id":"__imp_BaseReadAppCompatDataForProcess"}
 {"/rva":550432,"/size":0,"/vaddr":6443001376,"@id":"__imp_RtlCreateAcl"}

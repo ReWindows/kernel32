@@ -1,5 +1,5 @@
 {"/rva":590712,"/size":0,"/vaddr":6443041656,"@id":"??_C@_0BH@KFFDFILH@TermsrvBuildSysIniPath@"}
-{"/rva":565928,"/size":0,"/vaddr":6443016872,"@id":"??_C@_0BL@BHDEBEEE@Failed?5to?5query?5reg?5value?4@"}
+{"/rva":566024,"/size":0,"/vaddr":6443016968,"@id":"??_C@_0BL@BHDEBEEE@Failed?5to?5query?5reg?5value?4@"}
 {"/rva":607360,"/size":0,"/vaddr":6443058304,"@id":"??_C@_0BN@BGNMOAPO@AslFileMappingGetImageTypeEx@"}
 {"/rva":563632,"/size":0,"/vaddr":6443014576,"@id":"??_C@_19BHIGINDB@?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":558960,"/size":0,"/vaddr":6443009904,"@id":"??_C@_1GM@MBFKIMOI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
@@ -13,9 +13,9 @@
 {"/rva":104320,"/size":32,"/vaddr":6442555264,"@id":"GetDynamicTimeZoneInformationStub"}
 {"/rva":423520,"/size":448,"/vaddr":6442874464,"@id":"GetVolumePathNamesForVolumeNameA"}
 {"/rva":103840,"/size":0,"/vaddr":6442554784,"@id":"K32GetModuleFileNameExW"}
-{"/rva":692844,"/size":0,"/vaddr":6443143788,"@id":"OfferVirtualMemory"}
+{"/rva":692892,"/size":0,"/vaddr":6443143836,"@id":"OfferVirtualMemory"}
 {"/rva":159088,"/size":0,"/vaddr":6442610032,"@id":"RegQueryValueExW"}
-{"/rva":697993,"/size":0,"/vaddr":6443148937,"@id":"RemoveVectoredExceptionHandler"}
+{"/rva":698041,"/size":0,"/vaddr":6443148985,"@id":"RemoveVectoredExceptionHandler"}
 {"/rva":134752,"/size":16,"/vaddr":6442585696,"@id":"ScrollConsoleScreenBufferW"}
 {"/rva":521728,"/size":136,"/vaddr":6442972672,"@id":"ShimExceptionHandler"}
 {"/procedure_size":438,"/rva":449200,"/size":438,"/vaddr":6442900144,"@id":"WerpAddRuntimeDllToPEB"}

@@ -1,7 +1,7 @@
 {"/rva":590576,"/size":0,"/vaddr":6443041520,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW@"}
 {"/rva":564840,"/size":0,"/vaddr":6443015784,"@id":"??_C@_0CF@FHOJMFII@AslpPathWildcardPeekNode?5failed@"}
 {"/rva":607752,"/size":0,"/vaddr":6443058696,"@id":"??_C@_0CJ@NLHCGEFK@AslpFileGetVersionAttributes?5fa@"}
-{"/rva":568560,"/size":0,"/vaddr":6443019504,"@id":"??_C@_0DG@JEGPACJ@Encountered?5a?5merge?5entry?5key?5n@"}
+{"/rva":568616,"/size":0,"/vaddr":6443019560,"@id":"??_C@_0DG@JEGPACJ@Encountered?5a?5merge?5entry?5key?5n@"}
 {"/rva":561840,"/size":0,"/vaddr":6443012784,"@id":"??_C@_1IG@MGFLCOHJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":491256,"/size":1060,"/vaddr":6442942200,"@id":"AslFileAllocAndGetAttributes"}
 {"/rva":105344,"/size":0,"/vaddr":6442556288,"@id":"DeleteTimerQueueEx"}
@@ -27,5 +27,5 @@
 {"/rva":539976,"/size":0,"/vaddr":6442990920,"@id":"__imp_OpenRegKey"}
 {"/rva":546968,"/size":0,"/vaddr":6442997912,"@id":"__imp_RegisterWaitForSingleObjectEx"}
 {"/rva":542272,"/size":0,"/vaddr":6442993216,"@id":"__imp_WriteFileEx"}
-{"/rva":620992,"/size":0,"/vaddr":6443071936,"@id":"__real@4067233333333333"}
+{"/rva":621040,"/size":0,"/vaddr":6443071984,"@id":"__real@4067233333333333"}
 {"/rva":544240,"/size":0,"/vaddr":6442995184,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/rva":582288,"/size":0,"/vaddr":6443033232,"@id":"??_C@_01FJMABOPO@x@"}
-{"/rva":615656,"/size":0,"/vaddr":6443066600,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
+{"/rva":615736,"/size":0,"/vaddr":6443066680,"@id":"??_C@_0BF@OKGMJLIO@SdbpGetPathCustomSdb@"}
 {"/rva":591224,"/size":0,"/vaddr":6443042168,"@id":"??_C@_0BG@HHJLNODP@TermsrvCreateRegEntry@"}
 {"/rva":588664,"/size":0,"/vaddr":6443039608,"@id":"??_C@_0BN@ECCPHNKE@Failed?5to?5open?5file?5key?5?$FL?$CFd?$FN@"}
 {"/rva":564384,"/size":0,"/vaddr":6443015328,"@id":"??_C@_0CC@EBMAIFOK@RtlHashUnicodeString?5failed?3?50x@"}
@@ -26,6 +26,6 @@
 {"/rva":547808,"/size":0,"/vaddr":6442998752,"@id":"__imp_RtlpConvertCultureNamesToLCIDs"}
 {"/rva":545280,"/size":0,"/vaddr":6442996224,"@id":"__imp_SetThreadGroupAffinity"}
 {"/rva":550216,"/size":0,"/vaddr":6443001160,"@id":"__imp_ZwCreateFile"}
-{"/rva":621208,"/size":0,"/vaddr":6443072152,"@id":"__real@4075430f7b9e0610"}
+{"/rva":621256,"/size":0,"/vaddr":6443072200,"@id":"__real@4075430f7b9e0610"}
 {"/rva":80944,"/size":0,"/vaddr":6442531888,"@id":"lstrcmpiWStub"}
 {"/rva":443388,"/size":248,"/vaddr":6442894332,"@id":"lz_CopyFile"}

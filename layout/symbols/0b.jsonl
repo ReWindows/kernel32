@@ -1,4 +1,4 @@
-{"/rva":613760,"/size":0,"/vaddr":6443064704,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
+{"/rva":613728,"/size":0,"/vaddr":6443064672,"@id":"??_C@_0BO@BKONLPA@Failed?5to?5get?5the?5database?5id@"}
 {"/rva":301152,"/size":544,"/vaddr":6442752096,"@id":"?UpdateRCManifest@@YAHPEAXPEBGH@Z"}
 {"/rva":526328,"/size":200,"/vaddr":6442977272,"@id":"BasepGetComputerNameExWRtlAlloc"}
 {"/rva":225840,"/size":160,"/vaddr":6442676784,"@id":"BeepImplementation"}
@@ -10,9 +10,9 @@
 {"/rva":246752,"/size":144,"/vaddr":6442697696,"@id":"RegQueryInfoKeyAStub"}
 {"/rva":484268,"/size":76,"/vaddr":6442935212,"@id":"RtlStringCbCopyNW"}
 {"/procedure_size":32,"/rva":151249,"/size":32,"/vaddr":6442602193,"@id":"ThpCreateRawSnap$filt$0"}
-{"/rva":709652,"/size":0,"/vaddr":6443160596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":709700,"/size":0,"/vaddr":6443160644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":540712,"/size":0,"/vaddr":6442991656,"@id":"__imp_GetNumberOfConsoleInputEvents"}
 {"/rva":548808,"/size":0,"/vaddr":6442999752,"@id":"__imp_LdrAddRefDll"}
 {"/rva":547016,"/size":0,"/vaddr":6442997960,"@id":"__imp_SetDynamicTimeZoneInformation"}
-{"/rva":620920,"/size":0,"/vaddr":6443071864,"@id":"__real@4062f8ac083126e9"}
+{"/rva":620968,"/size":0,"/vaddr":6443071912,"@id":"__real@4062f8ac083126e9"}
 {"/rva":147907,"/size":12,"/vaddr":6442598851,"@id":"memset"}

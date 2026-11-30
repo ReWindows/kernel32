@@ -3,7 +3,7 @@
 {"/rva":569040,"/size":0,"/vaddr":6443019984,"@id":"??_C@_1BE@LPJLIEJJ@?$AAa?$AAc?$AAr?$AAe?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":605776,"/size":0,"/vaddr":6443056720,"@id":"??_C@_1BE@MJECBGNO@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":561352,"/size":0,"/vaddr":6443012296,"@id":"??_C@_1CE@NMBJJGCH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":669320,"/size":0,"/vaddr":6443120264,"@id":"BuildIoRingCancelRequest"}
+{"/rva":669368,"/size":0,"/vaddr":6443120312,"@id":"BuildIoRingCancelRequest"}
 {"/rva":132176,"/size":16,"/vaddr":6442583120,"@id":"CreateFileA"}
 {"/rva":128592,"/size":32,"/vaddr":6442579536,"@id":"CreateMemoryResourceNotificationStub"}
 {"/rva":242688,"/size":0,"/vaddr":6442693632,"@id":"EnumSystemLocalesA"}
@@ -17,7 +17,7 @@
 {"/rva":247472,"/size":0,"/vaddr":6442698416,"@id":"RtlRaiseException"}
 {"/rva":248416,"/size":64,"/vaddr":6442699360,"@id":"SetThreadpoolStackInformationStub"}
 {"/rva":159440,"/size":0,"/vaddr":6442610384,"@id":"UnregisterApplicationRestart"}
-{"/rva":760400,"/size":0,"/vaddr":6443211344,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhszivwUoryfUlyquivUznwGEUxlnkzghszivwxlivkOlyq@compatsharedcore"}
+{"/rva":760396,"/size":0,"/vaddr":6443211340,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUhszivwUoryfUlyquivUznwGEUxlnkzghszivwxlivkOlyq@compatsharedcore"}
 {"/rva":539752,"/size":0,"/vaddr":6442990696,"@id":"__imp_AppXReleaseAppXContext"}
 {"/rva":540128,"/size":0,"/vaddr":6442991072,"@id":"__imp_BaseDllMapResourceIdW"}
 {"/rva":540440,"/size":0,"/vaddr":6442991384,"@id":"__imp_BaseFlushAppcompatCache"}
@@ -29,5 +29,5 @@
 {"/rva":549776,"/size":0,"/vaddr":6443000720,"@id":"__imp_RtlInitString"}
 {"/rva":547176,"/size":0,"/vaddr":6442998120,"@id":"__imp_WerUnregisterCustomMetadata"}
 {"/rva":136439,"/size":25,"/vaddr":6442587383,"@id":"__imp_load_Ndr64AsyncClientCall"}
-{"/rva":621072,"/size":0,"/vaddr":6443072016,"@id":"__real@406f266666666666"}
+{"/rva":621120,"/size":0,"/vaddr":6443072064,"@id":"__real@406f266666666666"}
 {"/rva":546888,"/size":0,"/vaddr":6442997832,"@id":"api-ms-win-core-systemtopology-l1-1-1_NULL_THUNK_DATA"}

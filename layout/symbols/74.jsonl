@@ -1,4 +1,4 @@
-{"/rva":566456,"/size":0,"/vaddr":6443017400,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
+{"/rva":566408,"/size":0,"/vaddr":6443017352,"@id":"??_C@_0BP@NMDKNKHC@Failed?5to?5allocate?5basic?5info?4@"}
 {"/rva":607392,"/size":0,"/vaddr":6443058336,"@id":"??_C@_0CF@GGCNCAGG@AslpFileGetImageNtHeader?5failed@"}
 {"/rva":590968,"/size":0,"/vaddr":6443041912,"@id":"??_C@_19CNLNMEBG@?$AA?4?$AAc?$AAt?$AAx@"}
 {"/rva":571064,"/size":0,"/vaddr":6443022008,"@id":"??_C@_1CM@MGBODBPC@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?2?$AAa?$AAp?$AAp?$AAh?$AAe@"}
@@ -9,7 +9,7 @@
 {"/rva":157856,"/size":32,"/vaddr":6442608800,"@id":"GetAppContainerNamedObjectPathStub"}
 {"/rva":333112,"/size":128,"/vaddr":6442784056,"@id":"GetHebrewDayOfYear"}
 {"/rva":132944,"/size":16,"/vaddr":6442583888,"@id":"GetTempPathA"}
-{"/rva":686499,"/size":0,"/vaddr":6443137443,"@id":"GetThreadDescription"}
+{"/rva":686547,"/size":0,"/vaddr":6443137491,"@id":"GetThreadDescription"}
 {"/rva":444900,"/size":88,"/vaddr":6442895844,"@id":"IsCompressed"}
 {"/rva":131188,"/size":12,"/vaddr":6442582132,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":439920,"/size":96,"/vaddr":6442890864,"@id":"SetConsoleHardwareState"}
@@ -18,5 +18,5 @@
 {"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"__imp_CreateFiberEx"}
 {"/rva":540080,"/size":0,"/vaddr":6442991024,"@id":"__imp_Internal_EnumTimeFormats"}
 {"/rva":544648,"/size":0,"/vaddr":6442995592,"@id":"__imp_NeedCurrentDirectoryForExePathA"}
-{"/rva":620864,"/size":0,"/vaddr":6443071808,"@id":"__real@405fa66666666666"}
+{"/rva":620912,"/size":0,"/vaddr":6443071856,"@id":"__real@405fa66666666666"}
 {"/rva":761160,"/size":0,"/vaddr":6443212104,"@id":"pfnTermsrvSyncUserIniFile"}

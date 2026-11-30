@@ -1,5 +1,5 @@
-{"/rva":613408,"/size":0,"/vaddr":6443064352,"@id":"??_C@_0BB@LJNHMANB@SdbReadBinaryTag@"}
-{"/rva":616944,"/size":0,"/vaddr":6443067888,"@id":"??_C@_0BC@IOBBHNBA@Invalid?5path?5size@"}
+{"/rva":613496,"/size":0,"/vaddr":6443064440,"@id":"??_C@_0BB@LJNHMANB@SdbReadBinaryTag@"}
+{"/rva":617048,"/size":0,"/vaddr":6443067992,"@id":"??_C@_0BC@IOBBHNBA@Invalid?5path?5size@"}
 {"/rva":584728,"/size":0,"/vaddr":6443035672,"@id":"??_C@_0BF@CCAPBKOH@OnUserProfileChanged@"}
 {"/rva":593376,"/size":0,"/vaddr":6443044320,"@id":"??_C@_0DC@HKMADDFG@WER?1CrashAPI?3?$CFu?3?5ERROR?5WerpAcqu@"}
 {"/rva":604240,"/size":0,"/vaddr":6443055184,"@id":"??_C@_0DL@EKCNADOF@AslPathBuildSignatureForDirecto@"}
@@ -9,12 +9,12 @@
 {"/rva":392496,"/size":92,"/vaddr":6442843440,"@id":"ComputeRemainingSize"}
 {"/rva":242464,"/size":32,"/vaddr":6442693408,"@id":"EnumResourceLanguagesExWStub"}
 {"/rva":133088,"/size":16,"/vaddr":6442584032,"@id":"LockFileEx"}
-{"/rva":703487,"/size":0,"/vaddr":6443154431,"@id":"SetWaitableTimerEx"}
+{"/rva":703535,"/size":0,"/vaddr":6443154479,"@id":"SetWaitableTimerEx"}
 {"/rva":98144,"/size":0,"/vaddr":6442549088,"@id":"VirtualQueryEx"}
 {"/rva":147596,"/size":100,"/vaddr":6442598540,"@id":"__GSHandlerCheckCommon"}
-{"/rva":708952,"/size":0,"/vaddr":6443159896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-4"}
+{"/rva":709000,"/size":0,"/vaddr":6443159944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-4"}
 {"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"__imp_EnumTimeFormatsEx"}
 {"/rva":542448,"/size":0,"/vaddr":6442993392,"@id":"__imp_GetCompressedFileSizeW"}
 {"/rva":549848,"/size":0,"/vaddr":6443000792,"@id":"__imp_RtlOemStringToUnicodeString"}
-{"/rva":621464,"/size":0,"/vaddr":6443072408,"@id":"__real@40e0fb27c6a7ef9e"}
+{"/rva":621512,"/size":0,"/vaddr":6443072456,"@id":"__real@40e0fb27c6a7ef9e"}
 {"/procedure_size":27,"/rva":450739,"/size":27,"/vaddr":6442901683,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

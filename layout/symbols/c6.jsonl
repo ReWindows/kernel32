@@ -1,15 +1,15 @@
 {"/rva":580736,"/size":0,"/vaddr":6443031680,"@id":"??_C@_09PLHBMEEA@mem16?4dll@"}
-{"/rva":617168,"/size":0,"/vaddr":6443068112,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path@"}
-{"/rva":618200,"/size":0,"/vaddr":6443069144,"@id":"??_C@_0CC@MGLCBEGO@Failed?5to?5read?5matching?5text?5bl@"}
+{"/rva":617136,"/size":0,"/vaddr":6443068080,"@id":"??_C@_0BI@KFGKGOFP@Failed?5to?5read?5key?5path@"}
+{"/rva":618312,"/size":0,"/vaddr":6443069256,"@id":"??_C@_0CC@MGLCBEGO@Failed?5to?5read?5matching?5text?5bl@"}
 {"/rva":611200,"/size":0,"/vaddr":6443062144,"@id":"??_C@_0CD@IEAEKNMD@AslpFileGetFileKindDetailAttrib@"}
-{"/rva":618504,"/size":0,"/vaddr":6443069448,"@id":"??_C@_0CD@OCCPIEKO@Failed?5to?5read?5MATCHING_TEXT?5en@"}
+{"/rva":618592,"/size":0,"/vaddr":6443069536,"@id":"??_C@_0CD@OCCPIEKO@Failed?5to?5read?5MATCHING_TEXT?5en@"}
 {"/rva":603072,"/size":0,"/vaddr":6443054016,"@id":"??_C@_0CL@BJFJIDJN@?$CFws?5not?5a?5full?5path?5we?5can?5oper@"}
 {"/rva":574752,"/size":0,"/vaddr":6443025696,"@id":"??_C@_1BK@LABJKOM@?$AA?2?$AAD?$AAo?$AAs?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAs?$AA?2@"}
 {"/rva":390348,"/size":200,"/vaddr":6442841292,"@id":"BackupWriteHeader"}
 {"/rva":393472,"/size":212,"/vaddr":6442844416,"@id":"BaseDllCheckKeyNotEmpty"}
 {"/rva":469952,"/size":160,"/vaddr":6442920896,"@id":"BasepInitAppCompatData"}
 {"/rva":105120,"/size":32,"/vaddr":6442556064,"@id":"BasepReleaseAppXContext"}
-{"/rva":670524,"/size":0,"/vaddr":6443121468,"@id":"CloseState"}
+{"/rva":670572,"/size":0,"/vaddr":6443121516,"@id":"CloseState"}
 {"/rva":406272,"/size":352,"/vaddr":6442857216,"@id":"CreateFileTransactedW"}
 {"/rva":94288,"/size":176,"/vaddr":6442545232,"@id":"CreateJobObjectW"}
 {"/rva":379856,"/size":64,"/vaddr":6442830800,"@id":"CreateJobSet"}
@@ -33,5 +33,5 @@
 {"/rva":541920,"/size":0,"/vaddr":6442992864,"@id":"__imp_GetFileAttributesExA"}
 {"/rva":543432,"/size":0,"/vaddr":6442994376,"@id":"__imp_IsValidNLSVersion"}
 {"/rva":545784,"/size":0,"/vaddr":6442996728,"@id":"__imp_RegDeleteTreeA"}
-{"/rva":621352,"/size":0,"/vaddr":6443072296,"@id":"__real@40c1a6e000000000"}
+{"/rva":621400,"/size":0,"/vaddr":6443072344,"@id":"__real@40c1a6e000000000"}
 {"/rva":536568,"/size":0,"/vaddr":6442987512,"@id":"g_CompatCacheServiceApi"}

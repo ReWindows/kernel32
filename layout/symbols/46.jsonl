@@ -1,9 +1,9 @@
 {"/rva":580768,"/size":0,"/vaddr":6443031712,"@id":"??_C@_0BA@IHMEBOFB@ClientSessionId@"}
 {"/rva":590880,"/size":0,"/vaddr":6443041824,"@id":"??_C@_0BF@KEDGKLKA@CheckTokenMembership@"}
-{"/rva":616168,"/size":0,"/vaddr":6443067112,"@id":"??_C@_0BM@KJPBCINA@SdbGetPathSystemSdb?5failed?4@"}
+{"/rva":616184,"/size":0,"/vaddr":6443067128,"@id":"??_C@_0BM@KJPBCINA@SdbGetPathSystemSdb?5failed?4@"}
 {"/rva":562232,"/size":0,"/vaddr":6443013176,"@id":"??_C@_1CC@EICOCLMM@?$AA?$FL?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?5?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
 {"/rva":562016,"/size":0,"/vaddr":6443012960,"@id":"??_C@_1GK@NIBGBKLB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":666737,"/size":0,"/vaddr":6443117681,"@id":"AppPolicyGetProcessTerminationMethod"}
+{"/rva":666785,"/size":0,"/vaddr":6443117729,"@id":"AppPolicyGetProcessTerminationMethod"}
 {"/rva":760928,"/size":0,"/vaddr":6443211872,"@id":"BaseCSDVersion"}
 {"/rva":469504,"/size":16,"/vaddr":6442920448,"@id":"BaseCheckAppcompatCacheExWorker"}
 {"/rva":230032,"/size":272,"/vaddr":6442680976,"@id":"DuplicateEncryptionInfoFileExt"}
@@ -22,7 +22,7 @@
 {"/rva":541800,"/size":0,"/vaddr":6442992744,"@id":"__imp_ConvertThreadToFiberEx"}
 {"/rva":549424,"/size":0,"/vaddr":6443000368,"@id":"__imp_NtEnumerateValueKey"}
 {"/rva":540560,"/size":0,"/vaddr":6442991504,"@id":"__imp_PurgeComm"}
-{"/rva":620688,"/size":0,"/vaddr":6443071632,"@id":"__real@4043904189374bc7"}
-{"/rva":621592,"/size":0,"/vaddr":6443072536,"@id":"__real@40f5fd9c72b020c5"}
+{"/rva":620736,"/size":0,"/vaddr":6443071680,"@id":"__real@4043904189374bc7"}
+{"/rva":621640,"/size":0,"/vaddr":6443072584,"@id":"__real@40f5fd9c72b020c5"}
 {"/rva":761216,"/size":0,"/vaddr":6443212160,"@id":"gsrwlAppCert"}
 {"/rva":86352,"/size":288,"/vaddr":6442537296,"@id":"timeEndPeriod"}

@@ -1,5 +1,5 @@
 {"/rva":580704,"/size":0,"/vaddr":6443031648,"@id":"??_C@_0BD@OJMNPICA@?$DL?$CB?$EAInstall?$EA?$CBUTF?98?$CB@"}
-{"/rva":616144,"/size":0,"/vaddr":6443067088,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
+{"/rva":616256,"/size":0,"/vaddr":6443067200,"@id":"??_C@_0BF@OLFGCMLN@SdbResolveDatabaseEx@"}
 {"/rva":600904,"/size":0,"/vaddr":6443051848,"@id":"??_C@_0BP@IGMENLEL@AslRegistryOpenKey?5failed?5?$FL?$CFx?$FN@"}
 {"/rva":605568,"/size":0,"/vaddr":6443056512,"@id":"??_C@_0CB@ICACCOAC@RtlUnicodeStringCopy?5failed?5?$FL?$CFx@"}
 {"/rva":503300,"/size":116,"/vaddr":6442954244,"@id":"AslpImageRvaToVa"}
@@ -11,7 +11,7 @@
 {"/rva":90176,"/size":32,"/vaddr":6442541120,"@id":"QueryFullProcessImageNameWStub"}
 {"/rva":537888,"/size":0,"/vaddr":6442988832,"@id":"ResourceDataMatchInstallers"}
 {"/rva":517824,"/size":88,"/vaddr":6442968768,"@id":"SdbpCheckRuntimePlatform"}
-{"/rva":706214,"/size":0,"/vaddr":6443157158,"@id":"WaitForThreadpoolWaitCallbacks"}
-{"/rva":710352,"/size":0,"/vaddr":6443161296,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
+{"/rva":706262,"/size":0,"/vaddr":6443157206,"@id":"WaitForThreadpoolWaitCallbacks"}
+{"/rva":710400,"/size":0,"/vaddr":6443161344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-2-1"}
 {"/rva":545488,"/size":0,"/vaddr":6442996432,"@id":"__imp_K32GetPerformanceInfo"}
 {"/rva":547200,"/size":0,"/vaddr":6442998144,"@id":"api-ms-win-core-windowserrorreporting-l1-1-1_NULL_THUNK_DATA"}
