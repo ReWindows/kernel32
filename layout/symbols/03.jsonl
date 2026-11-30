@@ -24,7 +24,7 @@
 {"/rva":480824,"/size":0,"/vaddr":6442931768,"@id":"__imp_RtlUnwindEx"}
 {"/rva":481048,"/size":0,"/vaddr":6442931992,"@id":"__imp_SetWaitableTimer"}
 {"/rva":478808,"/size":0,"/vaddr":6442929752,"@id":"__imp_VirtualAllocExNuma"}
-{"/rva":540760,"/size":0,"/vaddr":6442991704,"@id":"__real@4066c00000000000"}
-{"/rva":541040,"/size":0,"/vaddr":6442991984,"@id":"__real@4084a00000000000"}
+{"/rva":540752,"/size":0,"/vaddr":6442991696,"@id":"__real@4066c00000000000"}
+{"/rva":541032,"/size":0,"/vaddr":6442991976,"@id":"__real@4084a00000000000"}
 {"/rva":153472,"/size":24,"/vaddr":6442604416,"@id":"__report_rangecheckfailure"}
 {"/rva":154076,"/size":12,"/vaddr":6442605020,"@id":"wcschr"}

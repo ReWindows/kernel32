@@ -16,7 +16,7 @@
 {"/rva":275728,"/size":16,"/vaddr":6442726672,"@id":"WaitNamedPipeWStub"}
 {"/rva":145468,"/size":452,"/vaddr":6442596412,"@id":"WerpRegisterRecovery"}
 {"/rva":479928,"/size":0,"/vaddr":6442930872,"@id":"__imp_GetExitCodeProcess"}
-{"/rva":541128,"/size":0,"/vaddr":6442992072,"@id":"__real@40b1d18a3d70a3d7"}
+{"/rva":541120,"/size":0,"/vaddr":6442992064,"@id":"__real@40b1d18a3d70a3d7"}
 {"/rva":541520,"/size":0,"/vaddr":6442992464,"@id":"__xmm@3f3376d549731099bef4f8b588e368f1"}
 {"/rva":541808,"/size":0,"/vaddr":6442992752,"@id":"__xmm@c010451eb851eb85406892aaa3ad18d2"}
 {"/procedure_size":32,"/rva":162047,"/size":32,"/vaddr":6442612991,"@id":"`WerpValidateHeapSignature'::`1'::filt$0"}

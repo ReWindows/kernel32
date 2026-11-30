@@ -24,5 +24,5 @@
 {"/rva":482248,"/size":0,"/vaddr":6442933192,"@id":"__imp_RtlCreateUmsThreadContext"}
 {"/rva":476384,"/size":0,"/vaddr":6442927328,"@id":"__imp_SetConsoleActiveScreenBuffer"}
 {"/rva":484912,"/size":0,"/vaddr":6442935856,"@id":"__imp_ZwQueryValueKey"}
-{"/rva":541032,"/size":0,"/vaddr":6442991976,"@id":"__real@4076d3e00192a737"}
+{"/rva":541024,"/size":0,"/vaddr":6442991968,"@id":"__real@4076d3e00192a737"}
 {"/rva":669824,"/size":0,"/vaddr":6443120768,"@id":"g_AslLogPfnVPrintf"}

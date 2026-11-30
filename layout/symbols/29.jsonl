@@ -19,4 +19,4 @@
 {"/rva":483832,"/size":0,"/vaddr":6442934776,"@id":"__imp_NtWriteFile"}
 {"/rva":479456,"/size":0,"/vaddr":6442930400,"@id":"__imp_SearchPathA"}
 {"/rva":481920,"/size":0,"/vaddr":6442932864,"@id":"__imp_Wow64RevertWow64FsRedirection"}
-{"/rva":540624,"/size":0,"/vaddr":6442991568,"@id":"__real@405c800000000000"}
+{"/rva":540616,"/size":0,"/vaddr":6442991560,"@id":"__real@405c800000000000"}

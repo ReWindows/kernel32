@@ -24,5 +24,5 @@
 {"/rva":482368,"/size":0,"/vaddr":6442933312,"@id":"__imp_NtQueryDirectoryFile"}
 {"/rva":476160,"/size":0,"/vaddr":6442927104,"@id":"__imp_ReadConsoleInputA"}
 {"/rva":484152,"/size":0,"/vaddr":6442935096,"@id":"__imp_RtlDeleteAtomFromAtomTable"}
-{"/rva":540392,"/size":0,"/vaddr":6442991336,"@id":"__real@4035000000000000"}
+{"/rva":540384,"/size":0,"/vaddr":6442991328,"@id":"__real@4035000000000000"}
 {"/rva":481904,"/size":0,"/vaddr":6442932848,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

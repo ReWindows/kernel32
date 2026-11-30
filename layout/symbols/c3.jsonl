@@ -18,5 +18,5 @@
 {"/rva":480496,"/size":0,"/vaddr":6442931440,"@id":"__imp_RegDisablePredefinedCacheEx"}
 {"/rva":477408,"/size":0,"/vaddr":6442928352,"@id":"__imp_UnlockFileEx"}
 {"/rva":484904,"/size":0,"/vaddr":6442935848,"@id":"__imp_ZwOpenKey"}
-{"/rva":541328,"/size":0,"/vaddr":6442992272,"@id":"__real@40f0188ef3b645a2"}
+{"/rva":541320,"/size":0,"/vaddr":6442992264,"@id":"__real@40f0188ef3b645a2"}
 {"/rva":259568,"/size":80,"/vaddr":6442710512,"@id":"_lwrite"}

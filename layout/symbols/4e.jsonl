@@ -15,6 +15,6 @@
 {"/rva":478568,"/size":0,"/vaddr":6442929512,"@id":"__imp_GetThreadLocale"}
 {"/rva":483448,"/size":0,"/vaddr":6442934392,"@id":"__imp_RtlAllocateHandle"}
 {"/rva":476416,"/size":0,"/vaddr":6442927360,"@id":"__imp_SetConsoleOutputCP"}
-{"/rva":540208,"/size":0,"/vaddr":6442991152,"@id":"__real@3fedb8a420dc189a"}
+{"/rva":540200,"/size":0,"/vaddr":6442991144,"@id":"__real@3fedb8a420dc189a"}
 {"/rva":101504,"/size":0,"/vaddr":6442552448,"@id":"lstrcmpiW"}
 {"/rva":153920,"/size":12,"/vaddr":6442604864,"@id":"memmove"}

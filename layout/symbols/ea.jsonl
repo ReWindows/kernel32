@@ -23,5 +23,5 @@
 {"/rva":483680,"/size":0,"/vaddr":6442934624,"@id":"__imp_EtwEventRegister"}
 {"/rva":480216,"/size":0,"/vaddr":6442931160,"@id":"__imp_K32EnumPageFilesW"}
 {"/rva":482560,"/size":0,"/vaddr":6442933504,"@id":"__imp_RtlCreateQueryDebugBuffer"}
-{"/rva":541232,"/size":0,"/vaddr":6442992176,"@id":"__real@40e0188ef837b4a2"}
-{"/rva":541384,"/size":0,"/vaddr":6442992328,"@id":"__real@40fa5dcb4bc6a7f0"}
+{"/rva":541224,"/size":0,"/vaddr":6442992168,"@id":"__real@40e0188ef837b4a2"}
+{"/rva":541376,"/size":0,"/vaddr":6442992320,"@id":"__real@40fa5dcb4bc6a7f0"}

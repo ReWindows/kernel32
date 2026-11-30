@@ -11,7 +11,7 @@
 {"/rva":477608,"/size":0,"/vaddr":6442928552,"@id":"__imp_GetFileInformationByHandleEx"}
 {"/rva":483864,"/size":0,"/vaddr":6442934808,"@id":"__imp_NtUnlockFile"}
 {"/rva":475288,"/size":0,"/vaddr":6442926232,"@id":"__imp_PackageIdFromFullName"}
-{"/rva":540448,"/size":0,"/vaddr":6442991392,"@id":"__real@4040000000000000"}
-{"/rva":540664,"/size":0,"/vaddr":6442991608,"@id":"__real@4060800000000000"}
+{"/rva":540440,"/size":0,"/vaddr":6442991384,"@id":"__real@4040000000000000"}
+{"/rva":540656,"/size":0,"/vaddr":6442991600,"@id":"__real@4060800000000000"}
 {"/rva":504536,"/size":0,"/vaddr":6442955480,"@id":"__real@40663428f5c28f5c"}
-{"/rva":540936,"/size":0,"/vaddr":6442991880,"@id":"__real@407239999999999a"}
+{"/rva":540928,"/size":0,"/vaddr":6442991872,"@id":"__real@407239999999999a"}

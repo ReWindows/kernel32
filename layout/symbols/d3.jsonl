@@ -12,5 +12,5 @@
 {"/rva":478728,"/size":0,"/vaddr":6442929672,"@id":"__imp_EnumTimeFormatsEx"}
 {"/rva":477440,"/size":0,"/vaddr":6442928384,"@id":"__imp_GetCompressedFileSizeW"}
 {"/rva":483424,"/size":0,"/vaddr":6442934368,"@id":"__imp_RtlOemStringToUnicodeString"}
-{"/rva":541248,"/size":0,"/vaddr":6442992192,"@id":"__real@40e0fb27c6a7ef9e"}
+{"/rva":541240,"/size":0,"/vaddr":6442992184,"@id":"__real@40e0fb27c6a7ef9e"}
 {"/procedure_size":22,"/rva":162019,"/size":22,"/vaddr":6442612963,"@id":"`WerpGetHeapHandle'::`1'::fin$0"}

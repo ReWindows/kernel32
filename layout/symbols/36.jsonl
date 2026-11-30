@@ -11,5 +11,5 @@
 {"/rva":275680,"/size":16,"/vaddr":6442726624,"@id":"VirtualLockStub"}
 {"/rva":483376,"/size":0,"/vaddr":6442934320,"@id":"__imp_RtlFreeHandle"}
 {"/rva":483296,"/size":0,"/vaddr":6442934240,"@id":"__imp_RtlSetSearchPathMode"}
-{"/rva":540640,"/size":0,"/vaddr":6442991584,"@id":"__real@405dc4395810624e"}
+{"/rva":540632,"/size":0,"/vaddr":6442991576,"@id":"__real@405dc4395810624e"}
 {"/procedure_size":32,"/rva":225099,"/size":32,"/vaddr":6442676043,"@id":"uaw_lstrlenW$filt$0"}

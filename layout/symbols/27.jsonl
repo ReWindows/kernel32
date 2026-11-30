@@ -22,5 +22,5 @@
 {"/rva":484008,"/size":0,"/vaddr":6442934952,"@id":"__imp_RtlAppendUnicodeStringToString"}
 {"/rva":481392,"/size":0,"/vaddr":6442932336,"@id":"__imp_SetComputerNameExW"}
 {"/rva":479312,"/size":0,"/vaddr":6442930256,"@id":"__imp_SetCurrentDirectoryW"}
-{"/rva":540336,"/size":0,"/vaddr":6442991280,"@id":"__real@402c000000000000"}
-{"/rva":540416,"/size":0,"/vaddr":6442991360,"@id":"__real@403b000000000000"}
+{"/rva":540328,"/size":0,"/vaddr":6442991272,"@id":"__real@402c000000000000"}
+{"/rva":540408,"/size":0,"/vaddr":6442991352,"@id":"__real@403b000000000000"}

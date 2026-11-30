@@ -18,8 +18,8 @@
 {"/rva":477560,"/size":0,"/vaddr":6442928504,"@id":"__imp_OpenFileById"}
 {"/rva":477912,"/size":0,"/vaddr":6442928856,"@id":"__imp_PostQueuedCompletionStatus"}
 {"/rva":484384,"/size":0,"/vaddr":6442935328,"@id":"__imp_RtlLeaveCriticalSection"}
-{"/rva":541160,"/size":0,"/vaddr":6442992104,"@id":"__real@40cc792624dd2f1b"}
-{"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"__real@40fa5dd67ae147ae"}
+{"/rva":541152,"/size":0,"/vaddr":6442992096,"@id":"__real@40cc792624dd2f1b"}
+{"/rva":541384,"/size":0,"/vaddr":6442992328,"@id":"__real@40fa5dd67ae147ae"}
 {"/procedure_size":16,"/rva":161997,"/size":16,"/vaddr":6442612941,"@id":"`_FindMemBlockByAddress'::`1'::fin$0"}
 {"/rva":670640,"/size":0,"/vaddr":6443121584,"@id":"gApphelpGlobals"}
 {"/rva":144640,"/size":0,"/vaddr":6442595584,"@id":"lstrcpynW"}

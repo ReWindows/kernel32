@@ -1,4 +1,4 @@
-{"/rva":538552,"/size":0,"/vaddr":6442989496,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes?$AA@"}
+{"/rva":539080,"/size":0,"/vaddr":6442990024,"@id":"??_C@_0BO@DHLGHIEN@AslpFileGetNtHeaderAttributes?$AA@"}
 {"/rva":528688,"/size":0,"/vaddr":6442979632,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLGL@"}
 {"/rva":508664,"/size":0,"/vaddr":6442959608,"@id":"??_C@_1M@NHOPBEPN@?$AAm?$AAo?$AAd?$AAe?$AAm?$AA?$AA@"}
 {"/rva":461944,"/size":776,"/vaddr":6442912888,"@id":"AslFileAllocAndGetAttributes"}
@@ -22,5 +22,5 @@
 {"/rva":475696,"/size":0,"/vaddr":6442926640,"@id":"__imp_OpenRegKey"}
 {"/rva":481712,"/size":0,"/vaddr":6442932656,"@id":"__imp_RegisterWaitForSingleObjectEx"}
 {"/rva":477424,"/size":0,"/vaddr":6442928368,"@id":"__imp_WriteFileEx"}
-{"/rva":540776,"/size":0,"/vaddr":6442991720,"@id":"__real@4067233333333333"}
+{"/rva":540768,"/size":0,"/vaddr":6442991712,"@id":"__real@4067233333333333"}
 {"/rva":479096,"/size":0,"/vaddr":6442930040,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

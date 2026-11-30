@@ -19,7 +19,7 @@
 {"/rva":159120,"/size":128,"/vaddr":6442610064,"@id":"TlsGetValue"}
 {"/rva":478680,"/size":0,"/vaddr":6442929624,"@id":"__imp_EnumSystemCodePagesW"}
 {"/rva":482896,"/size":0,"/vaddr":6442933840,"@id":"__imp_RtlCreateBoundaryDescriptor"}
-{"/rva":540952,"/size":0,"/vaddr":6442991896,"@id":"__real@40736428f5c28f5c"}
-{"/rva":541048,"/size":0,"/vaddr":6442991992,"@id":"__real@4093169eb851eb85"}
-{"/rva":541288,"/size":0,"/vaddr":6442992232,"@id":"__real@40e19418a00cfb3b"}
+{"/rva":540944,"/size":0,"/vaddr":6442991888,"@id":"__real@40736428f5c28f5c"}
+{"/rva":541040,"/size":0,"/vaddr":6442991984,"@id":"__real@4093169eb851eb85"}
+{"/rva":541280,"/size":0,"/vaddr":6442992224,"@id":"__real@40e19418a00cfb3b"}
 {"/rva":476712,"/size":0,"/vaddr":6442927656,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

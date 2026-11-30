@@ -1,6 +1,6 @@
 {"/rva":532200,"/size":0,"/vaddr":6442983144,"@id":"??_C@_0BC@OLOFFDGE@SdbOpenDatabaseEx?$AA@"}
 {"/rva":519272,"/size":0,"/vaddr":6442970216,"@id":"??_C@_0BM@PBPNPNOH@WER?1CrashAPI?3?$CFu?3?5ERROR?5OOM?6?$AA@"}
-{"/rva":537416,"/size":0,"/vaddr":6442988360,"@id":"??_C@_0CG@GAIMEAAO@NtQueryFullAttributesFile?5failed@"}
+{"/rva":537944,"/size":0,"/vaddr":6442988888,"@id":"??_C@_0CG@GAIMEAAO@NtQueryFullAttributesFile?5failed@"}
 {"/rva":378744,"/size":180,"/vaddr":6442829688,"@id":"AdjustHebrewYears"}
 {"/rva":148940,"/size":148,"/vaddr":6442599884,"@id":"ByteMatchGetEOFData"}
 {"/rva":413120,"/size":96,"/vaddr":6442864064,"@id":"ConsoleMenuControl"}
@@ -16,5 +16,5 @@
 {"/rva":93968,"/size":0,"/vaddr":6442544912,"@id":"SetLastError"}
 {"/rva":475272,"/size":0,"/vaddr":6442926216,"@id":"__imp_MoveFileWithProgressTransactedW"}
 {"/rva":480696,"/size":0,"/vaddr":6442931640,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":540592,"/size":0,"/vaddr":6442991536,"@id":"__real@4057400000000000"}
+{"/rva":540584,"/size":0,"/vaddr":6442991528,"@id":"__real@4057400000000000"}
 {"/rva":481960,"/size":0,"/vaddr":6442932904,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}

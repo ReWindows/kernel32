@@ -1,5 +1,5 @@
 {"/rva":336460,"/size":512,"/vaddr":6442787404,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"}
-{"/rva":538488,"/size":0,"/vaddr":6442989432,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE?$AA@"}
+{"/rva":539016,"/size":0,"/vaddr":6442989960,"@id":"??_C@_0BO@FEHNCFDG@AslpFileGetHeaderAttributesPE?$AA@"}
 {"/rva":533696,"/size":0,"/vaddr":6442984640,"@id":"??_C@_0CK@BJCPMFIC@Insufficient?5buffer?5for?5the?5data@"}
 {"/rva":509712,"/size":0,"/vaddr":6442960656,"@id":"??_C@_0CL@IMEJEJID@SXS?3?5?$CFs?$CI?$CJ?5bad?5wProcessorArchitec@"}
 {"/rva":47264,"/size":92,"/vaddr":6442498208,"@id":"?WerpAcquirePebLock@@YAJXZ"}
@@ -27,5 +27,5 @@
 {"/rva":476784,"/size":0,"/vaddr":6442927728,"@id":"__imp_GetThreadErrorMode"}
 {"/rva":480232,"/size":0,"/vaddr":6442931176,"@id":"__imp_K32GetProcessMemoryInfo"}
 {"/rva":481096,"/size":0,"/vaddr":6442932040,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":541320,"/size":0,"/vaddr":6442992264,"@id":"__real@40eeb5d05a1cac08"}
+{"/rva":541312,"/size":0,"/vaddr":6442992256,"@id":"__real@40eeb5d05a1cac08"}
 {"/rva":102128,"/size":0,"/vaddr":6442553072,"@id":"_hread"}

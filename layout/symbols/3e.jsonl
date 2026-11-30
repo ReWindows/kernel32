@@ -25,5 +25,5 @@
 {"/rva":477072,"/size":0,"/vaddr":6442928016,"@id":"__imp_GetDiskFreeSpaceW"}
 {"/rva":479656,"/size":0,"/vaddr":6442930600,"@id":"__imp_GetThreadTimes"}
 {"/rva":482920,"/size":0,"/vaddr":6442933864,"@id":"__imp_NtQueryVirtualMemory"}
-{"/rva":540440,"/size":0,"/vaddr":6442991384,"@id":"__real@403dcccccccccccd"}
-{"/rva":541360,"/size":0,"/vaddr":6442992304,"@id":"__real@40f193e70b780347"}
+{"/rva":540432,"/size":0,"/vaddr":6442991376,"@id":"__real@403dcccccccccccd"}
+{"/rva":541352,"/size":0,"/vaddr":6442992296,"@id":"__real@40f193e70b780347"}

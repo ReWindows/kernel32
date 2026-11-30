@@ -17,7 +17,7 @@
 {"/rva":482592,"/size":0,"/vaddr":6442933536,"@id":"__imp_NtSetTimerResolution"}
 {"/rva":483816,"/size":0,"/vaddr":6442934760,"@id":"__imp_RtlEqualString"}
 {"/rva":476480,"/size":0,"/vaddr":6442927424,"@id":"__imp_WriteConsoleOutputA"}
-{"/rva":541152,"/size":0,"/vaddr":6442992096,"@id":"__real@40c804c49ba5e354"}
+{"/rva":541144,"/size":0,"/vaddr":6442992088,"@id":"__real@40c804c49ba5e354"}
 {"/rva":670312,"/size":0,"/vaddr":6443121256,"@id":"gpTermsrvCORIniFile"}
 {"/rva":135728,"/size":48,"/vaddr":6442586672,"@id":"lstrcatA"}
 {"/rva":481720,"/size":0,"/vaddr":6442932664,"@id":"api-ms-win-core-threadpool-private-l1-1-0_NULL_THUNK_DATA"}

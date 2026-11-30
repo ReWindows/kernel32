@@ -13,7 +13,7 @@
 {"/rva":478064,"/size":0,"/vaddr":6442929008,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":483048,"/size":0,"/vaddr":6442933992,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":480720,"/size":0,"/vaddr":6442931664,"@id":"__imp_RegDeleteKeyExA"}
-{"/rva":540280,"/size":0,"/vaddr":6442991224,"@id":"__real@40124fdf3b645a1d"}
-{"/rva":540600,"/size":0,"/vaddr":6442991544,"@id":"__real@4058a00000000000"}
+{"/rva":540272,"/size":0,"/vaddr":6442991216,"@id":"__real@40124fdf3b645a1d"}
+{"/rva":540592,"/size":0,"/vaddr":6442991536,"@id":"__real@4058a00000000000"}
 {"/rva":541744,"/size":0,"/vaddr":6442992688,"@id":"__xmm@bf8aa1edb45c4bea4037707561dba54e"}
 {"/rva":146992,"/size":64,"/vaddr":6442597936,"@id":"lstrcatW"}

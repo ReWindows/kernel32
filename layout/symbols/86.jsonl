@@ -22,5 +22,5 @@
 {"/rva":477776,"/size":0,"/vaddr":6442928720,"@id":"__imp_HeapFree"}
 {"/rva":483824,"/size":0,"/vaddr":6442934768,"@id":"__imp_NtFreeVirtualMemory"}
 {"/rva":479168,"/size":0,"/vaddr":6442930112,"@id":"__imp_TransactNamedPipe"}
-{"/rva":540296,"/size":0,"/vaddr":6442991240,"@id":"__real@401921fb54442d18"}
+{"/rva":540288,"/size":0,"/vaddr":6442991232,"@id":"__real@401921fb54442d18"}
 {"/rva":480368,"/size":0,"/vaddr":6442931312,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}

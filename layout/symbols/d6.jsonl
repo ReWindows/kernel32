@@ -1,6 +1,6 @@
 {"/rva":511456,"/size":0,"/vaddr":6442962400,"@id":"??_C@_0BP@HKMAHHHG@CryptCATCatalogInfoFromContext?$AA@"}
 {"/rva":499992,"/size":0,"/vaddr":6442950936,"@id":"??_C@_0BP@PMJGBMEO@LdrResFindResource?5failed?5?$FL?$CFx?$FN?$AA@"}
-{"/rva":537320,"/size":0,"/vaddr":6442988264,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5fa@"}
+{"/rva":537848,"/size":0,"/vaddr":6442988792,"@id":"??_C@_0CK@JGKPMHMO@AslpFileGetHeaderAttributesNE?5fa@"}
 {"/rva":529592,"/size":0,"/vaddr":6442980536,"@id":"??_C@_1BG@MCEEPJDG@?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AAr?$AAo?$AAo?$AAt?$AA?$AA@"}
 {"/rva":132976,"/size":0,"/vaddr":6442583920,"@id":"AddSIDToBoundaryDescriptor"}
 {"/rva":236560,"/size":208,"/vaddr":6442687504,"@id":"BaseGetMultiValueIndex"}
@@ -20,4 +20,4 @@
 {"/rva":484224,"/size":0,"/vaddr":6442935168,"@id":"__imp_RtlWow64GetThreadSelectorEntry"}
 {"/rva":476112,"/size":0,"/vaddr":6442927056,"@id":"__imp_SetConsoleMode"}
 {"/rva":485112,"/size":0,"/vaddr":6442936056,"@id":"__imp_ZwMapViewOfSection"}
-{"/rva":541456,"/size":0,"/vaddr":6442992400,"@id":"__real@418392cd00000000"}
+{"/rva":541448,"/size":0,"/vaddr":6442992392,"@id":"__real@418392cd00000000"}

@@ -13,5 +13,5 @@
 {"/rva":481504,"/size":0,"/vaddr":6442932448,"@id":"__imp_GetVersionExA"}
 {"/rva":480240,"/size":0,"/vaddr":6442931184,"@id":"__imp_K32GetDeviceDriverFileNameW"}
 {"/rva":475384,"/size":0,"/vaddr":6442926328,"@id":"__imp_LoadStringBaseExW"}
-{"/rva":540328,"/size":0,"/vaddr":6442991272,"@id":"__real@402a000000000000"}
-{"/rva":541224,"/size":0,"/vaddr":6442992168,"@id":"__real@40df2ef072b020c5"}
+{"/rva":540320,"/size":0,"/vaddr":6442991264,"@id":"__real@402a000000000000"}
+{"/rva":541216,"/size":0,"/vaddr":6442992160,"@id":"__real@40df2ef072b020c5"}

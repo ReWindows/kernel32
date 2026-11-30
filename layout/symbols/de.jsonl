@@ -16,5 +16,5 @@
 {"/rva":477888,"/size":0,"/vaddr":6442928832,"@id":"__imp_GetQueuedCompletionStatus"}
 {"/rva":484816,"/size":0,"/vaddr":6442935760,"@id":"__imp_LdrUnlockLoaderLock"}
 {"/rva":480424,"/size":0,"/vaddr":6442931368,"@id":"__imp_RegLoadKeyW"}
-{"/rva":540768,"/size":0,"/vaddr":6442991712,"@id":"__real@4066de6666666666"}
+{"/rva":540760,"/size":0,"/vaddr":6442991704,"@id":"__real@4066de6666666666"}
 {"/rva":482136,"/size":0,"/vaddr":6442933080,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

@@ -30,7 +30,7 @@
 {"/rva":480080,"/size":0,"/vaddr":6442931024,"@id":"__imp_GetProcessGroupAffinity"}
 {"/rva":483688,"/size":0,"/vaddr":6442934632,"@id":"__imp_RtlQueryElevationFlags"}
 {"/rva":479368,"/size":0,"/vaddr":6442930312,"@id":"__imp_SetEnvironmentStringsW"}
-{"/rva":540656,"/size":0,"/vaddr":6442991600,"@id":"__real@4060200000000000"}
-{"/rva":541144,"/size":0,"/vaddr":6442992088,"@id":"__real@40c1a703c01a36e3"}
-{"/rva":541368,"/size":0,"/vaddr":6442992312,"@id":"__real@40f5180000000000"}
+{"/rva":540648,"/size":0,"/vaddr":6442991592,"@id":"__real@4060200000000000"}
+{"/rva":541136,"/size":0,"/vaddr":6442992080,"@id":"__real@40c1a703c01a36e3"}
+{"/rva":541360,"/size":0,"/vaddr":6442992304,"@id":"__real@40f5180000000000"}
 {"/rva":541488,"/size":0,"/vaddr":6442992432,"@id":"__xmm@00000001000000010000000100000001"}
