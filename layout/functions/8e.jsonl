@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":419240,"/size":76,"@id":"?GetCalDateTime@PersianCalendar@Calendars@Globalization@Windows@@QEAA_NPEAUCALDATETIME@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500828,"/size":572,"@id":"AslFileMappingGetImageTypeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67484,"/size":452,"@id":"BaseDllFindSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235776,"/size":256,"@id":"EnumSystemGeoID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517144,"/size":20,"@id":"Feature_DisableCrcChecksumBoot__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55348,"/size":124,"@id":"InternalInitAtomTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452768,"/size":208,"@id":"MoveFileTransactedA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166028,"/size":100,"@id":"MultiAppendUnicodeStringsToString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347700,"/size":111,"@id":"RtlStringCopyWideCharArrayWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493320,"/size":264,"@id":"WerpReportFault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228112,"/size":48,"@id":"_lclose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":384,"@id":"CreateUmsThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7761,"/size":18,"@id":"__imp_load_WerRegisterRuntimeExceptionModuleWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7815,"/size":18,"@id":"__imp_load_WerpNotifyUseStringResourceWorker"}
