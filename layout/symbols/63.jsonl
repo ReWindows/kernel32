@@ -1,13 +1,13 @@
 {"/rva":291964,"/size":452,"/vaddr":6442742908,"@id":"??$PatchRVAs@U_IMAGE_NT_HEADERS64@@@@YAJHHPEAU_IMAGE_SECTION_HEADER@@KPEAU_IMAGE_NT_HEADERS64@@K@Z"}
 {"/rva":576924,"/size":0,"/vaddr":6443027868,"@id":"??_C@_05FIIIIEAM@RTS?$DN?$CK@"}
 {"/rva":606656,"/size":0,"/vaddr":6443057600,"@id":"??_C@_0BG@KHOIPCEA@CrcViewOffset?5?3?5?$CFI64u@"}
-{"/rva":565360,"/size":0,"/vaddr":6443016304,"@id":"??_C@_0BJ@GFJGFLBK@ApphelpQueryModuleDataEx@"}
+{"/rva":565376,"/size":0,"/vaddr":6443016320,"@id":"??_C@_0BJ@GFJGFLBK@ApphelpQueryModuleDataEx@"}
 {"/rva":577416,"/size":0,"/vaddr":6443028360,"@id":"??_C@_0DE@CLMOHKIC@SXS?3?5?$CFs?$CI?$CJ?5AssemblyDirectory?5is?5@"}
-{"/rva":562832,"/size":0,"/vaddr":6443013776,"@id":"??_C@_0L@KGIKIEOP@second?5tag@"}
+{"/rva":562720,"/size":0,"/vaddr":6443013664,"@id":"??_C@_0L@KGIKIEOP@second?5tag@"}
 {"/rva":578544,"/size":0,"/vaddr":6443029488,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":596752,"/size":0,"/vaddr":6443047696,"@id":"AslpCrc32Table"}
 {"/rva":122076,"/size":196,"/vaddr":6442573020,"@id":"BasepUnicodeToAnsi"}
-{"/rva":665099,"/size":0,"/vaddr":6443116043,"@id":"CancelThreadpoolIo"}
+{"/rva":665083,"/size":0,"/vaddr":6443116027,"@id":"CancelThreadpoolIo"}
 {"/rva":88944,"/size":0,"/vaddr":6442539888,"@id":"CompareStringW"}
 {"/rva":88944,"/size":32,"/vaddr":6442539888,"@id":"CompareStringWStub"}
 {"/rva":134656,"/size":16,"/vaddr":6442585600,"@id":"GetConsoleProcessList"}
@@ -30,7 +30,7 @@
 {"/rva":537256,"/size":0,"/vaddr":6442988200,"@id":"__imp_GetThreadErrorMode"}
 {"/rva":541008,"/size":0,"/vaddr":6442991952,"@id":"__imp_K32GetProcessMemoryInfo"}
 {"/rva":542056,"/size":0,"/vaddr":6442993000,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":616848,"/size":0,"/vaddr":6443067792,"@id":"__real@40eeb5d05a1cac08"}
+{"/rva":616832,"/size":0,"/vaddr":6443067776,"@id":"__real@40eeb5d05a1cac08"}
 {"/rva":86512,"/size":0,"/vaddr":6442537456,"@id":"_hread"}
-{"/rva":644008,"/size":0,"/vaddr":6443094952,"@id":"RPCRT4_NULL_THUNK_DATA_DLB"}
+{"/rva":643992,"/size":0,"/vaddr":6443094936,"@id":"RPCRT4_NULL_THUNK_DATA_DLB"}
 {"/rva":541648,"/size":0,"/vaddr":6442992592,"@id":"api-ms-win-core-rtlsupport-l1-2-2_NULL_THUNK_DATA"}

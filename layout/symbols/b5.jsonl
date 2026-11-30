@@ -9,10 +9,10 @@
 {"/rva":101952,"/size":0,"/vaddr":6442552896,"@id":"QueryThreadCycleTime"}
 {"/rva":72492,"/size":600,"/vaddr":6442523436,"@id":"SbpCreateSwitchContext"}
 {"/procedure_size":32,"/rva":268210,"/size":32,"/vaddr":6442719154,"@id":"SetVDMCurrentDirectories$filt$1"}
-{"/rva":704372,"/size":0,"/vaddr":6443155316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":704356,"/size":0,"/vaddr":6443155300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":536472,"/size":0,"/vaddr":6442987416,"@id":"__imp_GetConsoleScreenBufferInfo"}
 {"/rva":545808,"/size":0,"/vaddr":6442996752,"@id":"__imp_RtlGetNativeSystemInformation"}
 {"/rva":543952,"/size":0,"/vaddr":6442994896,"@id":"__imp_RtlUnicodeStringToAnsiString"}
 {"/rva":544512,"/size":0,"/vaddr":6442995456,"@id":"__imp_TpCallbackMayRunLong"}
 {"/rva":546056,"/size":0,"/vaddr":6442997000,"@id":"__imp___chkstk"}
-{"/rva":703353,"/size":0,"/vaddr":6443154297,"@id":"_local_unwind#1"}
+{"/rva":703337,"/size":0,"/vaddr":6443154281,"@id":"_local_unwind#1"}

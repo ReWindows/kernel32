@@ -11,11 +11,11 @@
 {"/rva":11808,"/size":132,"/vaddr":6442462752,"@id":"IsValidGregorianMonthAndDay"}
 {"/rva":243584,"/size":0,"/vaddr":6442694528,"@id":"QueryIdleProcessorCycleTimeEx"}
 {"/rva":133648,"/size":16,"/vaddr":6442584592,"@id":"SetConsoleMode"}
-{"/rva":701540,"/size":0,"/vaddr":6443152484,"@id":"WakeAllConditionVariable"}
+{"/rva":701524,"/size":0,"/vaddr":6443152468,"@id":"WakeAllConditionVariable"}
 {"/rva":754236,"/size":0,"/vaddr":6443205180,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUdrmwldhUuvvwyzxpUxlivUexzkrUoryUlyquivUznwGEUkivxlnkOlyq@vcapi"}
-{"/rva":704032,"/size":0,"/vaddr":6443154976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":704016,"/size":0,"/vaddr":6443154960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":546496,"/size":0,"/vaddr":6442997440,"@id":"__guard_fids_table"}
 {"/rva":535496,"/size":0,"/vaddr":6442986440,"@id":"__imp_GetTargetPlatformContext"}
 {"/rva":541496,"/size":0,"/vaddr":6442992440,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":544304,"/size":0,"/vaddr":6442995248,"@id":"__imp_RtlCompactHeap"}
-{"/rva":615952,"/size":0,"/vaddr":6443066896,"@id":"__real@403c000000000000"}
+{"/rva":615936,"/size":0,"/vaddr":6443066880,"@id":"__real@403c000000000000"}

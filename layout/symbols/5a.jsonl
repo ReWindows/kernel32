@@ -17,12 +17,12 @@
 {"/rva":141936,"/size":124,"/vaddr":6442592880,"@id":"SdbpBinarySearchUnique"}
 {"/rva":246016,"/size":32,"/vaddr":6442696960,"@id":"SetLocalTimeStub"}
 {"/rva":156192,"/size":12,"/vaddr":6442607136,"@id":"WerGetFlagsWorker"}
-{"/rva":704812,"/size":0,"/vaddr":6443155756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-3"}
-{"/rva":703732,"/size":0,"/vaddr":6443154676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":704796,"/size":0,"/vaddr":6443155740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-3"}
+{"/rva":703716,"/size":0,"/vaddr":6443154660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":538064,"/size":0,"/vaddr":6442989008,"@id":"__imp_FindFirstFileNameW"}
 {"/rva":543192,"/size":0,"/vaddr":6442994136,"@id":"__imp_GetAppContainerAce"}
 {"/rva":543112,"/size":0,"/vaddr":6442994056,"@id":"__imp_GetTokenInformation"}
 {"/rva":543368,"/size":0,"/vaddr":6442994312,"@id":"__imp_RtlSizeHeap"}
 {"/rva":543672,"/size":0,"/vaddr":6442994616,"@id":"__imp_RtlZombifyActivationContext"}
-{"/rva":616440,"/size":0,"/vaddr":6443067384,"@id":"__real@4070e8c71b478423"}
+{"/rva":616424,"/size":0,"/vaddr":6443067368,"@id":"__real@4070e8c71b478423"}
 {"/rva":538624,"/size":0,"/vaddr":6442989568,"@id":"api-ms-win-core-largeinteger-l1-1-0_NULL_THUNK_DATA"}

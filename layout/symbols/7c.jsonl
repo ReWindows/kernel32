@@ -6,11 +6,11 @@
 {"/rva":376768,"/size":244,"/vaddr":6442827712,"@id":"BasepQueryIoRateControlInformationCallback"}
 {"/rva":324536,"/size":380,"/vaddr":6442775480,"@id":"GetGregorianWeekOfYearFullDays"}
 {"/rva":241680,"/size":0,"/vaddr":6442692624,"@id":"GetProcessShutdownParameters"}
-{"/rva":680670,"/size":0,"/vaddr":6443131614,"@id":"GetStagedPackagePathByFullName"}
+{"/rva":680654,"/size":0,"/vaddr":6443131598,"@id":"GetStagedPackagePathByFullName"}
 {"/rva":241872,"/size":0,"/vaddr":6442692816,"@id":"GetThreadEnabledXStateFeatures"}
 {"/rva":105024,"/size":0,"/vaddr":6442555968,"@id":"GetThreadUILanguage"}
 {"/rva":96928,"/size":0,"/vaddr":6442547872,"@id":"QueryActCtxW"}
-{"/rva":690595,"/size":0,"/vaddr":6443141539,"@id":"QueueUserAPC2"}
+{"/rva":690579,"/size":0,"/vaddr":6443141523,"@id":"QueueUserAPC2"}
 {"/rva":440144,"/size":96,"/vaddr":6442891088,"@id":"SetConsoleFont"}
 {"/rva":423408,"/size":192,"/vaddr":6442874352,"@id":"SetDllDirectoryA"}
 {"/rva":536744,"/size":0,"/vaddr":6442987688,"@id":"__imp_GetConsoleCommandHistoryA"}
@@ -20,7 +20,7 @@
 {"/rva":541304,"/size":0,"/vaddr":6442992248,"@id":"__imp_RegSaveKeyExW"}
 {"/rva":543520,"/size":0,"/vaddr":6442994464,"@id":"__imp_RtlDisableThreadProfiling"}
 {"/rva":545816,"/size":0,"/vaddr":6442996760,"@id":"__imp_ZwQuerySystemInformation"}
-{"/rva":614856,"/size":0,"/vaddr":6443065800,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":614840,"/size":0,"/vaddr":6443065784,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":129376,"/size":36,"/vaddr":6442580320,"@id":"__security_check_cookie"}
 {"/rva":559168,"/size":0,"/vaddr":6443010112,"@id":"__sz_RPCRT4_dll"}
 {"/rva":136460,"/size":268,"/vaddr":6442587404,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

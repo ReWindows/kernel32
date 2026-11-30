@@ -2,9 +2,9 @@
 {"/rva":598736,"/size":0,"/vaddr":6443049680,"@id":"??_C@_0CH@BKGLEDLN@FindFirstFile?5failed?5for?5?$CFws?5?$FLG@"}
 {"/rva":602728,"/size":0,"/vaddr":6443053672,"@id":"??_C@_0CK@DPLOEAPE@AslpFileGetHeaderAttributesPE?5f@"}
 {"/rva":588744,"/size":0,"/vaddr":6443039688,"@id":"??_C@_0CP@LJPKLFCD@WER?1CrashAPI?3?$CFu?3?5ERROR?5PEB?5is?5n@"}
-{"/rva":565824,"/size":0,"/vaddr":6443016768,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":565840,"/size":0,"/vaddr":6443016784,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":342968,"/size":56,"/vaddr":6442793912,"@id":"?JulianCenturies@CalendricalCalculations@Calendars@Globalization@Windows@@YANN@Z"}
-{"/rva":661485,"/size":0,"/vaddr":6443112429,"@id":"AddVectoredExceptionHandler"}
+{"/rva":661469,"/size":0,"/vaddr":6443112413,"@id":"AddVectoredExceptionHandler"}
 {"/rva":487752,"/size":208,"/vaddr":6442938696,"@id":"AslFileMappingEnsure"}
 {"/rva":479932,"/size":156,"/vaddr":6442930876,"@id":"AslpAllocMatchNode"}
 {"/rva":500244,"/size":512,"/vaddr":6442951188,"@id":"AslpFileVerQueryBlock"}
@@ -15,10 +15,10 @@
 {"/rva":340092,"/size":60,"/vaddr":6442791036,"@id":"IsValidHijriYear"}
 {"/rva":327380,"/size":168,"/vaddr":6442778324,"@id":"IsValidJapanDate"}
 {"/rva":555704,"/size":0,"/vaddr":6443006648,"@id":"MS_Windows_Kernel_AppCompat_Provider"}
-{"/rva":694572,"/size":0,"/vaddr":6443145516,"@id":"SetConsoleInputExeNameA"}
+{"/rva":694556,"/size":0,"/vaddr":6443145500,"@id":"SetConsoleInputExeNameA"}
 {"/rva":427792,"/size":948,"/vaddr":6442878736,"@id":"SetVolumeLabelW"}
 {"/procedure_size":170,"/rva":467189,"/size":170,"/vaddr":6442918133,"@id":"WerpReportFaultInternal$fin$0"}
-{"/rva":703239,"/size":0,"/vaddr":6443154183,"@id":"__chkstk#1"}
+{"/rva":703223,"/size":0,"/vaddr":6443154167,"@id":"__chkstk#1"}
 {"/rva":539848,"/size":0,"/vaddr":6442990792,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":782368,"/size":0,"/vaddr":6443233312,"@id":"__imp_I_RpcExceptionFilter"}
 {"/rva":538960,"/size":0,"/vaddr":6442989904,"@id":"__imp_IsValidLocale"}
@@ -28,6 +28,6 @@
 {"/rva":539728,"/size":0,"/vaddr":6442990672,"@id":"__imp_ResetWriteWatch"}
 {"/rva":544832,"/size":0,"/vaddr":6442995776,"@id":"__imp_RtlAcquirePrivilege"}
 {"/rva":538288,"/size":0,"/vaddr":6442989232,"@id":"__imp_SetHandleInformation"}
-{"/rva":615704,"/size":0,"/vaddr":6443066648,"@id":"__real@3f38083481e7cc2d"}
-{"/rva":616400,"/size":0,"/vaddr":6443067344,"@id":"__real@407001999999999a"}
+{"/rva":615688,"/size":0,"/vaddr":6443066632,"@id":"__real@3f38083481e7cc2d"}
+{"/rva":616384,"/size":0,"/vaddr":6443067328,"@id":"__real@407001999999999a"}
 {"/rva":537960,"/size":0,"/vaddr":6442988904,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

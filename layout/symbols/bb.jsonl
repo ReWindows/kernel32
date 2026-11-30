@@ -1,6 +1,6 @@
 {"/rva":608784,"/size":0,"/vaddr":6443059728,"@id":"??_C@_0EN@ELOPGLPH@Attempt?5to?5read?5past?5the?5end?5of@"}
 {"/rva":554528,"/size":0,"/vaddr":6443005472,"@id":"??_C@_1BO@JHOBKEAA@?$AAO?$AAO?$AAB?$AAE?$AAI?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAe?$AAs?$AAs@"}
-{"/rva":660937,"/size":0,"/vaddr":6443111881,"@id":"AcquireSRWLockShared"}
+{"/rva":660921,"/size":0,"/vaddr":6443111865,"@id":"AcquireSRWLockShared"}
 {"/rva":100240,"/size":0,"/vaddr":6442551184,"@id":"CancelIoEx"}
 {"/rva":34204,"/size":876,"/vaddr":6442485148,"@id":"CompatCacheLookupPackage"}
 {"/rva":275936,"/size":16,"/vaddr":6442726880,"@id":"GetApplicationRestartSettingsWorker"}
@@ -8,9 +8,9 @@
 {"/rva":97440,"/size":0,"/vaddr":6442548384,"@id":"GetLocalTime"}
 {"/rva":98752,"/size":32,"/vaddr":6442549696,"@id":"GetModuleHandleExWStub"}
 {"/rva":413632,"/size":720,"/vaddr":6442864576,"@id":"Heap32First"}
-{"/rva":689200,"/size":0,"/vaddr":6443140144,"@id":"PopIoRingCompletion"}
+{"/rva":689184,"/size":0,"/vaddr":6443140128,"@id":"PopIoRingCompletion"}
 {"/rva":83648,"/size":80,"/vaddr":6442534592,"@id":"VerifyVersionInfoW"}
-{"/rva":704992,"/size":0,"/vaddr":6443155936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":704976,"/size":0,"/vaddr":6443155920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":536016,"/size":0,"/vaddr":6442986960,"@id":"__imp_BaseDumpAppcompatCache"}
 {"/rva":539152,"/size":0,"/vaddr":6442990096,"@id":"__imp_GetUILanguageInfo"}
 {"/rva":544816,"/size":0,"/vaddr":6442995760,"@id":"__imp_NtQueryInformationJobObject"}

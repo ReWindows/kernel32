@@ -18,7 +18,7 @@
 {"/rva":752392,"/size":0,"/vaddr":6443203336,"@id":"MinimumTime"}
 {"/rva":246208,"/size":32,"/vaddr":6442697152,"@id":"SetStdHandleStub"}
 {"/rva":123416,"/size":536,"/vaddr":6442574360,"@id":"SetVolumeNameForRoot"}
-{"/rva":699085,"/size":0,"/vaddr":6443150029,"@id":"SubmitIoRing"}
+{"/rva":699069,"/size":0,"/vaddr":6443150013,"@id":"SubmitIoRing"}
 {"/rva":440448,"/size":204,"/vaddr":6442891392,"@id":"VDMConsoleOperation"}
 {"/procedure_size":35,"/rva":464972,"/size":35,"/vaddr":6442915916,"@id":"WerpGetLastError"}
 {"/rva":537288,"/size":0,"/vaddr":6442988232,"@id":"__imp_FlsAlloc"}

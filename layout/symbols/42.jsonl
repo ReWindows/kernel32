@@ -1,6 +1,6 @@
 {"/rva":575008,"/size":0,"/vaddr":6443025952,"@id":"??_C@_05LDKNOBJL@?4data@"}
 {"/rva":607272,"/size":0,"/vaddr":6443058216,"@id":"??_C@_0BC@BBKFDOBN@Error?5reading?5tag@"}
-{"/rva":614680,"/size":0,"/vaddr":6443065624,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes@"}
+{"/rva":614608,"/size":0,"/vaddr":6443065552,"@id":"??_C@_0BH@LGBLGPBK@SdbpCheckAllAttributes@"}
 {"/rva":590376,"/size":0,"/vaddr":6443041320,"@id":"??_C@_0CO@NGCEPNKM@WER?1CrashAPI?3?$CFu?3?5ERROR?5Invalid?5@"}
 {"/rva":554336,"/size":0,"/vaddr":6443005280,"@id":"??_C@_17FDPNOLIC@?$AA0?$AA0?$AA1@"}
 {"/rva":341472,"/size":224,"/vaddr":6442792416,"@id":"?EphemerisCorrection@MomentInDynamicalTime@CalendricalCalculations@Calendars@Globalization@Windows@@CANN@Z"}
@@ -26,5 +26,5 @@
 {"/rva":536304,"/size":0,"/vaddr":6442987248,"@id":"__imp_ReadConsoleA"}
 {"/rva":546016,"/size":0,"/vaddr":6442996960,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":544168,"/size":0,"/vaddr":6442995112,"@id":"__imp_RtlQueryRegistryValuesEx"}
-{"/rva":616864,"/size":0,"/vaddr":6443067808,"@id":"__real@40f07e350e560419"}
-{"/rva":616928,"/size":0,"/vaddr":6443067872,"@id":"__real@40fa5dde8b439581"}
+{"/rva":616848,"/size":0,"/vaddr":6443067792,"@id":"__real@40f07e350e560419"}
+{"/rva":616912,"/size":0,"/vaddr":6443067856,"@id":"__real@40fa5dde8b439581"}
