@@ -11,7 +11,7 @@
 {"/rva":560040,"/size":0,"/vaddr":6443010984,"@id":"GUID_DEFAULT_SORT_ID"}
 {"/rva":135264,"/size":16,"/vaddr":6442586208,"@id":"GetConsoleAliasesW"}
 {"/rva":679414,"/size":0,"/vaddr":6443130358,"@id":"GetConsoleInputExeNameW"}
-{"/rva":12432,"/size":264,"/vaddr":6442463376,"@id":"GetGeoInfoW"}
+{"/rva":12336,"/size":264,"/vaddr":6442463280,"@id":"GetGeoInfoW"}
 {"/rva":243568,"/size":0,"/vaddr":6442694512,"@id":"GetMemoryErrorHandlingCapabilities"}
 {"/rva":330696,"/size":140,"/vaddr":6442781640,"@id":"GetUmAlQuraDayOfYear"}
 {"/rva":244560,"/size":32,"/vaddr":6442695504,"@id":"IsValidLanguageGroupStub"}

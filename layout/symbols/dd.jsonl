@@ -5,7 +5,7 @@
 {"/rva":40384,"/size":312,"/vaddr":6442491328,"@id":"BasepGetPreferExternalManifestConfig"}
 {"/rva":241552,"/size":32,"/vaddr":6442692496,"@id":"CreateHardLinkAStub"}
 {"/rva":419168,"/size":360,"/vaddr":6442870112,"@id":"FindFirstVolumeA"}
-{"/rva":12696,"/size":116,"/vaddr":6442463640,"@id":"GetGeoInfoFromGeoId"}
+{"/rva":12600,"/size":116,"/vaddr":6442463544,"@id":"GetGeoInfoFromGeoId"}
 {"/rva":158144,"/size":0,"/vaddr":6442609088,"@id":"GetNumberFormatEx"}
 {"/rva":100944,"/size":32,"/vaddr":6442551888,"@id":"LocalReAllocStub"}
 {"/rva":245232,"/size":0,"/vaddr":6442696176,"@id":"MapViewOfFileExNuma"}

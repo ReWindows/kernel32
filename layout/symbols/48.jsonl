@@ -13,7 +13,7 @@
 {"/rva":103168,"/size":0,"/vaddr":6442554112,"@id":"GlobalUnlock"}
 {"/rva":528252,"/size":304,"/vaddr":6442979196,"@id":"IsDiskOnCluster"}
 {"/rva":104112,"/size":48,"/vaddr":6442555056,"@id":"MoveFileW"}
-{"/rva":13048,"/size":84,"/vaddr":6442463992,"@id":"NlsStrLenW"}
+{"/rva":12952,"/size":84,"/vaddr":6442463896,"@id":"NlsStrLenW"}
 {"/rva":130984,"/size":24,"/vaddr":6442581928,"@id":"RtlLookupFunctionEntry"}
 {"/rva":525400,"/size":256,"/vaddr":6442976344,"@id":"RtlpQueryContainersCompatMode"}
 {"/rva":247808,"/size":0,"/vaddr":6442698752,"@id":"SetCalendarInfoW"}
