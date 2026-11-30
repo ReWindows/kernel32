@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19900,"/size":44,"@id":"AslImageFileToArchitecture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353808,"/size":752,"@id":"BackupWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341696,"/size":216,"@id":"BaseRemoveMultiValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244720,"/size":80,"@id":"DequeueUmsCompletionListItems"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316064,"/size":224,"@id":"EnumSystemGeoNames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383440,"/size":389,"@id":"GetVolumePathNamesForVolumeNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132784,"/size":16,"@id":"K32GetModuleFileNameExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223072,"/size":16,"@id":"RegQueryValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":16,"@id":"ScrollConsoleScreenBufferW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474380,"/size":132,"@id":"ShimExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":336,"@id":"DequeueUmsCompletionListItems"}
