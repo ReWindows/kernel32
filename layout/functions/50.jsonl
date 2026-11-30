@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239104,"/size":112,"@id":"BasepGetMultiValueAddr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134560,"/size":16,"@id":"EnumCalendarInfoExEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132720,"/size":16,"@id":"GetExitCodeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100944,"/size":108,"@id":"RtlFileMapFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320300,"/size":85,"@id":"RtlUnicodeStringValidateSrcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37040,"/size":204,"@id":"TermsrvSyncUserIniFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276144,"/size":16,"@id":"Wow64RevertWow64FsRedirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238768,"/size":112,"@id":"BasepGetMultiValueAddr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134752,"/size":16,"@id":"EnumCalendarInfoExEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":16,"@id":"GetExitCodeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":108,"@id":"RtlFileMapFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319964,"/size":85,"@id":"RtlUnicodeStringValidateSrcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82304,"/size":204,"@id":"TermsrvSyncUserIniFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275808,"/size":16,"@id":"Wow64RevertWow64FsRedirection"}

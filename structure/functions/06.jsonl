@@ -5,6 +5,7 @@
 {"@id":"GetConsoleAliasesLengthW","symbol_ids":["GetConsoleAliasesLengthW"]}
 {"@id":"GetHdr","symbol_ids":["GetHdr"]}
 {"@id":"GetHijriDaysInYear","symbol_ids":["GetHijriDaysInYear"]}
+{"@id":"GetMaxJapanEras","symbol_ids":["GetMaxJapanEras"]}
 {"@id":"GetNumaProximityNodeEx","symbol_ids":["GetNumaProximityNodeEx"]}
 {"@id":"GetSystemDefaultLCID","symbol_ids":["GetSystemDefaultLCID","GetSystemDefaultLCIDStub"]}
 {"@id":"SignalObjectAndWait","symbol_ids":["SignalObjectAndWait","SignalObjectAndWaitStub"]}
