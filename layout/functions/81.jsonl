@@ -1,13 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":385652,"/size":272,"@id":"AdjustUmAlQuraMonths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141156,"/size":464,"@id":"AslPathGetLongFileNameLongpath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400948,"/size":1512,"@id":"BaseDllWriteApplicationVariables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460592,"/size":416,"@id":"BasepAllocateActivationContextActivationBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124660,"/size":412,"@id":"BasepGetTargetPlatformProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431760,"/size":96,"@id":"BuildCommDCBA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408992,"/size":16,"@id":"GetTempFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315376,"/size":20,"@id":"GetUserPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452348,"/size":228,"@id":"IsPersianLeapDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311968,"/size":32,"@id":"NonInstallerDefault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312704,"/size":32,"@id":"SearchPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340348,"/size":144,"@id":"TermsrvDoesFileExist"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309344,"/size":32,"@id":"WerUnregisterMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13968,"/size":16,"@id":"BuildCommDCBA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4953,"/size":13,"@id":"_initterm"}

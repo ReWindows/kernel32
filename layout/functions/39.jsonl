@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":403348,"/size":252,"@id":"BaseGetVdmLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498336,"/size":48,"@id":"BaseUpdateAppcompatCacheWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264608,"/size":1360,"@id":"BasepGetComputerNameFromNtPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310992,"/size":12,"@id":"CreateThreadpool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316224,"/size":32,"@id":"EnumResourceLanguagesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421840,"/size":32,"@id":"EnumTimeFormatsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526788,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922072__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96116,"/size":68,"@id":"IsValidUmAlQuraYear"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394128,"/size":288,"@id":"RegisterConsoleVDM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426208,"/size":32,"@id":"VerifyScripts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411216,"/size":16,"@id":"WriteConsoleOutputW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":128,"@id":"GetCurrentPackageFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5998,"/size":18,"@id":"__imp_load_GetCurrentPackageFamilyName"}
