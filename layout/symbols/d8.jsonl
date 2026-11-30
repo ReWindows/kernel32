@@ -1,6 +1,8 @@
-{"/rva":81337,"/size":0,"/vaddr":6442532281,"@id":"GetNumaNodeProcessorMaskEx"}
-{"/rva":14176,"/size":48,"/vaddr":6442465120,"@id":"GetPrivateProfileSectionNamesW"}
-{"/rva":108920,"/size":0,"/vaddr":6442559864,"@id":"ReOpenFile"}
-{"/rva":116742,"/size":0,"/vaddr":6442567686,"@id":"SetConsoleScreenBufferInfoEx"}
-{"/rva":126655,"/size":0,"/vaddr":6442577599,"@id":"Thread32First"}
-{"/rva":25192,"/size":0,"/vaddr":6442476136,"@id":"__imp_WritePrivateProfileStringW"}
+{"/rva":422496,"/size":7,"/vaddr":6442873440,"@id":"GetNumaNodeProcessorMaskEx"}
+{"/procedure_size":34,"/rva":264192,"/size":34,"/vaddr":6442715136,"@id":"GetPrivateProfileSectionNamesW"}
+{"/rva":311936,"/size":7,"/vaddr":6442762880,"@id":"ReOpenFile"}
+{"/rva":425104,"/size":7,"/vaddr":6442876048,"@id":"RegUnLoadKeyW"}
+{"/rva":411024,"/size":6,"/vaddr":6442861968,"@id":"SetConsoleScreenBufferInfoEx"}
+{"/procedure_size":253,"/rva":62224,"/size":253,"/vaddr":6442513168,"@id":"Thread32First"}
+{"/procedure_size":462,"/rva":418916,"/size":462,"/vaddr":6442869860,"@id":"sub_00066464"}
+{"/procedure_size":54,"/rva":437424,"/size":54,"/vaddr":6442888368,"@id":"sub_0006ACB0"}

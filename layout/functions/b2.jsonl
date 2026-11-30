@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11680,"/size":160,"@id":"PackageIdFromFullName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421104,"/size":119,"@id":"CreateProcessInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282144,"/size":7,"@id":"GetLocaleInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424560,"/size":7,"@id":"RegFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317392,"/size":7,"@id":"TerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407364,"/size":6,"@id":"sub_00063744"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449968,"/size":42,"@id":"sub_0006DDB0"}

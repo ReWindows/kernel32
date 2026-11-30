@@ -1,4 +1,5 @@
-{"/rva":56944,"/size":0,"/vaddr":6442507888,"@id":"DeleteAtom"}
-{"/rva":80975,"/size":0,"/vaddr":6442531919,"@id":"GetNumaAvailableMemoryNodeEx"}
-{"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"IsEndUpdateResourceAPresent"}
-{"/rva":135840,"/size":0,"/vaddr":6442586784,"@id":"lstrcpyn"}
+{"/rva":65600,"/size":10,"/vaddr":6442516544,"@id":"DeleteAtom"}
+{"/procedure_size":153,"/rva":485808,"/size":153,"/vaddr":6442936752,"@id":"GetNumaAvailableMemoryNodeEx"}
+{"/rva":312384,"/size":7,"/vaddr":6442763328,"@id":"lstrcpyn"}
+{"/rva":227804,"/size":25,"/vaddr":6442678748,"@id":"sub_000379DC"}
+{"/procedure_size":452,"/rva":465796,"/size":452,"/vaddr":6442916740,"@id":"sub_00071B84"}

@@ -1,4 +1,7 @@
-{"/rva":82694,"/size":0,"/vaddr":6442533638,"@id":"GetPrivateProfileSectionA"}
-{"/rva":89537,"/size":0,"/vaddr":6442540481,"@id":"GetThreadPriorityBoost"}
-{"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsGetApplicationRecoveryCallbackWorkerPresent"}
-{"/rva":101586,"/size":0,"/vaddr":6442552530,"@id":"LocalUnlock"}
+{"/procedure_size":186,"/rva":307040,"/size":186,"/vaddr":6442757984,"@id":"GetPrivateProfileSectionA"}
+{"/rva":287984,"/size":7,"/vaddr":6442738928,"@id":"GetThreadPriorityBoost"}
+{"/rva":423456,"/size":7,"/vaddr":6442874400,"@id":"LocalUnlock"}
+{"/rva":735095,"/size":0,"/vaddr":6443186039,"@id":"SubmitIoRing"}
+{"/procedure_size":212,"/rva":490832,"/size":212,"/vaddr":6442941776,"@id":"VDMConsoleOperation"}
+{"/procedure_size":131,"/rva":140508,"/size":131,"/vaddr":6442591452,"@id":"sub_000224DC"}
+{"/rva":543631,"/size":6,"/vaddr":6442994575,"@id":"sub_00084B8F"}

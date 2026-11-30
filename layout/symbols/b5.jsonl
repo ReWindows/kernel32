@@ -1,3 +1,6 @@
-{"/rva":83449,"/size":0,"/vaddr":6442534393,"@id":"GetProcessGroupAffinity"}
-{"/rva":108289,"/size":0,"/vaddr":6442559233,"@id":"QueryThreadCycleTime"}
-{"/rva":136280,"/size":0,"/vaddr":6442587224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":420464,"/size":7,"/vaddr":6442871408,"@id":"BaseFlushAppcompatCache"}
+{"/rva":359136,"/size":7,"/vaddr":6442810080,"@id":"GetProcessGroupAffinity"}
+{"/rva":253360,"/size":7,"/vaddr":6442704304,"@id":"QueryThreadCycleTime"}
+{"/procedure_size":97,"/rva":340572,"/size":97,"/vaddr":6442791516,"@id":"sub_0005325C"}
+{"/procedure_size":155,"/rva":355324,"/size":155,"/vaddr":6442806268,"@id":"sub_00056BFC"}
+{"/procedure_size":32,"/rva":548174,"/size":32,"/vaddr":6442999118,"@id":"sub_00085D4E"}

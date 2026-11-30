@@ -1,3 +1,12 @@
-{"/rva":51761,"/size":0,"/vaddr":6442502705,"@id":"CreateDirectoryTransactedW"}
-{"/rva":108043,"/size":0,"/vaddr":6442558987,"@id":"QueryProcessAffinityUpdateMode"}
-{"/rva":29032,"/size":0,"/vaddr":6442479976,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/procedure_size":20,"/rva":498288,"/size":20,"/vaddr":6442949232,"@id":"BasepFreeAppCompatData2"}
+{"/procedure_size":200,"/rva":478256,"/size":200,"/vaddr":6442929200,"@id":"CreateDirectoryTransactedW"}
+{"/rva":424048,"/size":7,"/vaddr":6442874992,"@id":"QueryProcessAffinityUpdateMode"}
+{"/procedure_size":205,"/rva":91344,"/size":205,"/vaddr":6442542288,"@id":"sub_000164D0"}
+{"/procedure_size":474,"/rva":136856,"/size":474,"/vaddr":6442587800,"@id":"sub_00021698"}
+{"/procedure_size":99,"/rva":295620,"/size":99,"/vaddr":6442746564,"@id":"sub_000482C4"}
+{"/procedure_size":849,"/rva":318988,"/size":849,"/vaddr":6442769932,"@id":"sub_0004DE0C"}
+{"/procedure_size":112,"/rva":338048,"/size":112,"/vaddr":6442788992,"@id":"sub_00052880"}
+{"/procedure_size":83,"/rva":404240,"/size":83,"/vaddr":6442855184,"@id":"sub_00062B10"}
+{"/procedure_size":52,"/rva":437488,"/size":52,"/vaddr":6442888432,"@id":"sub_0006ACF0"}
+{"/procedure_size":117,"/rva":468632,"/size":117,"/vaddr":6442919576,"@id":"sub_00072698"}
+{"/procedure_size":32,"/rva":548286,"/size":32,"/vaddr":6442999230,"@id":"sub_00085DBE"}

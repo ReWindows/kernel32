@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":429344,"/size":61,"@id":"BaseDestroyVDMEnvironment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231744,"/size":2587,"@id":"BasepCheckWinSaferRestrictions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388352,"/size":171,"@id":"ExitVDM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408752,"/size":6,"@id":"GetDriveTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252272,"/size":7,"@id":"GetThreadPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409952,"/size":6,"@id":"SetCommTimeouts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485392,"/size":23,"@id":"SetFirmwareEnvironmentVariableW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4528,"/size":83,"@id":"sub_000011B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251788,"/size":206,"@id":"sub_0003D78C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363908,"/size":147,"@id":"sub_00058D84"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407184,"/size":6,"@id":"sub_00063690"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434724,"/size":243,"@id":"sub_0006A224"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455552,"/size":70,"@id":"sub_0006F380"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548136,"/size":32,"@id":"sub_00085D28"}

@@ -1,2 +1,7 @@
-{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"GetComputerNameExW"}
-{"/rva":106795,"/size":0,"/vaddr":6442557739,"@id":"PulseEvent"}
+{"/procedure_size":123,"/rva":218656,"/size":123,"/vaddr":6442669600,"@id":"BaseGenerateAppCompatData"}
+{"/rva":416992,"/size":5,"/vaddr":6442867936,"@id":"BasepFinishPackageActivation"}
+{"/rva":308080,"/size":7,"/vaddr":6442759024,"@id":"GetComputerNameExW"}
+{"/rva":249936,"/size":7,"/vaddr":6442700880,"@id":"PulseEvent"}
+{"/procedure_size":131,"/rva":399256,"/size":131,"/vaddr":6442850200,"@id":"sub_00061798"}
+{"/procedure_size":532,"/rva":494168,"/size":532,"/vaddr":6442945112,"@id":"sub_00078A58"}
+{"/procedure_size":486,"/rva":516600,"/size":486,"/vaddr":6442967544,"@id":"sub_0007E1F8"}

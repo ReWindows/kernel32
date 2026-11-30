@@ -1,5 +1,8 @@
-{"/rva":97813,"/size":0,"/vaddr":6442548757,"@id":"IsWow64Process2"}
-{"/rva":98945,"/size":0,"/vaddr":6442549889,"@id":"K32GetModuleBaseNameW"}
-{"/rva":126944,"/size":0,"/vaddr":6442577888,"@id":"TlsGetValue2"}
-{"/rva":129644,"/size":0,"/vaddr":6442580588,"@id":"VirtualUnlock"}
-{"/rva":25176,"/size":0,"/vaddr":6442476120,"@id":"api-ms-win-core-libraryloader-l1-2-1_NULL_THUNK_DATA"}
+{"/rva":721736,"/size":0,"/vaddr":6443172680,"@id":"IsWow64Process2"}
+{"/rva":308048,"/size":7,"/vaddr":6442758992,"@id":"K32GetModuleBaseNameW"}
+{"/rva":735810,"/size":0,"/vaddr":6443186754,"@id":"TlsGetValue2"}
+{"/rva":274656,"/size":7,"/vaddr":6442725600,"@id":"VirtualUnlock"}
+{"/procedure_size":409,"/rva":177068,"/size":409,"/vaddr":6442628012,"@id":"sub_0002B3AC"}
+{"/procedure_size":61,"/rva":356660,"/size":61,"/vaddr":6442807604,"@id":"sub_00057134"}
+{"/rva":453432,"/size":114,"/vaddr":6442904376,"@id":"sub_0006EB38"}
+{"/rva":525604,"/size":72,"/vaddr":6442976548,"@id":"sub_00080524"}

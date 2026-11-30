@@ -1,1 +1,14 @@
-{"@id":"GetUmsSystemThreadInformation","symbol_ids":["GetUmsSystemThreadInformation","GetUmsSystemThreadInformation_Forwarder"]}
+{"@id":"GenerateConsoleCtrlEvent","symbol_ids":["GenerateConsoleCtrlEvent"]}
+{"@id":"GetSystemWow64DirectoryA","symbol_ids":["GetSystemWow64DirectoryA"]}
+{"@id":"IsNormalizedString","symbol_ids":["IsNormalizedString"]}
+{"@id":"LZOpenFileA","symbol_ids":["LZOpenFileA"]}
+{"@id":"OpenConsoleWStub","symbol_ids":["OpenConsoleWStub"]}
+{"@id":"ReadConsoleOutputCharacterW","symbol_ids":["ReadConsoleOutputCharacterW"]}
+{"@id":"ResetEvent","symbol_ids":["ResetEvent"]}
+{"@id":"UnregisterWait","symbol_ids":["UnregisterWait"]}
+{"@id":"WerUnregisterExcludedMemoryBlock","symbol_ids":["WerUnregisterExcludedMemoryBlock"]}
+{"@id":"sub_0001C10C","symbol_ids":["sub_0001C10C"]}
+{"@id":"sub_0001C7A4","symbol_ids":["sub_0001C7A4"]}
+{"@id":"sub_00052804","symbol_ids":["sub_00052804"]}
+{"@id":"sub_0006DF90","symbol_ids":["sub_0006DF90"]}
+{"@id":"sub_000853AA","symbol_ids":["sub_000853AA"]}

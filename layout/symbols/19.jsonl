@@ -1,4 +1,8 @@
-{"/rva":89132,"/size":0,"/vaddr":6442540076,"@id":"GetThreadIdealProcessorEx"}
-{"/rva":100058,"/size":0,"/vaddr":6442551002,"@id":"LCMapStringEx"}
-{"/rva":119202,"/size":0,"/vaddr":6442570146,"@id":"SetFileTime"}
-{"/rva":25864,"/size":0,"/vaddr":6442476808,"@id":"__guard_iat_table"}
+{"/procedure_size":46,"/rva":435696,"/size":46,"/vaddr":6442886640,"@id":"DisableThreadProfiling"}
+{"/rva":214992,"/size":7,"/vaddr":6442665936,"@id":"GetThreadIdealProcessorEx"}
+{"/rva":194672,"/size":7,"/vaddr":6442645616,"@id":"LCMapStringEx"}
+{"/rva":409440,"/size":6,"/vaddr":6442860384,"@id":"SetFileTime"}
+{"/procedure_size":813,"/rva":77816,"/size":813,"/vaddr":6442528760,"@id":"sub_00012FF8"}
+{"/procedure_size":402,"/rva":324068,"/size":402,"/vaddr":6442775012,"@id":"sub_0004F1E4"}
+{"/rva":407196,"/size":6,"/vaddr":6442858140,"@id":"sub_0006369C"}
+{"/rva":526684,"/size":72,"/vaddr":6442977628,"@id":"sub_0008095C"}

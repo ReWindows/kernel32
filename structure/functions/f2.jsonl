@@ -1,1 +1,10 @@
-{"@id":"CopyLZFile","symbol_ids":["CopyLZFile","CreateTapePartition","EraseTape","GetExpandedNameA","GetExpandedNameW","GetTapePosition","GetTapeStatus","LZCopy","LZCreateFileW","LZInit","LZOpenFileA","LZOpenFileW","LZRead","LZSeek","LZStart","PrepareTape","SetTapeParameters","SetTapePosition","WriteTapemark"]}
+{"@id":"BasepProcessInvalidImage","symbol_ids":["BasepProcessInvalidImage"]}
+{"@id":"CopyLZFile","symbol_ids":["CopyLZFile"]}
+{"@id":"CreateWaitableTimerExA","symbol_ids":["CreateWaitableTimerExA"]}
+{"@id":"EnumUILanguagesA","symbol_ids":["EnumUILanguagesA"]}
+{"@id":"FindResourceExW","symbol_ids":["FindResourceExW"]}
+{"@id":"GetNamedPipeClientProcessId","symbol_ids":["GetNamedPipeClientProcessId"]}
+{"@id":"HeapCompact","symbol_ids":["HeapCompact"]}
+{"@id":"RegisterBadMemoryNotification","symbol_ids":["RegisterBadMemoryNotification"]}
+{"@id":"sub_0007D844","symbol_ids":["sub_0007D844"]}
+{"@id":"sub_000805FC","symbol_ids":["sub_000805FC"]}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435488,"/size":34,"@id":"CancelTimerQueueTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420784,"/size":7,"@id":"CreateFileMappingNumaW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":157,"@id":"CreateSemaphoreExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306192,"/size":7,"@id":"DeleteBoundaryDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307936,"/size":7,"@id":"FormatMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307792,"/size":7,"@id":"GetLogicalProcessorInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312448,"/size":7,"@id":"GlobalReAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424176,"/size":7,"@id":"RegCreateKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424688,"/size":7,"@id":"RegLoadKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223120,"/size":34,"@id":"TermsrvGetPreSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189936,"/size":521,"@id":"sub_0002E5F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190464,"/size":77,"@id":"sub_0002E800"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407376,"/size":6,"@id":"sub_00063750"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526252,"/size":72,"@id":"sub_000807AC"}

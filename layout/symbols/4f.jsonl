@@ -1,5 +1,11 @@
-{"/rva":12400,"/size":80,"/vaddr":6442463344,"@id":"BeginUpdateResourceW_Forwarder"}
-{"/rva":58914,"/size":0,"/vaddr":6442509858,"@id":"DuplicateHandle"}
-{"/rva":126270,"/size":0,"/vaddr":6442577214,"@id":"SystemTimeToTzSpecificLocalTime"}
-{"/rva":127295,"/size":0,"/vaddr":6442578239,"@id":"TryAcquireSRWLockShared"}
-{"/rva":25056,"/size":0,"/vaddr":6442476000,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/procedure_size":293,"/rva":472688,"/size":293,"/vaddr":6442923632,"@id":"BaseMarkProcessTokenForInstallers"}
+{"/rva":407600,"/size":6,"/vaddr":6442858544,"@id":"DuplicateHandle"}
+{"/rva":287040,"/size":7,"/vaddr":6442737984,"@id":"SystemTimeToTzSpecificLocalTime"}
+{"/rva":735996,"/size":0,"/vaddr":6443186940,"@id":"TryAcquireSRWLockShared"}
+{"/rva":312160,"/size":3,"/vaddr":6442763104,"@id":"VerifyConsoleIoHandle"}
+{"/procedure_size":433,"/rva":90228,"/size":433,"/vaddr":6442541172,"@id":"sub_00016074"}
+{"/rva":275248,"/size":32,"/vaddr":6442726192,"@id":"sub_00043330"}
+{"/rva":374336,"/size":27,"/vaddr":6442825280,"@id":"sub_0005B640"}
+{"/rva":408108,"/size":6,"/vaddr":6442859052,"@id":"sub_00063A2C"}
+{"/procedure_size":34,"/rva":492928,"/size":34,"/vaddr":6442943872,"@id":"sub_00078580"}
+{"/procedure_size":90,"/rva":547551,"/size":90,"/vaddr":6442998495,"@id":"sub_00085ADF"}

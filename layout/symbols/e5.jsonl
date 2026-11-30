@@ -1,6 +1,9 @@
-{"/rva":50413,"/size":0,"/vaddr":6442501357,"@id":"ConvertFiberToThread"}
-{"/rva":77646,"/size":0,"/vaddr":6442528590,"@id":"GetFullPathNameA"}
-{"/rva":82608,"/size":0,"/vaddr":6442533552,"@id":"GetPrivateProfileIntW"}
-{"/rva":100535,"/size":0,"/vaddr":6442551479,"@id":"LoadEnclaveData"}
-{"/rva":120026,"/size":0,"/vaddr":6442570970,"@id":"SetLastError"}
-{"/rva":6525,"/size":19,"/vaddr":6442457469,"@id":"__imp_load_BeginUpdateResourceA"}
+{"/procedure_size":138,"/rva":487264,"/size":138,"/vaddr":6442938208,"@id":"ConsoleMenuControl"}
+{"/rva":410080,"/size":6,"/vaddr":6442861024,"@id":"ConvertFiberToThread"}
+{"/rva":408944,"/size":6,"/vaddr":6442859888,"@id":"GetFullPathNameA"}
+{"/procedure_size":252,"/rva":264256,"/size":252,"/vaddr":6442715200,"@id":"GetPrivateProfileIntW"}
+{"/rva":722729,"/size":0,"/vaddr":6443173673,"@id":"LoadEnclaveData"}
+{"/rva":727091,"/size":0,"/vaddr":6443178035,"@id":"ReadConsoleInputExW"}
+{"/rva":195952,"/size":7,"/vaddr":6442646896,"@id":"SetLastError"}
+{"/procedure_size":262,"/rva":333828,"/size":262,"/vaddr":6442784772,"@id":"sub_00051804"}
+{"/procedure_size":135,"/rva":340364,"/size":135,"/vaddr":6442791308,"@id":"sub_0005318C"}

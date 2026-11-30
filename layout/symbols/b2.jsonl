@@ -1,8 +1,9 @@
-{"/rva":78464,"/size":0,"/vaddr":6442529408,"@id":"GetLocaleInfoEx"}
-{"/rva":11680,"/size":0,"/vaddr":6442462624,"@id":"PackageIdFromFullName"}
-{"/rva":110362,"/size":0,"/vaddr":6442561306,"@id":"RegFlushKey"}
-{"/rva":126587,"/size":0,"/vaddr":6442577531,"@id":"TerminateThread"}
-{"/rva":130395,"/size":0,"/vaddr":6442581339,"@id":"WaitForThreadpoolTimerCallbacks"}
-{"/rva":13232,"/size":96,"/vaddr":6442464176,"@id":"WerRegisterFileWorker_Forwarder"}
-{"/rva":27352,"/size":0,"/vaddr":6442478296,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":135553,"/size":0,"/vaddr":6442586497,"@id":"lstrcmpiA"}
+{"/procedure_size":119,"/rva":421104,"/size":119,"/vaddr":6442872048,"@id":"CreateProcessInternalW"}
+{"/rva":282144,"/size":7,"/vaddr":6442733088,"@id":"GetLocaleInfoEx"}
+{"/rva":724892,"/size":0,"/vaddr":6443175836,"@id":"PackageIdFromFullName"}
+{"/rva":424560,"/size":7,"/vaddr":6442875504,"@id":"RegFlushKey"}
+{"/rva":317392,"/size":7,"/vaddr":6442768336,"@id":"TerminateThread"}
+{"/rva":737409,"/size":0,"/vaddr":6443188353,"@id":"WaitForThreadpoolTimerCallbacks"}
+{"/rva":175808,"/size":5,"/vaddr":6442626752,"@id":"lstrcmpiA"}
+{"/rva":407364,"/size":6,"/vaddr":6442858308,"@id":"sub_00063744"}
+{"/rva":449968,"/size":42,"/vaddr":6442900912,"@id":"sub_0006DDB0"}

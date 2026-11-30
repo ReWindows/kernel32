@@ -1,4 +1,8 @@
-{"/rva":26320,"/size":0,"/vaddr":6442477264,"@id":"??_C@_1FE@PJLFNPPH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAk?$AAe?$AAr?$AAn@"}
-{"/rva":88461,"/size":0,"/vaddr":6442539405,"@id":"GetTempPathA"}
-{"/rva":88649,"/size":0,"/vaddr":6442539593,"@id":"GetThreadDescription"}
-{"/procedure_size":18,"/rva":17744,"/size":18,"/vaddr":6442468688,"@id":"__DllMainCRTStartup$filt$2"}
+{"/procedure_size":43,"/rva":431856,"/size":43,"/vaddr":6442882800,"@id":"BuildCommDCBAndTimeoutsA"}
+{"/rva":409056,"/size":6,"/vaddr":6442860000,"@id":"GetTempPathA"}
+{"/rva":717599,"/size":0,"/vaddr":6443168543,"@id":"GetThreadDescription"}
+{"/procedure_size":138,"/rva":487712,"/size":138,"/vaddr":6442938656,"@id":"SetConsoleHardwareState"}
+{"/procedure_size":115,"/rva":281800,"/size":115,"/vaddr":6442732744,"@id":"sub_00044CC8"}
+{"/procedure_size":250,"/rva":432080,"/size":250,"/vaddr":6442883024,"@id":"sub_000697D0"}
+{"/procedure_size":293,"/rva":452752,"/size":293,"/vaddr":6442903696,"@id":"sub_0006E890"}
+{"/procedure_size":227,"/rva":519376,"/size":227,"/vaddr":6442970320,"@id":"sub_0007ECD0"}

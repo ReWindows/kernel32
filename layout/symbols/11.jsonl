@@ -1,6 +1,9 @@
-{"/rva":13984,"/size":0,"/vaddr":6442464928,"@id":"GetExpandedNameW"}
-{"/rva":92943,"/size":0,"/vaddr":6442543887,"@id":"GlobalFree"}
-{"/rva":98372,"/size":0,"/vaddr":6442549316,"@id":"K32GetDeviceDriverBaseNameA"}
-{"/rva":100862,"/size":0,"/vaddr":6442551806,"@id":"LoadPackagedLibrary"}
-{"/rva":102071,"/size":0,"/vaddr":6442553015,"@id":"MapViewOfFileEx"}
-{"/rva":111700,"/size":0,"/vaddr":6442562644,"@id":"ReleaseSRWLockShared"}
+{"/procedure_size":351,"/rva":347632,"/size":351,"/vaddr":6442798576,"@id":"GetExpandedNameW"}
+{"/procedure_size":395,"/rva":289184,"/size":395,"/vaddr":6442740128,"@id":"GetPrivateProfileStructA"}
+{"/procedure_size":61,"/rva":175696,"/size":61,"/vaddr":6442626640,"@id":"GlobalFree"}
+{"/rva":376832,"/size":7,"/vaddr":6442827776,"@id":"K32GetDeviceDriverBaseNameA"}
+{"/rva":409616,"/size":6,"/vaddr":6442860560,"@id":"LoadPackagedLibrary"}
+{"/rva":290384,"/size":7,"/vaddr":6442741328,"@id":"MapViewOfFileEx"}
+{"/rva":391008,"/size":6,"/vaddr":6442841952,"@id":"OpenProfileUserMapping"}
+{"/rva":728676,"/size":0,"/vaddr":6443179620,"@id":"ReleaseSRWLockShared"}
+{"/procedure_size":474,"/rva":221220,"/size":474,"/vaddr":6442672164,"@id":"sub_00036024"}

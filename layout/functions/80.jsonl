@@ -1,1 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13872,"/size":56,"@id":"WerpNotifyUseStringResourceWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409664,"/size":6,"@id":"FileTimeToSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408544,"/size":6,"@id":"FindFirstVolumeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312512,"/size":7,"@id":"FreeResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419488,"/size":134,"@id":"GetSystemRegistryQuota"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313712,"/size":7,"@id":"SetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312032,"/size":7,"@id":"WaitForDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204944,"/size":78,"@id":"_hwrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134620,"/size":2229,"@id":"sub_00020DDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364268,"/size":115,"@id":"sub_00058EEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407172,"/size":6,"@id":"sub_00063684"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548746,"/size":32,"@id":"sub_00085F8A"}

@@ -1,1 +1,6 @@
-{"@id":"IsGetApplicationRecoveryCallbackWorkerPresent","symbol_ids":["IsGetApplicationRecoveryCallbackWorkerPresent","IsGetApplicationRestartSettingsWorkerPresent","IsWerGetFlagsWorkerPresent","IsWerRegisterFileWorkerPresent","IsWerRegisterMemoryBlockWorkerPresent","IsWerRegisterRuntimeExceptionModuleWorkerPresent","IsWerSetFlagsWorkerPresent","IsWerUnregisterFileWorkerPresent","IsWerUnregisterMemoryBlockWorkerPresent","IsWerUnregisterRuntimeExceptionModuleWorkerPresent","IsWerpNotifyLoadStringResourceWorkerPresent","IsWerpNotifyUseStringResourceWorkerPresent"]}
+{"@id":"GetPrivateProfileSectionA","symbol_ids":["GetPrivateProfileSectionA"]}
+{"@id":"GetThreadPriorityBoost","symbol_ids":["GetThreadPriorityBoost"]}
+{"@id":"LocalUnlock","symbol_ids":["LocalUnlock"]}
+{"@id":"VDMConsoleOperation","symbol_ids":["VDMConsoleOperation"]}
+{"@id":"sub_000224DC","symbol_ids":["sub_000224DC"]}
+{"@id":"sub_00084B8F","symbol_ids":["sub_00084B8F"]}

@@ -1,3 +1,10 @@
-{"/rva":27120,"/size":0,"/vaddr":6442478064,"@id":"??_C@_0BH@BLPFNIKG@EnterUmsSchedulingMode@"}
-{"/rva":66255,"/size":0,"/vaddr":6442517199,"@id":"FlsAlloc"}
-{"/rva":71609,"/size":0,"/vaddr":6442522553,"@id":"GetConsoleCommandHistoryW"}
+{"/rva":697580,"/size":0,"/vaddr":6443148524,"@id":"AppXGetOSMaxVersionTested"}
+{"/procedure_size":107,"/rva":420848,"/size":107,"/vaddr":6442871792,"@id":"CreateProcessAsUserA"}
+{"/rva":288704,"/size":7,"/vaddr":6442739648,"@id":"FlsAlloc"}
+{"/rva":411504,"/size":6,"/vaddr":6442862448,"@id":"GetConsoleCommandHistoryW"}
+{"/procedure_size":81,"/rva":108796,"/size":81,"/vaddr":6442559740,"@id":"sub_0001A8FC"}
+{"/rva":122324,"/size":26,"/vaddr":6442573268,"@id":"sub_0001DDD4"}
+{"/procedure_size":73,"/rva":347296,"/size":73,"/vaddr":6442798240,"@id":"sub_00054CA0"}
+{"/procedure_size":154,"/rva":452592,"/size":154,"/vaddr":6442903536,"@id":"sub_0006E7F0"}
+{"/procedure_size":201,"/rva":522268,"/size":201,"/vaddr":6442973212,"@id":"sub_0007F81C"}
+{"/rva":543583,"/size":6,"/vaddr":6442994527,"@id":"sub_00084B5F"}

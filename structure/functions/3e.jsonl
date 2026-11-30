@@ -1,3 +1,14 @@
-{"@id":"FormatApplicationUserModelId","symbol_ids":["FormatApplicationUserModelId","FormatApplicationUserModelId_Forwarder"]}
-{"@id":"GetPackagePath","symbol_ids":["GetPackagePath","GetPackagePath_Forwarder"]}
-{"@id":"LZClose","symbol_ids":["LZClose","LZCloseFile","LZDone","_guard_check_icall_nop"]}
+{"@id":"CmdBatNotification","symbol_ids":["CmdBatNotification"]}
+{"@id":"GetCalendarInfoW","symbol_ids":["GetCalendarInfoW"]}
+{"@id":"GetCommState","symbol_ids":["GetCommState"]}
+{"@id":"GetMaximumProcessorCount","symbol_ids":["GetMaximumProcessorCount"]}
+{"@id":"GetProcessVersion","symbol_ids":["GetProcessVersion"]}
+{"@id":"GetSystemDefaultLangID","symbol_ids":["GetSystemDefaultLangID"]}
+{"@id":"HeapCreate","symbol_ids":["HeapCreate"]}
+{"@id":"LZClose","symbol_ids":["LZClose"]}
+{"@id":"RtlMoveMemory","symbol_ids":["RtlMoveMemory"]}
+{"@id":"UnlockFileEx","symbol_ids":["UnlockFileEx"]}
+{"@id":"sub_0001787C","symbol_ids":["sub_0001787C"]}
+{"@id":"sub_0001BFB8","symbol_ids":["sub_0001BFB8"]}
+{"@id":"sub_00046260","symbol_ids":["sub_00046260"]}
+{"@id":"sub_00062714","symbol_ids":["sub_00062714"]}

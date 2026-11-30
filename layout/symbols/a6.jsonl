@@ -1,3 +1,12 @@
-{"/rva":66889,"/size":0,"/vaddr":6442517833,"@id":"FoldStringA"}
-{"/rva":6720,"/size":0,"/vaddr":6442457664,"@id":"IsWerUnregisterMemoryBlockWorkerPresent"}
-{"/rva":106729,"/size":0,"/vaddr":6442557673,"@id":"PssWalkSnapshot"}
+{"/procedure_size":643,"/rva":372432,"/size":643,"/vaddr":6442823376,"@id":"FoldStringA"}
+{"/procedure_size":139,"/rva":92656,"/size":139,"/vaddr":6442543600,"@id":"GetCalendarDateFormat"}
+{"/rva":416720,"/size":8,"/vaddr":6442867664,"@id":"GetNumaAvailableMemoryNode"}
+{"/rva":317200,"/size":7,"/vaddr":6442768144,"@id":"PssWalkSnapshot"}
+{"/procedure_size":29,"/rva":489056,"/size":29,"/vaddr":6442940000,"@id":"RegisterConsoleIME"}
+{"/procedure_size":1164,"/rva":133136,"/size":1164,"/vaddr":6442584080,"@id":"sub_00020810"}
+{"/procedure_size":188,"/rva":194980,"/size":188,"/vaddr":6442645924,"@id":"sub_0002F9A4"}
+{"/procedure_size":115,"/rva":303140,"/size":115,"/vaddr":6442754084,"@id":"sub_0004A024"}
+{"/procedure_size":104,"/rva":340780,"/size":104,"/vaddr":6442791724,"@id":"sub_0005332C"}
+{"/procedure_size":564,"/rva":387768,"/size":564,"/vaddr":6442838712,"@id":"sub_0005EAB8"}
+{"/procedure_size":463,"/rva":459812,"/size":463,"/vaddr":6442910756,"@id":"sub_00070424"}
+{"/procedure_size":32,"/rva":548402,"/size":32,"/vaddr":6442999346,"@id":"sub_00085E32"}

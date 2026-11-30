@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":314096,"/size":7,"@id":"GetThreadErrorMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118608,"/size":285,"@id":"Process32Next"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423728,"/size":7,"@id":"PssDuplicateSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410464,"/size":6,"@id":"ReadConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411120,"/size":6,"@id":"WriteConsoleInputA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131176,"/size":186,"@id":"sub_00020068"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274208,"/size":73,"@id":"sub_00042F20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341056,"/size":108,"@id":"sub_00053440"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344520,"/size":1092,"@id":"sub_000541C8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543256,"/size":29,"@id":"sub_00084A18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545866,"/size":34,"@id":"sub_0008544A"}

@@ -1,6 +1,10 @@
-{"/rva":47249,"/size":0,"/vaddr":6442498193,"@id":"BackupRead"}
-{"/rva":59500,"/size":0,"/vaddr":6442510444,"@id":"EnumCalendarInfoExA"}
-{"/rva":113441,"/size":0,"/vaddr":6442564385,"@id":"ResumeThread"}
-{"/rva":123422,"/size":0,"/vaddr":6442574366,"@id":"SetThreadPreferredUILanguages2"}
-{"/rva":12640,"/size":144,"/vaddr":6442463584,"@id":"UpdateResourceA_Forwarder"}
-{"/rva":13152,"/size":0,"/vaddr":6442464096,"@id":"WerGetFlagsWorker"}
+{"/rva":224480,"/size":51,"/vaddr":6442675424,"@id":"BackupRead"}
+{"/procedure_size":150,"/rva":443888,"/size":150,"/vaddr":6442894832,"@id":"EnumCalendarInfoExA"}
+{"/procedure_size":164,"/rva":388544,"/size":164,"/vaddr":6442839488,"@id":"InvalidateConsoleDIBits"}
+{"/procedure_size":270,"/rva":443184,"/size":270,"/vaddr":6442894128,"@id":"IsCalendarLeapMonth"}
+{"/rva":274592,"/size":7,"/vaddr":6442725536,"@id":"ResumeThread"}
+{"/rva":342240,"/size":5,"/vaddr":6442793184,"@id":"WerGetFlagsWorker"}
+{"/rva":407208,"/size":6,"/vaddr":6442858152,"@id":"sub_000636A8"}
+{"/procedure_size":220,"/rva":452220,"/size":220,"/vaddr":6442903164,"@id":"sub_0006E67C"}
+{"/procedure_size":672,"/rva":515608,"/size":672,"/vaddr":6442966552,"@id":"sub_0007DE18"}
+{"/procedure_size":179,"/rva":540988,"/size":179,"/vaddr":6442991932,"@id":"sub_0008413C"}

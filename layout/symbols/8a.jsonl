@@ -1,3 +1,8 @@
-{"/rva":71520,"/size":0,"/vaddr":6442522464,"@id":"GetConsoleCommandHistoryLengthW"}
-{"/rva":96485,"/size":0,"/vaddr":6442547429,"@id":"IsDebuggerPresent"}
-{"/rva":106381,"/size":0,"/vaddr":6442557325,"@id":"PssWalkMarkerFree"}
+{"/rva":411488,"/size":6,"/vaddr":6442862432,"@id":"GetConsoleCommandHistoryLengthW"}
+{"/procedure_size":291,"/rva":379616,"/size":291,"/vaddr":6442830560,"@id":"GetDefaultCommConfigW"}
+{"/rva":282032,"/size":7,"/vaddr":6442732976,"@id":"IsDebuggerPresent"}
+{"/rva":423856,"/size":7,"/vaddr":6442874800,"@id":"PssWalkMarkerFree"}
+{"/rva":486736,"/size":17,"/vaddr":6442937680,"@id":"TermsrvRestoreKey"}
+{"/procedure_size":534,"/rva":170544,"/size":534,"/vaddr":6442621488,"@id":"sub_00029A30"}
+{"/rva":407244,"/size":6,"/vaddr":6442858188,"@id":"sub_000636CC"}
+{"/rva":412800,"/size":7,"/vaddr":6442863744,"@id":"uaw_wcsicmp"}

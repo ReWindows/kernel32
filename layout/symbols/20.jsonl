@@ -1,4 +1,6 @@
-{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"GetPrivateProfileStructW"}
-{"/rva":99929,"/size":0,"/vaddr":6442550873,"@id":"LCIDToLocaleName"}
-{"/rva":107248,"/size":0,"/vaddr":6442558192,"@id":"QueryFullProcessImageNameA"}
-{"/rva":147824,"/size":0,"/vaddr":6442598768,"@id":"__imp_BeginUpdateResourceA"}
+{"/procedure_size":290,"/rva":295072,"/size":290,"/vaddr":6442746016,"@id":"CheckNameLegalDOS8Dot3W"}
+{"/procedure_size":414,"/rva":473904,"/size":414,"/vaddr":6442924848,"@id":"GetPrivateProfileStructW"}
+{"/rva":269696,"/size":7,"/vaddr":6442720640,"@id":"LCIDToLocaleName"}
+{"/rva":304416,"/size":7,"/vaddr":6442755360,"@id":"QueryFullProcessImageNameA"}
+{"/procedure_size":819,"/rva":252396,"/size":819,"/vaddr":6442703340,"@id":"sub_0003D9EC"}
+{"/procedure_size":337,"/rva":322132,"/size":337,"/vaddr":6442773076,"@id":"sub_0004EA54"}

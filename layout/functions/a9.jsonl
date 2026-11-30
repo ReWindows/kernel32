@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16320,"/size":224,"@id":"GetUmsCompletionListEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":144,"@id":"UpdateResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":64,"@id":"WerSetFlagsWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391008,"/size":6,"@id":"BaseCleanupAppcompatCacheSupportWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476656,"/size":100,"@id":"OpenPrivateNamespaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425520,"/size":7,"@id":"SetComputerNameExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411008,"/size":6,"@id":"SetConsoleOutputCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409424,"/size":6,"@id":"SetFilePointerEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441184,"/size":627,"@id":"UpdateResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122364,"/size":26,"@id":"sub_0001DDFC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300164,"/size":286,"@id":"sub_00049484"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329384,"/size":400,"@id":"sub_000506A8"}
