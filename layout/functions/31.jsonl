@@ -1,16 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":253008,"/size":20,"@id":"AddRefActCtxWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":32,"@id":"BasepCheckPplSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416800,"/size":32,"@id":"CancelSynchronousIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41928,"/size":568,"@id":"CopyNCryptEfsProtector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219664,"/size":80,"@id":"CreateThreadpoolWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418176,"/size":32,"@id":"FatalAppExitW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521356,"/size":52,"@id":"Feature_CompatPreallocatedVelocity55922071__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262448,"/size":32,"@id":"FormatMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246704,"/size":32,"@id":"GetACP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419120,"/size":32,"@id":"GetXStateFeaturesMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":32,"@id":"IsDBCSLeadByteEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386360,"/size":180,"@id":"IsGregorianLeapDay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408704,"/size":272,"@id":"IsNativeVhdBoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228884,"/size":96,"@id":"LoadImageFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328532,"/size":168,"@id":"SdbpFindFirstNamedTagHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197184,"/size":328,"@id":"SetTermsrvAppInstallMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6943,"/size":18,"@id":"__imp_load_WerpNotifyLoadStringResourceWorker"}

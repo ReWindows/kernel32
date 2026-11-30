@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431216,"/size":16,"@id":"ApplicationRecoveryInProgress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367808,"/size":432,"@id":"AslpPathWildcardMakeLeaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291216,"/size":48,"@id":"BindIoCompletionCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":32,"@id":"CheckAllowDecryptedRemoteDestinationPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":160,"@id":"CommConfigDialogA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137456,"/size":432,"@id":"CptpQuirkApplyOverrides"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96620,"/size":204,"@id":"NlsCopyUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221792,"/size":628,"@id":"NotifyUILanguageChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420640,"/size":80,"@id":"RegEnumValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328864,"/size":216,"@id":"SdbGetNextChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":112,"@id":"NotifyUILanguageChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":240,"@id":"QueryUmsThreadInformation"}

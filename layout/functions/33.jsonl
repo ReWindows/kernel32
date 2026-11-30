@@ -1,13 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":405936,"/size":16,"@id":"AllocConsole"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468796,"/size":500,"@id":"BaseDllWriteVariableValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286000,"/size":80,"@id":"CreateRemoteThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169164,"/size":296,"@id":"FindLFNorSFN_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482768,"/size":160,"@id":"GetConsoleHardwareState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411152,"/size":384,"@id":"GetDllDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348256,"/size":296,"@id":"GetExpandedNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328512,"/size":20,"@id":"QueryPerformanceCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276256,"/size":32,"@id":"RtlCompareMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340628,"/size":140,"@id":"RtlUnicodeStringCbCatStringN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485920,"/size":128,"@id":"SetConsoleIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422016,"/size":32,"@id":"SetLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293616,"/size":80,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":112,"@id":"__delayLoadHelper2"}
